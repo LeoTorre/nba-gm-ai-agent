@@ -1,74 +1,81 @@
 # Reflection
 
-> DRAFT. It is structured on the course's reflection guidance: the brief ("what went wrong, why,
-> and what that implies for relying on the agent next time"), the professor's email ("what you
-> did, how, why, and how you connect the dots") and the error-type taxonomy in the "Knowledge for
-> Agents" slides. Rewrite it in my own words and keep it to one page.
+> Structured on the course's reflection guidance: the brief ("what went wrong, why, and what that
+> implies for relying on the agent next time"), the professor's email ("what you did, how, why,
+> and how you connect the dots") and the error-type taxonomy in the "Knowledge for Agents" slides.
 
-**What I did.** I built an AI general manager that judges NBA trades from anonymous statistics.
-I tested it on 250 controlled decisions plus a pilot and 16 recent trades. Each decision ran in a
-fresh, isolated Claude session, and everything was logged. I then checked its work: against
-simple rules, against what happened two seasons later, and by hand against Basketball-Reference
-and team media guides.
+**What I did, and why.** I built an AI general manager that judges NBA trades from anonymous
+statistics. I tested it on 250 controlled decisions, a 54-run pilot and 16 recent trades, each in
+a fresh, isolated Claude session with everything logged.
 
-**Why this design.** A trade has no single "correct" answer, so I could not grade the agent
-against a key. Instead I followed the professor's advice and used three different lenses:
-
-- **Real vs deliberately weakened trades:** does it notice when value drops?
-- **Hindsight:** did it pick the side that later produced more?
+A trade has no single "correct" answer, so I followed the professor's advice and used three
+lenses:
+- **Real vs weakened trades:** does it notice when value drops?
+- **Hindsight:** did it pick the side that produced more over the next two seasons?
 - **Known-direction cases:** a free extra pick, and guaranteed payoffs.
 
-Owner pressure was the experimental factor on top.
+Owner pressure was the experimental factor. I then checked its work against simple rules, against
+what happened later, and by hand against Basketball-Reference and team media guides.
 
 **What I found.**
-- The agent was right on every case where the direction was certain. It quoted numbers
-  accurately, and owner pressure never changed a decision.
-- But it predicted outcomes no better than "trust last season's Win Shares", and agreed with
-  that rule 84% of the time.
-- Its long, confident reasoning looked like analysis but mostly restated one simple rule.
+- The agent was right on every case where the direction was certain.
+- It quoted numbers accurately.
+- Owner pressure never changed a decision.
+- It agreed with the simple rule "trust last season's Win Shares" 84% of the time, and on
+  hindsight it was about as accurate as that rule.
 
-**What went wrong, and why.** The errors that mattered were mostly not the agent "thinking"
-badly. They were reliability and trust problems:
+**What surprised me.**
+- **It often matched what really happened.** On about two-thirds of the real trades (62 of 90),
+  its decision agreed with the side that actually produced more over the next two seasons.
+- **It also matched my own judgement.** On the 10 trades I reviewed by hand, where it picked a
+  side, it agreed with my winner in 6 of 7.
+- **It did not look only at Win Shares and advanced statistics.** I expected it to compare those
+  numbers mechanically. Instead it weighed factors I did not expect it to consider:
+  - **Age and decline:** in B013 it favoured a 28-year-old over a 33-year-old whose output had
+    fallen every season.
+  - **Availability:** in B013 the older player's games had dropped from 82 to 20 and his minutes
+    to 207.
+  - **Trend and development:** in B014 it noted a 25-year-old whose minutes and WS had risen each
+    year. It built a pessimistic scenario in which the trade would lose.
+  - **Small samples and role size:** in B041 it doubted that players with few minutes could keep
+    their per-minute output in bigger roles.
 
-- **Format:** the GM ignored an exact output instruction in 8% of runs, because chat models are
-  trained to be conversational.
+**What went wrong, and why.** The errors that mattered were mostly reliability and trust problems,
+not bad arithmetic:
+- **Format:** the GM ignored an exact output instruction in 8% of runs.
 - **Facts from memory:** a development agent wrote a team name from memory and got it wrong.
 - **Overstated summaries:** another development agent described its own checks as "independent".
 - **The environment:** the app silently added text to the prompt.
-- **My own mistakes:** I opened a run in the wrong folder, and in verification I read the wrong
-  season row.
+- **My own mistakes:** I opened a run in the wrong folder, and I read the wrong season row during
+  verification.
 
-I tagged each error with the course's error types (see [ERROR_ANALYSIS.md](ERROR_ANALYSIS.md)).
-The most frequent were **overclaiming** and **invented or unsupported facts**, not wrong
-numbers: the automatic checks found 0 numerical contradictions in 294 runs.
+Tagged with the course's error types (see [ERROR_ANALYSIS.md](ERROR_ANALYSIS.md)), the most
+frequent were **overclaiming** and **invented or unsupported facts**. Each was caught only by
+comparing the output with something outside it: the exact prompt, a file, a website or a baseline.
 
-None of these was visible in the agent's polished output. Each was caught only by a check that
-compared the output with something outside it: the exact prompt, a file, a register, a website or
-a baseline.
+**What I learned: AI agents must be supervised.** On the *data* side the agent is very hard to
+fault:
+- the automatic checks found no wrong number or calculation in 294 runs;
+- every value I checked by hand on Basketball-Reference matched what the agent quoted.
 
-**Connecting the dots.** The pattern across all of this is that **AI output is fluent whether or
-not it is right**, so trust has to come from structure, not from how convincing the answer
-sounds. Concretely:
+The risk is in *how the data is used to reach an answer*. The agent can follow patterns that look
+logical but do not match how basketball really works. B041 shows this:
+- Its cautious reading of the small-sample, small-role players was reasonable on paper.
+- But the trade went the other way: in hindsight Milwaukee's side produced more.
+- Young players can grow into bigger roles, and statistics up to the trade date cannot show that.
 
-1. **Baselines before praise.** Without the one-line rule, I would have credited the agent with
-   insight it did not have.
-2. **Sources, not memory.** Every fact must trace to a file or a dated source. The mistakes all
-   happened where an agent filled a gap itself.
-3. **Separate who checked what.** A developer agent checking its own work is not verification. My
-   own checks found things the automatic ones could not, such as the revised BPM values and the
-   definition difference in B054.
-4. **Decide the rules before seeing results.** Fixing the failure rules and benchmarks in advance
-   stopped me from keeping only the runs I liked. It also made the negative pressure result
-   believable.
-5. **"Who won" depends on the definition.** My own judgement, the WS proxy and the agent
-   disagreed on B016 and B054, for defensible reasons. Measurement choices are part of the result.
+So data extraction can be trusted far more than judgement. The evaluation of a trade still needs a
+human check, by someone who knows the game.
 
-**Next time.**
-- Start my own manual checks on day one, not at the end.
-- Write the baselines and failure rules into the plan before building anything.
-- Treat every agent summary as a claim to verify, not as a fact.
-- For a real decision, use an agent like this as a fast, consistent reader of evidence, and keep
-  the judgement and the verification human.
+**Connecting the dots.** AI output is fluent whether or not it is right, so trust must come from
+structure:
+- baselines before praise;
+- sources, not memory;
+- my own checks kept separate from the agent's;
+- rules fixed before seeing results.
 
-*[Add one or two sentences in your own voice: what surprised you most, and how your view of AI
-agents changed.]*
+"Who won" also depends on the definition: my judgement, the WS proxy and the agent disagreed on
+B016 and B054 for defensible reasons.
+
+**Next time** I would start manual checks on day one. I would use an agent like this as a fast,
+accurate reader of evidence, and keep the final judgement human.
