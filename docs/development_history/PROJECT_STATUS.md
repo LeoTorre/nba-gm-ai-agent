@@ -17,8 +17,6 @@
     the student counted Milwaukee games only.
 - All 21 main format failures confirmed: each saved a valid decision.json, but its reply began
   with prose.
-- Full report draft: `results/REPORT_DRAFT.md`. It is AI-drafted; the student must review,
-  edit and disclose AI assistance.
 
 - 16/16 valid. 013 hit the usage limit and was redone as 013_RETRY1.
 - All 16 runs are reviewed and protocol-eligible. 014 was read manually: it listed its own

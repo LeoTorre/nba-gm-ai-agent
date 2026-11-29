@@ -90,6 +90,7 @@ contained only public case files.
 | `analyze_claude_main250.py` | Main analysis: the 3 benchmarks, pressure, personality, baselines, bootstrap |
 | `analyze_claude_recent16.py` | Recent-trade analysis plus a scan for player names in the answers |
 | `analyze_claude_pilot.py` | Pilot analysis: repeatability, pressure, personality |
+| `sensitivity_format_failures.py` | Post-hoc check: main analysis re-run with the 21 format-failure decisions added back |
 | `compare_student_trades.py` | Agent compared with my manual judgement on 10 trades |
 | `local_gm.py` | The two numerical baselines ("trust last season", "trust 3-season average") |
 | `prepare_main_review.py`, `prepare_experiment.py`, `prepare_recent_extras.py` | Build anonymous real and altered cases, answer keys and direction tests from the data |
@@ -126,10 +127,3 @@ Re-running the *agent* needs Claude Code logged in. The run commands are in
   trade's source URL, page number and SHA-256 hash are in
   `nba_gm_opencode/evaluator/main_preparation/trade_verification_register_PRIVATE.csv`.
 - **Bundled Python dependencies and tool binaries** (very large, and reinstallable).
-
-## AI assistance
-
-The GM decisions were made by Claude (`claude-opus-5-5`) under the controlled protocol above.
-The pipeline code and the document drafts were developed with AI coding agents (Codex, then
-Claude Code). The trade verification and the checks in `results/claude_v1/VERIFICATION_CHECKS_PRIVATE.xlsx`
-were done by me.

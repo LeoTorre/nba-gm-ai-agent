@@ -75,6 +75,15 @@ with something external caught the errors, and reading the agent's own account d
   - In the pilot, the format failures clustered on one case with the analytical personality.
 - **Consequence:** 8.4% of main decisions are missing. They were excluded under the rule fixed
   before the run, not retried, and not counted as REJECT.
+- **Did the exclusion bias the results?** A post-hoc sensitivity check re-ran the analysis with
+  the 21 saved decisions added. Each was first confirmed to match the agent's printed reply. Every
+  conclusion stayed the same:
+  - real ≥ altered in 50/50 pairs;
+  - hindsight 69/100, against 68/100 for the last-season rule;
+  - owner pressure changed 0 of 20 decisions.
+
+  Details: `results/claude_v1/main250_cli/sensitivity_format_failures/summary.json` and
+  `RESULTS.md` section 4.6.
 - **Why it happens:** Chat models are trained to be conversational. A precise instruction is
   followed most of the time, not always.
 

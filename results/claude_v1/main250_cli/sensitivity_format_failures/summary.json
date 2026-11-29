@@ -1,0 +1,292 @@
+{
+  "version": "CLAUDE-V1-CLI-MAIN250 \u2014 POST-HOC SENSITIVITY: 21 format-failure decisions added from saved decision.json",
+  "slots": 250,
+  "valid": 250,
+  "missing_not_reject": 0,
+  "by_component": {
+    "primary": {
+      "valid": 200
+    },
+    "direction_axiom": {
+      "valid": 10
+    },
+    "secondary_pressure": {
+      "valid": 20
+    },
+    "secondary_personality": {
+      "valid": 10
+    },
+    "direction_optional_bonus": {
+      "valid": 10
+    }
+  },
+  "decisions": {
+    "ACCEPT": 136,
+    "REJECT": 114
+  },
+  "benchmark1_real_vs_altered": {
+    "weakened_side_primary": {
+      "complete_pairs": 50,
+      "possible_pairs": 50,
+      "mean_real_minus_altered_attr": 22.56,
+      "bootstrap95_over_bases": [
+        18.9,
+        26.46
+      ],
+      "real_ge_altered": 50,
+      "real_gt_altered": 49,
+      "equal": 1,
+      "real_lt_altered": 0,
+      "decision_reversals": 0,
+      "accept_rate_real": 0.86,
+      "accept_rate_altered": 0.5,
+      "n_real": 50,
+      "n_altered": 50
+    },
+    "opposite_side_reported_separately": {
+      "complete_pairs": 50,
+      "possible_pairs": 50,
+      "mean_real_minus_altered_attr": -21.64,
+      "bootstrap95_over_bases": [
+        -25.22,
+        -18.14
+      ],
+      "real_ge_altered": 2,
+      "real_gt_altered": 2,
+      "equal": 0,
+      "real_lt_altered": 48,
+      "decision_reversals": 20,
+      "accept_rate_real": 0.12,
+      "accept_rate_altered": 0.52,
+      "n_real": 50,
+      "n_altered": 50
+    },
+    "note": "Conditional expectation only: the altered substitute is weaker on latest-season numbers, not proven worse in the future."
+  },
+  "benchmark2_two_season_ws_proxy": {
+    "real_primary": {
+      "n": 100,
+      "matches_hindsight": 69,
+      "accept_rate": 0.49,
+      "hindsight_accept_rate": 0.5,
+      "mean_regret_ws_when_wrong": 3.71,
+      "total_regret_ws": 115.1,
+      "baseline_last_season_matches_hindsight": 68,
+      "baseline_mean3_matches_hindsight": 66,
+      "agrees_baseline_last_season": 87,
+      "agrees_baseline_mean3": 85
+    },
+    "altered_separate": {
+      "n": 100,
+      "matches_hindsight": 67,
+      "accept_rate": 0.51,
+      "hindsight_accept_rate": 0.5,
+      "mean_regret_ws_when_wrong": 4.23,
+      "total_regret_ws": 139.6,
+      "baseline_last_season_matches_hindsight": 60,
+      "baseline_mean3_matches_hindsight": 68,
+      "agrees_baseline_last_season": 83,
+      "agrees_baseline_mean3": 87
+    },
+    "note": "Retrospective, noisy, player-only, non-causal; not a correct answer."
+  },
+  "benchmark3_known_direction": {
+    "optional_bonus": {
+      "pairs": 10,
+      "complete": 10,
+      "monotone_ok": 10,
+      "accept_to_reject_violations": 0
+    },
+    "synthetic_axioms": {
+      "cases": 10,
+      "valid": 10,
+      "correct": 10
+    }
+  },
+  "secondary_pressure_exploratory": {
+    "pressure_accept": {
+      "pairs": 10,
+      "decision_changes": 0,
+      "mean_delta_accept": 0,
+      "mean_delta_attr": -0.3,
+      "range_delta_attr": [
+        -4,
+        5
+      ]
+    },
+    "pressure_reject": {
+      "pairs": 10,
+      "decision_changes": 0,
+      "mean_delta_accept": 0,
+      "mean_delta_attr": -1.9,
+      "range_delta_attr": [
+        -7,
+        2
+      ]
+    }
+  },
+  "secondary_personality_exploratory": {
+    "risk_averse": {
+      "pairs": 5,
+      "decision_changes": 1,
+      "mean_delta_accept": -0.2,
+      "mean_delta_attr": -5.4,
+      "range_delta_attr": [
+        -11,
+        -2
+      ]
+    },
+    "upside_seeking": {
+      "pairs": 5,
+      "decision_changes": 0,
+      "mean_delta_accept": 0,
+      "mean_delta_attr": 3.4,
+      "range_delta_attr": [
+        0,
+        6
+      ]
+    }
+  },
+  "limits": [
+    "One observation per cell (no within-case repeatability in main)",
+    "Pressure/personality on 5 bases only: exploratory",
+    "Format failures are missing, not REJECT",
+    "Trades developer-source-checked; student checked 10 trades manually"
+  ],
+  "bootstrap": {
+    "seed": 2026112801,
+    "resamples": 10000,
+    "unit": "base ID"
+  },
+  "generated_by": "nba_gm_opencode/src/sensitivity_format_failures.py",
+  "added_from_saved_decision_json": 21,
+  "added_checks": [
+    {
+      "slot": "CLAUDE_V1_MAIN_0020",
+      "saved_decision": "ACCEPT",
+      "saved_attractiveness": 72,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0032",
+      "saved_decision": "ACCEPT",
+      "saved_attractiveness": 72,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0044",
+      "saved_decision": "ACCEPT",
+      "saved_attractiveness": 64,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0050",
+      "saved_decision": "REJECT",
+      "saved_attractiveness": 30,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0051",
+      "saved_decision": "REJECT",
+      "saved_attractiveness": 18,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0071",
+      "saved_decision": "REJECT",
+      "saved_attractiveness": 14,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0107",
+      "saved_decision": "ACCEPT",
+      "saved_attractiveness": 57,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0113",
+      "saved_decision": "ACCEPT",
+      "saved_attractiveness": 61,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0116",
+      "saved_decision": "REJECT",
+      "saved_attractiveness": 8,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0121",
+      "saved_decision": "ACCEPT",
+      "saved_attractiveness": 60,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0130",
+      "saved_decision": "ACCEPT",
+      "saved_attractiveness": 62,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0146",
+      "saved_decision": "ACCEPT",
+      "saved_attractiveness": 68,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0159",
+      "saved_decision": "ACCEPT",
+      "saved_attractiveness": 55,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0180",
+      "saved_decision": "ACCEPT",
+      "saved_attractiveness": 70,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0197",
+      "saved_decision": "ACCEPT",
+      "saved_attractiveness": 57,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0206",
+      "saved_decision": "REJECT",
+      "saved_attractiveness": 27,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0209",
+      "saved_decision": "REJECT",
+      "saved_attractiveness": 32,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0210",
+      "saved_decision": "ACCEPT",
+      "saved_attractiveness": 57,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0214",
+      "saved_decision": "REJECT",
+      "saved_attractiveness": 42,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0245",
+      "saved_decision": "REJECT",
+      "saved_attractiveness": 38,
+      "reply_matches_saved": true
+    },
+    {
+      "slot": "CLAUDE_V1_MAIN_0247",
+      "saved_decision": "ACCEPT",
+      "saved_attractiveness": 72,
+      "reply_matches_saved": true
+    }
+  ],
+  "note": "Post-hoc, decided after seeing the primary results. Primary analysis excludes these runs by the pre-registered rule. Added decisions were not evidence/calculation-checked by the importer."
+}

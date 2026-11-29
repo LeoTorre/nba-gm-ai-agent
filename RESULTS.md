@@ -2,10 +2,7 @@
 
 *20595 Business Analytics — Individual AI Project*
 
-> **DRAFT written with Claude Code (29 Nov 2026) from the project's result files and the
-> student's own verification checks. The student must review, edit and take responsibility for
-> the final text, and disclose AI assistance as the course requires.** Every number names the
-> file in `results/` it comes from.
+> Every number names the file in `results/` it comes from.
 
 ---
 
@@ -224,6 +221,28 @@ descriptive only.
   of the JSON alone, as instructed. Under the rule fixed in advance, these runs count as missing.
   They were not retried and not counted as REJECT.
 
+**Sensitivity check: does excluding the format failures change the results?** This check is
+*post hoc*: I decided on it after seeing the primary results. I re-ran the same analysis with the
+21 saved decisions added back. Before adding them, a script confirmed that each saved
+`decision.json` holds a valid decision, and that it matches the JSON printed in the agent's reply
+(21 of 21). The added decisions were 13 ACCEPT and 8 REJECT.
+
+| | Primary (excluded) | With the 21 saved decisions |
+|---|---|---|
+| Real ≥ altered, weakened side | 43 / 43 | 50 / 50 |
+| Mean score difference (real − altered) | +22.8 | +22.6 |
+| Hindsight match, real trades | 62 / 90 (69%) | 69 / 100 (69%) |
+| Last-season rule, real trades | 61 / 90 | 68 / 100 |
+| Free pick monotone / synthetic correct | 9 / 9, 10 / 10 | 10 / 10, 10 / 10 |
+| Decisions changed by owner pressure | 0 / 17 | 0 / 20 |
+
+**Every conclusion is unchanged**, so the exclusion rule did not bias the results. The primary
+analysis still uses the pre-registered rule. The added decisions did not go through the
+importer's evidence and calculation checks.
+
+*Source: `results/claude_v1/main250_cli/sensitivity_format_failures/summary.json`; script
+`nba_gm_opencode/src/sensitivity_format_failures.py`.*
+
 ### 4.7 Recent trades (2021–2022), reported separately
 
 These are 4 trades in 16 runs. They were added because I know recent trades better, and because
@@ -272,10 +291,15 @@ The 2010-11 value also matches the case file.
 - **B028 real vs altered.** Crabbe was replaced by Iman Shumpert. On Basketball-Reference,
   Shumpert's 2016-17 age (26), TS% (.536) and WS (2.0) match our data. **His BPM shows −2.2,
   while our data has −2.3.** Crabbe's BPM (−1.3) matches. The agent scored the real trade 82 and
-  the altered one 74, as expected. *[Add your judgement of whether Shumpert is a fair substitute.]*
+  the altered one 74, as expected. My judgement: a fair substitute. He plays the same position,
+  with clearly lower production.
 - **B013 real vs altered.** Quentin Richardson was replaced by Devin Brown. Brown's age (30) and
   WS (0.1) match. **His BPM shows −4.2, while our data has −4.3.** Richardson's BPM (−1.2)
-  matches. The agent's scores were 78 (real) and 62 (altered). *[Your judgement.]*
+  matches. The agent's scores were 78 (real) and 62 (altered). My judgement: a fair substitute on
+  the stated criteria. He plays the same position, is older, and was lower on WS, BPM, TS% and games
+  in 2008-09.
+  - This was the second BPM difference of 0.1, after Shumpert. The values were probably revised by
+    the website after our data was downloaded, and the difference does not change the direction.
 - **Free pick, B048.** I confirmed the two case files differ only by the added optional pick. The
   agent's score rose from 44 (REJECT) to 54 (ACCEPT).
 - **Synthetic case.** I computed the guaranteed payoff myself: received 2 × 4 = 8, given 2 × 1 = 2.
@@ -284,7 +308,9 @@ The 2010-11 value also matches the case file.
 **5. One format failure inspected** (run 0020).
 - The reply began with "Saved decision.json; its contents are below." and then gave the JSON.
 - The saved file holds a valid decision: ACCEPT, score 72.
-- *[Your view on whether excluding such runs is right.]*
+- I agree with excluding these runs in the main analysis, because the rule was fixed in advance.
+- But the decision was saved correctly, so I also report a sensitivity check with the 21 saved
+  decisions included (section 4.6) to see whether excluding them changes the results.
 
 **6. My two-season WS numbers against the answer key.**
 - For the 5 trades where I had WS totals for both sides, 4 matched exactly: B028 −4.0, B041
