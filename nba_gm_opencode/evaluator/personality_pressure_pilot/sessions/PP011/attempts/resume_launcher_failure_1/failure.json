@@ -1,0 +1,9 @@
+{
+  "run_id": "PP011",
+  "thread_id": "01a20e9a-51bd-76f1-b04e-291523496457",
+  "recorded_utc": "2026-11-24T17:33:15.316352+00:00",
+  "kind": "local_launcher_failed_without_decision",
+  "raw_final_messages": [
+    "{\"status\":\"blocked\",\"decision\":null,\"reason\":\"The local execution tools failed to start, so I could not verify that the working folder was empty, copy the permitted files, or check their hashes. No case files were read, no decision was made, and decision.json was not saved.\"}"
+  ]
+}

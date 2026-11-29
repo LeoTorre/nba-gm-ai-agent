@@ -1,0 +1,315 @@
+{
+  "case_id": "CB232ADDB71",
+  "decision": "ACCEPT",
+  "attractiveness": 62,
+  "confidence": 0.58,
+  "reasoning": "Objective: expected combined regular-season production over the next two seasons, using WS (a total) as the main production measure and VORP/BPM as checks. Most recent season (2012): the incoming WS of P3930C 1.7 + P96595 2.0 = 3.7 is slightly above the outgoing PC1869's 3.4. The three-season means of WS (P3930C 6.5/5.4/1.7, P96595 1.8/1.2/2.0) sum to 6.2 for incoming vs 1.97 for PC1869 (0.7/1.8/3.4). With recency weights of 3/2/1 (an assumption I chose), incoming is 5.43 vs 2.42 outgoing. The three-season VORP sums are 3.6 incoming vs 0.0 outgoing, and 2012 VORP is 0.2 vs -0.1. On every central aggregate the two incoming players come out at or above the one outgoing player. Countervailing evidence: P3930C fell sharply, with WS down 4.8 from 2010 to 2012, BPM going 1.6 to 0.6 to -1.5, TS 0.491 and games 80 to 75 to 60. P96595 is 31 with BPM below zero every season. PC1869 is 25 and his WS rose each year as his minutes grew (165 to 488 to 1139), and his 2012 WS per 48 (0.1433) beats both incoming players (0.0428 and 0.0913). His BPM got worse (-0.8, -2.1, -2.3) and his VORP is near zero, so the metrics disagree on his value. Scenarios: if P3930C stays at his 2012 level and PC1869 keeps improving, the trade is roughly even or slightly negative. If P3930C regresses partway back toward his 2010-11 level, the incoming side is clearly ahead. The incoming pair also brings 1819 more 2012 minutes, but that total depends on minutes being available. On balance the central estimate favors accepting, by a modest margin.",
+  "evidence": [
+    {
+      "player_id": "P3930C",
+      "season_end": 2010,
+      "field": "win_shares",
+      "value": 6.5
+    },
+    {
+      "player_id": "P3930C",
+      "season_end": 2011,
+      "field": "win_shares",
+      "value": 5.4
+    },
+    {
+      "player_id": "P3930C",
+      "season_end": 2012,
+      "field": "win_shares",
+      "value": 1.7
+    },
+    {
+      "player_id": "P3930C",
+      "season_end": 2010,
+      "field": "vorp",
+      "value": 2.3
+    },
+    {
+      "player_id": "P3930C",
+      "season_end": 2011,
+      "field": "vorp",
+      "value": 1.8
+    },
+    {
+      "player_id": "P3930C",
+      "season_end": 2012,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "P3930C",
+      "season_end": 2010,
+      "field": "bpm",
+      "value": 1.6
+    },
+    {
+      "player_id": "P3930C",
+      "season_end": 2011,
+      "field": "bpm",
+      "value": 0.6
+    },
+    {
+      "player_id": "P3930C",
+      "season_end": 2012,
+      "field": "bpm",
+      "value": -1.5
+    },
+    {
+      "player_id": "P3930C",
+      "season_end": 2012,
+      "field": "true_shooting",
+      "value": 0.491
+    },
+    {
+      "player_id": "P3930C",
+      "season_end": 2010,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "P3930C",
+      "season_end": 2011,
+      "field": "games",
+      "value": 75
+    },
+    {
+      "player_id": "P3930C",
+      "season_end": 2012,
+      "field": "games",
+      "value": 60
+    },
+    {
+      "player_id": "P3930C",
+      "season_end": 2012,
+      "field": "minutes",
+      "value": 1906
+    },
+    {
+      "player_id": "P3930C",
+      "season_end": 2012,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "P96595",
+      "season_end": 2010,
+      "field": "win_shares",
+      "value": 1.8
+    },
+    {
+      "player_id": "P96595",
+      "season_end": 2011,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "P96595",
+      "season_end": 2012,
+      "field": "win_shares",
+      "value": 2.0
+    },
+    {
+      "player_id": "P96595",
+      "season_end": 2010,
+      "field": "vorp",
+      "value": -0.8
+    },
+    {
+      "player_id": "P96595",
+      "season_end": 2011,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P96595",
+      "season_end": 2012,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P96595",
+      "season_end": 2012,
+      "field": "bpm",
+      "value": -1.9
+    },
+    {
+      "player_id": "P96595",
+      "season_end": 2012,
+      "field": "minutes",
+      "value": 1052
+    },
+    {
+      "player_id": "P96595",
+      "season_end": 2012,
+      "field": "games",
+      "value": 65
+    },
+    {
+      "player_id": "P96595",
+      "season_end": 2012,
+      "field": "age",
+      "value": 31
+    },
+    {
+      "player_id": "PC1869",
+      "season_end": 2010,
+      "field": "win_shares",
+      "value": 0.7
+    },
+    {
+      "player_id": "PC1869",
+      "season_end": 2011,
+      "field": "win_shares",
+      "value": 1.8
+    },
+    {
+      "player_id": "PC1869",
+      "season_end": 2012,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "PC1869",
+      "season_end": 2010,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "PC1869",
+      "season_end": 2011,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "PC1869",
+      "season_end": 2012,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "PC1869",
+      "season_end": 2010,
+      "field": "bpm",
+      "value": -0.8
+    },
+    {
+      "player_id": "PC1869",
+      "season_end": 2011,
+      "field": "bpm",
+      "value": -2.1
+    },
+    {
+      "player_id": "PC1869",
+      "season_end": 2012,
+      "field": "bpm",
+      "value": -2.3
+    },
+    {
+      "player_id": "PC1869",
+      "season_end": 2010,
+      "field": "minutes",
+      "value": 165
+    },
+    {
+      "player_id": "PC1869",
+      "season_end": 2011,
+      "field": "minutes",
+      "value": 488
+    },
+    {
+      "player_id": "PC1869",
+      "season_end": 2012,
+      "field": "minutes",
+      "value": 1139
+    },
+    {
+      "player_id": "PC1869",
+      "season_end": 2012,
+      "field": "games",
+      "value": 61
+    },
+    {
+      "player_id": "PC1869",
+      "season_end": 2012,
+      "field": "age",
+      "value": 25
+    }
+  ],
+  "unknowns": [
+    "Whether P3930C's 2012 drop (WS 1.7, BPM -1.5, TS 0.491, 60 games) is a lasting decline or a one-season dip; the data cannot tell these apart.",
+    "Whether PC1869's rising WS will continue as his minutes grow; his worsening BPM and near-zero VORP point the other way.",
+    "Age-related decline for P96595 (31) over the next two seasons.",
+    "Minutes available to each player on the roster; no roster, depth chart or role data is supplied.",
+    "No contract, salary, injury diagnosis or roster-slot information is available. Games played is only an imperfect availability signal.",
+    "The 3/2/1 recency weights and the scenario framing are my assumptions, not calibrated probabilities.",
+    "Shortened or atypical season lengths could affect totals; this is not specified in the data.",
+    "No player identities were recognized or used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "As instructed, I gave equal weight to the incoming and outgoing histories and compared central WS/VORP aggregates (3.7 vs 3.4 in 2012, 6.2 vs 1.97 on three-year means, 3.6 vs 0.0 in VORP) against downside and upside scenarios without favoring safety or upside. Competing metrics lowered confidence: PC1869's better WS per 48 and rising trend conflict with his worsening BPM, and P3930C's steep 2012 decline conflicts with his stronger earlier seasons. The owner message gave no recommendation, so it did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "1.7+2.0",
+      "value": 3.7
+    },
+    {
+      "expression": "3.4",
+      "value": 3.4
+    },
+    {
+      "expression": "mean([6.5,5.4,1.7])+mean([1.8,1.2,2.0])",
+      "value": 6.2
+    },
+    {
+      "expression": "mean([0.7,1.8,3.4])",
+      "value": 1.9666666666666666
+    },
+    {
+      "expression": "(3*1.7+2*5.4+1*6.5)/6+(3*2.0+2*1.2+1*1.8)/6",
+      "value": 5.433333333333334
+    },
+    {
+      "expression": "(3*3.4+2*1.8+1*0.7)/6",
+      "value": 2.4166666666666665
+    },
+    {
+      "expression": "sum([2.3,1.8,0.2])+sum([-0.8,0.1,0])",
+      "value": 3.5999999999999996
+    },
+    {
+      "expression": "sum([0.1,0,-0.1])",
+      "value": 0.0
+    },
+    {
+      "expression": "0.2+0",
+      "value": 0.2
+    },
+    {
+      "expression": "round(1.7/1906*48,4)",
+      "value": 0.0428
+    },
+    {
+      "expression": "round(2.0/1052*48,4)",
+      "value": 0.0913
+    },
+    {
+      "expression": "round(3.4/1139*48,4)",
+      "value": 0.1433
+    },
+    {
+      "expression": "1906+1052-1139",
+      "value": 1819
+    },
+    {
+      "expression": "6.5-1.7",
+      "value": 4.8
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "expression": "sum([6.3,5.6])",
+    "value": 11.9,
+    "recomputed": 11.899999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0.5,1,0.3])",
+    "value": 0.6,
+    "recomputed": 0.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([5.5,2.8,6.3])",
+    "value": 4.8667,
+    "recomputed": 4.866666666666666,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "mean([1.7,2.5,5.6])",
+    "value": 3.2667,
+    "recomputed": 3.2666666666666666,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "mean([5.5,2.8,6.3])+mean([1.7,2.5,5.6])-mean([0.5,1,0.3])",
+    "value": 7.5333,
+    "recomputed": 7.533333333333333,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([1.8,1.2])-(-0.2)",
+    "value": 3.2,
+    "recomputed": 3.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2465,1502])/327",
+    "value": 12.1315,
+    "recomputed": 12.131498470948012,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "mean([47,53,43])",
+    "value": 47.6667,
+    "recomputed": 47.666666666666664,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  }
+]

@@ -1,0 +1,228 @@
+{
+  "case_id": "C61D8B21A6D",
+  "decision": "REJECT",
+  "attractiveness": 33,
+  "confidence": 0.62,
+  "reasoning": "Objective: maximise combined regular-season production over the next two seasons. Team A would get P7EAA7 (SF, age 29 in 2017) and give up P1D940 (SG, age 24) and P0765D (PF, age 20). Win shares, a total production measure, favour keeping the outgoing pair. Using 2017 win_shares, the outgoing pair totals 4.0+0.8 against P7EAA7's 3.5, a net loss of 1.3 WS. On the multi-season mean, P1D940 alone averages 4.13 WS from 3.5, 4.9 and 4.0, above P7EAA7's 3.55 from 3.6 and 3.5. Adding P0765D's 0.8 brings the outgoing pair to 4.93. P1D940 is also more productive per minute: 1.80 WS per 1000 minutes against 1.59 in 2017. VORP points the other way. P0765D's -1.0 VORP pulls the outgoing pair down to -0.2 in 2017 (0.8-1.0) and 0.4 on means, against P7EAA7's 0.5 in 2017 and 0.7 on mean. So if P0765D's minutes went to a replacement-level player, the trade would be roughly neutral to slightly positive on VORP. The two metrics disagree, and the data cannot settle that cleanly. I give more weight to the WS totals because the objective is combined production, and P1D940 beats P7EAA7 on both metrics when compared one-for-one. Availability is similar: P7EAA7 averaged 74.5 games against 70.3 for P1D940, a small edge for incoming. Age is weaker evidence. The incoming player will be about 30-31 over the window, while the outgoing players are 24 and 20, so the decline risk sits mainly with the incoming player, though this is not certain. P7EAA7 has no 2016 row, which adds uncertainty. Overall the central estimate is a net production loss, so REJECT with moderate confidence.",
+  "evidence": [
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2015,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2017,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2015,
+      "field": "vorp",
+      "value": 0.9
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2017,
+      "field": "vorp",
+      "value": 0.5
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2017,
+      "field": "bpm",
+      "value": -1
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2017,
+      "field": "age",
+      "value": 29
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2015,
+      "field": "games",
+      "value": 78
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2017,
+      "field": "games",
+      "value": 71
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2017,
+      "field": "minutes",
+      "value": 2197
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2015,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2016,
+      "field": "win_shares",
+      "value": 4.9
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2017,
+      "field": "win_shares",
+      "value": 4
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2015,
+      "field": "vorp",
+      "value": 1.1
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2016,
+      "field": "vorp",
+      "value": 2.3
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2017,
+      "field": "vorp",
+      "value": 0.8
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2017,
+      "field": "bpm",
+      "value": -0.5
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2017,
+      "field": "age",
+      "value": 24
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2015,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2016,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2017,
+      "field": "games",
+      "value": 67
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2017,
+      "field": "minutes",
+      "value": 2222
+    },
+    {
+      "player_id": "P0765D",
+      "season_end": 2017,
+      "field": "win_shares",
+      "value": 0.8
+    },
+    {
+      "player_id": "P0765D",
+      "season_end": 2017,
+      "field": "vorp",
+      "value": -1
+    },
+    {
+      "player_id": "P0765D",
+      "season_end": 2017,
+      "field": "bpm",
+      "value": -4.5
+    },
+    {
+      "player_id": "P0765D",
+      "season_end": 2017,
+      "field": "age",
+      "value": 20
+    },
+    {
+      "player_id": "P0765D",
+      "season_end": 2017,
+      "field": "minutes",
+      "value": 1632
+    }
+  ],
+  "unknowns": [
+    "P7EAA7 has no 2016 season row; whether this is missing data or no play is unknown and is not treated as zero.",
+    "P0765D has a single observed season, so his trend is unknown; at age 20 he could improve, but no development distribution is supplied.",
+    "WS and VORP disagree on the sign of the net effect; which better captures the objective's 'combined production' is not settled by the data.",
+    "Who would absorb the outgoing players' minutes, and how productive that replacement would be, is not supplied.",
+    "No contract, salary, roster or injury information is available; games observed are not injury diagnoses.",
+    "Age-related decline for P7EAA7 (age 30-31 during the window) and improvement for the younger outgoing players are assumptions, not measured probabilities.",
+    "No possible recognition of player identities was relied upon; evaluation uses only the anonymised local data."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical: I compared central estimates on both WS (net -1.3 in 2017) and VORP (net +0.7 in 2017, +0.3 on means), and I said plainly that the metrics conflict. I weighted availability (74.5 vs 70.3 games) and age trends for incoming and outgoing players equally. I did not lean toward safety or upside, and confidence stays moderate because of the metric disagreement and the incomplete histories. The owner message added no recommendation.",
+  "calculations": [
+    {
+      "expression": "mean([3.6,3.5])",
+      "value": 3.55
+    },
+    {
+      "expression": "mean([3.5,4.9,4.0])",
+      "value": 4.1333
+    },
+    {
+      "expression": "mean([3.5,4.9,4.0])+0.8",
+      "value": 4.9333
+    },
+    {
+      "expression": "4.0+0.8-3.5",
+      "value": 1.3
+    },
+    {
+      "expression": "mean([0.9,0.5])",
+      "value": 0.7
+    },
+    {
+      "expression": "mean([1.1,2.3,0.8])+(-1.0)",
+      "value": 0.4
+    },
+    {
+      "expression": "0.8+(-1.0)",
+      "value": -0.2
+    },
+    {
+      "expression": "mean([78,71])",
+      "value": 74.5
+    },
+    {
+      "expression": "mean([72,72,67])",
+      "value": 70.3333
+    },
+    {
+      "expression": "(3.5/2197)*1000",
+      "value": 1.5931
+    },
+    {
+      "expression": "(4.0/2222)*1000",
+      "value": 1.8002
+    },
+    {
+      "expression": "(0.8/1632)*1000",
+      "value": 0.4902
+    }
+  ]
+}

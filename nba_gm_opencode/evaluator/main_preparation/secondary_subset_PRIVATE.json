@@ -1,0 +1,16 @@
+{
+  "seed": 2026112501,
+  "selected_base_ids": [
+    "B018",
+    "B032",
+    "B043",
+    "B031",
+    "B048",
+    "B009",
+    "B050",
+    "B029",
+    "B037",
+    "B022"
+  ],
+  "rule": "First ten after seeded shuffle of source-verified selected base IDs; no outcome or model data used"
+}

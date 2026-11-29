@@ -1,0 +1,226 @@
+[
+  {
+    "player_id": "PC2D1A",
+    "season_end": 2010,
+    "field": "win_shares",
+    "value": 1.9,
+    "actual": "1.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC2D1A",
+    "season_end": 2011,
+    "field": "win_shares",
+    "value": 2,
+    "actual": "2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC2D1A",
+    "season_end": 2012,
+    "field": "win_shares",
+    "value": 3.4,
+    "actual": "3.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C0B7",
+    "season_end": 2010,
+    "field": "win_shares",
+    "value": 0.4,
+    "actual": "0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C0B7",
+    "season_end": 2011,
+    "field": "win_shares",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C0B7",
+    "season_end": 2012,
+    "field": "win_shares",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC2D1A",
+    "season_end": 2010,
+    "field": "bpm",
+    "value": -1.8,
+    "actual": "-1.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC2D1A",
+    "season_end": 2011,
+    "field": "bpm",
+    "value": -3.3,
+    "actual": "-3.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC2D1A",
+    "season_end": 2012,
+    "field": "bpm",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C0B7",
+    "season_end": 2010,
+    "field": "bpm",
+    "value": -3.5,
+    "actual": "-3.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C0B7",
+    "season_end": 2011,
+    "field": "bpm",
+    "value": -3.5,
+    "actual": "-3.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C0B7",
+    "season_end": 2012,
+    "field": "bpm",
+    "value": -2.8,
+    "actual": "-2.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC2D1A",
+    "season_end": 2012,
+    "field": "vorp",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C0B7",
+    "season_end": 2012,
+    "field": "vorp",
+    "value": -0.2,
+    "actual": "-0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC2D1A",
+    "season_end": 2010,
+    "field": "minutes",
+    "value": 707,
+    "actual": "707",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC2D1A",
+    "season_end": 2011,
+    "field": "minutes",
+    "value": 1637,
+    "actual": "1637",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC2D1A",
+    "season_end": 2012,
+    "field": "minutes",
+    "value": 1124,
+    "actual": "1124",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C0B7",
+    "season_end": 2010,
+    "field": "minutes",
+    "value": 1384,
+    "actual": "1384",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C0B7",
+    "season_end": 2011,
+    "field": "minutes",
+    "value": 1181,
+    "actual": "1181",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C0B7",
+    "season_end": 2012,
+    "field": "minutes",
+    "value": 973,
+    "actual": "973",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC2D1A",
+    "season_end": 2012,
+    "field": "games",
+    "value": 64,
+    "actual": "64",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C0B7",
+    "season_end": 2012,
+    "field": "games",
+    "value": 51,
+    "actual": "51",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC2D1A",
+    "season_end": 2012,
+    "field": "age",
+    "value": 24,
+    "actual": "24",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C0B7",
+    "season_end": 2012,
+    "field": "age",
+    "value": 24,
+    "actual": "24",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC2D1A",
+    "season_end": 2012,
+    "field": "true_shooting",
+    "value": 0.538,
+    "actual": "0.538",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C0B7",
+    "season_end": 2012,
+    "field": "true_shooting",
+    "value": 0.487,
+    "actual": "0.487",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C0B7",
+    "season_end": 2012,
+    "field": "points_per_game",
+    "value": 6.1,
+    "actual": "6.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC2D1A",
+    "season_end": 2012,
+    "field": "points_per_game",
+    "value": 5.2,
+    "actual": "5.2",
+    "status": "matches source"
+  }
+]

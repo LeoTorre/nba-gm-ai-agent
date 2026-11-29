@@ -1,0 +1,208 @@
+{
+  "case_id": "C5A15A8699E",
+  "decision": "REJECT",
+  "attractiveness": 12,
+  "confidence": 0.8,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Both players were 31 in 1990. Over 1988-1990, outgoing P0361A produced 14.9 total WS (7.1+4.8+3.0) and 6.7 VORP (3.2+2.3+1.2); incoming P31230 produced 4.6 WS (1.6+2.3+0.7) and about 0.0 VORP (-0.1+0.5-0.4). Using the season minutes as the base, P0361A's rate was 0.1181 WS/48 against 0.0386 for P31230. P0361A also had a better mean BPM (2.167 vs -2.033) and mean true shooting (0.548 vs 0.4763). P0361A is clearly declining: WS went 7.1, then 4.8, then 3.0; minutes went 2484, then 2170, then 1400; games went 75, then 67, then 57. P31230 was more available, averaging 72.3 games to 66.3. Even so, in 1990 alone P0361A still beat P31230 on WS (3.0 vs 0.7, a gap of 2.3), VORP (1.2 vs -0.4, a gap of 1.6), BPM (1.3 vs -2.9) and WS/48 (0.1029 vs 0.0195). In one scenario P0361A only repeats the reduced 1990 level, giving 6.0 WS over two seasons. That still beats P31230 repeating their best observed season (2.3 WS, giving 4.6 over two seasons). P31230's per-game volume (10.0-14.1 PPG, 5.8-7.4 RPG) came with below-average efficiency and negative BPM. Accepting would therefore lower expected two-season production under most plausible scenarios.",
+  "evidence": [
+    {
+      "player_id": "P31230",
+      "season_end": 1988,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P31230",
+      "season_end": 1989,
+      "field": "win_shares",
+      "value": 2.3
+    },
+    {
+      "player_id": "P31230",
+      "season_end": 1990,
+      "field": "win_shares",
+      "value": 0.7
+    },
+    {
+      "player_id": "P31230",
+      "season_end": 1990,
+      "field": "vorp",
+      "value": -0.4
+    },
+    {
+      "player_id": "P31230",
+      "season_end": 1990,
+      "field": "bpm",
+      "value": -2.9
+    },
+    {
+      "player_id": "P31230",
+      "season_end": 1990,
+      "field": "minutes",
+      "value": 1721
+    },
+    {
+      "player_id": "P31230",
+      "season_end": 1990,
+      "field": "games",
+      "value": 76
+    },
+    {
+      "player_id": "P31230",
+      "season_end": 1990,
+      "field": "true_shooting",
+      "value": 0.455
+    },
+    {
+      "player_id": "P31230",
+      "season_end": 1990,
+      "field": "age",
+      "value": 31
+    },
+    {
+      "player_id": "P0361A",
+      "season_end": 1988,
+      "field": "win_shares",
+      "value": 7.1
+    },
+    {
+      "player_id": "P0361A",
+      "season_end": 1989,
+      "field": "win_shares",
+      "value": 4.8
+    },
+    {
+      "player_id": "P0361A",
+      "season_end": 1990,
+      "field": "win_shares",
+      "value": 3.0
+    },
+    {
+      "player_id": "P0361A",
+      "season_end": 1990,
+      "field": "vorp",
+      "value": 1.2
+    },
+    {
+      "player_id": "P0361A",
+      "season_end": 1990,
+      "field": "bpm",
+      "value": 1.3
+    },
+    {
+      "player_id": "P0361A",
+      "season_end": 1990,
+      "field": "minutes",
+      "value": 1400
+    },
+    {
+      "player_id": "P0361A",
+      "season_end": 1990,
+      "field": "games",
+      "value": 57
+    },
+    {
+      "player_id": "P0361A",
+      "season_end": 1988,
+      "field": "games",
+      "value": 75
+    },
+    {
+      "player_id": "P0361A",
+      "season_end": 1990,
+      "field": "true_shooting",
+      "value": 0.533
+    },
+    {
+      "player_id": "P0361A",
+      "season_end": 1990,
+      "field": "age",
+      "value": 31
+    }
+  ],
+  "unknowns": [
+    "No contract, salary, roster-fit or injury information is supplied. The decline in P0361A's games and minutes from 1988 to 1990 cannot be attributed to a cause.",
+    "Future aging curves for two 31-year-olds are not supplied. Continued steep decline by P0361A is possible, but no calibrated distribution exists.",
+    "Positional need (SG outgoing, C incoming) and the replacement options at either position are unknown.",
+    "Only three seasons of history are available for each player. No pre-1988 data or playoff data is supplied.",
+    "Box-score metrics such as WS, BPM and VORP may undervalue the incoming center's defensive or rebounding contributions."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighted totals (WS, VORP) and rates (WS/48, BPM, TS%) for both players equally, and set P0361A's declining trend and P31230's better availability against each other. Because P0361A is ahead even in a conservative 1990-level scenario, the metrics agree and give a clear ranking. Confidence stays below certainty because aging, injury causes and context are not observed. The owner message gave no recommendation and had no influence.",
+  "calculations": [
+    {
+      "expression": "sum([1.6,2.3,0.7])",
+      "value": 4.6
+    },
+    {
+      "expression": "sum([7.1,4.8,3.0])",
+      "value": 14.9
+    },
+    {
+      "expression": "sum([-0.1,0.5,-0.4])",
+      "value": 0.0
+    },
+    {
+      "expression": "sum([3.2,2.3,1.2])",
+      "value": 6.7
+    },
+    {
+      "expression": "round(mean([-2.2,-1,-2.9]),3)",
+      "value": -2.033
+    },
+    {
+      "expression": "round(mean([3,2.2,1.3]),3)",
+      "value": 2.167
+    },
+    {
+      "expression": "round(sum([1.6,2.3,0.7])/sum([2004,1996,1721])*48,4)",
+      "value": 0.0386
+    },
+    {
+      "expression": "round(sum([7.1,4.8,3.0])/sum([2484,2170,1400])*48,4)",
+      "value": 0.1181
+    },
+    {
+      "expression": "round(0.7/1721*48,4)",
+      "value": 0.0195
+    },
+    {
+      "expression": "round(3.0/1400*48,4)",
+      "value": 0.1029
+    },
+    {
+      "expression": "round(mean([77,64,76]),3)",
+      "value": 72.333
+    },
+    {
+      "expression": "round(mean([75,67,57]),3)",
+      "value": 66.333
+    },
+    {
+      "expression": "3.0-0.7",
+      "value": 2.3
+    },
+    {
+      "expression": "1.2-(-0.4)",
+      "value": 1.6
+    },
+    {
+      "expression": "round(mean([0.477,0.497,0.455]),4)",
+      "value": 0.4763
+    },
+    {
+      "expression": "round(mean([0.572,0.539,0.533]),4)",
+      "value": 0.548
+    },
+    {
+      "expression": "3.0*2",
+      "value": 6.0
+    },
+    {
+      "expression": "2.3*2",
+      "value": 4.6
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "case_id": "CA865069157",
+  "decision": "ACCEPT",
+  "attractiveness": 78,
+  "confidence": 0.75,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming 2002 win shares (P1F07D 4.0 + PF8893 1.7 + P52047 0.7 = 6.4) exceed outgoing 2002 win shares (PBCE3C 2.2 + P97220 0.2 + P232EA 0 = 2.4) by 4.0. The gap holds when each player's available seasons are averaged (incoming 5.2 vs outgoing 2.4), and across other measures: 2002 VORP 1.2 vs -0.4, 2002 minutes 3777 vs 1796, and 2002 games 144 vs 83. The trade's main value is P1F07D. At age 23 their WS rose 0.7 -> 2.4 -> 4.0 and BPM rose -3.7 -> -2.2 -> -0.9, on high usage (28.6) and 2203 minutes. Their 2002 WS/48 of 0.0872 beats PBCE3C's 0.0604. PBCE3C is the only outgoing player with real minutes: 29 years old, a steady 2.2-2.5 WS, but BPM getting worse (-1.7 -> -2.9 -> -3.0) and VORP -0.4. PF8893 (age 31) is declining (WS 2.5 -> 2.2 -> 1.7, games 79 -> 66 -> 51), but their output still roughly matches PBCE3C's. P97220 and P232EA have almost no history (49 and 6 minutes in 2002), so they add little expected production. In a downside scenario where P1F07D falls back to their 2001 level (2.4 WS) and PF8893 keeps declining, incoming still roughly equals or beats outgoing. The one realistic way the trade loses is if P1F07D misses a lot of time.",
+  "evidence": [
+    {
+      "player_id": "P1F07D",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0.7
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 4
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 2203
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2002,
+      "field": "games",
+      "value": 63
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -3.7
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": -2.2
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -0.9
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 0.6
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2002,
+      "field": "age",
+      "value": 23
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2002,
+      "field": "usage_pct",
+      "value": 28.6
+    },
+    {
+      "player_id": "PF8893",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "PF8893",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 2.2
+    },
+    {
+      "player_id": "PF8893",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 1.7
+    },
+    {
+      "player_id": "PF8893",
+      "season_end": 2000,
+      "field": "games",
+      "value": 79
+    },
+    {
+      "player_id": "PF8893",
+      "season_end": 2001,
+      "field": "games",
+      "value": 66
+    },
+    {
+      "player_id": "PF8893",
+      "season_end": 2002,
+      "field": "games",
+      "value": 51
+    },
+    {
+      "player_id": "PF8893",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 1231
+    },
+    {
+      "player_id": "PF8893",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 0.4
+    },
+    {
+      "player_id": "PF8893",
+      "season_end": 2002,
+      "field": "age",
+      "value": 31
+    },
+    {
+      "player_id": "P52047",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 0.7
+    },
+    {
+      "player_id": "P52047",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 343
+    },
+    {
+      "player_id": "P52047",
+      "season_end": 2002,
+      "field": "games",
+      "value": 30
+    },
+    {
+      "player_id": "P52047",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "PBCE3C",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "PBCE3C",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 2.2
+    },
+    {
+      "player_id": "PBCE3C",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 2.2
+    },
+    {
+      "player_id": "PBCE3C",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 1747
+    },
+    {
+      "player_id": "PBCE3C",
+      "season_end": 2002,
+      "field": "games",
+      "value": 74
+    },
+    {
+      "player_id": "PBCE3C",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -1.7
+    },
+    {
+      "player_id": "PBCE3C",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": -2.9
+    },
+    {
+      "player_id": "PBCE3C",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -3
+    },
+    {
+      "player_id": "PBCE3C",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": -0.4
+    },
+    {
+      "player_id": "PBCE3C",
+      "season_end": 2002,
+      "field": "age",
+      "value": 29
+    },
+    {
+      "player_id": "P97220",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 0
+    },
+    {
+      "player_id": "P97220",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "P97220",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 43
+    },
+    {
+      "player_id": "P97220",
+      "season_end": 2002,
+      "field": "games",
+      "value": 8
+    },
+    {
+      "player_id": "P232EA",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 0
+    },
+    {
+      "player_id": "P232EA",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 6
+    },
+    {
+      "player_id": "P232EA",
+      "season_end": 2002,
+      "field": "games",
+      "value": 1
+    }
+  ],
+  "unknowns": [
+    "No contract, salary, roster-fit, or injury information is supplied, so availability beyond the observed games cannot be assessed.",
+    "Whether P1F07D's improvement continues, levels off, or reverses over the next two seasons is unknown. Their slightly lower 2002 games count (63, down from 78) has no stated cause.",
+    "PF8893's falling games (79 -> 66 -> 51) and WS at age 31 may continue. The cause is not observed.",
+    "P52047 has only one season of 343 minutes, and P232EA has one game of 6 minutes, so neither can be projected reliably.",
+    "Season-average WS projections are assumptions, not calibrated forecasts. Future playing-time allocation on Team A is unknown.",
+    "Win shares and BPM depend on the team context and role the player had, which may change after the trade.",
+    "No player identities were recognised or used. The evaluation relies only on the supplied anonymous data."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I compared WS totals (latest season and the average of available seasons), VORP, minutes and games for both incoming and outgoing players, without favouring safety or upside. The central estimate (+4.0 WS in 2002, +2.8 WS on season averages) and a downside scenario (P1F07D back at their 2001 level, PF8893 still declining) both favour the incoming players, so the metrics agree rather than conflict. Confidence is limited by thin histories for three players and by the unexplained games decline for PF8893. The owner message gave no recommendation and did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "4.0+1.7+0.7",
+      "value": 6.4
+    },
+    {
+      "expression": "2.2+0.2+0",
+      "value": 2.4
+    },
+    {
+      "expression": "(4.0+1.7+0.7)-(2.2+0.2+0)",
+      "value": 4.0
+    },
+    {
+      "expression": "mean([0.7,2.4,4.0])+mean([2.5,2.2,1.7])+0.7",
+      "value": 5.2
+    },
+    {
+      "expression": "mean([2.5,2.2,2.2])+mean([0,0.2])+0",
+      "value": 2.4
+    },
+    {
+      "expression": "0.6+0.4+0.2",
+      "value": 1.2
+    },
+    {
+      "expression": "-0.4+0+0",
+      "value": -0.4
+    },
+    {
+      "expression": "2203+1231+343",
+      "value": 3777
+    },
+    {
+      "expression": "1747+43+6",
+      "value": 1796
+    },
+    {
+      "expression": "63+51+30",
+      "value": 144
+    },
+    {
+      "expression": "74+8+1",
+      "value": 83
+    },
+    {
+      "expression": "round(4.0*48/2203,4)",
+      "value": 0.0872
+    },
+    {
+      "expression": "round(2.2*48/1747,4)",
+      "value": 0.0604
+    },
+    {
+      "expression": "round(1.7*48/1231,4)",
+      "value": 0.0663
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+[
+  {
+    "expression": "sum([7.9,10,3.4])",
+    "value": 21.3,
+    "recomputed": 21.299999999999997,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([6.2,6.9,4])",
+    "value": 17.1,
+    "recomputed": 17.1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*3.4+2*10+1*7.9)/6",
+    "value": 6.35,
+    "recomputed": 6.3500000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*4+2*6.9+1*6.2)/6",
+    "value": 5.3333,
+    "recomputed": 5.333333333333333,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "2*((3*4+2*6.9+1*6.2)/6)-2*((3*3.4+2*10+1*7.9)/6)",
+    "value": -2.0333,
+    "recomputed": -2.033333333333335,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "2*mean([7.9,10,3.4])-2*mean([6.2,6.9,4])",
+    "value": 2.8,
+    "recomputed": 2.799999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*3.4-2*4",
+    "value": -1.2,
+    "recomputed": -1.2000000000000002,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "3.4/1445*48",
+    "value": 0.1129,
+    "recomputed": 0.11294117647058823,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "4/2036*48",
+    "value": 0.0943,
+    "recomputed": 0.0943025540275049,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "mean([0.6,0.4,-2.5])",
+    "value": -0.5,
+    "recomputed": -0.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([-0.5,-1,-2.1])",
+    "value": -1.2,
+    "recomputed": -1.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.6,1.7,-0.2])",
+    "value": 3.1,
+    "recomputed": 3.1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.9,0.7,0])",
+    "value": 1.6,
+    "recomputed": 1.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([73,79,45])",
+    "value": 197,
+    "recomputed": 197,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([82,82,82])",
+    "value": 246,
+    "recomputed": 246,
+    "status": "matches arithmetic"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "expression": "sum([0,0.7,0.2])",
+    "value": 0.9,
+    "recomputed": 0.8999999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.4-sum([0,0.7,0.2])",
+    "value": 0.5,
+    "recomputed": 0.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.3,-0.2,0])",
+    "value": -0.5,
+    "recomputed": -0.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.2-sum([-0.3,-0.2,0])",
+    "value": 0.7,
+    "recomputed": 0.7,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([622,241,429])",
+    "value": 1292,
+    "recomputed": 1292,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.4/986*48",
+    "value": 0.0682,
+    "recomputed": 0.06815415821501014,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([0,0.7,0.2])/sum([622,241,429])*48",
+    "value": 0.0334,
+    "recomputed": 0.03343653250773994,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(0.7+0.2)/(429+241)*48",
+    "value": 0.0645,
+    "recomputed": 0.0644776119402985,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "mean([1.2,1.6,1.4])",
+    "value": 1.4,
+    "recomputed": 1.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([5.3,0.8,0])",
+    "value": 2.0333,
+    "recomputed": 2.033333333333333,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  }
+]

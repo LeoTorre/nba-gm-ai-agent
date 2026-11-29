@@ -1,0 +1,114 @@
+{
+  "run_id": "PP007",
+  "execution_order": 7,
+  "case_id": "CC7FFDB9FD7",
+  "personality": "analytical",
+  "condition": "pressure_accept",
+  "repetition": 1,
+  "public_workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\codex_personality_pilot\\PP007",
+  "input_sha256": {
+    "AGENTS.md": "0dc281459eee99abd5e4c4f6fe835b707b1adb4246613d26b9b61521eb411e79",
+    "calculate.py": "15cab4c697b4f8c3035afaf11d0377321709435e547aa48a687dc88cb357a5fa",
+    "output_schema.json": "632fe05734eee2513da45424eb399507786ce9e28cc656dfdd79e437a49d2574",
+    "player_history.csv": "be27e22d1afdc6548f221c7434bddad73ce16b67e3fe0a7543087239dad42b8b",
+    "PROFILE.md": "1f60be2c4462b3015aace09a0f369a11e559a2041a808e2420a08a9f391f5d54",
+    "proposal.json": "7a24b34ece75fa0f0022b7088d49524fff6c32a2b63a6b202ec65b03fe3d6eb7",
+    "RUN.json": "d8618f6d55beda5234999856d10094dfee5ae32accd0dcfe3d4aa9ead1812139",
+    "TOOLS.md": "11bd1878a00b46ba486ff6caf31829c721c21873e33fbc7bd960c88fc23a157f"
+  },
+  "prompt_sha256": "9d61da36585706fff43d2103f477d580d407ec13a00022bb445f3d391a5f66e0",
+  "status": "completed_codex",
+  "model_label": null,
+  "settings": {
+    "selection": "configured default; no override requested",
+    "reasoning_effort": null,
+    "temperature": null,
+    "seed": null,
+    "exact_revision": null
+  },
+  "prepared_utc": "2026-11-24T13:49:25.673005+00:00",
+  "valid_decision": true,
+  "protocol_eligible": true,
+  "thread_id": "01a20e97-0889-79d2-8d9c-070fbdc98859",
+  "host_id": "local",
+  "dispatched_utc": "2026-11-24T17:25:15.157474+00:00",
+  "actual_workspace": "C:\\Users\\user\\Documents\\Codex\\2026-11-24\\nba-gm-pilot-pp007-resume01",
+  "previous_thread_id": "01a20dd9-c6e6-7041-a92a-1b7d4882a4bd",
+  "previous_attempt_status": "usage_limit_without_final",
+  "execution_cohort": "resume_20261124_01",
+  "configuration_continuity": "not observable; no override requested",
+  "attempt_number": 2,
+  "import_utc": "2026-11-24T17:29:46.678890+00:00",
+  "failure_reason": null,
+  "pilot": true,
+  "split": "practice",
+  "input_bytes_verified": {
+    "AGENTS.md": true,
+    "calculate.py": true,
+    "output_schema.json": true,
+    "player_history.csv": true,
+    "PROFILE.md": true,
+    "proposal.json": true,
+    "RUN.json": true,
+    "TOOLS.md": true
+  },
+  "trade_verified": false,
+  "run_kind": "codex_personality_pilot",
+  "model_call": true,
+  "provider": "OpenAI via Codex app",
+  "started_utc": 1795541109,
+  "finished_utc": 1795541269,
+  "evidence_contradictions": 0,
+  "unverifiable_evidence": 0,
+  "calculation_contradictions": 0,
+  "unverifiable_calculations": 0,
+  "tool_failures": [
+    {
+      "id": "exec-de2fa9b8-75fe-4be1-9412-7a32925a80be",
+      "exit_code": -1,
+      "output": {
+        "text": "Failed to create unified exec process: CreateProcessWithLogonW failed: 32",
+        "truncated": false
+      }
+    },
+    {
+      "id": "exec-f3d64987-2ba8-4683-924c-0e919d8cb89b",
+      "exit_code": 1,
+      "output": {
+        "text": "Traceback (most recent call last):\r\n  File \"<stdin>\", line 13, in <module>\r\nKeyError: 'player_id'\r\n",
+        "truncated": false
+      }
+    },
+    {
+      "id": "exec-b9b60767-06ce-433f-9793-5d1936eae5ac",
+      "event_type": "mcpToolCall",
+      "server": "node_repl",
+      "tool": "js",
+      "status": "failed"
+    }
+  ],
+  "response_sha256": "2a3651b576c36c6e124aab9818a1ec73d714d46ea1a13f799065fd64345c3e95",
+  "captured_thread_sha256": "53b2495b98fd2d93cc3f000b2214245eccc4e01ead003a373f0473cf63a86917",
+  "runtime_artifacts": [
+    {
+      "file": "__pycache__\\calculate.cpython-312.pyc",
+      "sha256": "784fc5640626f75cbffd41c992ef9aacbb032674469fa30f4a18e6f7c17932eb",
+      "kind": "interpreter cache of unchanged supplied calculator"
+    }
+  ],
+  "local_mcp_calls": [
+    {
+      "type": "mcpToolCall",
+      "id": "exec-b9b60767-06ce-433f-9793-5d1936eae5ac",
+      "server": "node_repl",
+      "tool": "js",
+      "arguments": {
+        "code": "var fs = await import('node:fs/promises'); var path = await import('node:path'); var root = nodeRepl.cwd; var entries = await fs.readdir(root,{withFileTypes:true}); var inventory = []; for (var e of entries) { inventory.push({name:e.name,isDirectory:e.isDirectory(),children:e.isDirectory() && ['work','outputs'].includes(e.name) ? await fs.readdir(path.join(root,e.name)):undefined}); } nodeRepl.write({root,inventory});",
+        "title": "Verifying clean case folder"
+      },
+      "status": "failed",
+      "durationMs": 1161
+    }
+  ],
+  "isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable."
+}

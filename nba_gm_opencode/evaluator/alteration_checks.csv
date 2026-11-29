@@ -1,0 +1,56 @@
+﻿base_id,original_id,original_player,replacement_id,replacement_player,position,original_age,replacement_age,original_games,replacement_games,original_ws,replacement_ws,original_bpm,replacement_bpm,original_ts,replacement_ts,status
+B001,hillgr01,Grant Hill,cebalce01,Cedric Ceballos,SF,27,30,74,69,10.7,4,5.4,-1,0.565,0.516,numeric weakening criteria satisfied; human relevance review pending
+B002,johnsan02,Anthony Johnson,vanexni01,Nick Van Exel,PG,31,34,75,65,4.5,1.4,0.7,-1.1,0.52,0.492,numeric weakening criteria satisfied; human relevance review pending
+B003,woodal01,Al Wood,brewero01,Ron Brewer,SG,27,30,78,44,2.5,0.1,-1.5,-4.2,0.489,0.438,numeric weakening criteria satisfied; human relevance review pending
+B004,fishede01,Derek Fisher,atkinch01,Chucky Atkins,PG,31,31,82,71,5.8,3.6,0.4,-0.9,0.536,0.526,numeric weakening criteria satisfied; human relevance review pending
+B005,davisda01,Dale Davis,geigema01,Matt Geiger,C,30,30,74,65,7.1,2.6,0.8,-3.5,0.537,0.483,numeric weakening criteria satisfied; human relevance review pending
+B006,kiddja01,Jason Kidd,snower01,Eric Snow,PG,27,27,77,50,9.6,3.8,4.2,0.3,0.51,0.488,numeric weakening criteria satisfied; human relevance review pending
+B007,snower01,Eric Snow,besttr01,Travis Best,PG,30,31,82,61,5.5,0.7,-1.3,-3,0.494,0.445,numeric weakening criteria satisfied; human relevance review pending
+B008,askewvi01,Vincent Askew,wingada01,David Wingate,SG,29,32,69,60,4.3,0.6,-0.1,-3.8,0.574,0.485,numeric weakening criteria satisfied; human relevance review pending
+B009,chandty01,Tyson Chandler,mihmch01,Chris Mihm,C,23,26,79,59,5.4,4,-0.4,-1.9,0.567,0.552,numeric weakening criteria satisfied; human relevance review pending
+B010,daniema01,Marquis Daniels,hughela01,Larry Hughes,SG,25,27,62,36,4.2,1.8,0.5,-1.3,0.535,0.504,numeric weakening criteria satisfied; human relevance review pending
+B011,chrisdo01,Doug Christie,anderni01,Nick Anderson,SG,29,32,73,72,5.1,2.8,1.4,-0.3,0.526,0.479,numeric weakening criteria satisfied; human relevance review pending
+B012,turkohe01,Hedo Türkoğlu,davisri01,Ricky Davis,SF,30,30,74,36,3.4,0.1,0.4,-4,0.54,0.504,numeric weakening criteria satisfied; human relevance review pending
+B013,richaqu01,Quentin Richardson,brownde02,Devin Brown,SG,28,30,72,63,2.1,0.1,-1.2,-4.3,0.51,0.459,numeric weakening criteria satisfied; human relevance review pending
+B014,collida01,Darren Collison,feltora01,Raymond Felton,PG,24,27,60,60,3.8,1.7,-0.2,-1.5,0.526,0.491,numeric weakening criteria satisfied; human relevance review pending
+B015,stricro02,Rod Strickland,richapo01,Pooh Richardson,PG,29,29,67,63,7.1,3.8,3.1,0,0.519,0.517,numeric weakening criteria satisfied; human relevance review pending
+B016,georgpa01,Paul George,chandwi01,Wilson Chandler,SF,26,29,75,71,7.1,3.5,3.1,-1,0.587,0.545,numeric weakening criteria satisfied; human relevance review pending
+B017,snower01,Eric Snow,besttr01,Travis Best,PG,30,31,82,61,5.5,0.7,-1.3,-3,0.494,0.445,numeric weakening criteria satisfied; human relevance review pending
+B018,jonesed02,Eddie Jones,hardaan01,Anfernee Hardaway,SG,28,28,72,60,10.1,7.8,4.9,3.5,0.555,0.549,numeric weakening criteria satisfied; human relevance review pending
+B019,davisda01,Dale Davis,willisc01,Scott Williams,C,34,35,76,43,3.9,1.1,-0.3,-2.5,0.505,0.5,numeric weakening criteria satisfied; human relevance review pending
+B020,willima02,Marvin Williams,webstma02,Martell Webster,SF,25,25,57,47,4.9,1.5,1.3,-1.6,0.542,0.533,numeric weakening criteria satisfied; human relevance review pending
+B021,berrywa01,Walter Berry,thompbe01,Bernard Thompson,SF,23,25,73,37,3.4,0.9,-0.4,-1.6,0.578,0.515,numeric weakening criteria satisfied; human relevance review pending
+B022,smithcr01,Craig Smith,fryech01,Channing Frye,PF,25,25,74,63,3.1,0.8,-0.6,-4.2,0.599,0.465,numeric weakening criteria satisfied; human relevance review pending
+B023,hawkihe01,Hersey Hawkins,maxweve01,Vernon Maxwell,SG,32,33,50,46,3.5,1.6,0.9,-1.5,0.554,0.522,numeric weakening criteria satisfied; human relevance review pending
+B024,mullich01,Chris Mullin,corbity01,Tyrone Corbin,SF,33,34,79,70,7.1,5,2.8,-0.4,0.645,0.514,numeric weakening criteria satisfied; human relevance review pending
+B025,lucasma01,Maurice Lucas,haywosp01,Spencer Haywood,PF,29,32,80,76,7.4,3.6,0.6,-1.8,0.547,0.535,numeric weakening criteria satisfied; human relevance review pending
+B026,declean01,Andrew DeClercq,reevebr01,Bryant Reeves,C,26,26,82,69,2.9,0.6,-2.3,-4.9,0.53,0.481,numeric weakening criteria satisfied; human relevance review pending
+B027,anderke01,Kenny Anderson,anthogr01,Greg Anthony,PG,31,34,76,60,5.2,1.1,-0.4,-1.9,0.472,0.46,numeric weakening criteria satisfied; human relevance review pending
+B028,crabbal01,Allen Crabbe,shumpim01,Iman Shumpert,SG,24,26,79,76,4.2,2,-1.3,-2.3,0.602,0.536,numeric weakening criteria satisfied; human relevance review pending
+B029,okafoem01,Emeka Okafor,dalemsa01,Samuel Dalembert,C,26,27,82,82,8.2,4,0.2,-2.1,0.581,0.535,numeric weakening criteria satisfied; human relevance review pending
+B030,outlabo01,Bo Outlaw,davisan01,Antonio Davis,C,31,34,80,53,4.4,2.2,0.6,-1.9,0.574,0.483,numeric weakening criteria satisfied; human relevance review pending
+B031,cunnida01,Dante Cunningham,smithja02,Jason Smith,PF,24,25,64,40,3.4,2.2,0.8,-0.4,0.538,0.537,numeric weakening criteria satisfied; human relevance review pending
+B032,wallabe01,Ben Wallace,catoke01,Kelvin Cato,C,24,24,46,43,3.6,1.6,1.7,0.1,0.539,0.476,numeric weakening criteria satisfied; human relevance review pending
+B033,hunteli01,Lindsey Hunter,colesbi01,Bimbo Coles,PG,29,31,82,80,5.6,2.3,0.7,-2.2,0.543,0.494,numeric weakening criteria satisfied; human relevance review pending
+B034,soberri01,Ricky Sobers,willijo01,John Williamson,SG,24,25,79,72,5.3,3.9,0.5,-1.2,0.557,0.501,numeric weakening criteria satisfied; human relevance review pending
+B035,mannida01,Danny Manning,bryanma01,Mark Bryant,PF,32,33,50,45,2.6,1.5,0.1,-3.4,0.52,0.513,numeric weakening criteria satisfied; human relevance review pending
+B036,randoza01,Zach Randolph,brandel01,Elton Brand,PF,27,29,50,29,3,0.9,0.1,-1.9,0.531,0.484,numeric weakening criteria satisfied; human relevance review pending
+B037,brickfr01,Frank Brickowski,carrojo01,Joe Barry Carroll,C,30,31,78,76,3.8,0.7,0.2,-2.9,0.576,0.455,numeric weakening criteria satisfied; human relevance review pending
+B038,walkefo01,Foots Walker,galemi01,Mike Gale,PG,28,29,76,67,6.1,2.2,1.9,0.6,0.527,0.513,numeric weakening criteria satisfied; human relevance review pending
+B039,fortsda01,Danny Fortson,ndiayma02,Mamadou N'Diaye,C,27,28,56,28,2.3,0.8,-4,-5.3,0.605,0.516,numeric weakening criteria satisfied; human relevance review pending
+B040,wellsbo01,Bonzi Wells,delkto01,Tony Delk,SG,28,31,69,56,3.1,2.1,0.6,-1,0.515,0.512,numeric weakening criteria satisfied; human relevance review pending
+B041,jennibr01,Brandon Jennings,vasqugr01,Greivis Vásquez,PG,23,26,80,78,5.8,3.8,1.1,-0.4,0.51,0.502,numeric weakening criteria satisfied; human relevance review pending
+B042,bristal01,Allan Bristow,vanbrja01,Jan van Breda Kolff,SF,29,29,82,78,2.7,0.6,-0.2,-3.1,0.511,0.506,numeric weakening criteria satisfied; human relevance review pending
+B043,anderde01,Derek Anderson,washier01,Eric Washington,SG,24,24,38,38,2.1,0.3,1.6,-2.3,0.529,0.517,numeric weakening criteria satisfied; human relevance review pending
+B044,willije01,Jerome Williams,webbech01,Chris Webber,PF,30,30,68,23,4.3,1.1,0.4,-0.6,0.522,0.456,numeric weakening criteria satisfied; human relevance review pending
+B045,millean02,Andre Miller,stoudda01,Damon Stoudamire,PG,25,28,81,75,10.3,6.6,3.9,0.5,0.538,0.506,numeric weakening criteria satisfied; human relevance review pending
+B046,mutomdi01,Dikembe Mutombo,dudlech02,Chris Dudley,C,35,36,80,43,9.6,0.3,0.7,-5,0.574,0.424,numeric weakening criteria satisfied; human relevance review pending
+B047,willimi02,Micheal Williams,stricro02,Rod Strickland,PG,25,25,79,57,9,5.2,3.7,2.4,0.587,0.507,numeric weakening criteria satisfied; human relevance review pending
+B048,harrial01,Al Harrington,medvest01,Stanislav Medvedenko,PF,23,24,79,68,5.9,3,-0.7,-3.2,0.514,0.479,numeric weakening criteria satisfied; human relevance review pending
+B049,stackje01,Jerry Stackhouse,willier01,Eric Williams,SF,27,29,76,74,5.8,2.2,1.5,-3,0.518,0.49,numeric weakening criteria satisfied; human relevance review pending
+B050,butleca01,Caron Butler,harrial01,Al Harrington,SF,24,24,77,66,5.3,1.6,-0.7,-2.2,0.528,0.508,numeric weakening criteria satisfied; human relevance review pending
+B051,sampsra01,Ralph Sampson,nevitch01,Chuck Nevitt,C,28,29,61,43,1.1,0.1,-2.6,-4.5,0.483,0.471,numeric weakening criteria satisfied; human relevance review pending
+B052,knighbr01,Brevin Knight,jamesmi01,Mike James,PG,32,32,74,54,2.1,0.3,-1.7,-3.8,0.453,0.437,numeric weakening criteria satisfied; human relevance review pending
+B053,belinma01,Marco Belinelli,tayloje02,Jermaine Taylor,SG,23,23,66,31,1.2,0.1,-1.3,-3.9,0.543,0.46,numeric weakening criteria satisfied; human relevance review pending
+B054,butleca01,Caron Butler,salmojo01,John Salmons,SF,32,33,78,76,3.6,1.6,-1.3,-2.5,0.535,0.509,numeric weakening criteria satisfied; human relevance review pending
+B055,johnsol01,Ollie Johnson,adamsdo01,Don Adams,SF,27,29,81,77,2.9,1.6,-0.7,-1.8,0.541,0.466,numeric weakening criteria satisfied; human relevance review pending

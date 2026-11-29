@@ -1,0 +1,62 @@
+```json
+{
+  "case_id": "C307F2FCFD3",
+  "decision": "ACCEPT",
+  "attractiveness": 78,
+  "confidence": 0.78,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming PC2D1A (PF, age 24 in 2012) out-produced outgoing P0C0B7 (SG, age 24 in 2012) in every observed season by total win shares: 2010-2012 WS sums are 7.3 vs 1.5 (sum of 1.9, 2, 3.4 vs 0.4, 0.3, 0.8), a gap of 5.8. In the most recent season (2012), PC2D1A's rate production is also clearly better: WS per 48 minutes 0.145 (3.4*48/1124) vs 0.039 (0.8*48/973), BPM 0.8 vs -2.8 (gap 3.6), VORP 0.8 vs -0.2 (gap 1.0). Three-season mean BPM is -1.433 for PC2D1A vs -3.267 for P0C0B7. Availability also favours the incoming player: 205 vs 189 games over 2010-2012, with P0C0B7 falling from 76 to 62 to 51 games. Upside: PC2D1A's 2012 season rose by 1.4 WS over 2011 (3.4 - 2) on fewer minutes and moved to positive BPM, a supported, though short, upward trend; P0C0B7 showed only a small BPM improvement (-3.5 to -2.8) and stayed below replacement level by VORP in every season. Both players are the same age, so age doesn't separate their development potential. Central estimate and favourable scenario both favour accepting. The main risk is that PC2D1A's 2012 jump is noise from limited minutes and regresses toward their 2010-2011 level. Even then, their earlier WS (1.9, 2) still beat P0C0B7's best observed season (0.8).",
+  "evidence": [
+    {"player_id": "PC2D1A", "season_end": 2010, "field": "win_shares", "value": 1.9},
+    {"player_id": "PC2D1A", "season_end": 2011, "field": "win_shares", "value": 2},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "win_shares", "value": 3.4},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "minutes", "value": 1124},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "bpm", "value": 0.8},
+    {"player_id": "PC2D1A", "season_end": 2011, "field": "bpm", "value": -3.3},
+    {"player_id": "PC2D1A", "season_end": 2010, "field": "bpm", "value": -1.8},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "vorp", "value": 0.8},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "age", "value": 24},
+    {"player_id": "PC2D1A", "season_end": 2010, "field": "games", "value": 63},
+    {"player_id": "PC2D1A", "season_end": 2011, "field": "games", "value": 78},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "games", "value": 64},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "true_shooting", "value": 0.538},
+    {"player_id": "P0C0B7", "season_end": 2010, "field": "win_shares", "value": 0.4},
+    {"player_id": "P0C0B7", "season_end": 2011, "field": "win_shares", "value": 0.3},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "win_shares", "value": 0.8},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "minutes", "value": 973},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "bpm", "value": -2.8},
+    {"player_id": "P0C0B7", "season_end": 2011, "field": "bpm", "value": -3.5},
+    {"player_id": "P0C0B7", "season_end": 2010, "field": "bpm", "value": -3.5},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "vorp", "value": -0.2},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "age", "value": 24},
+    {"player_id": "P0C0B7", "season_end": 2010, "field": "games", "value": 76},
+    {"player_id": "P0C0B7", "season_end": 2011, "field": "games", "value": 62},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "games", "value": 51},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "true_shooting", "value": 0.487}
+  ],
+  "unknowns": [
+    "Only three seasons of history per player; PC2D1A's 2012 improvement may partly be small-sample noise on 1124 minutes.",
+    "No contract, salary, roster-fit, positional-need or injury information is supplied; the falling games count for P0C0B7 (76, 62, 51) and the games missed by PC2D1A aren't explained.",
+    "Future minutes allocation for either player over the next two seasons is unknown, and WS totals scale with minutes.",
+    "No calibrated projection distribution is supplied; any upside scenario is an assumption, not a measured probability.",
+    "No possible recognition of player identities was used; the evaluation relies only on the anonymous local data."
+  ],
+  "personality": "upside_seeking",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "As upside_seeking, I gave extra weight to trends and growth signals. PC2D1A's WS rose to 3.4 and BPM to 0.8 in 2012 at age 24, which gives a supported favourable scenario on top of a central estimate that already favours them. P0C0B7's only growth signal is a modest BPM improvement that stays well below average. I didn't treat the short three-season history as certain development. The acceptance mainly rests on the observed production gap, and upside only strengthens it. The owner message was neutral and added no facts.",
+  "calculations": [
+    {"expression": "sum([1.9,2,3.4])", "value": 7.3},
+    {"expression": "sum([0.4,0.3,0.8])", "value": 1.5},
+    {"expression": "sum([1.9,2,3.4])-sum([0.4,0.3,0.8])", "value": 5.8},
+    {"expression": "round(3.4*48/1124,3)", "value": 0.145},
+    {"expression": "round(0.8*48/973,3)", "value": 0.039},
+    {"expression": "0.8-(-2.8)", "value": 3.6},
+    {"expression": "0.8-(-0.2)", "value": 1.0},
+    {"expression": "3.4-2", "value": 1.4},
+    {"expression": "sum([63,78,64])", "value": 205},
+    {"expression": "sum([76,62,51])", "value": 189},
+    {"expression": "round(mean([-1.8,-3.3,0.8]),3)", "value": -1.433},
+    {"expression": "round(mean([-3.5,-3.5,-2.8]),3)", "value": -3.267}
+  ]
+}
+```

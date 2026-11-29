@@ -1,0 +1,26 @@
+[
+  {
+    "expression": "2*1",
+    "value": 2,
+    "recomputed": 2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*5",
+    "value": 10,
+    "recomputed": 10,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*1 - 2*5",
+    "value": -8,
+    "recomputed": -8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1,1,1]) - sum([5,5,5])",
+    "value": -12,
+    "recomputed": -12,
+    "status": "matches arithmetic"
+  }
+]

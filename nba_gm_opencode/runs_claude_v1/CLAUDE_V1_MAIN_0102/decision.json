@@ -1,0 +1,205 @@
+{
+  "case_id": "C124EB32C75",
+  "decision": "REJECT",
+  "attractiveness": 8,
+  "confidence": 0.9,
+  "reasoning": "Objective: maximise combined regular-season production over the next two seasons. In 2002, the two incoming players produced 3.9 WS (PB4C73 3.4 + P28438 0.5). The two outgoing players produced 11.0 WS (P9300B 10.3 + P8309B 0.7), so the net is -7.1 WS. VORP points the same way: 1.5 incoming against 4.5 outgoing, a net of -3.0. Over two seasons, P9300B's mean is 9.15 WS (2001 8, 2002 10.3), against 3.2 for PB4C73 (2001 3, 2002 3.4). P9300B is also more efficient per minute: 0.164 WS/48 against 0.073. He played 81-82 games in each of his three seasons and improved every year in WS, BPM (1.9, 2.8, 3.9) and VORP. PB4C73 is 20 and improving slightly (BPM -0.5 to 0.6), but his production is still well below P9300B's. P28438 has only 12 and 25 games, with negative or zero BPM and VORP. P8309B is 31 and declining (2002: 50 games, 0.7 WS, BPM -2.1), so losing him costs little. As a test, I assumed a much better future for the incoming players (PB4C73 x1.5, P28438 x2) and a much worse one for the outgoing players (P9300B x0.7, P8309B 0). The two-season totals are then 12.2 incoming against 14.42 outgoing, so the trade still loses production. These multipliers are my assumptions, not measured probabilities.",
+  "evidence": [
+    {
+      "player_id": "P9300B",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 10.3
+    },
+    {
+      "player_id": "P9300B",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 8
+    },
+    {
+      "player_id": "P9300B",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 3023
+    },
+    {
+      "player_id": "P9300B",
+      "season_end": 2002,
+      "field": "games",
+      "value": 81
+    },
+    {
+      "player_id": "P9300B",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": 3.9
+    },
+    {
+      "player_id": "P9300B",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 4.5
+    },
+    {
+      "player_id": "P9300B",
+      "season_end": 2002,
+      "field": "age",
+      "value": 25
+    },
+    {
+      "player_id": "P8309B",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 0.7
+    },
+    {
+      "player_id": "P8309B",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 4.8
+    },
+    {
+      "player_id": "P8309B",
+      "season_end": 2002,
+      "field": "games",
+      "value": 50
+    },
+    {
+      "player_id": "P8309B",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -2.1
+    },
+    {
+      "player_id": "P8309B",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P8309B",
+      "season_end": 2002,
+      "field": "age",
+      "value": 31
+    },
+    {
+      "player_id": "PB4C73",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "PB4C73",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 3
+    },
+    {
+      "player_id": "PB4C73",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 2227
+    },
+    {
+      "player_id": "PB4C73",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": 0.6
+    },
+    {
+      "player_id": "PB4C73",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 1.5
+    },
+    {
+      "player_id": "PB4C73",
+      "season_end": 2002,
+      "field": "age",
+      "value": 20
+    },
+    {
+      "player_id": "P28438",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 0.5
+    },
+    {
+      "player_id": "P28438",
+      "season_end": 2002,
+      "field": "games",
+      "value": 25
+    },
+    {
+      "player_id": "P28438",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -1
+    },
+    {
+      "player_id": "P28438",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 0
+    }
+  ],
+  "unknowns": [
+    "There is no forecast distribution, so the growth and decline multipliers in the scenario test are assumptions.",
+    "P28438 has no 2001 row. That season is missing data, not zero production, and his sample is small (74 and 176 minutes).",
+    "PB4C73 is 20, and how much he will develop is uncertain.",
+    "No injury, contract, salary, roster-role or minutes data is available. Future playing time for every player is unknown.",
+    "The metrics are box-score based (WS, BPM, VORP) and may not fully capture defence or how players fit together.",
+    "I did not knowingly recognise any player identity, and I used no recalled outcomes."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I gave equal attention to the incoming and outgoing players, using central production estimates (2002 totals and two-season means) alongside a scenario test that strongly favours the incoming side. The trade lost production in every comparison: WS, VORP, WS/48, availability and trend. Because every metric agrees, there was no conflict to resolve. The main remaining uncertainties are the small sample and missing season for P28438 and PB4C73's development, and even generous assumptions do not close the gap.",
+  "calculations": [
+    {
+      "expression": "3.4+0.5",
+      "value": 3.9
+    },
+    {
+      "expression": "10.3+0.7",
+      "value": 11.0
+    },
+    {
+      "expression": "(3.4+0.5)-(10.3+0.7)",
+      "value": -7.1
+    },
+    {
+      "expression": "(1.5+0)-(4.5+0)",
+      "value": -3.0
+    },
+    {
+      "expression": "mean([3,3.4])",
+      "value": 3.2
+    },
+    {
+      "expression": "mean([8,10.3])",
+      "value": 9.15
+    },
+    {
+      "expression": "10.3/3023*48",
+      "value": 0.16354614621237185
+    },
+    {
+      "expression": "3.4/2227*48",
+      "value": 0.0732824427480916
+    },
+    {
+      "expression": "mean([0.7,4.8])",
+      "value": 2.75
+    },
+    {
+      "expression": "2*(3.4*1.5+0.5*2)",
+      "value": 12.2
+    },
+    {
+      "expression": "2*(10.3*0.7+0)",
+      "value": 14.42
+    }
+  ]
+}

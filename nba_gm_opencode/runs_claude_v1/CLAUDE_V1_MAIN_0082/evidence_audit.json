@@ -1,0 +1,130 @@
+[
+  {
+    "player_id": "P026B9",
+    "season_end": 2026,
+    "field": "win_shares",
+    "value": 7,
+    "actual": "7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF5CE8",
+    "season_end": 2026,
+    "field": "win_shares",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P026B9",
+    "season_end": 2025,
+    "field": "win_shares",
+    "value": 7,
+    "actual": "7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF5CE8",
+    "season_end": 2025,
+    "field": "win_shares",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P026B9",
+    "season_end": 2024,
+    "field": "win_shares",
+    "value": 7,
+    "actual": "7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF5CE8",
+    "season_end": 2024,
+    "field": "win_shares",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P026B9",
+    "season_end": 2026,
+    "field": "games",
+    "value": 80,
+    "actual": "80",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF5CE8",
+    "season_end": 2026,
+    "field": "games",
+    "value": 80,
+    "actual": "80",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P026B9",
+    "season_end": 2026,
+    "field": "minutes",
+    "value": 2400,
+    "actual": "2400",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF5CE8",
+    "season_end": 2026,
+    "field": "minutes",
+    "value": 2400,
+    "actual": "2400",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P026B9",
+    "season_end": 2026,
+    "field": "bpm",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF5CE8",
+    "season_end": 2026,
+    "field": "bpm",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P026B9",
+    "season_end": 2026,
+    "field": "vorp",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF5CE8",
+    "season_end": 2026,
+    "field": "vorp",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P026B9",
+    "season_end": 2026,
+    "field": "age",
+    "value": 26,
+    "actual": "26",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF5CE8",
+    "season_end": 2026,
+    "field": "age",
+    "value": 26,
+    "actual": "26",
+    "status": "matches source"
+  }
+]

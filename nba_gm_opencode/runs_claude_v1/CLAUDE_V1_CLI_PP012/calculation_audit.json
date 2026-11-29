@@ -1,0 +1,92 @@
+[
+  {
+    "expression": "sum([0.3,0.8,0.1])",
+    "value": 1.2,
+    "recomputed": 1.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.5,2.4,1.6])",
+    "value": 5.5,
+    "recomputed": 5.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0.3,0.8,0.1])",
+    "value": 0.4,
+    "recomputed": 0.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1.5,2.4,1.6])",
+    "value": 1.8333333333333333,
+    "recomputed": 1.8333333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([53,20,44])",
+    "value": 117,
+    "recomputed": 117,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([67,72,72])",
+    "value": 211,
+    "recomputed": 211,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([992,326,570])",
+    "value": 1888,
+    "recomputed": 1888,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1059,1314,1086])",
+    "value": 3459,
+    "recomputed": 3459,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.5,0.1,-0.3])",
+    "value": -0.7,
+    "recomputed": -0.7,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.3,0.3,-0.1])",
+    "value": 0.5,
+    "recomputed": 0.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(0.8/326*1000,3)",
+    "value": 2.454,
+    "recomputed": 2.454,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(0.1/570*1000,3)",
+    "value": 0.175,
+    "recomputed": 0.175,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1.6/1086*1000,3)",
+    "value": 1.473,
+    "recomputed": 1.473,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*0.4-2*1.8333333333333333",
+    "value": -2.8666666666666663,
+    "recomputed": -2.8666666666666663,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*0.8-2*1.5",
+    "value": -1.4,
+    "recomputed": -1.4,
+    "status": "matches arithmetic"
+  }
+]

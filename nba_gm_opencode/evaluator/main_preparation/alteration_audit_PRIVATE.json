@@ -1,0 +1,852 @@
+[
+  {
+    "base_id": "B006",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "kiddja01",
+    "substitute_player_id_PRIVATE": "snower01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "9.6",
+    "latest_substitute_ws": "3.8",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B007",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "snower01",
+    "substitute_player_id_PRIVATE": "besttr01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "5.5",
+    "latest_substitute_ws": "0.7",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B008",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "askewvi01",
+    "substitute_player_id_PRIVATE": "wingada01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "4.3",
+    "latest_substitute_ws": "0.6",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B009",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "chandty01",
+    "substitute_player_id_PRIVATE": "mihmch01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "5.4",
+    "latest_substitute_ws": "4",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B010",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "daniema01",
+    "substitute_player_id_PRIVATE": "hughela01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "4.2",
+    "latest_substitute_ws": "1.8",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B011",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "chrisdo01",
+    "substitute_player_id_PRIVATE": "anderni01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "5.1",
+    "latest_substitute_ws": "2.8",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B012",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "turkohe01",
+    "substitute_player_id_PRIVATE": "davisri01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "3.4",
+    "latest_substitute_ws": "0.1",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B013",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "richaqu01",
+    "substitute_player_id_PRIVATE": "brownde02",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "2.1",
+    "latest_substitute_ws": "0.1",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B014",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "collida01",
+    "substitute_player_id_PRIVATE": "feltora01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "3.8",
+    "latest_substitute_ws": "1.7",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B015",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "stricro02",
+    "substitute_player_id_PRIVATE": "richapo01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "7.1",
+    "latest_substitute_ws": "3.8",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B016",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "georgpa01",
+    "substitute_player_id_PRIVATE": "chandwi01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "7.1",
+    "latest_substitute_ws": "3.5",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B018",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "jonesed02",
+    "substitute_player_id_PRIVATE": "hardaan01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "10.1",
+    "latest_substitute_ws": "7.8",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B019",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "davisda01",
+    "substitute_player_id_PRIVATE": "willisc01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "3.9",
+    "latest_substitute_ws": "1.1",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B020",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "willima02",
+    "substitute_player_id_PRIVATE": "webstma02",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "4.9",
+    "latest_substitute_ws": "1.5",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B021",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "berrywa01",
+    "substitute_player_id_PRIVATE": "thompbe01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "3.4",
+    "latest_substitute_ws": "0.9",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B022",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "smithcr01",
+    "substitute_player_id_PRIVATE": "fryech01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "3.1",
+    "latest_substitute_ws": "0.8",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B023",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "hawkihe01",
+    "substitute_player_id_PRIVATE": "maxweve01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "3.5",
+    "latest_substitute_ws": "1.6",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B024",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "mullich01",
+    "substitute_player_id_PRIVATE": "corbity01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "7.1",
+    "latest_substitute_ws": "5",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B025",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "lucasma01",
+    "substitute_player_id_PRIVATE": "haywosp01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "7.4",
+    "latest_substitute_ws": "3.6",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B026",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "declean01",
+    "substitute_player_id_PRIVATE": "reevebr01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "2.9",
+    "latest_substitute_ws": "0.6",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B027",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "anderke01",
+    "substitute_player_id_PRIVATE": "anthogr01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "5.2",
+    "latest_substitute_ws": "1.1",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B028",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "crabbal01",
+    "substitute_player_id_PRIVATE": "shumpim01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "4.2",
+    "latest_substitute_ws": "2",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B029",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "okafoem01",
+    "substitute_player_id_PRIVATE": "dalemsa01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "8.2",
+    "latest_substitute_ws": "4",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B030",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "outlabo01",
+    "substitute_player_id_PRIVATE": "davisan01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "4.4",
+    "latest_substitute_ws": "2.2",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B031",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "cunnida01",
+    "substitute_player_id_PRIVATE": "smithja02",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "3.4",
+    "latest_substitute_ws": "2.2",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B032",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "wallabe01",
+    "substitute_player_id_PRIVATE": "catoke01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "3.6",
+    "latest_substitute_ws": "1.6",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B033",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "hunteli01",
+    "substitute_player_id_PRIVATE": "colesbi01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "5.6",
+    "latest_substitute_ws": "2.3",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B034",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "soberri01",
+    "substitute_player_id_PRIVATE": "willijo01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "5.3",
+    "latest_substitute_ws": "3.9",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B035",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "mannida01",
+    "substitute_player_id_PRIVATE": "bryanma01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "2.6",
+    "latest_substitute_ws": "1.5",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B036",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "randoza01",
+    "substitute_player_id_PRIVATE": "brandel01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "3",
+    "latest_substitute_ws": "0.9",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B037",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "brickfr01",
+    "substitute_player_id_PRIVATE": "carrojo01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "3.8",
+    "latest_substitute_ws": "0.7",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B038",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "walkefo01",
+    "substitute_player_id_PRIVATE": "galemi01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "6.1",
+    "latest_substitute_ws": "2.2",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B039",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "fortsda01",
+    "substitute_player_id_PRIVATE": "ndiayma02",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "2.3",
+    "latest_substitute_ws": "0.8",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B041",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "jennibr01",
+    "substitute_player_id_PRIVATE": "vasqugr01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "5.8",
+    "latest_substitute_ws": "3.8",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B042",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "bristal01",
+    "substitute_player_id_PRIVATE": "vanbrja01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "2.7",
+    "latest_substitute_ws": "0.6",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B043",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "anderde01",
+    "substitute_player_id_PRIVATE": "washier01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "2.1",
+    "latest_substitute_ws": "0.3",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B045",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "millean02",
+    "substitute_player_id_PRIVATE": "stoudda01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "10.3",
+    "latest_substitute_ws": "6.6",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B046",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "mutomdi01",
+    "substitute_player_id_PRIVATE": "dudlech02",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "9.6",
+    "latest_substitute_ws": "0.3",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B047",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "willimi02",
+    "substitute_player_id_PRIVATE": "stricro02",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "9",
+    "latest_substitute_ws": "5.2",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B048",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "harrial01",
+    "substitute_player_id_PRIVATE": "medvest01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "5.9",
+    "latest_substitute_ws": "3",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B049",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "stackje01",
+    "substitute_player_id_PRIVATE": "willier01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "5.8",
+    "latest_substitute_ws": "2.2",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B050",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "butleca01",
+    "substitute_player_id_PRIVATE": "harrial01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "5.3",
+    "latest_substitute_ws": "1.6",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B051",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "sampsra01",
+    "substitute_player_id_PRIVATE": "nevitch01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "1.1",
+    "latest_substitute_ws": "0.1",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B052",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "knighbr01",
+    "substitute_player_id_PRIVATE": "jamesmi01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "2.1",
+    "latest_substitute_ws": "0.3",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B053",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "belinma01",
+    "substitute_player_id_PRIVATE": "tayloje02",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "1.2",
+    "latest_substitute_ws": "0.1",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B054",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "butleca01",
+    "substitute_player_id_PRIVATE": "salmojo01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "3.6",
+    "latest_substitute_ws": "1.6",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "B055",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "johnsol01",
+    "substitute_player_id_PRIVATE": "adamsdo01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "2.9",
+    "latest_substitute_ws": "1.6",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "M001",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "knighbi01",
+    "substitute_player_id_PRIVATE": "russeca02",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "10.7",
+    "latest_substitute_ws": "5.5",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "M002",
+    "affected_side": "a",
+    "original_player_id_PRIVATE": "delebi01",
+    "substitute_player_id_PRIVATE": "leckner01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "2.3",
+    "latest_substitute_ws": "0.9",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  },
+  {
+    "base_id": "M003",
+    "affected_side": "b",
+    "original_player_id_PRIVATE": "blakest01",
+    "substitute_player_id_PRIVATE": "doolike01",
+    "criteria": {
+      "same_coarse_position": true,
+      "same_or_older_within_three": true,
+      "at_least_20_games_and_not_more": true,
+      "latest_ws_at_least_one_lower": true,
+      "latest_bpm_at_least_one_lower": true,
+      "no_higher_TS_when_both_observed": true
+    },
+    "latest_original_ws": "2.8",
+    "latest_substitute_ws": "1.1",
+    "assumptions": "Pre-cutoff controlled observational weakening; not unconditional Pareto dominance or known future value; opposite side loses a weaker outgoing player."
+  }
+]

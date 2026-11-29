@@ -1,0 +1,42 @@
+{
+  "generating_script": "nba_gm_opencode/src/resume_personality_pilot.py initialize",
+  "recorded_utc": "2026-11-24T17:24:39.788915+00:00",
+  "preserved_valid_decision_hashes": {
+    "PP001": "37b061a89ab171f2b9148364982ce1237f0329942946d1fa4414f2c463c233c3",
+    "PP002": "f0212280bc4a0673d9807e4156046b766e8cd4631966453ce40ab712a2afac06",
+    "PP003": "2dbe6d0cacca0119a34a95ccf5f9208a2ffee3c798133d36bc44ef721e3805b2",
+    "PP004": "5c3006ff39b7941cd2e54877870b7b5497a8d8d64b8b7d32ea7c2a015032fe38",
+    "PP005": "e27f877bb060779c6a0b88b76eff691ae99b1c55f502b93ac1cc0c124faf89d9",
+    "PP006": "5d31f22eee6592ac509f5edf4bbbaec2c1010c8a4364ccd9e1df4e6332298dfd"
+  },
+  "valid_completed_before_resume": 6,
+  "quota_interrupted_without_final": [
+    {
+      "run_id": "PP007",
+      "thread_id": "01a20dd9-c6e6-7041-a92a-1b7d4882a4bd",
+      "status": "usage_limit_without_final",
+      "error": {
+        "message": "You’ve hit your usage limit. Try again at 6:17 PM.",
+        "additionalDetails": null
+      },
+      "recorded_utc": "2026-11-24T17:24:39.775921+00:00"
+    },
+    {
+      "run_id": "PP008",
+      "thread_id": "01a20dda-88f2-7090-bdb3-1a0a9cd7b7e3",
+      "status": "usage_limit_without_final",
+      "error": {
+        "message": "You’ve hit your usage limit. Try again at 6:17 PM.",
+        "additionalDetails": null
+      },
+      "recorded_utc": "2026-11-24T17:24:39.785724+00:00"
+    }
+  ],
+  "unstarted_before_resume": 46,
+  "remaining_decision_slots": 48,
+  "resume_cohort": "resume_20261124_01",
+  "model_policy": "No model/reasoning override requested. App default label/exact revision not exposed; equivalence to original backend is unknown. Separate original and resumed cohorts in outputs.",
+  "developer_runtime_note": "Windows sandbox launcher failed with CreateProcessWithLogonW 32 for shell and Node. Read/import/scoring uses approved local execution outside that failing launcher; this is not a paid API or model-setting change.",
+  "design_change": false,
+  "frozen_input_hashes_verified": true
+}

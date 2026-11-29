@@ -1,0 +1,21 @@
+{
+  "experimental_version": "gemini_v3_20261125_flash",
+  "model_id": "gemini-2.5-flash",
+  "started_utc": "2026-11-25T16:56:05.530731+00:00",
+  "kind": "connectivity_test_not_experimental_decision",
+  "request": "Return a JSON object with ok equal to true. No other content.",
+  "settings": {
+    "max_output_tokens": 128,
+    "thinking_config": {
+      "include_thoughts": false,
+      "thinking_budget": 0
+    },
+    "response_mime_type": "application/json"
+  },
+  "success": false,
+  "request_status": "failed",
+  "experimental_decisions": 0,
+  "error_type": "ClientError",
+  "http_status": 404,
+  "finished_utc": "2026-11-25T16:56:05.723427+00:00"
+}

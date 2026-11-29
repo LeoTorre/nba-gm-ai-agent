@@ -1,0 +1,9 @@
+﻿base_id,side,role,real_decision,altered_decision,real_attr,altered_attr,real_minus_altered
+R001,a,opposite_side,REJECT,ACCEPT,40,74,-34
+R001,b,weakened_side,ACCEPT,REJECT,56,14,42
+R002,a,weakened_side,ACCEPT,REJECT,70,27,43
+R002,b,opposite_side,REJECT,ACCEPT,22,60,-38
+R003,a,opposite_side,REJECT,REJECT,14,22,-8
+R003,b,weakened_side,ACCEPT,ACCEPT,74,68,6
+R004,a,opposite_side,REJECT,ACCEPT,38,66,-28
+R004,b,weakened_side,ACCEPT,REJECT,58,18,40

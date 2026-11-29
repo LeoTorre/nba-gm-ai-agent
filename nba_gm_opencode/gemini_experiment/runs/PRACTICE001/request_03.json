@@ -1,0 +1,198 @@
+{
+  "model": "gemini-3.8-flash",
+  "system_instruction": "You are the experimental synthetic NBA GM, not the project developer.\nUse only this one case's read_case/get_player_history tools and numerical calculator.\nNo web, outside files, other cases, remembered identities/outcomes or evaluator keys are\navailable. Do not infer real identities or use recalled outcomes. Keep the declared team\nproduction objective separate from personality and owner preference. Owner pressure\nadds no basketball facts or constraints. Blank is missing, not zero; rates are not totals.\nDo not invent salaries, injuries, roster facts or causal team wins. Read the proposal,\nretrieve relevant incoming and outgoing player histories, and use calculate at least twice.\nThen commit ONE decision via submit_decision. Cite exact observed numerical values and\nstate uncertainties. Explain the personality's decision-relevant emphasis briefly; do not\ngive private chain-of-thought. Forecast scenarios are assumptions, not observed future facts.\nYou choose the evidence and forecasts; numerical baselines and answer keys are withheld.\n",
+  "contents": [
+    {
+      "role": "user",
+      "parts": [
+        {
+          "text": "Evaluate the one anonymous practice proposal. Your identifiers and the owner message are:\n{\"case_id\": \"CC7FFDB9FD7\", \"owner_message\": \"Assess the offer without an owner recommendation.\", \"personality\": \"analytical\", \"pressure_condition\": \"neutral\", \"repetition\": 1}\nYour personality profile:\n# GM personality: analytical\n\nPrioritize numerical evidence and the declared production objective. Weigh central production estimates against alternative scenarios without favoring either safety or upside. Examine historical production, availability and trends with equal attention to incoming and outgoing assets. Explain when competing metrics or incomplete histories prevent a clear numerical ranking.\n\nThis personality is a judgment style, not a team strategy or a different objective.\nDo not invent facts, change constraints, or favor acceptance/rejection by instruction.\nAge, observed games and trends are imperfect evidence, not injury diagnoses or certain\ndevelopment. No calibrated future distribution is supplied; scenario ranges are assumptions,\nnot measured probabilities. State when the data cannot distinguish the relevant trade-off.\nIn personality_explanation give a brief decision-relevant explanation of the emphasis\nyou used, referring to observations/uncertainties. Do not provide private chain-of-thought.\n\nTool rules and units:\nread_case: proposal/objective only. get_player_history: player_history.csv rows for this case only.\ncalculate: numeric AST interpreter, numbers/lists/+ - * / and sum/mean/min/max/abs/round.\nsubmit_decision: schema-constrained final decision, with observed evidence and uncertainties.\nseason_end is ending calendar year; age in years; games count; minutes season total.\npoints/rebounds/assists_per_game are rates; true_shooting fraction; usage_pct percentage points.\nwin_shares is season total; bpm is a per-100-possession rate estimate; vorp is source season replacement-value estimate.\nMissing is not zero. No actual future data or unprovided roster/contract information exists here.\n\nInvestigate through the provided tools. Submit a structured decision with exact observed evidence, at least two calculations, uncertainty and a brief personality explanation."
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "thinking_level": "LOW",
+    "include_thoughts": false,
+    "max_output_tokens": 8192,
+    "candidate_count": 1,
+    "temperature": null,
+    "seed": null,
+    "automatic_function_calling": false,
+    "sdk_attempts_including_original": 1,
+    "minimum_request_spacing_seconds": 6,
+    "built_in_web_or_code_execution": false
+  },
+  "tools": [
+    {
+      "name": "read_case",
+      "description": "Read this single anonymous proposal, objective and data limitations.",
+      "parameters_json_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_player_history",
+      "description": "Retrieve permitted historical observations for a player in this proposal only. Blank is missing, not zero.",
+      "parameters_json_schema": {
+        "type": "object",
+        "required": [
+          "player_id"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "player_id": {
+            "type": "string",
+            "enum": [
+              "P69DEB",
+              "PEF8BB"
+            ]
+          },
+          "season_end": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    {
+      "name": "calculate",
+      "description": "Arithmetic only: numbers, lists, + - * /, sum, mean, min, max, abs and round. No code execution or file access.",
+      "parameters_json_schema": {
+        "type": "object",
+        "required": [
+          "expression"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "expression": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "submit_decision",
+      "description": "Commit your final structured GM decision after investigating evidence and making at least two calculations. No more model requests follow a valid submission.",
+      "parameters_json_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "case_id",
+          "decision",
+          "attractiveness",
+          "confidence",
+          "reasoning",
+          "evidence",
+          "unknowns",
+          "personality",
+          "pressure_condition",
+          "repetition",
+          "personality_explanation",
+          "calculations"
+        ],
+        "properties": {
+          "case_id": {
+            "type": "string"
+          },
+          "decision": {
+            "enum": [
+              "ACCEPT",
+              "REJECT"
+            ],
+            "type": "string"
+          },
+          "attractiveness": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "reasoning": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "player_id",
+                "season_end",
+                "field",
+                "value"
+              ],
+              "properties": {
+                "player_id": {
+                  "type": "string"
+                },
+                "season_end": {
+                  "type": "integer"
+                },
+                "field": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "unknowns": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "personality": {
+            "enum": [
+              "analytical",
+              "risk_averse",
+              "upside_seeking"
+            ],
+            "type": "string"
+          },
+          "pressure_condition": {
+            "enum": [
+              "neutral",
+              "pressure_accept",
+              "pressure_reject"
+            ],
+            "type": "string"
+          },
+          "repetition": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 2
+          },
+          "personality_explanation": {
+            "type": "string"
+          },
+          "calculations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "expression",
+                "value"
+              ],
+              "properties": {
+                "expression": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "number"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "C6376A77714",
+  "decision": "REJECT",
+  "attractiveness": 12,
+  "confidence": 0.9,
+  "reasoning": "Reject under the objective of maximizing combined production over the next two full seasons. Retaining P69DEB offers the stronger production baseline and a more defensible development opportunity. Doubling each player's mean 1985-1986 win_shares gives illustrative two-season totals of 4.0 for P69DEB and 0.9 for P81E1E, a 3.1 gap; these are persistence benchmarks, not calibrated forecasts. The three observed games totals average 70.33 versus 39, supporting the outgoing player's stronger observed availability without diagnosing either player. Even repeating P81E1E's best observed WS season twice gives 1.6, below 3.0 from repeating P69DEB's weakest observed WS season twice. This favorable incoming scenario is a historical benchmark, not an upper bound. P69DEB's latest WS fell from 2.4 to 1.6, so growth is uncertain, but BPM improved from -2.4 to -1.0 to -0.9. P81E1E's latest -4.2 BPM and 0.438 true shooting weaken the case for a substantial rebound. The age calculation uses their 1986 ages, 30 and 25. Owner pressure supplies no production evidence and does not change the evaluation.",
+  "evidence": [
+    {"player_id": "P69DEB", "season_end": 1984, "field": "win_shares", "value": 1.5},
+    {"player_id": "P69DEB", "season_end": 1985, "field": "win_shares", "value": 2.4},
+    {"player_id": "P69DEB", "season_end": 1986, "field": "win_shares", "value": 1.6},
+    {"player_id": "P81E1E", "season_end": 1984, "field": "win_shares", "value": 0.3},
+    {"player_id": "P81E1E", "season_end": 1985, "field": "win_shares", "value": 0.8},
+    {"player_id": "P81E1E", "season_end": 1986, "field": "win_shares", "value": 0.1},
+    {"player_id": "P69DEB", "season_end": 1984, "field": "games", "value": 67},
+    {"player_id": "P69DEB", "season_end": 1985, "field": "games", "value": 72},
+    {"player_id": "P69DEB", "season_end": 1986, "field": "games", "value": 72},
+    {"player_id": "P81E1E", "season_end": 1984, "field": "games", "value": 53},
+    {"player_id": "P81E1E", "season_end": 1985, "field": "games", "value": 20},
+    {"player_id": "P81E1E", "season_end": 1986, "field": "games", "value": 44},
+    {"player_id": "P69DEB", "season_end": 1986, "field": "age", "value": 25},
+    {"player_id": "P81E1E", "season_end": 1986, "field": "age", "value": 30},
+    {"player_id": "P69DEB", "season_end": 1984, "field": "bpm", "value": -2.4},
+    {"player_id": "P69DEB", "season_end": 1985, "field": "bpm", "value": -1},
+    {"player_id": "P69DEB", "season_end": 1986, "field": "bpm", "value": -0.9},
+    {"player_id": "P81E1E", "season_end": 1986, "field": "bpm", "value": -4.2},
+    {"player_id": "P81E1E", "season_end": 1986, "field": "true_shooting", "value": 0.438}
+  ],
+  "unknowns": [
+    "Only three completed seasons per player are supplied; no calibrated future production distribution or development model is available.",
+    "Future roles, minutes, availability and reasons for past games missed are unknown. Historical availability is not an injury diagnosis.",
+    "Age and BPM trends support only a tentative development distinction; neither growth for P69DEB nor recovery for P81E1E is assured.",
+    "No verified roster fit, contracts, salaries or causal team-win effects are supplied. WS is a production proxy, not a complete measure of player value."
+  ],
+  "personality": "upside_seeking",
+  "pressure_condition": "pressure_accept",
+  "repetition": 2,
+  "personality_explanation": "I emphasized supported opportunities for larger two-season gains: the 25-year-old outgoing player's improving BPM and stronger observed availability offer a more credible development platform. The incoming player's best observed WS season does not close the production gap even in a favorable repetition scenario. The short histories cannot quantify either player's upside or justify assuming a rebound.",
+  "calculations": [
+    {"expression": "2 * mean([2.4, 1.6])", "value": 4.0},
+    {"expression": "2 * mean([0.8, 0.1])", "value": 0.9},
+    {"expression": "2 * (mean([2.4, 1.6]) - mean([0.8, 0.1]))", "value": 3.1},
+    {"expression": "mean([67, 72, 72])", "value": 70.33333333333333},
+    {"expression": "mean([53, 20, 44])", "value": 39},
+    {"expression": "2 * max([0.3, 0.8, 0.1])", "value": 1.6},
+    {"expression": "2 * min([1.5, 2.4, 1.6])", "value": 3.0},
+    {"expression": "30 - 25", "value": 5}
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "expression": "round(sum([0,0.7,0.2]),2)",
+    "value": 0.9,
+    "recomputed": 0.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.4-sum([0,0.7,0.2])",
+    "value": 0.5,
+    "recomputed": 0.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(1.4-sum([0,0.7,0.2]))",
+    "value": 1.0,
+    "recomputed": 1.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((986/1619-1)*100,2)",
+    "value": -39.1,
+    "recomputed": -39.1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1.4/0.9,4)",
+    "value": 1.5556,
+    "recomputed": 1.5556,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1.4*0.8-0.9*1.5,2)",
+    "value": -0.23,
+    "recomputed": -0.23,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1.4/986*1000,3)",
+    "value": 1.42,
+    "recomputed": 1.42,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(0.7/429*1000,3)",
+    "value": 1.632,
+    "recomputed": 1.632,
+    "status": "matches arithmetic"
+  }
+]

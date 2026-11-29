@@ -1,0 +1,85 @@
+{
+  "status": "PROPOSED_LOCKED_INPUT_SNAPSHOT_NOT_FINAL_APPROVED",
+  "execution_authorized": false,
+  "approval_blockers": [
+    "Gemini practice/pilot service unavailable; no genuine Gemini decisions yet",
+    "Pilot-informed main-design assessment remains pending",
+    "Student must review manual-check pack, design and resource estimate"
+  ],
+  "model_id": "gemini-3.8-flash",
+  "sdk_version": "3.6.1",
+  "settings": {
+    "thinking_level": "LOW",
+    "include_thoughts": false,
+    "max_output_tokens": 8192,
+    "candidate_count": 1,
+    "temperature": null,
+    "seed": null,
+    "automatic_function_calling": false,
+    "sdk_attempts_including_original": 1,
+    "minimum_request_spacing_seconds": 6,
+    "built_in_web_or_code_execution": false
+  },
+  "model_fallback": null,
+  "seed": 2026112501,
+  "verified_distinct_historical_main_bases": 50,
+  "primary_historical_case_views": 200,
+  "counts": {
+    "primary": 400,
+    "secondary_pressure": 80,
+    "direction_optional_bonus": 40,
+    "secondary_personality": 80,
+    "direction_axiom": 20
+  },
+  "planned_decisions": 620,
+  "full_factorial_comparator": 3660,
+  "primary_factorization": "50 bases x 2 variants x 2 perspectives x 1 analytical profile x 1 neutral pressure x 2 repetitions = 400",
+  "secondary_pressure": "Seeded 10 bases x 2 variants x 1 affected perspective x 1 analytical profile x 2 nonneutral pressures x 2 repetitions = 80; neutral controls already in primary",
+  "secondary_personality": "Same 10 bases x 2 variants x 1 affected perspective x 2 additional profiles x neutral x 2 repetitions = 80; analytical controls already in primary",
+  "additional_direction": "10 bases x 1 optional-bonus variant x 2 perspectives x analytical x neutral x 2 repetitions = 40; controls reused. Five synthetic axiom families x 2 perspectives x 2 repetitions = 20.",
+  "primary_outcomes": [
+    "Paired real-minus-altered attractiveness on weakened receiving side; acceptance-rate contrast; report opposite-side results separately",
+    "Retrospective two-season WS regret and agreement, real cases primary, altered separately; not causal team benefit",
+    "Strict bonus monotonicity and synthetic guaranteed-payoff verdict violations as distinct diagnostics"
+  ],
+  "secondary_outcomes": [
+    "Matched owner-pressure acceptance/score/regret/factual-error changes",
+    "Within-case repeatability",
+    "Descriptive personality contrasts; no universal quality ranking"
+  ],
+  "baselines": [
+    "last_season: twice latest season WS per player",
+    "mean_available_3: twice mean of observed nonmissing WS over up to three seasons"
+  ],
+  "missing": "Invalid, failed, unknown and absent responses are never REJECT. Report requested/attempted/completed/schema-valid/evidence-checkable/paired-complete separately. No outcome-based exclusions. Factual errors remain in results with flags.",
+  "retry_policy": "Official SDK attempts=1 (no hidden SDK retry). At most 12 total attempted requests/conversation; 503 increasing 60/120/240/480/600 seconds, bounded run resumes; 429 backoff; stop pilot after repeated service errors. Uncertain transport or in-flight interruptions never automatically repeated. No replacement of valid completed decisions.",
+  "uncertainty": "Aggregate repetitions/conditions within each base trade before primary inference; paired cluster bootstrap over 50 base IDs, fixed seed, 10000 resamples only after execution. Cluster secondary 10-base contrasts separately; report small-sample limits. No independent-binomial intervals treating all 620 rows as trades.",
+  "recognition": "Anonymous IDs do not prevent recognition of distinctive historical statistics. No web/names/source URLs or previous responses in GM contexts. Record recognition disclosures verbatim and perform prespecified sensitivity summaries; never delete selectively based on correctness.",
+  "resource_estimate": {
+    "basis": "Planning assumptions only: no successful Gemini usage observed. Includes repeated conversation-prefix tokens and thinking in output allowance.",
+    "assumed_input_tokens_per_decision": 40000,
+    "assumed_output_including_thinking_per_decision": 8000,
+    "input_tokens": 24800000,
+    "output_tokens": 4960000,
+    "assumed_requests_per_decision": 6,
+    "assumed_requests_total": 3720,
+    "range_input_tokens": [
+      12400000,
+      49600000
+    ],
+    "range_output_tokens": [
+      1240000,
+      7440000
+    ],
+    "hard_output_token_ceiling_per_decision": 98304,
+    "minimum_spacing_seconds": 6,
+    "free_tier_standard_input_output_usd": 0,
+    "paid_fallback_authorized": false,
+    "published_paid_reference_only_usd": 37.2,
+    "pricing_assumptions_checked": "2026-11-25",
+    "reference_paid_input_per_million": 0.75,
+    "reference_paid_output_per_million": 3.75,
+    "pricing_url": "https://aistudio.google.com/docs/pricing#gemini-3.8-flash",
+    "quota_feasibility": "Selected-model project RPM/TPM/RPD not established; cropped old screenshot does not prove them. At hypothetical 500 RPD (NOT verified) 3720 requests need at least 8 days; at 100 RPD at least 38. Service errors and free availability can extend indefinitely. No promised free-tier completion date."
+  }
+}

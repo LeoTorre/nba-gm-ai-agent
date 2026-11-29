@@ -1,0 +1,98 @@
+[
+  {
+    "expression": "sum([4.4,1.2])",
+    "value": 5.6,
+    "recomputed": 5.6000000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.4,1.2]) - 4.0",
+    "value": 1.6,
+    "recomputed": 1.6000000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.3,0.3]) - 0.0",
+    "value": 0.6,
+    "recomputed": 0.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([2.9,3.6,4.0])",
+    "value": 3.5,
+    "recomputed": 3.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([76,75,59])",
+    "value": 70,
+    "recomputed": 70,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4.4 - 6.9",
+    "value": -2.5,
+    "recomputed": -2.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.4/2380*48,4)",
+    "value": 0.0887,
+    "recomputed": 0.0887,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.0/1541*48,4)",
+    "value": 0.1246,
+    "recomputed": 0.1246,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1.2/989*48,4)",
+    "value": 0.0582,
+    "recomputed": 0.0582,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([3.0,1.5,1.5,2.5])",
+    "value": 8.5,
+    "recomputed": 8.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.9,0.0,1.2,1.2])",
+    "value": 4.3,
+    "recomputed": 4.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.4,3.5,2.5,3.5])",
+    "value": 13.9,
+    "recomputed": 13.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4.0 * 2",
+    "value": 8.0,
+    "recomputed": 8.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([3.5,3.5])",
+    "value": 7.0,
+    "recomputed": 7.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.5,4.5])",
+    "value": 9.0,
+    "recomputed": 9.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([3.0,1.5,1.5,2.5]) - 4.0 * 2",
+    "value": 0.5,
+    "recomputed": 0.5,
+    "status": "matches arithmetic"
+  }
+]

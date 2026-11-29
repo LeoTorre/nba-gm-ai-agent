@@ -1,0 +1,209 @@
+{
+  "generating_script": "nba_gm_opencode/src/first_version.py audit",
+  "raw_files_hashed_including_nested_copies": 60,
+  "raw_unchanged_since_local_snapshot": true,
+  "package_raw_files_checked": 30,
+  "package_raw_hash_mismatches": [],
+  "original_scripts_checked": 12,
+  "original_script_hash_mismatches": [],
+  "base_trades": 55,
+  "practice_base_trades": 5,
+  "test_base_trades": 50,
+  "independently_verified_base_trades": 0,
+  "case_views_checked": 230,
+  "history_rows_checked": 1882,
+  "case_failures": [],
+  "tables": [
+    {
+      "file": "nba_gm_lab/datasets/raw/Advanced.csv",
+      "rows": 33780,
+      "columns": 30
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/All-Star Selections.csv",
+      "rows": 2058,
+      "columns": 6
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Draft Pick History.csv",
+      "rows": 8443,
+      "columns": 8
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/End of Season Teams (Voting).csv",
+      "rows": 4484,
+      "columns": 14
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/End of Season Teams.csv",
+      "rows": 2222,
+      "columns": 7
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Opponent Stats Per 100 Poss.csv",
+      "rows": 1492,
+      "columns": 28
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Opponent Stats Per Game.csv",
+      "rows": 1938,
+      "columns": 28
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Opponent Totals.csv",
+      "rows": 1938,
+      "columns": 28
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Per 100 Poss.csv",
+      "rows": 28133,
+      "columns": 34
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Per 36 Minutes.csv",
+      "rows": 32697,
+      "columns": 32
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Player Award Shares.csv",
+      "rows": 3465,
+      "columns": 10
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Player Career Info.csv",
+      "rows": 5467,
+      "columns": 11
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Player Per Game.csv",
+      "rows": 33780,
+      "columns": 32
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Player Play By Play.csv",
+      "rows": 18695,
+      "columns": 26
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Player Season Info.csv",
+      "rows": 33780,
+      "columns": 8
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Player Shooting.csv",
+      "rows": 18695,
+      "columns": 32
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Player Totals.csv",
+      "rows": 33780,
+      "columns": 33
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Team Abbrev.csv",
+      "rows": 1848,
+      "columns": 5
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Team Stats Per 100 Poss.csv",
+      "rows": 1492,
+      "columns": 28
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Team Stats Per Game.csv",
+      "rows": 1938,
+      "columns": 28
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Team Summaries.csv",
+      "rows": 1938,
+      "columns": 31
+    },
+    {
+      "file": "nba_gm_lab/datasets/raw/Team Totals.csv",
+      "rows": 1938,
+      "columns": 28
+    },
+    {
+      "file": "nba_gm_opencode/evaluator/data/raw/player_Advanced.csv",
+      "rows": 33780,
+      "columns": 30
+    },
+    {
+      "file": "nba_gm_opencode/evaluator/data/raw/player_Season_Info.csv",
+      "rows": 33780,
+      "columns": 8
+    },
+    {
+      "file": "nba_gm_opencode/evaluator/data/raw/pst_archive_1976_2019.csv",
+      "rows": 39351,
+      "columns": 6
+    },
+    {
+      "file": "nba_gm_opencode/evaluator/data/raw/pst_edges_1976_2019.csv",
+      "rows": 25165,
+      "columns": 11
+    },
+    {
+      "file": "nba_gm_opencode/evaluator/data/raw/sna_transactions_converted.csv",
+      "rows": 41338,
+      "columns": 8
+    },
+    {
+      "file": "nba_gm_lab/datasets/prepared/all_player_team_stints.csv",
+      "rows": 28826,
+      "columns": 180
+    },
+    {
+      "file": "nba_gm_lab/datasets/prepared/all_players_2025_26.csv",
+      "rows": 582,
+      "columns": 180
+    },
+    {
+      "file": "nba_gm_lab/datasets/prepared/all_players_all_completed_seasons.csv",
+      "rows": 25753,
+      "columns": 180
+    },
+    {
+      "file": "nba_gm_lab/datasets/prepared/column_dictionary.csv",
+      "rows": 171,
+      "columns": 4
+    },
+    {
+      "file": "nba_gm_lab/datasets/prepared/coverage_by_season.csv",
+      "rows": 80,
+      "columns": 2
+    },
+    {
+      "file": "nba_gm_lab/datasets/prepared/INCOMPLETE_2026_27_player_totals.csv",
+      "rows": 441,
+      "columns": 33
+    },
+    {
+      "file": "nba_gm_lab/datasets/prepared/season_deduplication_audit.csv",
+      "rows": 25753,
+      "columns": 7
+    }
+  ],
+  "filters": [
+    {
+      "input_rows": 230,
+      "output_rows": 30,
+      "reason": "practice-only development; reserved test cases validated structurally, never evaluated here"
+    }
+  ],
+  "references": {
+    "Individual-AI-Project-Brief 1.pdf": {
+      "bytes": 215136,
+      "sha256": "99ec160c713e9917e381915072540349eb020fa19338ae148001a1bea77b2aee"
+    },
+    "Knowledge-for-Agents-20595 (1).pdf": {
+      "bytes": 838729,
+      "sha256": "2703eed4c270a893cdcea11dc9e29eec7c66b2f23b74f7aa542c990112452bc9"
+    }
+  },
+  "limits": [
+    "File checks are not an operating-system sandbox or proof against trade recognition.",
+    "Historical package verification and source-statistic manual checks remain pending."
+  ]
+}

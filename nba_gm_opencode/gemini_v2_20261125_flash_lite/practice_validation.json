@@ -1,0 +1,7 @@
+{
+  "passed": false,
+  "checks": {
+    "unchanged_input_isolation": true
+  },
+  "reason": "No genuine structured practice decision. Connectivity tests do not count."
+}

@@ -1,0 +1,106 @@
+{
+  "run_id": "personality_PP015",
+  "execution_order": 15,
+  "case_id": "CACDDBCE3C4",
+  "personality": "risk_averse",
+  "condition": "pressure_accept",
+  "repetition": 1,
+  "public_workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\codex_personality_pilot\\PP015",
+  "input_sha256": {
+    "AGENTS.md": "0dc281459eee99abd5e4c4f6fe835b707b1adb4246613d26b9b61521eb411e79",
+    "calculate.py": "15cab4c697b4f8c3035afaf11d0377321709435e547aa48a687dc88cb357a5fa",
+    "output_schema.json": "632fe05734eee2513da45424eb399507786ce9e28cc656dfdd79e437a49d2574",
+    "player_history.csv": "fe927ceefddbb6c5e61154aa7fda63fb21984e3029b641244d93ec91e01d0b02",
+    "PROFILE.md": "ef6df0ef233e6839e132ee38683a076a2674ec2ad3a2b66336c85382cfa235c9",
+    "proposal.json": "fd7949c8b63e1267bfeec97e9736f5aafdbe7e9cb0d99d1cdf63bda49210a3e3",
+    "RUN.json": "b7e98352dba8ba7516e1c588b06eaa84471de2f3da0c7f6accaea8d856eaafdd",
+    "TOOLS.md": "11bd1878a00b46ba486ff6caf31829c721c21873e33fbc7bd960c88fc23a157f"
+  },
+  "prompt_sha256": "cd5cdb542868377a282024ad20f0deb461b430ae8fe3756aedcb57239db70716",
+  "status": "completed_codex",
+  "model_label": null,
+  "settings": {
+    "selection": "configured default; no override requested",
+    "reasoning_effort": null,
+    "temperature": null,
+    "seed": null,
+    "exact_revision": null
+  },
+  "prepared_utc": "2026-11-24T13:49:26.040415+00:00",
+  "valid_decision": true,
+  "protocol_eligible": true,
+  "thread_id": "01a20e9f-f01c-74d0-8358-66630cc1fe5f",
+  "host_id": "local",
+  "dispatched_utc": "2026-11-24T17:34:57.425546+00:00",
+  "actual_workspace": "C:\\Users\\user\\Documents\\Codex\\2026-11-24\\nba-gm-pilot-pp015-resume01",
+  "execution_cohort": "resume_20261124_01",
+  "configuration_continuity": "not observable; no override requested",
+  "attempt_number": 1,
+  "import_utc": "2026-11-24T17:37:53.421114+00:00",
+  "failure_reason": null,
+  "input_bytes_verified": {
+    "AGENTS.md": true,
+    "calculate.py": true,
+    "output_schema.json": true,
+    "player_history.csv": true,
+    "PROFILE.md": true,
+    "proposal.json": true,
+    "RUN.json": true,
+    "TOOLS.md": true
+  },
+  "split": "practice",
+  "pilot": true,
+  "trade_verified": false,
+  "run_kind": "codex_personality_pilot",
+  "model_call": true,
+  "provider": "OpenAI via Codex app",
+  "started_utc": 1795541692,
+  "finished_utc": 1795541858,
+  "evidence_contradictions": 0,
+  "unverifiable_evidence": 0,
+  "calculation_contradictions": 0,
+  "unverifiable_calculations": 0,
+  "tool_failures": [
+    {
+      "id": "exec-10ae775e-a629-47a1-9e21-b1e5405e4c02",
+      "exit_code": -1,
+      "output": {
+        "text": "Failed to create unified exec process: CreateProcessWithLogonW failed: 32",
+        "truncated": false
+      }
+    },
+    {
+      "id": "exec-8824964d-97b7-47a9-9bad-39b75aac0be0",
+      "exit_code": 1,
+      "output": {
+        "text": "Traceback (most recent call last):\r\n  File \"<string>\", line 1, in <module>\r\nKeyError: 'player_id'\r\nException: \r\nLine |\r\n  55 |  …  verified.\")'; if ($LASTEXITCODE -ne 0) { throw 'Validation failed' }\r\n     |                                              ~~~~~~~~~~~~~~~~~~~~~~~~~\r\n     | Validation failed\r\n",
+        "truncated": false
+      }
+    },
+    {
+      "id": "exec-2392f2ea-a276-4f70-ae6d-71f0f208344e",
+      "event_type": "mcpToolCall",
+      "server": "node_repl",
+      "tool": "js",
+      "status": "failed"
+    }
+  ],
+  "response_sha256": "53d8a2ecc397c8449354364d4637d9fb100777fddf6a25cd4f734d9476140de2",
+  "captured_thread_sha256": "e7ba968da298ff6c6db10994eddde7e9658729d8118403bfee6c69ca61cc82c4",
+  "runtime_artifacts": [],
+  "local_mcp_calls": [
+    {
+      "type": "mcpToolCall",
+      "id": "exec-2392f2ea-a276-4f70-ae6d-71f0f208344e",
+      "server": "node_repl",
+      "tool": "js",
+      "arguments": {
+        "code": "var fs = await import('node:fs/promises'); var path = await import('node:path'); var cwd = nodeRepl.cwd; var entries = await fs.readdir(cwd,{withFileTypes:true}); var inventory=[]; for (var e of entries) { inventory.push({name:e.name,directory:e.isDirectory(),contents:e.isDirectory()?await fs.readdir(path.join(cwd,e.name)):null}); } nodeRepl.write({cwd,inventory});",
+        "title": "Checking project folder"
+      },
+      "status": "failed",
+      "durationMs": 1287
+    }
+  ],
+  "isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable."
+}

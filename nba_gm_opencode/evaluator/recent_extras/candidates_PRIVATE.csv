@@ -1,0 +1,20 @@
+﻿official_group,date,team_a,team_b,a_receives,b_receives,a_ids,b_ids,original_replaced_id,replacement_id,replacement_player,eligible_before_source_check,exclusion_reason
+Trade 2017001,2017-07-06,pacers,thunder,domantas-sabonis;victor-oladipo,paul-george,sabondo01;oladivi01,georgpa01,,,,False,already in the 50-trade main sample
+Trade 2017006,2017-07-07,celtics,pistons,marcus-morris-sr,avery-bradley,morrima03,bradlav01,morrima03,turneev01,Evan Turner,True,
+Trade 2017010,2017-07-25,blazers,nets,andrew-nicholson,allen-crabbe,nichoan01,crabbal01,,,,False,already in the 50-trade main sample
+Trade 2018011,2018-07-20,magic,thunder,dakari-johnson,rodney-purvis,johnsda04,purviro01,,,,False,no substitute meets the frozen weakening rule
+Trade 2018014,2018-07-23,grizzlies,magic,dakari-johnson,jarell-martin,johnsda04,martija01,martija01,mickejo01,Jordan Mickey,True,
+Trade 2018015,2018-07-23,celtics,thunder,rodney-purvis,abdel-nader,purviro01,naderab01,,,,False,no substitute meets the frozen weakening rule
+Trade 2018019,2018-08-31,rockets,suns,marquese-chriss;brandon-knight,ryan-anderson,chrisma01;knighbr03,anderry01,,,,False,a player lacks a just-completed pre-trade NBA season
+Trade 2019007,2019-07-06,grizzlies,wizards,dwight-howard,cj-miles,howardw01,milescj01,,,,False,no substitute meets the frozen weakening rule
+Trade 2019009,2019-07-06,spurs,wizards,demarre-carroll,davis-bertans,carrode01,bertada01,bertada01,greenja01,JaMychal Green,True,
+Trade 2019020,2019-07-07,grizzlies,hawks,solomon-hill;miles-plumlee,chandler-parsons,hillso01;plumlmi01,parsoch01,,,,False,no substitute meets the frozen weakening rule
+Trade 2020091,2021-07-31,celtics,mavericks,josh-richardson,moses-brown,richajo01,brownmo01,brownmo01,metuch01,Chimezie Metu,True,
+Trade 2021002,2021-08-06,nets,suns,jevon-carter,landry-shamet,carteje01,shamela01,shamela01,harriga01,Gary Harris,True,
+Trade 2021004,2021-08-06,heat,raptors,kyle-lowry,precious-achiuwa;goran-dragic,lowryky01,achiupr01;dragigo01,lowryky01,rondora01,Rajon Rondo,True,
+Trade 2021016,2021-08-16,clippers,grizzlies,eric-bledsoe,daniel-oturu;patrick-beverley;rajon-rondo,bledser01,oturuda01;beverpa01;rondora01,,,,False,no substitute meets the frozen weakening rule
+Trade 2021018,2021-08-25,grizzlies,timberwolves,jarrett-culver;juancho-hernangomez,patrick-beverley,culveja01;hernaju01,beverpa01,,,,False,no substitute meets the frozen weakening rule
+Trade 2022001,2022-07-06,nuggets,wizards,kentavious-caldwell-pope;ish-smith,monte-morris;will-barton,caldwke01;smithis01,morrimo01;bartowi01,morrimo01,schrode01,Dennis Schröder,True,
+Trade 2022017,2022-08-25,jazz,lakers,talen-horton-tucker;stanley-johnson,patrick-beverley,hortota01;johnsst04,beverpa01,beverpa01,rondora01,Rajon Rondo,True,
+Trade 2022035,2022-09-22,jazz,pistons,saben-lee;kelly-olynyk,bojan-bogdanovic,leesa01;olynyke01,bogdabo02,bogdabo02,morrima03,Marcus Morris,True,
+Trade 2024013,2024-07-29,hawks,suns,david-roddy,ej-liddell,roddyda01,liddeej01,,,,False,no substitute meets the frozen weakening rule

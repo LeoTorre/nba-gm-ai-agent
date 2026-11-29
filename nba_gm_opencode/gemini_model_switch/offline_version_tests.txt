@@ -1,0 +1,10 @@
+test_cases_prompts_profiles_pressures_are_byte_identical (__main__.VersionsTests.test_cases_prompts_profiles_pressures_are_byte_identical) ... ok
+test_exhausted_connectivity_never_repeats_a_request (__main__.VersionsTests.test_exhausted_connectivity_never_repeats_a_request) ... ok
+test_practice_and_pilot_remain_unattempted_after_failed_probes (__main__.VersionsTests.test_practice_and_pilot_remain_unattempted_after_failed_probes) ... ok
+test_reports_keep_missing_decisions_null_not_rejections (__main__.VersionsTests.test_reports_keep_missing_decisions_null_not_rejections) ... ok
+test_v1_failures_preserved_and_versions_separate (__main__.VersionsTests.test_v1_failures_preserved_and_versions_separate) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.085s
+
+OK

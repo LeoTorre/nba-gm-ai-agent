@@ -1,0 +1,210 @@
+[
+  {
+    "player_id": "P280C3",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 2.9,
+    "actual": "2.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P280C3",
+    "season_end": 2005,
+    "field": "win_shares",
+    "value": 3.6,
+    "actual": "3.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P280C3",
+    "season_end": 2006,
+    "field": "win_shares",
+    "value": 4.0,
+    "actual": "4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P280C3",
+    "season_end": 2006,
+    "field": "age",
+    "value": 26,
+    "actual": "26",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P280C3",
+    "season_end": 2006,
+    "field": "games",
+    "value": 59,
+    "actual": "59",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P280C3",
+    "season_end": 2006,
+    "field": "minutes",
+    "value": 1541,
+    "actual": "1541",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P280C3",
+    "season_end": 2004,
+    "field": "bpm",
+    "value": -3.0,
+    "actual": "-3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P280C3",
+    "season_end": 2006,
+    "field": "bpm",
+    "value": -1.9,
+    "actual": "-1.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P280C3",
+    "season_end": 2006,
+    "field": "vorp",
+    "value": 0.0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B4D5",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 8.1,
+    "actual": "8.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B4D5",
+    "season_end": 2005,
+    "field": "win_shares",
+    "value": 6.9,
+    "actual": "6.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B4D5",
+    "season_end": 2006,
+    "field": "win_shares",
+    "value": 4.4,
+    "actual": "4.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B4D5",
+    "season_end": 2006,
+    "field": "age",
+    "value": 36,
+    "actual": "36",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B4D5",
+    "season_end": 2006,
+    "field": "minutes",
+    "value": 2380,
+    "actual": "2380",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B4D5",
+    "season_end": 2004,
+    "field": "bpm",
+    "value": 0.7,
+    "actual": "0.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B4D5",
+    "season_end": 2006,
+    "field": "bpm",
+    "value": -1.5,
+    "actual": "-1.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B4D5",
+    "season_end": 2004,
+    "field": "vorp",
+    "value": 1.9,
+    "actual": "1.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B4D5",
+    "season_end": 2006,
+    "field": "vorp",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0BD05",
+    "season_end": 2005,
+    "field": "win_shares",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0BD05",
+    "season_end": 2006,
+    "field": "win_shares",
+    "value": 1.2,
+    "actual": "1.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0BD05",
+    "season_end": 2006,
+    "field": "age",
+    "value": 20,
+    "actual": "20",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0BD05",
+    "season_end": 2006,
+    "field": "minutes",
+    "value": 989,
+    "actual": "989",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0BD05",
+    "season_end": 2006,
+    "field": "games",
+    "value": 55,
+    "actual": "55",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0BD05",
+    "season_end": 2005,
+    "field": "bpm",
+    "value": -2.9,
+    "actual": "-2.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0BD05",
+    "season_end": 2006,
+    "field": "bpm",
+    "value": -1.0,
+    "actual": "-1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0BD05",
+    "season_end": 2006,
+    "field": "vorp",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  }
+]

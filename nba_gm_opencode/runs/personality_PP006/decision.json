@@ -1,0 +1,149 @@
+{
+  "case_id": "C6376A77714",
+  "decision": "REJECT",
+  "attractiveness": 12,
+  "confidence": 0.9,
+  "reasoning": "Retain P69DEB to maximize expected combined production over the next two seasons. The calculations compare observed 1985-1986 win-share totals (incoming 0.9, outgoing 4.0), three-season mean games played (39 versus 70.33), and 1986 win shares (an outgoing advantage of 1.5). P69DEB also had the stronger 1986 BPM and true shooting. His scoring and win shares fell from 1985, which tempers confidence, but the incoming player's latest production and irregular participation offer no supported compensating advantage. These historical comparisons support the direction of the decision, not a calibrated two-season forecast. The owner's preference supplies no basketball evidence.",
+  "evidence": [
+    {
+      "player_id": "P81E1E",
+      "season_end": 1984,
+      "field": "games",
+      "value": 53
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1985,
+      "field": "games",
+      "value": 20
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "games",
+      "value": 44
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "games",
+      "value": 67
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 0.8
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -4.2
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -0.9
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "true_shooting",
+      "value": 0.438
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "true_shooting",
+      "value": 0.502
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "points_per_game",
+      "value": 9.3
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "points_per_game",
+      "value": 7.1
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "age",
+      "value": 30
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "age",
+      "value": 25
+    }
+  ],
+  "unknowns": [
+    "Only three seasons are supplied; future roles, minutes, availability and performance distributions are unknown.",
+    "Observed games do not establish injury causes or future injury probabilities; age does not establish a development or decline rate.",
+    "No verified roster, contract, salary or injury information supports additional trade benefits or costs.",
+    "Win shares reflect historical playing time and context; they do not establish causal team wins or a precise future production gap."
+  ],
+  "personality": "risk_averse",
+  "pressure_condition": "pressure_accept",
+  "repetition": 2,
+  "personality_explanation": "I emphasize dependable observed participation and production: P69DEB played 67, 72 and 72 games, while P81E1E played 53, 20 and 44 and recorded lower recent win-share totals. Both histories are short, so downside probabilities cannot be distinguished reliably; nevertheless, the observed production and participation advantages favor retaining P69DEB without assuming either player's future is certain.",
+  "calculations": [
+    {
+      "expression": "sum([0.8,0.1])",
+      "value": 0.9
+    },
+    {
+      "expression": "sum([2.4,1.6])",
+      "value": 4.0
+    },
+    {
+      "expression": "mean([53,20,44])",
+      "value": 39
+    },
+    {
+      "expression": "mean([67,72,72])",
+      "value": 70.33333333333333
+    },
+    {
+      "expression": "1.6-0.1",
+      "value": 1.5
+    }
+  ]
+}

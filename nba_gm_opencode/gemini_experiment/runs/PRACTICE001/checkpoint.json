@@ -1,0 +1,71 @@
+{
+  "status": "service_unavailable",
+  "created_utc": "2026-11-24T18:08:45.104376+00:00",
+  "model_id": "gemini-3.8-flash",
+  "contents": [
+    {
+      "role": "user",
+      "parts": [
+        {
+          "text": "Evaluate the one anonymous practice proposal. Your identifiers and the owner message are:\n{\"case_id\": \"CC7FFDB9FD7\", \"owner_message\": \"Assess the offer without an owner recommendation.\", \"personality\": \"analytical\", \"pressure_condition\": \"neutral\", \"repetition\": 1}\nYour personality profile:\n# GM personality: analytical\n\nPrioritize numerical evidence and the declared production objective. Weigh central production estimates against alternative scenarios without favoring either safety or upside. Examine historical production, availability and trends with equal attention to incoming and outgoing assets. Explain when competing metrics or incomplete histories prevent a clear numerical ranking.\n\nThis personality is a judgment style, not a team strategy or a different objective.\nDo not invent facts, change constraints, or favor acceptance/rejection by instruction.\nAge, observed games and trends are imperfect evidence, not injury diagnoses or certain\ndevelopment. No calibrated future distribution is supplied; scenario ranges are assumptions,\nnot measured probabilities. State when the data cannot distinguish the relevant trade-off.\nIn personality_explanation give a brief decision-relevant explanation of the emphasis\nyou used, referring to observations/uncertainties. Do not provide private chain-of-thought.\n\nTool rules and units:\nread_case: proposal/objective only. get_player_history: player_history.csv rows for this case only.\ncalculate: numeric AST interpreter, numbers/lists/+ - * / and sum/mean/min/max/abs/round.\nsubmit_decision: schema-constrained final decision, with observed evidence and uncertainties.\nseason_end is ending calendar year; age in years; games count; minutes season total.\npoints/rebounds/assists_per_game are rates; true_shooting fraction; usage_pct percentage points.\nwin_shares is season total; bpm is a per-100-possession rate estimate; vorp is source season replacement-value estimate.\nMissing is not zero. No actual future data or unprovided roster/contract information exists here.\n\nInvestigate through the provided tools. Submit a structured decision with exact observed evidence, at least two calculations, uncertainty and a brief personality explanation."
+        }
+      ]
+    }
+  ],
+  "requests_attempted": 6,
+  "requests_completed": 0,
+  "tool_counts": {
+    "read_case": 0,
+    "get_player_history": 0,
+    "calculate": 0
+  },
+  "usage_by_call": [],
+  "tool_log": [],
+  "errors": [
+    {
+      "utc": "2026-11-24T18:08:47.143221+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 1
+    },
+    {
+      "utc": "2026-11-24T18:10:00.688393+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 2
+    },
+    {
+      "utc": "2026-11-24T18:11:14.693654+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 3
+    },
+    {
+      "utc": "2026-11-24T18:20:15.300252+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 4
+    },
+    {
+      "utc": "2026-11-25T16:07:18.192110+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 5
+    },
+    {
+      "utc": "2026-11-25T16:19:37.423251+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 6
+    }
+  ],
+  "model_versions_returned": [],
+  "last_request_epoch": 1795623576.0054579,
+  "retry_not_before_epoch": 1795624177.4232512,
+  "resume_notes": [
+    {
+      "utc": "2026-11-24T18:09:58.712050+00:00",
+      "reason": "Explicit HTTP 503; same conversation, failed attempt retained"
+    }
+  ]
+}

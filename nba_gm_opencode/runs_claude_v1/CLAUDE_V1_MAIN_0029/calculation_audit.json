@@ -1,0 +1,92 @@
+[
+  {
+    "expression": "sum([6,4.6,4.3])",
+    "value": 14.9,
+    "recomputed": 14.899999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.1,0.3,0.8])",
+    "value": 1.2,
+    "recomputed": 1.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([6,4.6,4.3]) - mean([0.1,0.3,0.8])",
+    "value": 4.566666666666666,
+    "recomputed": 4.566666666666666,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4.3 - 0.8",
+    "value": 3.5,
+    "recomputed": 3.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.6,0.8,0.8])",
+    "value": 3.2,
+    "recomputed": 3.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.4,-0.4,-0.1])",
+    "value": -0.9,
+    "recomputed": -0.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1.8,-0.1,-0.1]) - mean([-3.9,-4.3,-2.4])",
+    "value": 4.066666666666666,
+    "recomputed": 4.066666666666666,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1690,1721,1725])",
+    "value": 1712,
+    "recomputed": 1712,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([889,775,613])",
+    "value": 759,
+    "recomputed": 759,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([80,71,69])",
+    "value": 73.33333333333333,
+    "recomputed": 73.33333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([70,50,53])",
+    "value": 57.666666666666664,
+    "recomputed": 57.666666666666664,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.3 / 1725 * 48, 4)",
+    "value": 0.1197,
+    "recomputed": 0.1197,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(0.8 / 613 * 48, 4)",
+    "value": 0.0626,
+    "recomputed": 0.0626,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "6 - 4.3",
+    "value": 1.7,
+    "recomputed": 1.7000000000000002,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([3,3]) - sum([2,2])",
+    "value": 2,
+    "recomputed": 2,
+    "status": "matches arithmetic"
+  }
+]

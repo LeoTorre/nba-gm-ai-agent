@@ -1,0 +1,16 @@
+{
+  "pilot": {
+    "completed": 23,
+    "validated": 23,
+    "running": 0,
+    "pending": 31,
+    "failed_final_decisions": 0
+  },
+  "practice": {
+    "completed": 3,
+    "validated": 3,
+    "running": 0,
+    "pending": 0,
+    "failed_final_decisions": 0
+  }
+}

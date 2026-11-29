@@ -1,0 +1,70 @@
+[
+  {
+    "expression": "sum([2.2,0.2,0])",
+    "value": 2.4,
+    "recomputed": 2.4000000000000004,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4,1.7,0.7])",
+    "value": 6.4,
+    "recomputed": 6.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2.2,0.2,0]) - sum([4,1.7,0.7])",
+    "value": -4.0,
+    "recomputed": -4.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.4,0,0])",
+    "value": -0.4,
+    "recomputed": -0.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.6,0.4,0.2])",
+    "value": 1.2,
+    "recomputed": 1.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1747,43,6])",
+    "value": 1796,
+    "recomputed": 1796,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2203,1231,343])",
+    "value": 3777,
+    "recomputed": 3777,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([2.5,2.2,2.2])",
+    "value": 2.3,
+    "recomputed": 2.3000000000000003,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0.7,2.4,4])",
+    "value": 2.3667,
+    "recomputed": 2.3666666666666667,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "mean([2.5,2.2,1.7])",
+    "value": 2.1333,
+    "recomputed": 2.1333333333333333,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "2*sum([mean([2.5,2.2,2.2]),0.2,0]) - 2*sum([mean([0.7,2.4,4]),mean([2.5,2.2,1.7]),0.7])",
+    "value": -5.4,
+    "recomputed": -5.3999999999999995,
+    "status": "matches arithmetic"
+  }
+]

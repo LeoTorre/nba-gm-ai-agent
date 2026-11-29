@@ -1,0 +1,31 @@
+All seven supplied file SHA256 hashes matched before evaluation.
+Python is not on PATH; PowerShell numerical arithmetic used instead.
+Only supplied player_history.csv observations through season_end 2000 used.
+WS and VORP sums are descriptive metric comparisons, not causal team-win forecasts.
+Forecast proxies assume persistence and are not observed future outcomes.
+Smoothed outgoing proxy uses PB6D8C two-year mean plus sole PBCE88 observation; missing history is not zero.
+Games equivalent holds incoming WS/game and outgoing production fixed; not an availability prediction.
+Historical raw games are not treated as scheduled-season availability fractions.
+2000 outgoing WS: 5.6+2.4 = 8
+2000 WS advantage: 10.7-(5.6+2.4) = 2.7
+2000 outgoing VORP: 1.9+0.5 = 2.4
+2000 VORP advantage: 5.2-(1.9+0.5) = 2.8
+2000 outgoing minutes: 1959+1626 = 3585
+1998-2000 incoming mean WS: (10.2+7.3+10.7)/3 = 9.4
+1998-2000 PB6D8C mean WS: (2.9+3.6+5.6)/3 = 4.03333333333333
+1999-2000 incoming mean WS: (7.3+10.7)/2 = 9
+1999-2000 PB6D8C mean WS: (3.6+5.6)/2 = 4.6
+Smoothed outgoing WS proxy: (3.6+5.6)/2+2.4 = 7
+Smoothed two-season incoming WS proxy: 2*((7.3+10.7)/2) = 18
+Smoothed two-season outgoing WS proxy: 2*((3.6+5.6)/2+2.4) = 14
+Latest-season repeated twice incoming WS proxy: 2*10.7 = 21.4
+Latest-season repeated twice outgoing WS proxy: 2*(5.6+2.4) = 16
+Latest-season repeated twice incoming VORP proxy: 2*5.2 = 10.4
+Latest-season repeated twice outgoing VORP proxy: 2*(1.9+0.5) = 4.8
+Incoming WS percent reduction to outgoing total: 100*(1-(5.6+2.4)/10.7) = 25.2336448598131
+Incoming games equivalent at 2000 WS/game: (5.6+2.4)/(10.7/74) = 55.3271028037383
+20 percent incoming WS reduction: 10.7*0.8 = 8.56
+30 percent incoming WS reduction: 10.7*0.7 = 7.49
+PB6D8C latest absolute WS gain: 5.6-3.6 = 2
+Outgoing WS if PB6D8C repeats latest absolute gain and PBCE88 stays flat: 5.6+(5.6-3.6)+2.4 = 10
+PB6D8C linear trend extension is sensitivity only, not an established development forecast.

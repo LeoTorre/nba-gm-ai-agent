@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "pilot": {
+      "completed": 23,
+      "validated": 23,
+      "running": 0,
+      "pending": 31,
+      "failed_final_decisions": 0
+    },
+    "practice": {
+      "completed": 3,
+      "validated": 3,
+      "running": 0,
+      "pending": 0,
+      "failed_final_decisions": 0
+    }
+  },
+  "new_practice_mean_tokens": {
+    "input_tokens": 171372,
+    "cached_input_tokens": 142976,
+    "output_tokens": 4934,
+    "reasoning_output_tokens": 240.66666666666666
+  },
+  "usage_sample_size": 3,
+  "saved_pilot_usage_records": 23,
+  "exploratory15_existing": 8,
+  "exploratory15_new": 7,
+  "frozen_spec_sha256": "6c90a0cebf6e5d4e0dd9102ad102f4089c86745b3e60b34f63a93f94eb66f760",
+  "frozen_schedule_sha256": "036e548c5a635d37d8821d6466ad5c748e5a2735231aefc3cbd3f0306bf486c5"
+}

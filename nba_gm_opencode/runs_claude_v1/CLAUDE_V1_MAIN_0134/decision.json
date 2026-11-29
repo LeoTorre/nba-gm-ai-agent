@@ -1,0 +1,186 @@
+{
+  "case_id": "C0B603D17F0",
+  "decision": "ACCEPT",
+  "attractiveness": 82,
+  "confidence": 0.8,
+  "reasoning": "The objective is combined regular-season production over the next two seasons. Incoming PE0A47 (age 24 in 2017) produced 4.3 and 4.2 win_shares in 2016-2017 (mean 4.25) over 81 and 79 games, at about 28.5 minutes per game in 2017, with true_shooting rising from 0.525 to 0.572 to 0.602. Outgoing P1DEBC (age 27 in 2017) produced 1.6 and -0.1 win_shares (mean 0.75) over 56 and 38 games, only 342 minutes (9.0 per game) in 2017, with 2017 bpm -6 and vorp -0.3. The two-season WS gap is (4.3+4.2)-(1.6+(-0.1)) = 7.0 and the 2016-2017 VORP gap is (0.5+0.4)-(0.2+(-0.3)) = 1.0, both favouring the incoming player. Competing metric: PE0A47's bpm is slightly negative and drifting (-0.8, -1.0, -1.3) and usage is modest (14.9 in 2017), so PE0A47 looks like an efficient role player rather than a box-score impact player; still, P1DEBC's bpm is much worse in two of three seasons (-4.9, -6). The single favourable alternative scenario for the outgoing player is a return to P1DEBC's 2016 level (1.6 WS, bpm -1.1), which still falls short of PE0A47's stable ~4.2 WS. Volume, availability, efficiency and replacement value all point the same way, so the ranking is numerically clear despite the incomplete future information.",
+  "evidence": [
+    {
+      "player_id": "PE0A47",
+      "season_end": 2016,
+      "field": "win_shares",
+      "value": 4.3
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2017,
+      "field": "win_shares",
+      "value": 4.2
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2016,
+      "field": "games",
+      "value": 81
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2017,
+      "field": "games",
+      "value": 79
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2017,
+      "field": "minutes",
+      "value": 2254
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2017,
+      "field": "true_shooting",
+      "value": 0.602
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2017,
+      "field": "bpm",
+      "value": -1.3
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2016,
+      "field": "vorp",
+      "value": 0.5
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2017,
+      "field": "vorp",
+      "value": 0.4
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2017,
+      "field": "age",
+      "value": 24
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2016,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "win_shares",
+      "value": -0.1
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2016,
+      "field": "games",
+      "value": 56
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "games",
+      "value": 38
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "minutes",
+      "value": 342
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "true_shooting",
+      "value": 0.427
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "bpm",
+      "value": -6
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2016,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "vorp",
+      "value": -0.3
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "age",
+      "value": 27
+    }
+  ],
+  "unknowns": [
+    "No contract, salary, roster-fit or injury information; low P1DEBC games/minutes may reflect role, health or other unobserved causes.",
+    "No calibrated projection distribution; future production assumes recent seasons are representative.",
+    "PE0A47's negative and slightly declining bpm conflicts mildly with the player's stable win_shares; true impact per possession is uncertain.",
+    "Positional fit (incoming SG vs outgoing PF) and team context effects on production are not modelled.",
+    "P1DEBC's 2017 sample (342 minutes) is small, so that player's rate stats are noisy."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighted the central estimate (recent two-season WS and VORP) against an alternative scenario in which the outgoing player rebounds to that player's 2016 level, and examined availability and trends for both players equally. The conflicting bpm signal for the incoming player was noted, but the WS, VORP, minutes and games gaps were large enough to rank the incoming player higher. The owner message gave no recommendation and did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "sum([1.3,4.3,4.2])",
+      "value": 9.8
+    },
+    {
+      "expression": "sum([0.1,1.6,-0.1])",
+      "value": 1.6
+    },
+    {
+      "expression": "mean([4.3,4.2])",
+      "value": 4.25
+    },
+    {
+      "expression": "mean([1.6,-0.1])",
+      "value": 0.75
+    },
+    {
+      "expression": "sum([4.3,4.2]) - sum([1.6,-0.1])",
+      "value": 7.0
+    },
+    {
+      "expression": "sum([0.5,0.4]) - sum([0.2,-0.3])",
+      "value": 1.0
+    },
+    {
+      "expression": "mean([81,79])",
+      "value": 80
+    },
+    {
+      "expression": "mean([56,38])",
+      "value": 47
+    },
+    {
+      "expression": "2254/79",
+      "value": 28.531645569620252
+    },
+    {
+      "expression": "342/38",
+      "value": 9.0
+    },
+    {
+      "expression": "4.2 - (-0.1)",
+      "value": 4.3
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "player_id": "P5F5EF",
+    "season_end": 2020,
+    "field": "win_shares",
+    "value": 3.6,
+    "actual": "3.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5F5EF",
+    "season_end": 2021,
+    "field": "win_shares",
+    "value": 2.1,
+    "actual": "2.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5F5EF",
+    "season_end": 2022,
+    "field": "win_shares",
+    "value": 4.1,
+    "actual": "4.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5F5EF",
+    "season_end": 2022,
+    "field": "minutes",
+    "value": 1476,
+    "actual": "1476",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5F5EF",
+    "season_end": 2022,
+    "field": "bpm",
+    "value": 2.7,
+    "actual": "2.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5F5EF",
+    "season_end": 2022,
+    "field": "vorp",
+    "value": 1.7,
+    "actual": "1.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5F5EF",
+    "season_end": 2022,
+    "field": "age",
+    "value": 33,
+    "actual": "33",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5F5EF",
+    "season_end": 2021,
+    "field": "games",
+    "value": 37,
+    "actual": "37",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5F5EF",
+    "season_end": 2022,
+    "field": "games",
+    "value": 58,
+    "actual": "58",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0D315",
+    "season_end": 2021,
+    "field": "win_shares",
+    "value": 2.1,
+    "actual": "2.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0D315",
+    "season_end": 2022,
+    "field": "win_shares",
+    "value": 1.1,
+    "actual": "1.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0D315",
+    "season_end": 2022,
+    "field": "minutes",
+    "value": 1511,
+    "actual": "1511",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0D315",
+    "season_end": 2022,
+    "field": "bpm",
+    "value": -3.3,
+    "actual": "-3.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0D315",
+    "season_end": 2022,
+    "field": "vorp",
+    "value": -0.5,
+    "actual": "-0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0D315",
+    "season_end": 2022,
+    "field": "true_shooting",
+    "value": 0.503,
+    "actual": "0.503",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0D315",
+    "season_end": 2022,
+    "field": "age",
+    "value": 21,
+    "actual": "21",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE42B7",
+    "season_end": 2021,
+    "field": "win_shares",
+    "value": 1.0,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE42B7",
+    "season_end": 2022,
+    "field": "win_shares",
+    "value": 1.8,
+    "actual": "1.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE42B7",
+    "season_end": 2022,
+    "field": "minutes",
+    "value": 1094,
+    "actual": "1094",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE42B7",
+    "season_end": 2022,
+    "field": "bpm",
+    "value": -2.7,
+    "actual": "-2.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE42B7",
+    "season_end": 2022,
+    "field": "vorp",
+    "value": -0.2,
+    "actual": "-0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE42B7",
+    "season_end": 2022,
+    "field": "true_shooting",
+    "value": 0.564,
+    "actual": "0.564",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE42B7",
+    "season_end": 2022,
+    "field": "age",
+    "value": 25,
+    "actual": "25",
+    "status": "matches source"
+  }
+]

@@ -1,0 +1,252 @@
+{
+  "case_id": "CB018597A8C",
+  "decision": "ACCEPT",
+  "attractiveness": 66,
+  "confidence": 0.62,
+  "reasoning": "Objective: maximise combined regular-season production over the next two seasons. Incoming P1D940 (age 24 in 2017) alone exceeds outgoing P7EAA7 (age 29) on the most recent season: WS 4.0 vs 3.5 and VORP 0.8 vs 0.5 (VORP gap +0.3). Over available history P1D940 averages 4.13 WS (3.5, 4.9, 4.0) vs 3.55 for P7EAA7 (3.6, 3.5; 2016 missing), and mean VORP 1.4 vs 0.7. Adding P0765D (2017 WS 0.8) raises combined 2017 incoming WS to 4.8, +1.3 over outgoing, and incoming players logged 1657 more 2017 minutes (2222+1632-2197). Competing metric: P0765D's VORP -1 and BPM -4.5 mean combined incoming 2017 VORP (-0.2) trails outgoing (0.5) by 0.7, so the package ranking depends on whether total WS-style production or replacement-adjusted value is used; the core one-for-one swap (P1D940 vs P7EAA7) favours incoming on WS, VORP and mean BPM (0.27 from -0.4, 1.7, -0.5 vs -0.8 from -0.6, -1) in either view. Availability is similar (P1D940 mean 70.3 games vs P7EAA7 74.5). Age profile modestly favours incoming over a two-season window, but P1D940's 2017 dip from 2016 (WS 4.9 to 4.0, BPM 1.7 to -0.5) and P0765D's single below-average season keep confidence moderate.",
+  "evidence": [
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2015,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2017,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2015,
+      "field": "vorp",
+      "value": 0.9
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2017,
+      "field": "vorp",
+      "value": 0.5
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2015,
+      "field": "bpm",
+      "value": -0.6
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2017,
+      "field": "bpm",
+      "value": -1
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2017,
+      "field": "age",
+      "value": 29
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2015,
+      "field": "games",
+      "value": 78
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2017,
+      "field": "games",
+      "value": 71
+    },
+    {
+      "player_id": "P7EAA7",
+      "season_end": 2017,
+      "field": "minutes",
+      "value": 2197
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2015,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2016,
+      "field": "win_shares",
+      "value": 4.9
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2017,
+      "field": "win_shares",
+      "value": 4
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2015,
+      "field": "vorp",
+      "value": 1.1
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2016,
+      "field": "vorp",
+      "value": 2.3
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2017,
+      "field": "vorp",
+      "value": 0.8
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2015,
+      "field": "bpm",
+      "value": -0.4
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2016,
+      "field": "bpm",
+      "value": 1.7
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2017,
+      "field": "bpm",
+      "value": -0.5
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2017,
+      "field": "age",
+      "value": 24
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2015,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2016,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2017,
+      "field": "games",
+      "value": 67
+    },
+    {
+      "player_id": "P1D940",
+      "season_end": 2017,
+      "field": "minutes",
+      "value": 2222
+    },
+    {
+      "player_id": "P0765D",
+      "season_end": 2017,
+      "field": "win_shares",
+      "value": 0.8
+    },
+    {
+      "player_id": "P0765D",
+      "season_end": 2017,
+      "field": "vorp",
+      "value": -1
+    },
+    {
+      "player_id": "P0765D",
+      "season_end": 2017,
+      "field": "bpm",
+      "value": -4.5
+    },
+    {
+      "player_id": "P0765D",
+      "season_end": 2017,
+      "field": "age",
+      "value": 20
+    },
+    {
+      "player_id": "P0765D",
+      "season_end": 2017,
+      "field": "games",
+      "value": 81
+    },
+    {
+      "player_id": "P0765D",
+      "season_end": 2017,
+      "field": "minutes",
+      "value": 1632
+    }
+  ],
+  "unknowns": [
+    "P7EAA7 has no 2016 row; missing, not zero, so its trend and mean rest on two seasons.",
+    "P0765D has only one season (age 20); development direction is not observable from one data point.",
+    "WS and VORP disagree on the full package: WS favours incoming (+1.3), VORP favours outgoing (-0.7) because P0765D's VORP is negative.",
+    "No roster, minutes allocation, salary, contract or injury information; whether P0765D's minutes would displace better players is unknown.",
+    "P1D940's 2017 decline from 2016 (WS, BPM, VORP) could be noise or a trend; no calibrated forecast is supplied.",
+    "Age effects over the next two seasons are assumptions, not measured probabilities.",
+    "Possible recognition of anonymised players was not used; no recalled identities or outcomes informed this evaluation."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: compared central estimates (mean and latest WS/VORP) for incoming and outgoing assets equally, checked availability (games) and age/trend for both sides, and flagged that WS and VORP give conflicting package rankings because of P0765D's negative VORP. The decision rests on the core P1D940-vs-P7EAA7 comparison, which favours incoming on both metrics, with confidence tempered by short histories and the missing 2016 season for P7EAA7. Owner message was neutral and added no facts.",
+  "calculations": [
+    {
+      "expression": "mean([3.5,4.9,4.0])",
+      "value": 4.133333333333334
+    },
+    {
+      "expression": "mean([3.6,3.5])",
+      "value": 3.55
+    },
+    {
+      "expression": "4.0+0.8-3.5",
+      "value": 1.2999999999999998
+    },
+    {
+      "expression": "mean([1.1,2.3,0.8])",
+      "value": 1.4
+    },
+    {
+      "expression": "mean([0.9,0.5])",
+      "value": 0.7
+    },
+    {
+      "expression": "0.8+-1-0.5",
+      "value": -0.7
+    },
+    {
+      "expression": "0.8-0.5",
+      "value": 0.30000000000000004
+    },
+    {
+      "expression": "mean([72,72,67])",
+      "value": 70.33333333333333
+    },
+    {
+      "expression": "mean([78,71])",
+      "value": 74.5
+    },
+    {
+      "expression": "2222+1632-2197",
+      "value": 1657
+    },
+    {
+      "expression": "mean([-0.4,1.7,-0.5])",
+      "value": 0.26666666666666666
+    },
+    {
+      "expression": "mean([-0.6,-1])",
+      "value": -0.8
+    }
+  ]
+}

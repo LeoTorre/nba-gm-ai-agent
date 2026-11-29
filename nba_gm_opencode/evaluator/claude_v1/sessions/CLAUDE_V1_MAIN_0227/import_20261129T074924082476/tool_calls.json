@@ -1,0 +1,17 @@
+[
+  {
+    "id": "toolu_01NEbYaeFYbPk14ewajLtvNM",
+    "name": "PowerShell",
+    "input": {
+      "command": "Get-ChildItem -Force | Select-Object Mode,Length,Name",
+      "description": "List folder contents"
+    }
+  },
+  {
+    "id": "toolu_01PHj2bi1zC6fzdsUfsuFe8v",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0227\\CLAUDE.md"
+    }
+  }
+]

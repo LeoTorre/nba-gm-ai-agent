@@ -1,0 +1,294 @@
+{
+  "case_id": "C5CD1561866",
+  "decision": "ACCEPT",
+  "attractiveness": 80,
+  "confidence": 0.8,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming P31114 (SG, age 29 in 1996) produced win_shares 6, 4.6, 4.3 in 1994-1996 (sum 14.9) versus outgoing PCF883 (SG, age 25 in 1996) at 0.1, 0.3, 0.8 (sum 1.2); the 3-season mean WS gap is 4.57 and the most recent season (1996) gap is 4.3 - 0.8 = 3.5. VORP sums are 1.6+0.8+0.8 = 3.2 vs -0.4-0.4-0.1 = -0.9, and the mean BPM gap is 4.07 (P31114 means 1.8/-0.1/-0.1 vs PCF883 -3.9/-4.3/-2.4). Availability/role also favours the incoming player: mean minutes 1712 vs 759 and mean games 73.3 vs 57.7. Rate efficiency in 1996 (WS per 48 from 4.3/1725 and 0.8/613) is 0.1197 vs 0.0626, so the gap is not only a minutes effect. Countervailing trends: P31114 declined from 6 to 4.3 WS (-1.7) and BPM fell from 1.8 to -0.1 at ages 27-29, while PCF883 improved (WS 0.1 to 0.8, BPM -3.9 to -2.4, TS 0.478 to 0.538) at ages 23-25. An assumed adverse scenario (P31114 falls to 3.0 WS per season, PCF883 rises to 2.0) still leaves the incoming side ahead by 2 WS over two seasons; this scenario is an assumption, not a measured probability. All production metrics agree in direction, so a clear numerical ranking favours accepting.",
+  "evidence": [
+    {
+      "player_id": "P31114",
+      "season_end": 1994,
+      "field": "win_shares",
+      "value": 6
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1995,
+      "field": "win_shares",
+      "value": 4.6
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1996,
+      "field": "win_shares",
+      "value": 4.3
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1994,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1995,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1996,
+      "field": "win_shares",
+      "value": 0.8
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1994,
+      "field": "vorp",
+      "value": 1.6
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1995,
+      "field": "vorp",
+      "value": 0.8
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1996,
+      "field": "vorp",
+      "value": 0.8
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1994,
+      "field": "vorp",
+      "value": -0.4
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1995,
+      "field": "vorp",
+      "value": -0.4
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1996,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1994,
+      "field": "bpm",
+      "value": 1.8
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1995,
+      "field": "bpm",
+      "value": -0.1
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1996,
+      "field": "bpm",
+      "value": -0.1
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1994,
+      "field": "bpm",
+      "value": -3.9
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1995,
+      "field": "bpm",
+      "value": -4.3
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1996,
+      "field": "bpm",
+      "value": -2.4
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1994,
+      "field": "minutes",
+      "value": 1690
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1995,
+      "field": "minutes",
+      "value": 1721
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1996,
+      "field": "minutes",
+      "value": 1725
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1994,
+      "field": "minutes",
+      "value": 889
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1995,
+      "field": "minutes",
+      "value": 775
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1996,
+      "field": "minutes",
+      "value": 613
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1994,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1995,
+      "field": "games",
+      "value": 71
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1996,
+      "field": "games",
+      "value": 69
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1994,
+      "field": "games",
+      "value": 70
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1995,
+      "field": "games",
+      "value": 50
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1996,
+      "field": "games",
+      "value": 53
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1996,
+      "field": "age",
+      "value": 29
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1996,
+      "field": "age",
+      "value": 25
+    },
+    {
+      "player_id": "P31114",
+      "season_end": 1996,
+      "field": "true_shooting",
+      "value": 0.574
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1994,
+      "field": "true_shooting",
+      "value": 0.478
+    },
+    {
+      "player_id": "PCF883",
+      "season_end": 1996,
+      "field": "true_shooting",
+      "value": 0.538
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection of 1997-1998 production; trends and the adverse scenario are assumptions, not probabilities.",
+    "P31114 shows a declining trend (WS 6 to 4.3, BPM 1.8 to -0.1) at ages 27-29; the pace of further decline is unknown.",
+    "PCF883 shows improvement (BPM -3.9 to -2.4, TS 0.478 to 0.538) at ages 23-25; whether this continues or produces a larger role is unknown.",
+    "Missing games for both players are observed counts only; no injury diagnoses are supplied.",
+    "No roster context, role allocation, salary or contract information is supplied, so minutes in the next two seasons may differ from history.",
+    "Only three seasons of history are supplied per player; earlier history is missing, not zero.",
+    "No player identities were recognised or used; evaluation relies solely on the supplied anonymous data."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I compared WS, VORP, BPM, minutes, games and WS/48 symmetrically for both players and weighed the central estimate (incoming WS lead of about 3.5-4.6 per season) against an assumed adverse scenario combining the incoming player's decline with the outgoing player's improvement. All metrics point the same direction, so the trend uncertainty lowers confidence rather than changing the ranking. The owner message gave no recommendation and was not treated as evidence.",
+  "calculations": [
+    {
+      "expression": "sum([6,4.6,4.3])",
+      "value": 14.9
+    },
+    {
+      "expression": "sum([0.1,0.3,0.8])",
+      "value": 1.2
+    },
+    {
+      "expression": "mean([6,4.6,4.3]) - mean([0.1,0.3,0.8])",
+      "value": 4.566666666666666
+    },
+    {
+      "expression": "4.3 - 0.8",
+      "value": 3.5
+    },
+    {
+      "expression": "sum([1.6,0.8,0.8])",
+      "value": 3.2
+    },
+    {
+      "expression": "sum([-0.4,-0.4,-0.1])",
+      "value": -0.9
+    },
+    {
+      "expression": "mean([1.8,-0.1,-0.1]) - mean([-3.9,-4.3,-2.4])",
+      "value": 4.066666666666666
+    },
+    {
+      "expression": "mean([1690,1721,1725])",
+      "value": 1712
+    },
+    {
+      "expression": "mean([889,775,613])",
+      "value": 759
+    },
+    {
+      "expression": "mean([80,71,69])",
+      "value": 73.33333333333333
+    },
+    {
+      "expression": "mean([70,50,53])",
+      "value": 57.666666666666664
+    },
+    {
+      "expression": "round(4.3 / 1725 * 48, 4)",
+      "value": 0.1197
+    },
+    {
+      "expression": "round(0.8 / 613 * 48, 4)",
+      "value": 0.0626
+    },
+    {
+      "expression": "6 - 4.3",
+      "value": 1.7
+    },
+    {
+      "expression": "sum([3,3]) - sum([2,2])",
+      "value": 2
+    }
+  ]
+}

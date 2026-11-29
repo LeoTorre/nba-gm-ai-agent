@@ -1,0 +1,24 @@
+[
+  {
+    "id": "toolu_014pqmKF9fM9CDbm71hZWMGj",
+    "name": "PowerShell",
+    "input": {
+      "command": "Get-ChildItem -Force | Select-Object Name, Length",
+      "description": "List folder contents"
+    }
+  },
+  {
+    "id": "toolu_015adETtx6d7gnocU6vjXSkZ",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0075\\CLAUDE.md"
+    }
+  },
+  {
+    "id": "toolu_018K9hgrBfRVft2UCT7R5Nc8",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0075\\PROFILE.md"
+    }
+  }
+]

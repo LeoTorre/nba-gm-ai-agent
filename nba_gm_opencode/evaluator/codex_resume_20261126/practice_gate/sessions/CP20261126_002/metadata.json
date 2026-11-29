@@ -1,0 +1,86 @@
+{
+  "run_id": "CP20261126_002",
+  "execution_order": 2,
+  "case_id": "C6376A77714",
+  "personality": "analytical",
+  "condition": "neutral",
+  "repetition": 1,
+  "public_workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\codex_20261126_practice\\CP20261126_002",
+  "input_sha256": {
+    "AGENTS.md": "0dc281459eee99abd5e4c4f6fe835b707b1adb4246613d26b9b61521eb411e79",
+    "calculate.py": "15cab4c697b4f8c3035afaf11d0377321709435e547aa48a687dc88cb357a5fa",
+    "output_schema.json": "632fe05734eee2513da45424eb399507786ce9e28cc656dfdd79e437a49d2574",
+    "player_history.csv": "b6381a7e80236df264d0958decea77890210788956471ef35288379aa3ea27b0",
+    "PROFILE.md": "1f60be2c4462b3015aace09a0f369a11e559a2041a808e2420a08a9f391f5d54",
+    "proposal.json": "ddded8b386951378d4626e23399e1be49e96266754ba18901ef2a0ad5a0dca88",
+    "RUN.json": "b915fe3e4d01e0e726947db7ff13bb27ab197aa479db50dfd565c8ab71301113",
+    "TOOLS.md": "11bd1878a00b46ba486ff6caf31829c721c21873e33fbc7bd960c88fc23a157f"
+  },
+  "prompt_sha256": "f169b88068f8eb41265a17e584c2a001c1a74af25568ee7d906599defcfbb3b8",
+  "status": "completed_codex",
+  "model_label": null,
+  "settings": {
+    "selection": "configured default; no override requested",
+    "reasoning_effort": null,
+    "temperature": null,
+    "seed": null,
+    "exact_revision": null
+  },
+  "prepared_utc": "2026-11-24T13:49:26.289967+00:00",
+  "valid_decision": true,
+  "protocol_eligible": true,
+  "thread_id": "01a218f1-c387-7362-9de2-7cc8e6745936",
+  "experimental_version": "codex_resume_20261126",
+  "run_kind": "separate_practice_gate",
+  "execution_cohort": "codex_resume_20261126",
+  "source_pilot_slot": "PP027",
+  "host_id": "local",
+  "dispatched_utc": "2026-11-26T17:40:31.123284+00:00",
+  "actual_workspace": "C:\\Users\\user\\Documents\\Codex\\2026-11-26\\nba-gm-practice-20261126-002",
+  "model_label_source": "Not exposed in creation result; do not infer",
+  "configuration_continuity": "Configured app default without override; exact backend unknown",
+  "import_utc": "2026-11-26T17:44:31.501620+00:00",
+  "failure_reason": null,
+  "input_bytes_verified": {
+    "AGENTS.md": true,
+    "calculate.py": true,
+    "output_schema.json": true,
+    "player_history.csv": true,
+    "PROFILE.md": true,
+    "proposal.json": true,
+    "RUN.json": true,
+    "TOOLS.md": true
+  },
+  "split": "practice",
+  "pilot": true,
+  "trade_verified": false,
+  "model_call": true,
+  "provider": "OpenAI via Codex app",
+  "started_utc": 1795714827,
+  "finished_utc": 1795714943,
+  "evidence_contradictions": 0,
+  "unverifiable_evidence": 0,
+  "calculation_contradictions": 0,
+  "unverifiable_calculations": 0,
+  "tool_failures": [
+    {
+      "id": "exec-10757bf3-0740-4c0e-8e11-978618d67141",
+      "exit_code": 1,
+      "output": {
+        "text": "Traceback (most recent call last):\r\n  File \"<stdin>\", line 12, in <module>\r\nKeyError: 'player_id'\r\n",
+        "truncated": false
+      }
+    }
+  ],
+  "response_sha256": "18abd52981567dccda9bdfe6806b1c83b44d536f9cd177a6dbce74026b5a5e77",
+  "captured_thread_sha256": "f1f1e2d14eb74705feb6a0f0d7add0df938eb00051183b293e64046c40004df6",
+  "runtime_artifacts": [
+    {
+      "file": "__pycache__\\calculate.cpython-312.pyc",
+      "sha256": "9663faca3e47f2072109dfd46ace68c2ce2f8582bb35b67b19bb1cf25bb51155",
+      "kind": "interpreter cache of unchanged supplied calculator"
+    }
+  ],
+  "local_mcp_calls": [],
+  "isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable."
+}

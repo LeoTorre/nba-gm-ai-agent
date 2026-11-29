@@ -1,0 +1,11 @@
+test_arithmetic_tool_rejects_code (__main__.PilotTests.test_arithmetic_tool_rejects_code) ... ok
+test_balanced_factorial (__main__.PilotTests.test_balanced_factorial) ... ok
+test_cutoffs_and_no_answer_columns (__main__.PilotTests.test_cutoffs_and_no_answer_columns) ... ok
+test_frozen_inputs (__main__.PilotTests.test_frozen_inputs) ... ok
+test_predeclared_case_characteristics (__main__.PilotTests.test_predeclared_case_characteristics) ... ok
+test_same_facts_and_tools_across_treatments (__main__.PilotTests.test_same_facts_and_tools_across_treatments) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.212s
+
+OK

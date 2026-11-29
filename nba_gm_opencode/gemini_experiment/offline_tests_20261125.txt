@@ -1,0 +1,13 @@
+test_429_defers_and_does_not_become_rejection (__main__.GeminiTests.test_429_defers_and_does_not_become_rejection) ... ok
+test_complete_fixture_usage_and_completed_resume_does_not_call_again (__main__.GeminiTests.test_complete_fixture_usage_and_completed_resume_does_not_call_again) ... ok
+test_explicit_503_is_deferred_with_failed_attempt_retained (__main__.GeminiTests.test_explicit_503_is_deferred_with_failed_attempt_retained) ... ok
+test_free_guard_rejects_paid_unknown_and_stale (__main__.GeminiTests.test_free_guard_rejects_paid_unknown_and_stale) ... ok
+test_frozen_schedule_and_case_isolation (__main__.GeminiTests.test_frozen_schedule_and_case_isolation) ... ok
+test_secret_redaction_and_signature_roundtrip (__main__.GeminiTests.test_secret_redaction_and_signature_roundtrip) ... ok
+test_transfer_filters_credentials_and_refuses_live_secret (__main__.GeminiTests.test_transfer_filters_credentials_and_refuses_live_secret) ... ok
+test_uncertain_remote_outcome_is_not_automatically_repeated (__main__.GeminiTests.test_uncertain_remote_outcome_is_not_automatically_repeated) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.224s
+
+OK

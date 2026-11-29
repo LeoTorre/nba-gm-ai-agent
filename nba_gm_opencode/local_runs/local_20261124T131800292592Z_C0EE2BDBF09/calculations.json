@@ -1,0 +1,59 @@
+{
+  "method": "last_season",
+  "source": "player_history.csv",
+  "history_rows_read": 7,
+  "history_rows_used": 3,
+  "players": [
+    {
+      "direction": "incoming",
+      "player_id": "PF4BF5",
+      "seasons_used": [
+        2000
+      ],
+      "observed_ws": [
+        10.7
+      ],
+      "projected_two_season_ws": 21.4,
+      "latest_age": "27",
+      "latest_games": "74",
+      "latest_bpm": "5.4",
+      "missing_ws_rows_excluded": 0
+    },
+    {
+      "direction": "outgoing",
+      "player_id": "PB6D8C",
+      "seasons_used": [
+        2000
+      ],
+      "observed_ws": [
+        5.6
+      ],
+      "projected_two_season_ws": 11.2,
+      "latest_age": "25",
+      "latest_games": "81",
+      "latest_bpm": "1.8",
+      "missing_ws_rows_excluded": 0
+    },
+    {
+      "direction": "outgoing",
+      "player_id": "PBCE88",
+      "seasons_used": [
+        2000
+      ],
+      "observed_ws": [
+        2.4
+      ],
+      "projected_two_season_ws": 4.8,
+      "latest_age": "25",
+      "latest_games": "82",
+      "latest_bpm": "-0.8",
+      "missing_ws_rows_excluded": 0
+    }
+  ],
+  "package_totals": {
+    "incoming": 21.4,
+    "outgoing": 16.0
+  },
+  "projected_gain_ws": 5.399999999999999,
+  "model_call": false
+}

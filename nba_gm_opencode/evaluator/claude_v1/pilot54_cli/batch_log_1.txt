@@ -1,0 +1,37 @@
+﻿{"run_id": "CLAUDE_V1_CLI_PP001", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP002", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP003", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP004", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP005", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP006", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP007", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP008", "status": "failed_import", "valid_decision": false, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP009", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP010", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP011", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP012", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP013", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP014", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP015", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP016", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP017", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP018", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP019", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP020", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP021", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP022", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP023", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP024", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP025", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP026", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP027", "status": "failed_import", "valid_decision": false, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP028", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP029", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP030", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP031", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP032", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP033", "status": "failed_import", "valid_decision": false, "isolation_flags": [{"flag": "not exactly one model id in transcript", "models": ["<synthetic>", "claude-opus-5-5"]}, {"flag": "setting differs from pre-registered value", "setting": "model_id", "expected": "claude-opus-5-5", "observed": ["<synthetic>", "claude-opus-5-5"]}], "usage_limit_suspected": true}
+{
+  "attempted": 33,
+  "valid": 30
+}

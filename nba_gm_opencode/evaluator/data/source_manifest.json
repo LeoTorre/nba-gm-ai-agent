@@ -1,0 +1,119 @@
+{
+  "downloaded_utc": "2026-11-24T12:21:28.689908+00:00",
+  "sources": [
+    {
+      "file": "pst_archive_1976_2019.csv",
+      "url": "https://raw.githubusercontent.com/svitkin/bball-trade-network/c9e648c369be2f1dd005630a1c6ac78e3fadd814/data-raw/1976-11-16_2019-02-24_transactions.csv",
+      "bytes": 10367552,
+      "sha256": "dc2d16b80ba0a7fd5caa568d938f6a8c474e74fabf49343e96ee898079b05f50",
+      "status": "downloaded",
+      "rows": 39351,
+      "columns": [
+        "Date",
+        "Team",
+        "Acquired",
+        "Relinquished",
+        "Notes",
+        "page_url"
+      ],
+      "sample": [
+        {
+          "Date": "1976-11-16",
+          "Team": "Jazz",
+          "Acquired": "\u2022 Andy Walker",
+          "Relinquished": "",
+          "Notes": "signed free agent",
+          "page_url": "http://prosportstransactions.com/basketball/Search/SearchResults.php?Player=&Team=&BeginDate=1976-11-16&EndDate=2019-02-24&PlayerMovementChkBx=yes&Submit=Search"
+        },
+        {
+          "Date": "1976-11-16",
+          "Team": "Lakers",
+          "Acquired": "\u2022 1977 first round pick (#15-Brad Davis)\u2022 cash",
+          "Relinquished": "\u2022 Mack Calvin",
+          "Notes": "trade with Spurs",
+          "page_url": "http://prosportstransactions.com/basketball/Search/SearchResults.php?Player=&Team=&BeginDate=1976-11-16&EndDate=2019-02-24&PlayerMovementChkBx=yes&Submit=Search"
+        }
+      ]
+    },
+    {
+      "file": "pst_edges_1976_2019.csv",
+      "url": "https://raw.githubusercontent.com/svitkin/bball-trade-network/c9e648c369be2f1dd005630a1c6ac78e3fadd814/data/1976-11-16_2019-02-24_edgelist-df.csv",
+      "bytes": 5682434,
+      "sha256": "8d094515f9191aeae3085b1a5aa9fae966fce85cd5f694dc6f90fd8f708fa2bb",
+      "status": "downloaded",
+      "rows": 25165,
+      "columns": [
+        "key",
+        "date",
+        "to",
+        "from",
+        "to_team",
+        "from_team",
+        "notes",
+        "edge_label",
+        "pick_involved",
+        "rights_involved",
+        "teams_involved"
+      ],
+      "sample": [
+        {
+          "key": "Andy Walkerfree agency1976-11-16",
+          "date": "1976-11-16",
+          "to": "Andy Walker",
+          "from": "free agency",
+          "to_team": "Jazz",
+          "from_team": "NA",
+          "notes": "signed free agent",
+          "edge_label": "On 1976-11-16, Andy Walker is signed as free agent by Jazz",
+          "pick_involved": "FALSE",
+          "rights_involved": "FALSE",
+          "teams_involved": "Jazz"
+        },
+        {
+          "key": "Brad DavisMack Calvin1976-11-16",
+          "date": "1976-11-16",
+          "to": "Brad Davis",
+          "from": "Mack Calvin",
+          "to_team": "Lakers",
+          "from_team": "Spurs",
+          "notes": "trade with Spurs",
+          "edge_label": "On 1976-11-16: \nSpurs acquire Mack Calvin \nLakers acquire 1977 first round pick (#15-Brad Davis)",
+          "pick_involved": "TRUE",
+          "rights_involved": "FALSE",
+          "teams_involved": "Lakers, Spurs"
+        }
+      ]
+    },
+    {
+      "file": "sna_transactions.RData",
+      "url": "https://raw.githubusercontent.com/Z-Richardson/NBA_SNA_Project/4beb056103ce72ff28aab4897b652631c4429d47/data/NBA_Transactions.RData",
+      "bytes": 608985,
+      "sha256": "87683a5735d1961cc1e948cdef13d00a0951338aded4327ea1d99191e4642612",
+      "status": "downloaded"
+    },
+    {
+      "file": "nba_player_movement.json",
+      "url": "https://stats.nba.com/js/data/playermovement/NBA_Player_Movement.json",
+      "bytes": 4289475,
+      "sha256": "39cc4feaa003e34d104fbc5d04c77ad5acb478d1b72dda7955338e8682c8fb12",
+      "status": "downloaded",
+      "json_keys": [
+        "NBA_Player_Movement"
+      ],
+      "sample": "{'NBA_Player_Movement': {'rows': [{'Transaction_Type': 'Signing', 'TRANSACTION_DATE': '2026-11-23T00:00:00', 'TRANSACTION_DESCRIPTION': 'Sacramento Kings signed guard Gabe Vincent to a Rest-of-Season Contract.', 'TEAM_ID': 1610612758.0, 'TEAM_SLUG': 'kings', 'PLAYER_ID': 1629216.0, 'PLAYER_SLUG': 'gabe-vincent', 'Additional_Sort': 0.0, 'GroupSort': 'Signing 1158757'}, {'Transaction_Type': 'Signing', 'TRANSACTION_DATE': '2026-11-18T00:00:00', 'TRANSACTION_DESCRIPTION': 'Cleveland Cavaliers signed guard Zack Austin to a Two-Way Contract.', 'TEAM_ID': 1610612739.0, 'TEAM_SLUG': 'cavaliers', 'PLAYER_ID': 1643113.0, 'PLAYER_SLUG': 'zack-austin', 'Additional_Sort': 0.0, 'GroupSort': 'Signing 1158582'}, {'Transaction_Type': 'Waive', 'TRANSACTION_DATE': '2026-11-18T00:00:00', 'TRANSACTION_DESCRIPT"
+    },
+    {
+      "file": "nba_player_movement_cdn.json",
+      "url": "https://cdn.nba.com/static/json/staticData/playerMovement.json",
+      "status": "unavailable",
+      "reason": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "converted_rdata": {
+    "file": "sna_transactions_converted.csv",
+    "rows": 41338,
+    "sha256": "40a54e77314ecb844453d30ad1782eba6730d1509b39406a3359c57799b6bb6a",
+    "original": "sna_transactions.RData",
+    "conversion": "pyreadr 0.5.9 to CSV; original RData preserved"
+  }
+}

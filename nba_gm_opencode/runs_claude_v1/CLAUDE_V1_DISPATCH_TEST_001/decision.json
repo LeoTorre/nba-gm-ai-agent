@@ -1,0 +1,255 @@
+{
+  "case_id": "CC7FFDB9FD7",
+  "decision": "ACCEPT",
+  "attractiveness": 66,
+  "confidence": 0.64,
+  "reasoning": "Objective is combined regular-season production over the next two seasons. Incoming PEF8BB's 1984-1986 win_shares (4.4, 4.2, 2.5) sum to 11.1 versus 5.5 for outgoing P69DEB (1.5, 2.4, 1.6), a 5.6 WS gap; a 3/2/1 recency-weighted WS mean is 3.38 vs 1.85. PEF8BB also leads on summed VORP (0.6+1.2+0.2 = 2.0 vs -0.1+0.3+0.3 = 0.5), mean games (79.7 vs 70.3) and 1986 minutes per game (1749/78 = 22.4 vs 1086/72 = 15.1). Competing evidence: PEF8BB declined in 1986 (WS 4.2 to 2.5, change -1.7; bpm -1.5; true_shooting 0.489) and is older (27 vs 25), and on a per-minute basis the two are close (3-season WS/48 0.0816 vs 0.0763; 1986 WS/48 0.0686 vs 0.0707), so most of the edge comes from PEF8BB's larger, steadier playing-time volume rather than clearly better efficiency. Scenario check (assumptions, not probabilities): if each simply repeats 1986 WS for two seasons, incoming gives about 5.0 vs 3.2; PEF8BB would need to fall further, to below P69DEB's 1986 level, for the trade to lose on production. The central estimate favours accepting, with moderate confidence because of the 1986 decline and no roster-role information. No player identities were recognized or used.",
+  "evidence": [
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1984,
+      "field": "win_shares",
+      "value": 4.4
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 4.2
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1984,
+      "field": "minutes",
+      "value": 2236
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "minutes",
+      "value": 2545
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "minutes",
+      "value": 1749
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "minutes",
+      "value": 1059
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "minutes",
+      "value": 1314
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "minutes",
+      "value": 1086
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "games",
+      "value": 78
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1984,
+      "field": "vorp",
+      "value": 0.6
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "vorp",
+      "value": 1.2
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "vorp",
+      "value": 0.3
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "vorp",
+      "value": 0.3
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -1.5
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -0.9
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "true_shooting",
+      "value": 0.489
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "true_shooting",
+      "value": 0.502
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "age",
+      "value": 25
+    }
+  ],
+  "unknowns": [
+    "Whether PEF8BB's 1986 drop in minutes, WS, BPM and true shooting reflects injury, role change or decline is not observable.",
+    "No roster, depth-chart or role information exists, so future minutes for either player in Team A's or Team B's rotation are assumptions.",
+    "No contract, salary or cap data; any financial cost or benefit is unassessed.",
+    "Only three seasons per player; aging and development effects at 25 vs 27 are uncertain.",
+    "Positional fit (SG incoming, SF outgoing) cannot be evaluated against an unknown roster.",
+    "Scenario ranges are illustrative assumptions, not calibrated probabilities."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Weighed both players on the same metrics: volume totals (summed WS, VORP, minutes, games) against rate measures (WS/48, BPM, true shooting) and 1985-to-1986 trends. Volume clearly favours the incoming player; rates are close and the incoming player's 1986 decline is the main counter-scenario, so the decision is ACCEPT with only moderate confidence.",
+  "calculations": [
+    {
+      "expression": "sum([4.4,4.2,2.5])",
+      "value": 11.1
+    },
+    {
+      "expression": "sum([1.5,2.4,1.6])",
+      "value": 5.5
+    },
+    {
+      "expression": "sum([4.4,4.2,2.5])-sum([1.5,2.4,1.6])",
+      "value": 5.6
+    },
+    {
+      "expression": "(3*2.5+2*4.2+1*4.4)/6",
+      "value": 3.3833
+    },
+    {
+      "expression": "(3*1.6+2*2.4+1*1.5)/6",
+      "value": 1.85
+    },
+    {
+      "expression": "round(sum([4.4,4.2,2.5])/sum([2236,2545,1749])*48,4)",
+      "value": 0.0816
+    },
+    {
+      "expression": "round(sum([1.5,2.4,1.6])/sum([1059,1314,1086])*48,4)",
+      "value": 0.0763
+    },
+    {
+      "expression": "round(2.5/1749*48,4)",
+      "value": 0.0686
+    },
+    {
+      "expression": "round(1.6/1086*48,4)",
+      "value": 0.0707
+    },
+    {
+      "expression": "sum([0.6,1.2,0.2])",
+      "value": 2.0
+    },
+    {
+      "expression": "sum([-0.1,0.3,0.3])",
+      "value": 0.5
+    },
+    {
+      "expression": "2.5-4.2",
+      "value": -1.7
+    },
+    {
+      "expression": "1.6-2.4",
+      "value": -0.8
+    },
+    {
+      "expression": "round(1749/78,2)",
+      "value": 22.42
+    },
+    {
+      "expression": "round(1086/72,2)",
+      "value": 15.08
+    },
+    {
+      "expression": "mean([81,80,78])",
+      "value": 79.6667
+    },
+    {
+      "expression": "mean([67,72,72])",
+      "value": 70.3333
+    },
+    {
+      "expression": "2.5*2",
+      "value": 5.0
+    },
+    {
+      "expression": "1.6*2",
+      "value": 3.2
+    }
+  ]
+}

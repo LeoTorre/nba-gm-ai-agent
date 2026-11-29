@@ -1,0 +1,194 @@
+[
+  {
+    "player_id": "P5E61A",
+    "season_end": 2002,
+    "field": "age",
+    "value": 35,
+    "actual": "35",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5E61A",
+    "season_end": 2002,
+    "field": "win_shares",
+    "value": 9.6,
+    "actual": "9.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5E61A",
+    "season_end": 2001,
+    "field": "win_shares",
+    "value": 8.1,
+    "actual": "8.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5E61A",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 9.9,
+    "actual": "9.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5E61A",
+    "season_end": 2002,
+    "field": "minutes",
+    "value": 2907,
+    "actual": "2907",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5E61A",
+    "season_end": 2002,
+    "field": "games",
+    "value": 80,
+    "actual": "80",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5E61A",
+    "season_end": 2000,
+    "field": "bpm",
+    "value": 2.4,
+    "actual": "2.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5E61A",
+    "season_end": 2001,
+    "field": "bpm",
+    "value": 1.7,
+    "actual": "1.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5E61A",
+    "season_end": 2002,
+    "field": "bpm",
+    "value": 0.7,
+    "actual": "0.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5E61A",
+    "season_end": 2000,
+    "field": "vorp",
+    "value": 3.3,
+    "actual": "3.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5E61A",
+    "season_end": 2002,
+    "field": "vorp",
+    "value": 2.0,
+    "actual": "2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P71C05",
+    "season_end": 2002,
+    "field": "age",
+    "value": 26,
+    "actual": "26",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P71C05",
+    "season_end": 2002,
+    "field": "win_shares",
+    "value": 6.3,
+    "actual": "6.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P71C05",
+    "season_end": 2001,
+    "field": "win_shares",
+    "value": 2.8,
+    "actual": "2.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P71C05",
+    "season_end": 2001,
+    "field": "games",
+    "value": 49,
+    "actual": "49",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P71C05",
+    "season_end": 2002,
+    "field": "minutes",
+    "value": 2465,
+    "actual": "2465",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P71C05",
+    "season_end": 2002,
+    "field": "vorp",
+    "value": 1.8,
+    "actual": "1.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P71C05",
+    "season_end": 2002,
+    "field": "true_shooting",
+    "value": 0.51,
+    "actual": "0.51",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P21710",
+    "season_end": 2002,
+    "field": "age",
+    "value": 26,
+    "actual": "26",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P21710",
+    "season_end": 2002,
+    "field": "win_shares",
+    "value": 5.6,
+    "actual": "5.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P21710",
+    "season_end": 2002,
+    "field": "minutes",
+    "value": 1502,
+    "actual": "1502",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P21710",
+    "season_end": 2001,
+    "field": "minutes",
+    "value": 597,
+    "actual": "597",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P21710",
+    "season_end": 2002,
+    "field": "bpm",
+    "value": 1.2,
+    "actual": "1.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P21710",
+    "season_end": 2002,
+    "field": "vorp",
+    "value": 1.2,
+    "actual": "1.2",
+    "status": "matches source"
+  }
+]

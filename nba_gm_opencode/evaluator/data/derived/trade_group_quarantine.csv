@@ -1,0 +1,41 @@
+﻿date,team_pair,source_rows,reason
+1976-09-02,Blazers;Sonics,123;124;127;128,not exactly one source row per each of two counterparties
+1981-06-08,Pacers;Suns,3034;3037,reciprocal asset text does not match exactly
+1983-06-29,Hawks;Knicks,4448;4449;4450;4451,not exactly one source row per each of two counterparties
+1985-11-20,Kings;Pistons as compensation for Kings signing of free agent Terry Tyler from Pistons,6134,not exactly one source row per each of two counterparties
+1985-11-20,Kings as compensation for Kings signing of free agent Terry Tyler from Pistons;Pistons,6135,not exactly one source row per each of two counterparties
+1986-09-29,76ers;Sonics,6574,not exactly one source row per each of two counterparties
+1986-09-29,Knicks;Sonics,6578,not exactly one source row per each of two counterparties
+1987-11-24,76ers;Nets,7431,not exactly one source row per each of two counterparties
+1987-11-24,Nets;with 76ers,7432,not exactly one source row per each of two counterparties
+1988-09-09,Jazz;Spanish team,7914,not exactly one source row per each of two counterparties
+1988-10-03,76ers;Pacers,7955,not exactly one source row per each of two counterparties
+1988-10-03,Knicks;Pacers,7958,not exactly one source row per each of two counterparties
+1991-06-26,Bucks;Nuggets,9730;9737,reciprocal asset text does not match exactly
+1993-06-30,Magic;Warriors,11096;11100,reciprocal asset text does not match exactly
+1996-02-22,Grizzlies;Magic,13220;13221;13222;13223,not exactly one source row per each of two counterparties
+1997-02-20,Nuggets;Pacers,14291;14292;14300;14301,not exactly one source row per each of two counterparties
+1998-02-19,Magic;Nets,15312,not exactly one source row per each of two counterparties
+1999-09-21,Magic;Wizards,16689;16691,reciprocal asset text does not match exactly
+2000-06-28,Celtics;Sonics,17405;17412,reciprocal asset text does not match exactly
+2001-09-25,Mavericks;Nuggets,18677;18678,reciprocal asset text does not match exactly
+2002-06-26,Clippers;Magic,19276;19280,reciprocal asset text does not match exactly
+2003-06-26,76ers;Nets,20192;20200,reciprocal asset text does not match exactly
+2003-08-05,Jazz;Kings,20440;20441;20442,not exactly one source row per each of two counterparties
+2003-09-28,Clippers;Sonics,20676;20677,reciprocal asset text does not match exactly
+2004-06-24,Grizzlies;Sonics,21461;21475,reciprocal asset text does not match exactly
+2007-08-16,Grizzlies;Wizards,25026;25031,reciprocal asset text does not match exactly
+2008-08-06,Clippers;Rockets,26015,not exactly one source row per each of two counterparties
+2011-06-23,Cavaliers;Magic,28962,not exactly one source row per each of two counterparties
+2011-06-23,Cavalierse;Magic,28967,not exactly one source row per each of two counterparties
+2011-06-23,Rockets;Timberwolves,28972;28974;28976;28977,not exactly one source row per each of two counterparties
+2012-06-28,Cavaliers;Mavericks,30176;30181,reciprocal asset text does not match exactly
+2015-07-11,Pacers;Timberwolves,34484,not exactly one source row per each of two counterparties
+2015-07-11,Pacers;Timberwoves,34483,not exactly one source row per each of two counterparties
+2017-02-12,Blazers;Nuggets,36766;36767,reciprocal asset text does not match exactly
+2017-02-23,Lakers;Rockets,36800;36801;36811;36812,not exactly one source row per each of two counterparties
+2018-07-13,Hawks;Nets,38848;38856,reciprocal asset text does not match exactly
+2019-02-07,Blazers;Blazers,39658,not exactly one source row per each of two counterparties
+2019-02-07,Kings;Kings,39670,not exactly one source row per each of two counterparties
+2019-07-06,Grizzles;Thunder,40395,not exactly one source row per each of two counterparties
+2019-07-06,Grizzlies;Thunder,40391,not exactly one source row per each of two counterparties

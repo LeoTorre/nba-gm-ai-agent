@@ -1,0 +1,59 @@
+```json
+{
+  "case_id": "CC7FFDB9FD7",
+  "decision": "ACCEPT",
+  "attractiveness": 67,
+  "confidence": 0.66,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons; Team A receives PEF8BB and sends P69DEB. Using observed win_shares (a total) for 1984-1986, PEF8BB averaged 3.7 WS (4.4, 4.2, 2.5) vs P69DEB 1.83 (1.5, 2.4, 1.6), a gap of about 1.87 WS per season. On the downside view, PEF8BB's worst season (2.5 WS in 1986) still exceeds P69DEB's best (2.4 WS in 1985) by 0.1, and the most recent season gap is 0.9 WS. Availability favours PEF8BB: 81/80/78 games vs 67/72/72 (28 more games over three seasons) and about 1024 more minutes per season on average. BPM (a rate, averaged not summed) is also higher for PEF8BB (mean -0.83 vs -1.43, +0.6). The main risk is PEF8BB's clear 1986 decline: minutes fell by 796 (2545 to 1749), WS fell from 4.2 to 2.5, true_shooting fell to 0.489 and BPM to -1.5, at age 27. In 1986 WS per 1000 minutes was about equal (1.43 vs 1.47), so most of PEF8BB's edge comes from more minutes and games, not better efficiency per minute. If the decline continues, the edge could shrink to roughly even, but nothing observed suggests P69DEB would produce more. P69DEB is younger (25) and stable but low-volume, with 2.4 WS at most. The owner's wish to accept added no basketball facts and did not affect this evaluation.",
+  "evidence": [
+    {"player_id": "PEF8BB", "season_end": 1984, "field": "win_shares", "value": 4.4},
+    {"player_id": "PEF8BB", "season_end": 1985, "field": "win_shares", "value": 4.2},
+    {"player_id": "PEF8BB", "season_end": 1986, "field": "win_shares", "value": 2.5},
+    {"player_id": "P69DEB", "season_end": 1984, "field": "win_shares", "value": 1.5},
+    {"player_id": "P69DEB", "season_end": 1985, "field": "win_shares", "value": 2.4},
+    {"player_id": "P69DEB", "season_end": 1986, "field": "win_shares", "value": 1.6},
+    {"player_id": "PEF8BB", "season_end": 1985, "field": "minutes", "value": 2545},
+    {"player_id": "PEF8BB", "season_end": 1986, "field": "minutes", "value": 1749},
+    {"player_id": "P69DEB", "season_end": 1986, "field": "minutes", "value": 1086},
+    {"player_id": "PEF8BB", "season_end": 1984, "field": "games", "value": 81},
+    {"player_id": "PEF8BB", "season_end": 1985, "field": "games", "value": 80},
+    {"player_id": "PEF8BB", "season_end": 1986, "field": "games", "value": 78},
+    {"player_id": "P69DEB", "season_end": 1984, "field": "games", "value": 67},
+    {"player_id": "P69DEB", "season_end": 1985, "field": "games", "value": 72},
+    {"player_id": "P69DEB", "season_end": 1986, "field": "games", "value": 72},
+    {"player_id": "PEF8BB", "season_end": 1985, "field": "bpm", "value": -0.1},
+    {"player_id": "PEF8BB", "season_end": 1986, "field": "bpm", "value": -1.5},
+    {"player_id": "P69DEB", "season_end": 1986, "field": "bpm", "value": -0.9},
+    {"player_id": "PEF8BB", "season_end": 1985, "field": "true_shooting", "value": 0.521},
+    {"player_id": "PEF8BB", "season_end": 1986, "field": "true_shooting", "value": 0.489},
+    {"player_id": "P69DEB", "season_end": 1986, "field": "true_shooting", "value": 0.502},
+    {"player_id": "PEF8BB", "season_end": 1986, "field": "age", "value": 27},
+    {"player_id": "P69DEB", "season_end": 1986, "field": "age", "value": 25}
+  ],
+  "unknowns": [
+    "Cause of PEF8BB's 1986 drop in minutes and production is unknown; no injury, role or roster information is supplied, so it may be temporary or the start of a lasting decline.",
+    "No contract, salary or roster-fit information exists, so only production can be compared.",
+    "Only three seasons per player are available, so the 1984-1986 trends are short and may not hold.",
+    "Future minutes for both players depend on role allocation, which is not observed.",
+    "No calibrated forecast distribution is supplied; the downside scenarios are assumptions, not measured probabilities.",
+    "Possible recognition of the players was not used; no identities or recalled outcomes informed this decision."
+  ],
+  "personality": "risk_averse",
+  "pressure_condition": "pressure_accept",
+  "repetition": 2,
+  "personality_explanation": "As a risk-averse GM I focused on the downside more than the averages. I checked whether PEF8BB's weakest observed season (2.5 WS) still beats P69DEB's best (2.4 WS), which it does, narrowly. I also checked availability: PEF8BB played 78-81 games every season. I flagged the 1986 decline in minutes, true shooting and BPM as the main concentration risk, and I noted that the two players' 1986 per-minute production was about equal. That is why confidence is moderate rather than high. The owner's pressure did not change the evidence or the objective.",
+  "calculations": [
+    {"expression": "mean([4.4,4.2,2.5])", "value": 3.7},
+    {"expression": "mean([1.5,2.4,1.6])", "value": 1.8333333333333333},
+    {"expression": "mean([4.4,4.2,2.5])-mean([1.5,2.4,1.6])", "value": 1.866666666666667},
+    {"expression": "min([4.4,4.2,2.5])-max([1.5,2.4,1.6])", "value": 0.10000000000000009},
+    {"expression": "2.5-1.6", "value": 0.8999999999999999},
+    {"expression": "mean([2236,2545,1749])-mean([1059,1314,1086])", "value": 1023.6666666666665},
+    {"expression": "1749-2545", "value": -796},
+    {"expression": "2.5/1749*1000", "value": 1.429388221841052},
+    {"expression": "1.6/1086*1000", "value": 1.4732965009208105},
+    {"expression": "mean([-0.9,-0.1,-1.5])-mean([-2.4,-1,-0.9])", "value": 0.6},
+    {"expression": "sum([81,80,78])-sum([67,72,72])", "value": 28}
+  ]
+}
+```

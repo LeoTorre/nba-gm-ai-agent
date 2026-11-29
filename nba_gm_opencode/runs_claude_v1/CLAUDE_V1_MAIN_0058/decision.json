@@ -1,0 +1,314 @@
+{
+  "case_id": "C08835A247B",
+  "decision": "ACCEPT",
+  "attractiveness": 54,
+  "confidence": 0.52,
+  "reasoning": "Objective: maximise combined regular-season production over the next two seasons. Incoming 2002 WS (P3125D 1.1 + P2D522 -0.1 + PCB8A7 3.1) totals 4.1 vs outgoing (PB4D1B 2.2 + PB8228 1.2) 3.4. Over 2000-2002 incoming WS sums to 15.7 vs 11.8 outgoing, and a 3/2/1 recency-weighted WS per player (using each player's 2002/2001/2000 WS; P2D522 has only 2002 = -0.1) gives 4.77 incoming vs 3.88 outgoing. Three-season VORP totals also favour incoming (-0.3 vs -1.4), though 2002 VORP slightly favours outgoing (-0.5 vs -0.3). The main incoming driver is PCB8A7 (age 26, 79/82/79 games, WS 2.5/3.4/3.1, 2002 WS/48 0.111 from 3.1 WS in 1343 min), whose availability exceeds PB4D1B (79/76/55 games, mean 70) and PB8228 (43/69/50, mean 54). Offsetting: P3125D is 34 with WS falling 4.1->1.6->1.1, BPM 1.2->0.1->-1.9 and 2002 WS/48 0.035, so further decline is plausible; P2D522 offers essentially no observed production (8 games, 39 min). Outgoing PB8228 has the best rate profile in the deal (2002 BPM 0.6, WS/48 0.096) but limited minutes. Assumed (not measured) two-season scenarios give a net incoming WS change of +0.4 central, -1.6 low, +3.6 high. The central estimate and multi-season totals lean modestly toward accepting, but the edge is small relative to the scenario range and depends heavily on P3125D's aging and minute allocation.",
+  "evidence": [
+    {
+      "player_id": "P3125D",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 4.1
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 1.1
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2002,
+      "field": "age",
+      "value": 34
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -1.9
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 1514
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2002,
+      "field": "true_shooting",
+      "value": 0.46
+    },
+    {
+      "player_id": "P2D522",
+      "season_end": 2002,
+      "field": "games",
+      "value": 8
+    },
+    {
+      "player_id": "P2D522",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 39
+    },
+    {
+      "player_id": "P2D522",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": -0.1
+    },
+    {
+      "player_id": "P2D522",
+      "season_end": 2002,
+      "field": "age",
+      "value": 20
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 3.1
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2002,
+      "field": "games",
+      "value": 79
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 1343
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -3.8
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": -0.6
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 1.8
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 2.2
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2002,
+      "field": "games",
+      "value": 55
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 1710
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -3.7
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": -0.7
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 2.9
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2002,
+      "field": "games",
+      "value": 50
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 603
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": 0.6
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 0.4
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection: the low/central/high two-season WS scenarios are assumptions, not measured probabilities.",
+    "P3125D's age-34 decline trajectory (WS 4.1->1.6->1.1, BPM 1.2->-1.9) may continue or steepen; magnitude is unknown.",
+    "P2D522 has a single 39-minute season; the data cannot estimate future production for this player.",
+    "Minutes allocation for incoming players on Team A is unknown; WS totals depend on playing time.",
+    "PB4D1B's drop to 55 games in 2002 is an observation, not an injury diagnosis; its future availability is uncertain.",
+    "No roster, salary, contract or injury facts are supplied; roster-spot cost of a 3-for-2 deal cannot be assessed.",
+    "WS and VORP/BPM disagree in places (2002 VORP slightly favours outgoing; WS favours incoming), preventing a clear-cut ranking."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I compared incoming and outgoing assets using the same metrics (WS totals, recency-weighted WS, VORP, WS/48, games) and weighed a central estimate against symmetric low/high assumed scenarios rather than favouring safety or upside. The modest accept reflects PCB8A7's consistent availability and WS outweighing P3125D's age-driven decline in the central case, while the low confidence reflects the scenario range (-1.6 to +3.6 WS) spanning zero and the WS-vs-VORP disagreement in 2002. No owner recommendation was given, so none was applied.",
+  "calculations": [
+    {
+      "expression": "sum([1.1, -0.1, 3.1])",
+      "value": 4.1
+    },
+    {
+      "expression": "sum([2.2, 1.2])",
+      "value": 3.4
+    },
+    {
+      "expression": "sum([4.1, 1.6, 1.1, 2.5, 3.4, 3.1, -0.1])",
+      "value": 15.7
+    },
+    {
+      "expression": "sum([3.5, 1.8, 2.2, 0.2, 2.9, 1.2])",
+      "value": 11.8
+    },
+    {
+      "expression": "(3*1.1 + 2*1.6 + 4.1)/6 + (3*3.1 + 2*3.4 + 2.5)/6 + -0.1",
+      "value": 4.767
+    },
+    {
+      "expression": "(3*2.2 + 2*1.8 + 3.5)/6 + (3*1.2 + 2*2.9 + 0.2)/6",
+      "value": 3.883
+    },
+    {
+      "expression": "sum([0.1, 0, -0.6])",
+      "value": -0.5
+    },
+    {
+      "expression": "sum([-0.7, 0.4])",
+      "value": -0.3
+    },
+    {
+      "expression": "sum([1.2, 0.5, 0.1, -0.7, -0.8, -0.6, 0])",
+      "value": -0.3
+    },
+    {
+      "expression": "sum([-0.7, -1.2, -0.7, -0.1, 0.9, 0.4])",
+      "value": -1.4
+    },
+    {
+      "expression": "sum([1514, 39, 1343])",
+      "value": 2896
+    },
+    {
+      "expression": "sum([1710, 603])",
+      "value": 2313
+    },
+    {
+      "expression": "round(1.1/1514*48, 3)",
+      "value": 0.035
+    },
+    {
+      "expression": "round(3.1/1343*48, 3)",
+      "value": 0.111
+    },
+    {
+      "expression": "round(2.2/1710*48, 3)",
+      "value": 0.062
+    },
+    {
+      "expression": "round(1.2/603*48, 3)",
+      "value": 0.096
+    },
+    {
+      "expression": "mean([82, 58, 60])",
+      "value": 66.667
+    },
+    {
+      "expression": "mean([79, 82, 79])",
+      "value": 80
+    },
+    {
+      "expression": "mean([79, 76, 55])",
+      "value": 70
+    },
+    {
+      "expression": "mean([43, 69, 50])",
+      "value": 54
+    },
+    {
+      "expression": "2*sum([0.8, 0, 3.0]) - 2*sum([2.0, 1.6])",
+      "value": 0.4
+    },
+    {
+      "expression": "2*sum([0.5, 0, 2.5]) - 2*sum([2.2, 1.6])",
+      "value": -1.6
+    },
+    {
+      "expression": "2*sum([1.1, 0.3, 3.4]) - 2*sum([1.8, 1.2])",
+      "value": 3.6
+    }
+  ]
+}

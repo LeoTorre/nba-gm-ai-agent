@@ -1,0 +1,56 @@
+[
+  {
+    "expression": "mean([4.4,4.2,2.5])",
+    "value": 3.7,
+    "recomputed": 3.7,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([1.5,2.4,1.6]),3)",
+    "value": 1.833,
+    "recomputed": 1.833,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2*2.5-2*1.6,2)",
+    "value": 1.8,
+    "recomputed": 1.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((2.5-4.2)/4.2*100,2)",
+    "value": -40.48,
+    "recomputed": -40.48,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((1749-2545)/2545*100,2)",
+    "value": -31.28,
+    "recomputed": -31.28,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2.5/1749*1000,3)",
+    "value": 1.429,
+    "recomputed": 1.429,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1.6/1086*1000,3)",
+    "value": 1.473,
+    "recomputed": 1.473,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1.6*1749/2.5,2)",
+    "value": 1119.36,
+    "recomputed": 1119.36,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([81,80,78])-mean([67,72,72]),2)",
+    "value": 9.33,
+    "recomputed": 9.33,
+    "status": "matches arithmetic"
+  }
+]

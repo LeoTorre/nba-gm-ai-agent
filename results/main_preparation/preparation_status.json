@@ -1,0 +1,24 @@
+{
+  "verified_selected_bases": 50,
+  "source_register_rows": 53,
+  "excluded_duplicate": 1,
+  "unresolved_date_conflicts": 2,
+  "main_case_views": 200,
+  "main_planned_decisions": 620,
+  "main_decisions_executed": 0,
+  "main_launched": false,
+  "student_manual_checks_completed": 0,
+  "key_audit": {
+    "generating_script": "src/prepare_main_review.py audit_key",
+    "cases": 200,
+    "source_rows": 1216,
+    "existing_key_cells_recomputed": 564,
+    "mismatches": 0,
+    "arithmetic": "Python Decimal addition from raw Advanced.csv values; separate from original prepared-table float computation",
+    "Advanced_sha256": "bae5d07639311301353f18abcde1b2582d21b0caed394a04fbe7a3b253277002",
+    "Player_Season_Info_sha256": "3e1aadae42322b0eacef078d436cd61de0ad0e8e4ee8fa8aecb568dbd90d2b12",
+    "limits": "Independent implementation/recomputation, not independent data or a human manual check. Source statistic itself not independently re-estimated. Missing WS on an existing season is an error, not zero."
+  },
+  "public_case_view_history_rows": 1596,
+  "status": "Prepared candidate; pilot availability and final approval remain blocking"
+}

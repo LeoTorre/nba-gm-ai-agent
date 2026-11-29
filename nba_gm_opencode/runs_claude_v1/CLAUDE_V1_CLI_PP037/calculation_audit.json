@@ -1,0 +1,52 @@
+[
+  {
+    "expression": "sum([0, 0.7, 0.2])",
+    "value": 0.9,
+    "recomputed": 0.8999999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.4 - sum([0, 0.7, 0.2])",
+    "value": 0.5,
+    "recomputed": 0.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1.2, 1.6, 1.4])",
+    "value": 1.4,
+    "recomputed": 1.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "min([1.2, 1.6, 1.4])",
+    "value": 1.2,
+    "recomputed": 1.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.4 / 986 * 48",
+    "value": 0.0682,
+    "recomputed": 0.06815415821501014,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([0, 0.7, 0.2]) / sum([622, 241, 429]) * 48",
+    "value": 0.0334,
+    "recomputed": 0.03343653250773994,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([-0.3, -0.2, 0])",
+    "value": -0.5,
+    "recomputed": -0.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "986 - 1619",
+    "value": -633,
+    "recomputed": -633,
+    "status": "matches arithmetic"
+  }
+]

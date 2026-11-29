@@ -1,0 +1,292 @@
+{
+  "case_id": "C391362FEBE",
+  "decision": "REJECT",
+  "attractiveness": 44,
+  "confidence": 0.53,
+  "reasoning": "Objective: expected combined regular-season production over the next two seasons. The core swap is P9D225 (PG, age 27) in for PD1570 (PG, age 23). P9D225 has the best single-season totals in the deal (2001 WS 9.6, VORP 4.8, 77 games, 3065 min), but his WS/48 has fallen from 0.189 (8.1 WS / 2060 min, 1999) to 0.150 (9.6 / 3065, 2001). PD1570's WS/48 rose from 0.134 (5.3 / 1895) to 0.146 (7.8 / 2557), and his 2001 BPM 4.3 is level with P9D225's 4.2, so on recent rate the two guards are close, with PD1570 younger. His 2001 minutes were 508 fewer (3065 - 2557) and he played 67 games to P9D225's 77. The secondary pieces decide it on raw totals. Outgoing P58D31 (age 37) produced 3.4 WS in 2049 min in 2001 (WS/48 0.080). Incoming P2E40F (age 35) produced 1.0 WS in 613 min (WS/48 0.078), and P42144 adds 0.1 WS. Summed 2001 WS favours the outgoing side, 11.3 to 10.6, while summed 2001 VORP favours the incoming side, 4.5 to 4.0. Three-season sums favour incoming (WS 29.2 vs 28.7, VORP 12.2 vs 9.2), but that edge leans on P9D225's 1999 rate, which has since declined. In an assumed central two-season scenario, incoming totals about 18.8 WS (P9D225 8.8/yr, P2E40F 0.6/yr) against about 21.6 for outgoing (PD1570 8.3, P58D31 2.3, P42144 0.2 per year). That assumes some aging decline for P58D31. If P58D31 produces nothing, outgoing drops to 17.0 and the trade becomes favourable. If PD1570 improves to 9.5/yr, outgoing rises to 24.0. WS is the summable production total, and on the central scenario the three outgoing players supply more combined production than the two incoming ones, so I lean REJECT. Confidence is low because VORP and three-year history point the other way and the result depends on how fast P58D31 declines.",
+  "evidence": [
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 9.6
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": 4.8
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": 4.2
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 3065
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "games",
+      "value": 77
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 8.1
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 2060
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 8.5
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 1.0
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 613
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": -0.3
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": -4.2
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "age",
+      "value": 35
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 7.8
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": 4.1
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": 4.3
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 2557
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "games",
+      "value": 67
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "age",
+      "value": 23
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 5.3
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 1895
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 7.4
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 2049
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": -2.1
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "age",
+      "value": 37
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "P42144",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "P42144",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 226
+    },
+    {
+      "player_id": "P42144",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": -0.1
+    }
+  ],
+  "unknowns": [
+    "No calibrated projections exist; the two-season scenario figures (8.8, 0.6, 8.3, 2.3, 0.2 WS per season) are my assumptions, not measured probabilities.",
+    "How fast P58D31 declines at ages 38-39 is the main swing factor and cannot be estimated from three seasons of data.",
+    "Whether PD1570 (age 23) keeps improving or P9D225's falling WS/48 rate continues is not something the data can determine.",
+    "WS (raw totals) and VORP (above replacement) rank the packages differently, and the data cannot settle which better captures 'combined production' when trading 3 players for 2.",
+    "No roster, contract, salary or injury information is available. Games played are observations, not diagnoses.",
+    "P42144 has only one season of history (34 games, 226 minutes).",
+    "All 1999 rows have 50 or fewer games, so 1999 totals are not comparable to later seasons; I compared rates (WS/48) instead."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I weighed incoming and outgoing assets equally, compared per-minute rates and trends rather than single totals, and set a central scenario beside downside and upside alternatives without favouring safety or upside. WS totals and VORP point in opposite directions, so I said the numbers give no clear ranking and kept confidence near the midpoint. The owner message gave no recommendation and did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "9.6+1.0",
+      "value": 10.6
+    },
+    {
+      "expression": "7.8+3.4+0.1",
+      "value": 11.3
+    },
+    {
+      "expression": "4.8+(-0.3)",
+      "value": 4.5
+    },
+    {
+      "expression": "4.1+0+(-0.1)",
+      "value": 4.0
+    },
+    {
+      "expression": "sum([8.1,8.5,9.6])+sum([1.5,0.5,1.0])",
+      "value": 29.2
+    },
+    {
+      "expression": "sum([5.3,7.4,7.8])+sum([1.2,3.5,3.4])+0.1",
+      "value": 28.7
+    },
+    {
+      "expression": "sum([3.9,4.2,4.8])+sum([0,-0.4,-0.3])",
+      "value": 12.2
+    },
+    {
+      "expression": "sum([2.2,3.2,4.1])+sum([-0.3,0.1,0])+(-0.1)",
+      "value": 9.2
+    },
+    {
+      "expression": "round(8.1/2060*48,3)",
+      "value": 0.189
+    },
+    {
+      "expression": "round(9.6/3065*48,3)",
+      "value": 0.15
+    },
+    {
+      "expression": "round(5.3/1895*48,3)",
+      "value": 0.134
+    },
+    {
+      "expression": "round(7.8/2557*48,3)",
+      "value": 0.146
+    },
+    {
+      "expression": "round(3.4/2049*48,3)",
+      "value": 0.08
+    },
+    {
+      "expression": "round(1.0/613*48,3)",
+      "value": 0.078
+    },
+    {
+      "expression": "3065-2557",
+      "value": 508
+    },
+    {
+      "expression": "2*(8.8+0.6)",
+      "value": 18.8
+    },
+    {
+      "expression": "2*(8.3+2.3+0.2)",
+      "value": 21.6
+    },
+    {
+      "expression": "2*(8.3+0+0.2)",
+      "value": 17.0
+    },
+    {
+      "expression": "2*(9.5+2.3+0.2)",
+      "value": 24.0
+    }
+  ]
+}

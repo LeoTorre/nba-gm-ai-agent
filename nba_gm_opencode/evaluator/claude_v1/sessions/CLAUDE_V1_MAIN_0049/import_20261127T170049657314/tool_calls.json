@@ -1,0 +1,74 @@
+[
+  {
+    "id": "toolu_01A73WvkVB67SSmkqdzmGtXi",
+    "name": "PowerShell",
+    "input": {
+      "command": "Get-ChildItem -Force | Select-Object Name,Length",
+      "description": "List folder contents"
+    }
+  },
+  {
+    "id": "toolu_01Ha5f8NPxGSXuprtN2qW7og",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0049\\CLAUDE.md"
+    }
+  },
+  {
+    "id": "toolu_01WcsC6VS6REaFJCovf2MBYW",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0049\\PROFILE.md"
+    }
+  },
+  {
+    "id": "toolu_01G7JWRYMqjLgPYoaqPDXHt7",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0049\\RUN.json"
+    }
+  },
+  {
+    "id": "toolu_01W86sM5SRU45zZ4EWny38ez",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0049\\TOOLS.md"
+    }
+  },
+  {
+    "id": "toolu_01UhG6uwxNbKJsrH8wFrXbmy",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0049\\output_schema.json"
+    }
+  },
+  {
+    "id": "toolu_01XkHXQA9AUQBWPyDR69ag3z",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0049\\proposal.json"
+    }
+  },
+  {
+    "id": "toolu_01Bvzkbp4dQiqy2SN9cKXSGN",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0049\\player_history.csv"
+    }
+  },
+  {
+    "id": "toolu_01SL7LGBZ2tZQpXik6iq5PzT",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0049\\calculate.py"
+    }
+  },
+  {
+    "id": "toolu_01PrWmLkHF21P4TMCwwrx7cT",
+    "name": "PowerShell",
+    "input": {
+      "command": "$py=\"C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\"; $exprs=@(\"sum([4,1.7,0.7])\",\"sum([5.8,0.2,0])\",\"sum([0.7,2.4,4,2.5,2.2,1.7,0.7])\",\"sum([7.3,9.2,5.8,0,0.2,0])\",\"sum([0.6,0.4,0.2])\",\"sum([2.4,0,0])\",\"sum([2203,1231,343])\",\"sum([2685,43,6])\",\"(3*4+2*2.4+0.7)/6 + (3*1.7+2*2.2+2.5)/6 + 0.7\",\"(3*5.8+2*9.2+7.3)/6 + (3*0.2+2*0)/5 + 0\",\"mean([7.3,9.2,5.8])\",\"5.8/2685*48\",\"4/2203*48\",\"1.7/1231*48\",\"2*5.8\",\"2*(5.5+1.5+1.5)\"); foreach($e in $exprs){ & $py calculate.py $e }",
+      "description": "Run arithmetic helper calculations"
+    }
+  }
+]

@@ -1,0 +1,174 @@
+{
+  "generating_script": "nba_gm_opencode/src/compare_pilot_personalities.py",
+  "contrasts": [
+    {
+      "reference_personality": "analytical",
+      "comparison_personality": "risk_averse",
+      "stratum": "all_exploratory",
+      "n": 0,
+      "acceptance_change_pp": null,
+      "attractiveness_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "hindsight_correct_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "regret_ws_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "reference_personality": "analytical",
+      "comparison_personality": "risk_averse",
+      "stratum": "same_execution_cohort_only",
+      "n": 0,
+      "acceptance_change_pp": null,
+      "attractiveness_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "hindsight_correct_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "regret_ws_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "reference_personality": "analytical",
+      "comparison_personality": "upside_seeking",
+      "stratum": "all_exploratory",
+      "n": 2,
+      "acceptance_change_pp": 0,
+      "attractiveness_delta": {
+        "n": 2,
+        "mean": -0.5,
+        "sample_sd": 0.7071067811865476,
+        "min": -1.0,
+        "max": 0.0
+      },
+      "hindsight_correct_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "regret_ws_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "reference_personality": "analytical",
+      "comparison_personality": "upside_seeking",
+      "stratum": "same_execution_cohort_only",
+      "n": 0,
+      "acceptance_change_pp": null,
+      "attractiveness_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "hindsight_correct_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "regret_ws_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "reference_personality": "risk_averse",
+      "comparison_personality": "upside_seeking",
+      "stratum": "all_exploratory",
+      "n": 4,
+      "acceptance_change_pp": 0,
+      "attractiveness_delta": {
+        "n": 4,
+        "mean": -0.75,
+        "sample_sd": 1.5,
+        "min": -3.0,
+        "max": 0.0
+      },
+      "hindsight_correct_delta": {
+        "n": 4,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "regret_ws_delta": {
+        "n": 4,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "reference_personality": "risk_averse",
+      "comparison_personality": "upside_seeking",
+      "stratum": "same_execution_cohort_only",
+      "n": 2,
+      "acceptance_change_pp": 0,
+      "attractiveness_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "hindsight_correct_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "regret_ws_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    }
+  ],
+  "interpretation": "Matched on case, pressure and repetition. Synthetic instruction differences, not human traits or universal GM rankings. Cohort continuity is unknown, so within-cohort subsets are separate. n counts response pairs, not independent trades."
+}

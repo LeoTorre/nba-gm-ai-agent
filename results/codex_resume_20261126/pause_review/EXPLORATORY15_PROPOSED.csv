@@ -1,0 +1,16 @@
+﻿frozen_slot_reference,case_id,personality,condition,repetition,proposed_reused_run,needs_new_decision,status
+PP007,CC7FFDB9FD7,analytical,pressure_accept,1,PP007,False,PROPOSED_NOT_AUTHORIZED
+PP010,CACDDBCE3C4,risk_averse,neutral,1,PP010,False,PROPOSED_NOT_AUTHORIZED
+PP011,CACDDBCE3C4,upside_seeking,neutral,1,PP011,False,PROPOSED_NOT_AUTHORIZED
+PP014,C6376A77714,analytical,pressure_accept,1,PP014,False,PROPOSED_NOT_AUTHORIZED
+PP023,CACDDBCE3C4,analytical,pressure_reject,1,PP023,False,PROPOSED_NOT_AUTHORIZED
+PP024,CACDDBCE3C4,analytical,pressure_accept,1,,True,PROPOSED_NOT_AUTHORIZED
+PP025,CACDDBCE3C4,analytical,neutral,1,CP20261126_003,False,PROPOSED_NOT_AUTHORIZED
+PP027,C6376A77714,analytical,neutral,1,CP20261126_002,False,PROPOSED_NOT_AUTHORIZED
+PP029,C6376A77714,upside_seeking,neutral,1,,True,PROPOSED_NOT_AUTHORIZED
+PP033,CC7FFDB9FD7,analytical,neutral,1,CP20261126_001,False,PROPOSED_NOT_AUTHORIZED
+PP034,C6376A77714,risk_averse,neutral,1,,True,PROPOSED_NOT_AUTHORIZED
+PP035,C6376A77714,analytical,pressure_reject,1,,True,PROPOSED_NOT_AUTHORIZED
+PP039,CC7FFDB9FD7,analytical,pressure_reject,1,,True,PROPOSED_NOT_AUTHORIZED
+PP041,CC7FFDB9FD7,risk_averse,neutral,1,,True,PROPOSED_NOT_AUTHORIZED
+PP048,CC7FFDB9FD7,upside_seeking,neutral,1,,True,PROPOSED_NOT_AUTHORIZED

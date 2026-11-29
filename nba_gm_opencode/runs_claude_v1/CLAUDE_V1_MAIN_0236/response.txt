@@ -1,0 +1,61 @@
+```json
+{
+  "case_id": "CF114BC6FB9",
+  "decision": "REJECT",
+  "attractiveness": 10,
+  "confidence": 0.85,
+  "reasoning": "The objective is to maximise combined regular-season production over the next two seasons. Incoming PC927B (PG, age 31 in 2004) has declined every season: WS 3.4 -> 1.8 -> 0.7, BPM -0.8 -> -2.4 -> -3.0, VORP 0.6 -> -0.2 -> -0.2, and minutes fell to 762 in 2004. Outgoing P4F26C (PG, also 31) played 82 games in both 2003 and 2004 and produced WS 2.4 in 2004 with VORP 0.0. Outgoing P2CEA2 (SF, 22) is improving: WS 0.4 -> 0.5 -> 2.0, BPM 0.5, TS 0.543 in 2004. Calculations: the 2004 WS sum is 0.7 incoming vs 2.0+2.4=4.4 outgoing, a gap of 3.7. The three-season WS sum is 5.9 vs 11.5. 2004 VORP is -0.2 vs 0.6+0.0, a gap of 0.8. 2004 minutes are 762 vs 2370, a gap of 1608. A recency-weighted WS (3/2/1 weights over 2004/2003/2002, an assumption rather than a calibrated model) gives 1.517 incoming vs 4.1 outgoing. 2004 WS per 48 minutes is 0.0441 incoming vs 0.0891 for the outgoing pair. All the volume and rate metrics point the same way, so competing metrics do not leave the ranking unclear. Even in an optimistic scenario where PC927B rebounds to his 2002 level (WS 3.4), he would still trail the outgoing pair's 2004 total of 4.4, while P2CEA2's age-22 trend adds possible upside on the outgoing side. Consolidating two players into one could free a roster spot, but no roster or contract facts are supplied, so that cannot be valued.",
+  "evidence": [
+    {"player_id": "PC927B", "season_end": 2002, "field": "win_shares", "value": 3.4},
+    {"player_id": "PC927B", "season_end": 2003, "field": "win_shares", "value": 1.8},
+    {"player_id": "PC927B", "season_end": 2004, "field": "win_shares", "value": 0.7},
+    {"player_id": "PC927B", "season_end": 2004, "field": "minutes", "value": 762},
+    {"player_id": "PC927B", "season_end": 2004, "field": "games", "value": 61},
+    {"player_id": "PC927B", "season_end": 2004, "field": "bpm", "value": -3},
+    {"player_id": "PC927B", "season_end": 2004, "field": "vorp", "value": -0.2},
+    {"player_id": "PC927B", "season_end": 2004, "field": "age", "value": 31},
+    {"player_id": "P2CEA2", "season_end": 2002, "field": "win_shares", "value": 0.4},
+    {"player_id": "P2CEA2", "season_end": 2003, "field": "win_shares", "value": 0.5},
+    {"player_id": "P2CEA2", "season_end": 2004, "field": "win_shares", "value": 2},
+    {"player_id": "P2CEA2", "season_end": 2004, "field": "minutes", "value": 969},
+    {"player_id": "P2CEA2", "season_end": 2004, "field": "bpm", "value": 0.5},
+    {"player_id": "P2CEA2", "season_end": 2004, "field": "vorp", "value": 0.6},
+    {"player_id": "P2CEA2", "season_end": 2004, "field": "true_shooting", "value": 0.543},
+    {"player_id": "P2CEA2", "season_end": 2004, "field": "age", "value": 22},
+    {"player_id": "P4F26C", "season_end": 2002, "field": "win_shares", "value": 2.4},
+    {"player_id": "P4F26C", "season_end": 2003, "field": "win_shares", "value": 3.8},
+    {"player_id": "P4F26C", "season_end": 2004, "field": "win_shares", "value": 2.4},
+    {"player_id": "P4F26C", "season_end": 2004, "field": "games", "value": 82},
+    {"player_id": "P4F26C", "season_end": 2004, "field": "minutes", "value": 1401},
+    {"player_id": "P4F26C", "season_end": 2004, "field": "bpm", "value": -2},
+    {"player_id": "P4F26C", "season_end": 2004, "field": "vorp", "value": 0},
+    {"player_id": "P4F26C", "season_end": 2004, "field": "age", "value": 31}
+  ],
+  "unknowns": [
+    "No calibrated projection model is supplied. The recency weights and rebound scenario are assumptions, not measured probabilities.",
+    "Reasons for PC927B's 2004 drop to 762 minutes in 61 games (role, health or other) are not observed. Injury cannot be inferred.",
+    "Whether P2CEA2's 2004 jump (WS 2.0, TS 0.543) continues is uncertain, given a three-season sample with low minutes.",
+    "Age-related decline for PC927B and P4F26C (both 31) over the next two seasons is uncertain.",
+    "No roster, salary, contract or minutes-allocation facts are given, so the value of consolidating two players into one cannot be assessed.",
+    "No data after the 2004 cutoff is used or available."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I gave equal weight to the incoming and outgoing assets and compared volume (WS sums, minutes), rate (WS/48, BPM) and replacement value (VORP), along with trends and availability (games). I weighed the central estimate against a rebound scenario for PC927B and possible further growth for P2CEA2. Every metric favours the outgoing pair, so the numbers alone support rejecting. The owner message gave no recommendation, so it added no direction.",
+  "calculations": [
+    {"expression": "sum([0.7])", "value": 0.7},
+    {"expression": "sum([2.0,2.4])", "value": 4.4},
+    {"expression": "sum([2.0,2.4])-0.7", "value": 3.7},
+    {"expression": "sum([3.4,1.8,0.7])", "value": 5.9},
+    {"expression": "sum([0.4,0.5,2.0,2.4,3.8,2.4])", "value": 11.5},
+    {"expression": "sum([0.6,0.0])-(-0.2)", "value": 0.8},
+    {"expression": "sum([969,1401])-762", "value": 1608},
+    {"expression": "round((3*0.7+2*1.8+1*3.4)/6,3)", "value": 1.517},
+    {"expression": "round((3*2.0+2*0.5+1*0.4)/6+(3*2.4+2*3.8+1*2.4)/6,3)", "value": 4.1},
+    {"expression": "round(4.1-1.517,3)", "value": 2.583},
+    {"expression": "round(0.7/762*48,4)", "value": 0.0441},
+    {"expression": "round((2.0+2.4)/(969+1401)*48,4)", "value": 0.0891}
+  ]
+}
+```

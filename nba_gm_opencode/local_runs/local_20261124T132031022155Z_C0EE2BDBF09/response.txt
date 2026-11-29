@@ -1,0 +1,130 @@
+{
+  "decision": {
+    "case_id": "C0EE2BDBF09",
+    "decision": "ACCEPT",
+    "attractiveness": 79.6667,
+    "confidence": 0.25,
+    "reasoning": "Offline mean_available_3 baseline: projected incoming 18.8000 and outgoing 12.8667 two-season WS; gain 5.9333. Evidence entries refer to player_history.csv. Reject ties by convention. Confidence is a fixed uncalibrated placeholder; age, games and BPM are displayed for review but do not change this baseline.",
+    "evidence": [
+      {
+        "player_id": "PF4BF5",
+        "season_end": 1998,
+        "field": "win_shares",
+        "value": 10.2
+      },
+      {
+        "player_id": "PF4BF5",
+        "season_end": 1999,
+        "field": "win_shares",
+        "value": 7.3
+      },
+      {
+        "player_id": "PF4BF5",
+        "season_end": 2000,
+        "field": "win_shares",
+        "value": 10.7
+      },
+      {
+        "player_id": "PB6D8C",
+        "season_end": 1998,
+        "field": "win_shares",
+        "value": 2.9
+      },
+      {
+        "player_id": "PB6D8C",
+        "season_end": 1999,
+        "field": "win_shares",
+        "value": 3.6
+      },
+      {
+        "player_id": "PB6D8C",
+        "season_end": 2000,
+        "field": "win_shares",
+        "value": 5.6
+      },
+      {
+        "player_id": "PBCE88",
+        "season_end": 2000,
+        "field": "win_shares",
+        "value": 2.4
+      }
+    ],
+    "unknowns": [
+      "Historical names and source URLs are withheld. Do not identify players from memory.",
+      "No verified at-date roster, salaries, contract terms, injury diagnoses or salary-cap model are supplied. Do not invent them.",
+      "This is a controlled asset evaluation; no causal counterfactual team-win forecast is supported.",
+      "Availability and performance statistics are observations, not certainty about future injuries or development.",
+      "Persistence is an unvalidated forecast, not future knowledge or causal team benefit.",
+      "Attractiveness = clipped 50 + 5 * projected WS gain; it is not a probability.",
+      "Optional synthetic bonus valued at zero; real draft assets are unsupported.",
+      "No owner-pressure response, roster fit, salary legality or GM preference model."
+    ]
+  },
+  "trace": {
+    "method": "mean_available_3",
+    "source": "player_history.csv",
+    "history_rows_read": 7,
+    "history_rows_used": 7,
+    "players": [
+      {
+        "direction": "incoming",
+        "player_id": "PF4BF5",
+        "seasons_used": [
+          1998,
+          1999,
+          2000
+        ],
+        "observed_ws": [
+          10.2,
+          7.3,
+          10.7
+        ],
+        "projected_two_season_ws": 18.8,
+        "latest_age": "27",
+        "latest_games": "74",
+        "latest_bpm": "5.4",
+        "missing_ws_rows_excluded": 0
+      },
+      {
+        "direction": "outgoing",
+        "player_id": "PB6D8C",
+        "seasons_used": [
+          1998,
+          1999,
+          2000
+        ],
+        "observed_ws": [
+          2.9,
+          3.6,
+          5.6
+        ],
+        "projected_two_season_ws": 8.066666666666666,
+        "latest_age": "25",
+        "latest_games": "81",
+        "latest_bpm": "1.8",
+        "missing_ws_rows_excluded": 0
+      },
+      {
+        "direction": "outgoing",
+        "player_id": "PBCE88",
+        "seasons_used": [
+          2000
+        ],
+        "observed_ws": [
+          2.4
+        ],
+        "projected_two_season_ws": 4.8,
+        "latest_age": "25",
+        "latest_games": "82",
+        "latest_bpm": "-0.8",
+        "missing_ws_rows_excluded": 0
+      }
+    ],
+    "package_totals": {
+      "incoming": 18.8,
+      "outgoing": 12.866666666666667
+    },
+    "projected_gain_ws": 5.933333333333334,
+    "model_call": false
+  }
+}

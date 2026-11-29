@@ -1,0 +1,116 @@
+[
+  {
+    "expression": "9.6+1.0",
+    "value": 10.6,
+    "recomputed": 10.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "7.8+3.4+0.1",
+    "value": 11.3,
+    "recomputed": 11.299999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4.8+(-0.3)",
+    "value": 4.5,
+    "recomputed": 4.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4.1+0+(-0.1)",
+    "value": 4.0,
+    "recomputed": 3.9999999999999996,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([8.1,8.5,9.6])+sum([1.5,0.5,1.0])",
+    "value": 29.2,
+    "recomputed": 29.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([5.3,7.4,7.8])+sum([1.2,3.5,3.4])+0.1",
+    "value": 28.7,
+    "recomputed": 28.700000000000003,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([3.9,4.2,4.8])+sum([0,-0.4,-0.3])",
+    "value": 12.2,
+    "recomputed": 12.200000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2.2,3.2,4.1])+sum([-0.3,0.1,0])+(-0.1)",
+    "value": 9.2,
+    "recomputed": 9.200000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(8.1/2060*48,3)",
+    "value": 0.189,
+    "recomputed": 0.189,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(9.6/3065*48,3)",
+    "value": 0.15,
+    "recomputed": 0.15,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(5.3/1895*48,3)",
+    "value": 0.134,
+    "recomputed": 0.134,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(7.8/2557*48,3)",
+    "value": 0.146,
+    "recomputed": 0.146,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(3.4/2049*48,3)",
+    "value": 0.08,
+    "recomputed": 0.08,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1.0/613*48,3)",
+    "value": 0.078,
+    "recomputed": 0.078,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "3065-2557",
+    "value": 508,
+    "recomputed": 508,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(8.8+0.6)",
+    "value": 18.8,
+    "recomputed": 18.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(8.3+2.3+0.2)",
+    "value": 21.6,
+    "recomputed": 21.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(8.3+0+0.2)",
+    "value": 17.0,
+    "recomputed": 17.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(9.5+2.3+0.2)",
+    "value": 24.0,
+    "recomputed": 24.0,
+    "status": "matches arithmetic"
+  }
+]

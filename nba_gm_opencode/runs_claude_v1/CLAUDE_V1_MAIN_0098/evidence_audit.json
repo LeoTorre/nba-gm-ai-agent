@@ -1,0 +1,162 @@
+[
+  {
+    "player_id": "PFE871",
+    "season_end": 1977,
+    "field": "age",
+    "value": 26,
+    "actual": "26",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PFE871",
+    "season_end": 1977,
+    "field": "games",
+    "value": 81,
+    "actual": "81",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PFE871",
+    "season_end": 1977,
+    "field": "minutes",
+    "value": 2947,
+    "actual": "2947",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PFE871",
+    "season_end": 1977,
+    "field": "win_shares",
+    "value": 4.7,
+    "actual": "4.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PFE871",
+    "season_end": 1977,
+    "field": "bpm",
+    "value": 1.6,
+    "actual": "1.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PFE871",
+    "season_end": 1977,
+    "field": "vorp",
+    "value": 2.7,
+    "actual": "2.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PFE871",
+    "season_end": 1977,
+    "field": "true_shooting",
+    "value": 0.46,
+    "actual": "0.46",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PFE871",
+    "season_end": 1977,
+    "field": "assists_per_game",
+    "value": 8.5,
+    "actual": "8.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE91AD",
+    "season_end": 1976,
+    "field": "games",
+    "value": 78,
+    "actual": "78",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE91AD",
+    "season_end": 1976,
+    "field": "minutes",
+    "value": 1898,
+    "actual": "1898",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE91AD",
+    "season_end": 1976,
+    "field": "win_shares",
+    "value": 2.8,
+    "actual": "2.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE91AD",
+    "season_end": 1976,
+    "field": "bpm",
+    "value": -1.6,
+    "actual": "-1.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE91AD",
+    "season_end": 1976,
+    "field": "vorp",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE91AD",
+    "season_end": 1977,
+    "field": "age",
+    "value": 24,
+    "actual": "24",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE91AD",
+    "season_end": 1977,
+    "field": "games",
+    "value": 79,
+    "actual": "79",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE91AD",
+    "season_end": 1977,
+    "field": "minutes",
+    "value": 2005,
+    "actual": "2005",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE91AD",
+    "season_end": 1977,
+    "field": "win_shares",
+    "value": 5.3,
+    "actual": "5.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE91AD",
+    "season_end": 1977,
+    "field": "bpm",
+    "value": 0.5,
+    "actual": "0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE91AD",
+    "season_end": 1977,
+    "field": "vorp",
+    "value": 1.3,
+    "actual": "1.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE91AD",
+    "season_end": 1977,
+    "field": "true_shooting",
+    "value": 0.557,
+    "actual": "0.557",
+    "status": "matches source"
+  }
+]

@@ -1,0 +1,280 @@
+{
+  "case_id": "C1AE86A07E6",
+  "decision": "REJECT",
+  "attractiveness": 38,
+  "confidence": 0.6,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Central production estimates are near-equal: 3-year WS totals are 9.4 incoming (PF2A91: 0.8, 5.9, 2.7) vs 10.3 outgoing (P2B2BF: 2.6, 4.8, 2.9), and recency-weighted (3-2-1) WS per season is 3.45 vs 3.48. Career-window WS/48 is also close (0.0963 vs 0.0950, from WS totals over 4683 and 5203 minutes). VORP sums slightly favour incoming (2.5 vs 2.0), and incoming's 2-season mean WS (4.3 vs 3.85) is higher only because of the 5.9 WS 1976 season. The tie-breaking evidence points against the trade: in the most recent season (1977) incoming's WS/48 was 0.0743 vs outgoing's 0.1004 (2.7 WS in 1745 min vs 2.9 WS in 1386 min), incoming's BPM fell from 0.7 to -0.6 (change -1.3) and TS from 0.516 to 0.494, and incoming will be 33-34 in the evaluated window, while outgoing will be 28-29. Observed availability is 150 games (11, 81, 58) for incoming vs 235 (73, 81, 81) for outgoing. Outgoing also declined in 1977 (minutes 2150 to 1386, BPM 0.1 to -0.7, change -0.8), so the edge is modest. On balance, the central two-season production estimate slightly favours keeping P2B2BF, and the downside scenario (age-related decline plus lower availability) is more pronounced for the incoming player, while the upside scenario (incoming repeats 1976's 5.9 WS) depends on a season that his most recent data does not support.",
+  "evidence": [
+    {
+      "player_id": "PF2A91",
+      "season_end": 1975,
+      "field": "win_shares",
+      "value": 0.8
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1976,
+      "field": "win_shares",
+      "value": 5.9
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1977,
+      "field": "win_shares",
+      "value": 2.7
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1975,
+      "field": "games",
+      "value": 11
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1976,
+      "field": "games",
+      "value": 81
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1977,
+      "field": "games",
+      "value": 58
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1975,
+      "field": "minutes",
+      "value": 380
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1976,
+      "field": "minutes",
+      "value": 2558
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1977,
+      "field": "minutes",
+      "value": 1745
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1976,
+      "field": "bpm",
+      "value": 0.7
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1977,
+      "field": "bpm",
+      "value": -0.6
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1976,
+      "field": "true_shooting",
+      "value": 0.516
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1977,
+      "field": "true_shooting",
+      "value": 0.494
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1975,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1976,
+      "field": "vorp",
+      "value": 1.7
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1977,
+      "field": "vorp",
+      "value": 0.6
+    },
+    {
+      "player_id": "PF2A91",
+      "season_end": 1977,
+      "field": "age",
+      "value": 32
+    },
+    {
+      "player_id": "P2B2BF",
+      "season_end": 1975,
+      "field": "win_shares",
+      "value": 2.6
+    },
+    {
+      "player_id": "P2B2BF",
+      "season_end": 1976,
+      "field": "win_shares",
+      "value": 4.8
+    },
+    {
+      "player_id": "P2B2BF",
+      "season_end": 1977,
+      "field": "win_shares",
+      "value": 2.9
+    },
+    {
+      "player_id": "P2B2BF",
+      "season_end": 1975,
+      "field": "games",
+      "value": 73
+    },
+    {
+      "player_id": "P2B2BF",
+      "season_end": 1976,
+      "field": "games",
+      "value": 81
+    },
+    {
+      "player_id": "P2B2BF",
+      "season_end": 1977,
+      "field": "games",
+      "value": 81
+    },
+    {
+      "player_id": "P2B2BF",
+      "season_end": 1975,
+      "field": "minutes",
+      "value": 1667
+    },
+    {
+      "player_id": "P2B2BF",
+      "season_end": 1976,
+      "field": "minutes",
+      "value": 2150
+    },
+    {
+      "player_id": "P2B2BF",
+      "season_end": 1977,
+      "field": "minutes",
+      "value": 1386
+    },
+    {
+      "player_id": "P2B2BF",
+      "season_end": 1976,
+      "field": "bpm",
+      "value": 0.1
+    },
+    {
+      "player_id": "P2B2BF",
+      "season_end": 1977,
+      "field": "bpm",
+      "value": -0.7
+    },
+    {
+      "player_id": "P2B2BF",
+      "season_end": 1975,
+      "field": "vorp",
+      "value": 0.5
+    },
+    {
+      "player_id": "P2B2BF",
+      "season_end": 1976,
+      "field": "vorp",
+      "value": 1.1
+    },
+    {
+      "player_id": "P2B2BF",
+      "season_end": 1977,
+      "field": "vorp",
+      "value": 0.4
+    },
+    {
+      "player_id": "P2B2BF",
+      "season_end": 1977,
+      "field": "age",
+      "value": 27
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection distribution; the scenario ranges for age-related decline (incoming age 33-34 in the window) and prime-age stability (outgoing 28-29) are assumptions, not measured probabilities.",
+    "Reasons for PF2A91's 11 games in 1975 and 58 in 1977 are unknown; these are observations, not injury diagnoses.",
+    "Reason for P2B2BF's minutes drop (2150 to 1386) while playing 81 games in 1977 is unknown (role, depth chart or performance).",
+    "No usage_pct data (blank for all rows); treated as missing, not zero.",
+    "No roster fit, positional need (SG incoming vs SF outgoing), contract, salary or team-context data are supplied.",
+    "Central estimates are close (weighted WS 3.45 vs 3.48; career WS/48 0.0963 vs 0.0950), so the data cannot cleanly rank the two players; the decision rests on recency, age and availability tie-breakers.",
+    "No identity recognition was used; players were evaluated only from the anonymised local data."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I gave equal weight to both players' central production estimates (WS totals, weighted WS, WS/48, VORP) and to the downside and upside scenarios, without leaning toward safety or upside. The central numbers come out nearly tied, so I said so explicitly. The decision then rests on observed recency trends (1977 WS/48 0.0743 vs 0.1004, incoming BPM change -1.3 vs -0.8), on age (32 vs 27) and on availability (150 vs 235 games). Because these are imperfect signals, confidence is moderate.",
+  "calculations": [
+    {
+      "expression": "sum([0.8,5.9,2.7])",
+      "value": 9.4
+    },
+    {
+      "expression": "sum([2.6,4.8,2.9])",
+      "value": 10.3
+    },
+    {
+      "expression": "(3*2.7+2*5.9+1*0.8)/6",
+      "value": 3.45
+    },
+    {
+      "expression": "(3*2.9+2*4.8+1*2.6)/6",
+      "value": 3.4833
+    },
+    {
+      "expression": "round(2.7/1745*48,4)",
+      "value": 0.0743
+    },
+    {
+      "expression": "round(2.9/1386*48,4)",
+      "value": 0.1004
+    },
+    {
+      "expression": "round(sum([0.8,5.9,2.7])/sum([380,2558,1745])*48,4)",
+      "value": 0.0963
+    },
+    {
+      "expression": "round(sum([2.6,4.8,2.9])/sum([1667,2150,1386])*48,4)",
+      "value": 0.095
+    },
+    {
+      "expression": "sum([11,81,58])",
+      "value": 150
+    },
+    {
+      "expression": "sum([73,81,81])",
+      "value": 235
+    },
+    {
+      "expression": "mean([5.9,2.7])",
+      "value": 4.3
+    },
+    {
+      "expression": "mean([4.8,2.9])",
+      "value": 3.85
+    },
+    {
+      "expression": "-0.6-0.7",
+      "value": -1.3
+    },
+    {
+      "expression": "-0.7-0.1",
+      "value": -0.8
+    },
+    {
+      "expression": "sum([0.2,1.7,0.6])",
+      "value": 2.5
+    },
+    {
+      "expression": "sum([0.5,1.1,0.4])",
+      "value": 2.0
+    }
+  ]
+}

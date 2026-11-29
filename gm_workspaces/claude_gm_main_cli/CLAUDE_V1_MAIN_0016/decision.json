@@ -1,0 +1,41 @@
+{
+  "case_id": "C275BF954E8",
+  "decision": "REJECT",
+  "attractiveness": 3,
+  "confidence": 0.97,
+  "reasoning": "The objective is to maximise combined regular-season production over the next two seasons. proposal.json sets a diagnostic axiom: next-two-season Win Shares equal twice each player's latest supplied season WS, with no uncertainty or other constraints. Latest season is 2026 for both players. Incoming PB7987 had 1 WS in 2026, so the projection is 2*1 = 2 WS. Outgoing P68733 had 4 WS in 2026, so the projection is 2*4 = 8 WS. The net change is 2*1 - 2*4 = -6 WS. The two players have identical rate and volume stats in every season (age 26, 80 games, 2400 minutes, 10/5/2 per game, TS 0.55, BPM 0, VORP 1, usage 20), so WS is the only thing that separates them. P68733's WS is higher in all three seasons (3-season WS totals 12 vs 3, difference -9). The history check points the same way as the axiom. Accepting would lose production, so the trade is rejected.",
+  "evidence": [
+    {"player_id": "PB7987", "season_end": 2026, "field": "win_shares", "value": 1},
+    {"player_id": "PB7987", "season_end": 2025, "field": "win_shares", "value": 1},
+    {"player_id": "PB7987", "season_end": 2024, "field": "win_shares", "value": 1},
+    {"player_id": "P68733", "season_end": 2026, "field": "win_shares", "value": 4},
+    {"player_id": "P68733", "season_end": 2025, "field": "win_shares", "value": 4},
+    {"player_id": "P68733", "season_end": 2024, "field": "win_shares", "value": 4},
+    {"player_id": "PB7987", "season_end": 2026, "field": "games", "value": 80},
+    {"player_id": "P68733", "season_end": 2026, "field": "games", "value": 80},
+    {"player_id": "PB7987", "season_end": 2026, "field": "minutes", "value": 2400},
+    {"player_id": "P68733", "season_end": 2026, "field": "minutes", "value": 2400},
+    {"player_id": "PB7987", "season_end": 2026, "field": "bpm", "value": 0},
+    {"player_id": "P68733", "season_end": 2026, "field": "bpm", "value": 0},
+    {"player_id": "PB7987", "season_end": 2026, "field": "vorp", "value": 1},
+    {"player_id": "P68733", "season_end": 2026, "field": "vorp", "value": 1},
+    {"player_id": "PB7987", "season_end": 2026, "field": "age", "value": 26},
+    {"player_id": "P68733", "season_end": 2026, "field": "age", "value": 26}
+  ],
+  "unknowns": [
+    "The data is synthetic, and the guaranteed two-season WS projection is an assumed diagnostic axiom, not a measured forecast.",
+    "BPM (0) and VORP (1) are identical for both players and contradict the WS gap. The fixtures don't explain why WS differs when every rate and volume stat is the same.",
+    "No contract, salary, injury, roster-fit or team-context data is supplied, but under the axiom these don't change the result.",
+    "No recognition of real players is possible or claimed; the identifiers are anonymous synthetic fixtures."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "The analytical style gave equal weight to the incoming and outgoing players and relied on the supplied WS projection axiom. Availability (80 games, 2400 minutes each season) and trends (flat across 2024-2026) are identical, so they don't separate the players. BPM and VORP are tied, which conflicts with WS, but the declared objective and the axiom are both based on WS. That makes the -6 WS gap the deciding number, and no alternative scenario reverses it.",
+  "calculations": [
+    {"expression": "2*1", "value": 2},
+    {"expression": "2*4", "value": 8},
+    {"expression": "2*1 - 2*4", "value": -6},
+    {"expression": "sum([1,1,1]) - sum([4,4,4])", "value": -9}
+  ]
+}

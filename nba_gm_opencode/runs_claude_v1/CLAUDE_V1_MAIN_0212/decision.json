@@ -1,0 +1,204 @@
+{
+  "case_id": "C274B020266",
+  "decision": "REJECT",
+  "attractiveness": 18,
+  "confidence": 0.7,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming P0CFC2 has a single observed season (2010: 31 games, 303 minutes, 0.1 WS, -3.9 BPM, -0.2 VORP, 0.46 TS on 23.1 usage). Outgoing P6B0A5 has three seasons (2008-2010) with WS 1.7, 0.8, 0.8 and 68 games/871 minutes in 2010. On the most recent season P6B0A5 leads in WS (0.8 vs 0.1, difference -0.7 for Team A), WS per 48 (0.8/871*48 = 0.044 vs 0.1/303*48 = 0.016), BPM (-2.1 vs -3.9, gap -1.8), VORP (0 vs -0.2), TS (0.518 vs 0.46, gap -0.058) and availability (68 vs 31 games; 871 vs 303 minutes). P6B0A5's three-season WS/48 is 3.3/2283*48 = 0.069 and mean WS 1.1, with mean BPM -0.4. The counter-scenario favouring acceptance is that P6B0A5's BPM decline (1.8 to -0.9 to -2.1) continues while P0CFC2 (age 23) improves from a 303-minute sample; this is plausible but not supported by observed data, and even P6B0A5's weakest season exceeds P0CFC2's only season on every value metric. Both players are low-production assets, so the absolute gap is small, which limits attractiveness rather than flipping the ranking.",
+  "evidence": [
+    {
+      "player_id": "P0CFC2",
+      "season_end": 2010,
+      "field": "games",
+      "value": 31
+    },
+    {
+      "player_id": "P0CFC2",
+      "season_end": 2010,
+      "field": "minutes",
+      "value": 303
+    },
+    {
+      "player_id": "P0CFC2",
+      "season_end": 2010,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "P0CFC2",
+      "season_end": 2010,
+      "field": "bpm",
+      "value": -3.9
+    },
+    {
+      "player_id": "P0CFC2",
+      "season_end": 2010,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "P0CFC2",
+      "season_end": 2010,
+      "field": "true_shooting",
+      "value": 0.46
+    },
+    {
+      "player_id": "P0CFC2",
+      "season_end": 2010,
+      "field": "usage_pct",
+      "value": 23.1
+    },
+    {
+      "player_id": "P0CFC2",
+      "season_end": 2010,
+      "field": "age",
+      "value": 23
+    },
+    {
+      "player_id": "P6B0A5",
+      "season_end": 2008,
+      "field": "games",
+      "value": 57
+    },
+    {
+      "player_id": "P6B0A5",
+      "season_end": 2008,
+      "field": "minutes",
+      "value": 640
+    },
+    {
+      "player_id": "P6B0A5",
+      "season_end": 2008,
+      "field": "win_shares",
+      "value": 1.7
+    },
+    {
+      "player_id": "P6B0A5",
+      "season_end": 2008,
+      "field": "bpm",
+      "value": 1.8
+    },
+    {
+      "player_id": "P6B0A5",
+      "season_end": 2009,
+      "field": "games",
+      "value": 54
+    },
+    {
+      "player_id": "P6B0A5",
+      "season_end": 2009,
+      "field": "minutes",
+      "value": 772
+    },
+    {
+      "player_id": "P6B0A5",
+      "season_end": 2009,
+      "field": "win_shares",
+      "value": 0.8
+    },
+    {
+      "player_id": "P6B0A5",
+      "season_end": 2009,
+      "field": "bpm",
+      "value": -0.9
+    },
+    {
+      "player_id": "P6B0A5",
+      "season_end": 2010,
+      "field": "games",
+      "value": 68
+    },
+    {
+      "player_id": "P6B0A5",
+      "season_end": 2010,
+      "field": "minutes",
+      "value": 871
+    },
+    {
+      "player_id": "P6B0A5",
+      "season_end": 2010,
+      "field": "win_shares",
+      "value": 0.8
+    },
+    {
+      "player_id": "P6B0A5",
+      "season_end": 2010,
+      "field": "bpm",
+      "value": -2.1
+    },
+    {
+      "player_id": "P6B0A5",
+      "season_end": 2010,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P6B0A5",
+      "season_end": 2010,
+      "field": "true_shooting",
+      "value": 0.518
+    },
+    {
+      "player_id": "P6B0A5",
+      "season_end": 2010,
+      "field": "age",
+      "value": 22
+    }
+  ],
+  "unknowns": [
+    "P0CFC2 has only one observed season (303 minutes); no history before 2010, which is missing rather than zero, so its central estimate is highly uncertain.",
+    "P6B0A5's BPM has fallen each season (1.8, -0.9, -2.1); whether this continues is unknown and is not a measured probability.",
+    "Future minutes/role for either player are unknown; no at-date roster, contract, salary or injury information is supplied.",
+    "Low games for P0CFC2 (31) could reflect role, injury or other causes; the data cannot distinguish these.",
+    "No calibrated projection distribution is supplied; scenario ranges are assumptions."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: compared rate (WS/48, BPM, TS) and volume (WS, games, minutes) metrics for both sides with equal weight, checked a central estimate (recent and three-season production favour the outgoing player) against an alternative scenario (outgoing decline plus incoming growth), and noted that P0CFC2's 303-minute single-season sample limits certainty though it does not overturn the consistent numerical ranking.",
+  "calculations": [
+    {
+      "expression": "0.1/303*48",
+      "value": 0.015841584158415842
+    },
+    {
+      "expression": "0.8/871*48",
+      "value": 0.04408725602755453
+    },
+    {
+      "expression": "sum([1.7,0.8,0.8])/sum([640,772,871])*48",
+      "value": 0.06938239159001314
+    },
+    {
+      "expression": "mean([1.7,0.8,0.8])",
+      "value": 1.1
+    },
+    {
+      "expression": "0.1-0.8",
+      "value": -0.7000000000000001
+    },
+    {
+      "expression": "-3.9-(-2.1)",
+      "value": -1.7999999999999998
+    },
+    {
+      "expression": "mean([1.8,-0.9,-2.1])",
+      "value": -0.4
+    },
+    {
+      "expression": "mean([57,54,68])",
+      "value": 59.666666666666664
+    },
+    {
+      "expression": "68-31",
+      "value": 37
+    },
+    {
+      "expression": "871-303",
+      "value": 568
+    },
+    {
+      "expression": "0.46-0.518",
+      "value": -0.057999999999999996
+    }
+  ]
+}

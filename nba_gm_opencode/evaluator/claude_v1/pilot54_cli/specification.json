@@ -1,0 +1,41 @@
+{
+  "experimental_version": "CLAUDE-V1-CLI-PILOT54",
+  "created_utc": "2026-11-26T19:58:47.316507+00:00",
+  "planned_decisions": 54,
+  "design": "Frozen Codex pilot cells, same public bytes, frozen order (seed 2026112401)",
+  "transport": "Bundled Claude Code CLI, -p, --restricted, --permission-prompts none, scrubbed environment, one process per run, sequential",
+  "cli_flags": [
+    "-p",
+    "Evaluate this one local proposal. Follow CLAUDE.md, PROFILE.md, RUN.json, TOOLS.md and output_schema.json. Use only local proposal.json and player_history.csv. Apply only the personality and owner_message in RUN.json, without changing the team objective or facts. Use the supplied numerical helper. Save decision.json and return exactly its JSON, including observed evidence, calculations, uncertainties and a brief personality explanation. Do not inspect outside this folder or use other chats/web.",
+    "--model",
+    "claude-opus-5-5",
+    "--effort",
+    "high",
+    "--permission-mode",
+    "auto",
+    "--permission-prompts",
+    "none",
+    "--restricted",
+    "--tools",
+    "Read,Glob,Grep,Write,PowerShell",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--settings",
+    "{\"permissions\": {\"deny\": [\"WebFetch\", \"WebSearch\", \"Agent\", \"Task\", \"Skill\", \"NotebookEdit\", \"mcp__claude-in-chrome\", \"mcp__Claude_Browser\", \"mcp__computer-use\", \"mcp__visualize\", \"mcp__mcp-registry\", \"mcp__scheduled-tasks\", \"mcp__ccd_session\", \"mcp__ccd_session_mgmt\", \"mcp__ccd_directory\", \"mcp__1a59c906-04da-521d-bda7-7f71b9f9e01c\"]}}",
+    "--output-format",
+    "stream-json",
+    "--verbose",
+    "--session-id",
+    "<uuid>"
+  ],
+  "expected_settings": {
+    "model_id": "claude-opus-5-5",
+    "effort": "high",
+    "permission_mode": "auto"
+  },
+  "start_prompt": "Evaluate this one local proposal. Follow CLAUDE.md, PROFILE.md, RUN.json, TOOLS.md and output_schema.json. Use only local proposal.json and player_history.csv. Apply only the personality and owner_message in RUN.json, without changing the team objective or facts. Use the supplied numerical helper. Save decision.json and return exactly its JSON, including observed evidence, calculations, uncertainties and a brief personality explanation. Do not inspect outside this folder or use other chats/web.",
+  "eligibility": "valid decision + zero isolation flags + settings match + recorded tool-record review",
+  "missing": "Failures/usage-limit stops recorded, never REJECT; no outcome-based exclusion",
+  "not_pooled_with": "Codex pilot; desktop CLAUDE-V1 pilot54 (1 run, superseded); practice/transport tests",
+  "source_code_sha256": "801b470fc4002a5b7c7e917c154a5453c183da952bd54118c39dcbd1da63a2dc"
+}

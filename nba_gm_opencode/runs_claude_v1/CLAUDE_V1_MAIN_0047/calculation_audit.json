@@ -1,0 +1,100 @@
+[
+  {
+    "expression": "2.1+1.2",
+    "value": 3.3,
+    "recomputed": 3.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.3",
+    "value": 0.3,
+    "recomputed": 0.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "5.3+2.7",
+    "value": 8.0,
+    "recomputed": 8.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(5.3+2.1+2.7+1.2)-(4.9+0.3)",
+    "value": 6.1,
+    "recomputed": 6.1000000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([5.3,2.1])",
+    "value": 3.7,
+    "recomputed": 3.7,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([2.8,2.7,1.2])",
+    "value": 2.2333,
+    "recomputed": 2.2333333333333334,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "mean([2.1,4.9,0.3])",
+    "value": 2.4333,
+    "recomputed": 2.4333333333333336,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "round(5.3/1839*48,4)",
+    "value": 0.1383,
+    "recomputed": 0.1383,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2.1/978*48,4)",
+    "value": 0.1031,
+    "recomputed": 0.1031,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.9/2579*48,4)",
+    "value": 0.0912,
+    "recomputed": 0.0912,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(0.3/1317*48,4)",
+    "value": 0.0109,
+    "recomputed": 0.0109,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1.2/949*48,4)",
+    "value": 0.0607,
+    "recomputed": 0.0607,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.7+0.9-0.3-0.3",
+    "value": 2.0,
+    "recomputed": 2.0000000000000004,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.6+0",
+    "value": 1.6,
+    "recomputed": 1.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "978+949",
+    "value": 1927,
+    "recomputed": 1927,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2579+1317",
+    "value": 3896,
+    "recomputed": 3896,
+    "status": "matches arithmetic"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "expression": "sum([0.8,0.1])",
+    "value": 0.9,
+    "recomputed": 0.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2.4,1.6])",
+    "value": 4.0,
+    "recomputed": 4.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([53,20,44])",
+    "value": 39,
+    "recomputed": 39,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([67,72,72])",
+    "value": 70.33333333333333,
+    "recomputed": 70.33333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.6-0.1",
+    "value": 1.5,
+    "recomputed": 1.5,
+    "status": "matches arithmetic"
+  }
+]

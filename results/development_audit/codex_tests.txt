@@ -1,0 +1,13 @@
+test_baseline_cannot_be_imported_as_genuine_and_failure_is_retained (__main__.CodexWorkflowTests.test_baseline_cannot_be_imported_as_genuine_and_failure_is_retained) ... ok
+test_binary_transport_roundtrips_calculator_and_inputs (__main__.CodexWorkflowTests.test_binary_transport_roundtrips_calculator_and_inputs) ... ok
+test_evidence_contradiction_and_missing_are_distinct (__main__.CodexWorkflowTests.test_evidence_contradiction_and_missing_are_distinct) ... ok
+test_incomplete_pressure_pairs_are_not_effects (__main__.CodexWorkflowTests.test_incomplete_pressure_pairs_are_not_effects) ... ok
+test_json_failures_not_rejections (__main__.CodexWorkflowTests.test_json_failures_not_rejections) ... ok
+test_matched_conditions_have_identical_data_and_tools (__main__.CodexWorkflowTests.test_matched_conditions_have_identical_data_and_tools) ... ok
+test_modified_input_rejected (__main__.CodexWorkflowTests.test_modified_input_rejected) ... ok
+test_test_set_and_context_reuse_rejected (__main__.CodexWorkflowTests.test_test_set_and_context_reuse_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.430s
+
+OK

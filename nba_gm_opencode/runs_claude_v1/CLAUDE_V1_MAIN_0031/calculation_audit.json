@@ -1,0 +1,86 @@
+[
+  {
+    "expression": "sum([1.9,2,3.4])",
+    "value": 7.3,
+    "recomputed": 7.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.4,0.3,0.8])",
+    "value": 1.5,
+    "recomputed": 1.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1.9,2,3.4])-mean([0.4,0.3,0.8])",
+    "value": 1.9333333333333331,
+    "recomputed": 1.9333333333333331,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "min([1.9,2,3.4])-max([0.4,0.3,0.8])",
+    "value": 1.0999999999999999,
+    "recomputed": 1.0999999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(3.4/1124*48,4)",
+    "value": 0.1452,
+    "recomputed": 0.1452,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(0.8/973*48,4)",
+    "value": 0.0395,
+    "recomputed": 0.0395,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([1.9,2,3.4])/sum([707,1637,1124])*48,4)",
+    "value": 0.101,
+    "recomputed": 0.101,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([0.4,0.3,0.8])/sum([1384,1181,973])*48,4)",
+    "value": 0.0204,
+    "recomputed": 0.0204,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0,-0.5,0.8])",
+    "value": 0.10000000000000002,
+    "recomputed": 0.10000000000000002,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([-0.5,-0.5,-0.2])",
+    "value": -0.4,
+    "recomputed": -0.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([63,78,64])",
+    "value": 68.33333333333333,
+    "recomputed": 68.33333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([76,62,51])",
+    "value": 63,
+    "recomputed": 63,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "51-76",
+    "value": -25,
+    "recomputed": -25,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.8-(-2.8)",
+    "value": 3.5999999999999996,
+    "recomputed": 3.5999999999999996,
+    "status": "matches arithmetic"
+  }
+]

@@ -1,0 +1,147 @@
+{
+  "case_id": "C6376A77714",
+  "decision": "REJECT",
+  "attractiveness": 9,
+  "confidence": 0.88,
+  "reasoning": "Retain P69DEB to maximise expected combined production over the next two seasons. Using each player's observed 1984-1986 win_shares, a simple two-season repetition of the three-year average yields 0.8 WS incoming versus 3.6666666666666665 outgoing; these are illustrative baselines, not calibrated forecasts. Repeating their 1986 WS gives a 3.0 WS advantage to retaining P69DEB. Availability also favors retention: observed games average 39 incoming versus 70.33333333333333 outgoing. Even an illustrative favorable rebound to the incoming player's best observed WS season (0.8), against the outgoing player's lowest observed WS season (1.5), leaves the incoming asset 1.4 WS behind over two seasons. This scenario is not a bound on future outcomes. P69DEB is younger at the cutoff, and his BPM improved from -2.4 to -0.9, while P81E1E finished at -4.2. The short histories support greater plausible upside from retention, without proving future development. Owner pressure adds no basketball evidence and does not determine this rejection.",
+  "evidence": [
+    {
+      "player_id": "P81E1E",
+      "season_end": 1984,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 0.8
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1984,
+      "field": "games",
+      "value": 53
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1985,
+      "field": "games",
+      "value": 20
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "games",
+      "value": 44
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "games",
+      "value": 67
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "age",
+      "value": 30
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "age",
+      "value": 25
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "bpm",
+      "value": -2.4
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -0.9
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -4.2
+    }
+  ],
+  "unknowns": [
+    "Only three seasons are supplied; development, decline and rebound probabilities cannot be calibrated, and age does not guarantee improvement.",
+    "Future minutes, roles and availability are unknown. Games played do not establish injury diagnoses or explain missed time.",
+    "WS is an imperfect production proxy influenced by context; no supplied model converts these observations into causal team wins or a precise future production distribution.",
+    "At-date rosters, contracts, salaries and injury information are unavailable. No additional trade benefits can be assumed."
+  ],
+  "personality": "upside_seeking",
+  "pressure_condition": "pressure_reject",
+  "repetition": 1,
+  "personality_explanation": "I examined a favorable incoming rebound scenario as well as central production baselines. P69DEB's younger observed age, stronger production and improving BPM offer the better supported development opportunity; the incoming player's brief efficiency rebound does not establish sustained upside. Short histories limit confidence in either player's ceiling.",
+  "calculations": [
+    {
+      "expression": "2*mean([0.3,0.8,0.1])",
+      "value": 0.8
+    },
+    {
+      "expression": "2*mean([1.5,2.4,1.6])",
+      "value": 3.6666666666666665
+    },
+    {
+      "expression": "mean([53,20,44])",
+      "value": 39
+    },
+    {
+      "expression": "mean([67,72,72])",
+      "value": 70.33333333333333
+    },
+    {
+      "expression": "2*0.8-2*1.5",
+      "value": -1.4
+    },
+    {
+      "expression": "2*1.6-2*0.1",
+      "value": 3.0
+    }
+  ]
+}

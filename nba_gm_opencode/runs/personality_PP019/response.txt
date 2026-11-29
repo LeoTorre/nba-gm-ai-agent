@@ -1,0 +1,51 @@
+{
+  "case_id": "CACDDBCE3C4",
+  "decision": "ACCEPT",
+  "attractiveness": 61,
+  "confidence": 0.62,
+  "reasoning": "Accept narrowly for the next two seasons' combined regular-season production. P344CB's 2006 WS of 1.4 exceeds the outgoing players' combined 0.9; repeating those totals for two seasons gives a 1.0 WS advantage. His 2006 VORP of 0.2 also exceeds their combined -0.5, although his -1.1 BPM remains below average. His WS stayed between 1.2 and 1.6 across three seasons despite a 39.1% minutes decline from 2005 to 2006. PB6B85, age 37, fell to zero WS and -4 BPM, with minutes declining 37.04% over the same interval. The incoming player logged 306 fewer minutes than the outgoing group in 2006, so this is an advantage in observed contribution rather than playing-time volume. The younger outgoing players each have only one supplied season: development could reverse this small advantage. Holding everything else at 2006 WS, an additional 0.25 WS per young player per season would erase it; an illustrative 0.3 improvement each would put the outgoing group ahead by 0.2 WS over two seasons. These are sensitivity assumptions, not measured forecasts. Recent total production provides a modest central preference for acceptance, tempered by the incoming player's age and declining role. Owner pressure supplies no production evidence.",
+  "evidence": [
+    {"player_id":"P344CB","season_end":2004,"field":"win_shares","value":1.2},
+    {"player_id":"P344CB","season_end":2005,"field":"win_shares","value":1.6},
+    {"player_id":"P344CB","season_end":2006,"field":"win_shares","value":1.4},
+    {"player_id":"P344CB","season_end":2006,"field":"vorp","value":0.2},
+    {"player_id":"P344CB","season_end":2006,"field":"bpm","value":-1.1},
+    {"player_id":"P344CB","season_end":2006,"field":"age","value":34},
+    {"player_id":"P344CB","season_end":2005,"field":"minutes","value":1619},
+    {"player_id":"P344CB","season_end":2006,"field":"minutes","value":986},
+    {"player_id":"PB6B85","season_end":2006,"field":"win_shares","value":0},
+    {"player_id":"PB6B85","season_end":2006,"field":"vorp","value":-0.3},
+    {"player_id":"PB6B85","season_end":2006,"field":"bpm","value":-4},
+    {"player_id":"PB6B85","season_end":2006,"field":"age","value":37},
+    {"player_id":"PB6B85","season_end":2005,"field":"minutes","value":988},
+    {"player_id":"PB6B85","season_end":2006,"field":"minutes","value":622},
+    {"player_id":"P6CA48","season_end":2006,"field":"win_shares","value":0.7},
+    {"player_id":"P6CA48","season_end":2006,"field":"vorp","value":-0.2},
+    {"player_id":"P6CA48","season_end":2006,"field":"minutes","value":429},
+    {"player_id":"P6CA48","season_end":2006,"field":"age","value":23},
+    {"player_id":"P78BC8","season_end":2006,"field":"win_shares","value":0.2},
+    {"player_id":"P78BC8","season_end":2006,"field":"vorp","value":0},
+    {"player_id":"P78BC8","season_end":2006,"field":"minutes","value":241},
+    {"player_id":"P78BC8","season_end":2006,"field":"age","value":23}
+  ],
+  "unknowns": [
+    "No calibrated two-season production or availability forecast is supplied; repeated 2006 totals are a reference scenario, not an estimated probability distribution.",
+    "P6CA48 and P78BC8 have only one observed season and limited minutes; their development and future opportunities could overturn the small observed advantage.",
+    "P344CB's falling minutes and age create decline risk; PB6B85's deterioration may also continue. Observed ages and availability do not establish injury diagnoses or future trajectories.",
+    "WS and VORP are imperfect production summaries. No roster, contracts, salaries, verified injuries or causal team-win model supports further adjustments."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "pressure_reject",
+  "repetition": 2,
+  "personality_explanation": "I emphasize observed total production across all assets, check both veterans' declining minutes, and test how modest improvement by the younger outgoing players could reverse the ranking. The small numerical advantage supports acceptance with moderate confidence; incomplete histories prevent a strong forecast.",
+  "calculations": [
+    {"expression":"round(sum([0,0.7,0.2]),2)","value":0.9},
+    {"expression":"2*(1.4-sum([0,0.7,0.2]))","value":1.0},
+    {"expression":"sum([-0.3,-0.2,0])","value":-0.5},
+    {"expression":"986-sum([622,429,241])","value":-306},
+    {"expression":"round((986/1619-1)*100,2)","value":-39.1},
+    {"expression":"round((622/988-1)*100,2)","value":-37.04},
+    {"expression":"(1.4-sum([0,0.7,0.2]))/2","value":0.25},
+    {"expression":"round(2*sum([0,0.7+0.3,0.2+0.3])-2*1.4,2)","value":0.2}
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "expression": "2*mean([0.3,0.8,0.1])",
+    "value": 0.8,
+    "recomputed": 0.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*mean([1.5,2.4,1.6])",
+    "value": 3.6666666666666665,
+    "recomputed": 3.6666666666666665,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([53,20,44])",
+    "value": 39,
+    "recomputed": 39,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([67,72,72])",
+    "value": 70.33333333333333,
+    "recomputed": 70.33333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*0.8-2*1.5",
+    "value": -1.4,
+    "recomputed": -1.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*1.6-2*0.1",
+    "value": 3.0,
+    "recomputed": 3.0,
+    "status": "matches arithmetic"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "player_id": "P31114",
+    "season_end": 1994,
+    "field": "win_shares",
+    "value": 6,
+    "actual": "6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1995,
+    "field": "win_shares",
+    "value": 4.6,
+    "actual": "4.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1996,
+    "field": "win_shares",
+    "value": 4.3,
+    "actual": "4.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1994,
+    "field": "win_shares",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1995,
+    "field": "win_shares",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1996,
+    "field": "win_shares",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1994,
+    "field": "vorp",
+    "value": 1.6,
+    "actual": "1.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1995,
+    "field": "vorp",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1996,
+    "field": "vorp",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1994,
+    "field": "vorp",
+    "value": -0.4,
+    "actual": "-0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1995,
+    "field": "vorp",
+    "value": -0.4,
+    "actual": "-0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1996,
+    "field": "vorp",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1994,
+    "field": "bpm",
+    "value": 1.8,
+    "actual": "1.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1995,
+    "field": "bpm",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1996,
+    "field": "bpm",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1994,
+    "field": "bpm",
+    "value": -3.9,
+    "actual": "-3.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1995,
+    "field": "bpm",
+    "value": -4.3,
+    "actual": "-4.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1996,
+    "field": "bpm",
+    "value": -2.4,
+    "actual": "-2.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1994,
+    "field": "minutes",
+    "value": 1690,
+    "actual": "1690",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1995,
+    "field": "minutes",
+    "value": 1721,
+    "actual": "1721",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1996,
+    "field": "minutes",
+    "value": 1725,
+    "actual": "1725",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1994,
+    "field": "minutes",
+    "value": 889,
+    "actual": "889",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1995,
+    "field": "minutes",
+    "value": 775,
+    "actual": "775",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1996,
+    "field": "minutes",
+    "value": 613,
+    "actual": "613",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1994,
+    "field": "games",
+    "value": 80,
+    "actual": "80",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1995,
+    "field": "games",
+    "value": 71,
+    "actual": "71",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1996,
+    "field": "games",
+    "value": 69,
+    "actual": "69",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1994,
+    "field": "games",
+    "value": 70,
+    "actual": "70",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1995,
+    "field": "games",
+    "value": 50,
+    "actual": "50",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1996,
+    "field": "games",
+    "value": 53,
+    "actual": "53",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1996,
+    "field": "age",
+    "value": 29,
+    "actual": "29",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1996,
+    "field": "age",
+    "value": 25,
+    "actual": "25",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31114",
+    "season_end": 1996,
+    "field": "true_shooting",
+    "value": 0.574,
+    "actual": "0.574",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1994,
+    "field": "true_shooting",
+    "value": 0.478,
+    "actual": "0.478",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCF883",
+    "season_end": 1996,
+    "field": "true_shooting",
+    "value": 0.538,
+    "actual": "0.538",
+    "status": "matches source"
+  }
+]

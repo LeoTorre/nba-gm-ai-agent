@@ -1,0 +1,98 @@
+[
+  {
+    "player_id": "PF4BF5",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 10.7,
+    "actual": "10.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF4BF5",
+    "season_end": 2000,
+    "field": "vorp",
+    "value": 5.2,
+    "actual": "5.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF4BF5",
+    "season_end": 2000,
+    "field": "bpm",
+    "value": 5.4,
+    "actual": "5.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF4BF5",
+    "season_end": 2000,
+    "field": "games",
+    "value": 74,
+    "actual": "74",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6D8C",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 5.6,
+    "actual": "5.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6D8C",
+    "season_end": 2000,
+    "field": "vorp",
+    "value": 1.9,
+    "actual": "1.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6D8C",
+    "season_end": 2000,
+    "field": "bpm",
+    "value": 1.8,
+    "actual": "1.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6D8C",
+    "season_end": 2000,
+    "field": "games",
+    "value": 81,
+    "actual": "81",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PBCE88",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 2.4,
+    "actual": "2.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PBCE88",
+    "season_end": 2000,
+    "field": "vorp",
+    "value": 0.5,
+    "actual": "0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PBCE88",
+    "season_end": 2000,
+    "field": "bpm",
+    "value": -0.8,
+    "actual": "-0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PBCE88",
+    "season_end": 2000,
+    "field": "games",
+    "value": 82,
+    "actual": "82",
+    "status": "matches source"
+  }
+]

@@ -1,0 +1,88 @@
+[
+  {
+    "expression": "sum([4,3.6,1.2])",
+    "value": 8.8,
+    "recomputed": 8.799999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "3.6+1.2",
+    "value": 4.8,
+    "recomputed": 4.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.4,1.6,0.3,0.2])",
+    "value": 3.5,
+    "recomputed": 3.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([3.6,2.7,-0.3])",
+    "value": 6.0,
+    "recomputed": 6.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.2/1259*48",
+    "value": 0.04575,
+    "recomputed": 0.04575059571088165,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "3.6/2266*48",
+    "value": 0.07626,
+    "recomputed": 0.0762577228596646,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([1.4,1.6,0.3,0.2])/sum([578,545,377,427])*48",
+    "value": 0.08718,
+    "recomputed": 0.08718214841722885,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([3.6,2.7,-0.3])/sum([1705,1007,76])*48",
+    "value": 0.1033,
+    "recomputed": 0.10329985652797705,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0,0.3,-0.1,0])",
+    "value": 0.2,
+    "recomputed": 0.19999999999999998,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.3,0.4,-0.2])",
+    "value": -0.1,
+    "recomputed": -0.09999999999999998,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.4,1.6])+sum([3.6,2.7])",
+    "value": 9.3,
+    "recomputed": 9.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.457-0.536",
+    "value": -0.079,
+    "recomputed": -0.07900000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1.2,3.6])",
+    "value": 2.4,
+    "recomputed": 2.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([3.5,6.0])",
+    "value": 4.75,
+    "recomputed": 4.75,
+    "status": "matches arithmetic"
+  }
+]

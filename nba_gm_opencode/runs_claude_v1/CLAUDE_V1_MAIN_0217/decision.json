@@ -1,0 +1,268 @@
+{
+  "case_id": "CCB78190222",
+  "decision": "REJECT",
+  "attractiveness": 44,
+  "confidence": 0.53,
+  "reasoning": "Objective: maximise combined regular-season production over the next two seasons; both players are age 27 in 2004 and appear to be marginal rotation bigs, so the trade is close and the metrics disagree. Arguments for incoming PBAB8A: 3-season WS total 7.0 (4.5+0.2+2.3) vs 3.5 (0.5+0.8+2.2) for outgoing P4522C; recency-weighted WS (3/2/1 weights on 2004/2003/2002) 1.97 vs 1.45; 3-season WS/48 0.110 vs 0.082; 2004 WS/48 0.177 (2.3 WS in 625 min, TS 0.605) vs 0.088 (2.2 WS in 1206 min); 150 vs 133 games over three seasons. Arguments for outgoing P4522C: the most recent two seasons give WS 3.0 vs 2.5; 2004 minutes 1206 vs 625 with a rising minutes trend (279, 575, 1206) against an irregular one for PBAB8A (2216, 223, 625); 2004 BPM -1.8 vs -4.0; minutes-weighted 3-season BPM -2.38 vs -2.58; 3-season VORP sum -0.2 vs -0.4. Most of PBAB8A's WS lead comes from the 2002 season (4.5 WS), which was followed by a 17-game, 0.2 WS season and a low-minute 2004 role; its 2004 WS/48 rests on only 625 minutes, and the box metrics for that season are poor. The 2004 WS totals are nearly equal (2.3 vs 2.2). The recent two-season window, the box-rate metrics and the role trend tilt slightly toward keeping P4522C, while the three-year WS view tilts toward PBAB8A. I judge the expected two-season production difference to be near zero to slightly negative for Team A, so I reject with low confidence. The data cannot clearly separate these players.",
+  "evidence": [
+    {
+      "player_id": "PBAB8A",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 4.5
+    },
+    {
+      "player_id": "PBAB8A",
+      "season_end": 2003,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "PBAB8A",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 2.3
+    },
+    {
+      "player_id": "PBAB8A",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 2216
+    },
+    {
+      "player_id": "PBAB8A",
+      "season_end": 2003,
+      "field": "minutes",
+      "value": 223
+    },
+    {
+      "player_id": "PBAB8A",
+      "season_end": 2004,
+      "field": "minutes",
+      "value": 625
+    },
+    {
+      "player_id": "PBAB8A",
+      "season_end": 2002,
+      "field": "games",
+      "value": 77
+    },
+    {
+      "player_id": "PBAB8A",
+      "season_end": 2003,
+      "field": "games",
+      "value": 17
+    },
+    {
+      "player_id": "PBAB8A",
+      "season_end": 2004,
+      "field": "games",
+      "value": 56
+    },
+    {
+      "player_id": "PBAB8A",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -2
+    },
+    {
+      "player_id": "PBAB8A",
+      "season_end": 2003,
+      "field": "bpm",
+      "value": -4.4
+    },
+    {
+      "player_id": "PBAB8A",
+      "season_end": 2004,
+      "field": "bpm",
+      "value": -4
+    },
+    {
+      "player_id": "PBAB8A",
+      "season_end": 2004,
+      "field": "vorp",
+      "value": -0.3
+    },
+    {
+      "player_id": "PBAB8A",
+      "season_end": 2004,
+      "field": "true_shooting",
+      "value": 0.605
+    },
+    {
+      "player_id": "PBAB8A",
+      "season_end": 2004,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "P4522C",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 0.5
+    },
+    {
+      "player_id": "P4522C",
+      "season_end": 2003,
+      "field": "win_shares",
+      "value": 0.8
+    },
+    {
+      "player_id": "P4522C",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 2.2
+    },
+    {
+      "player_id": "P4522C",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 279
+    },
+    {
+      "player_id": "P4522C",
+      "season_end": 2003,
+      "field": "minutes",
+      "value": 575
+    },
+    {
+      "player_id": "P4522C",
+      "season_end": 2004,
+      "field": "minutes",
+      "value": 1206
+    },
+    {
+      "player_id": "P4522C",
+      "season_end": 2002,
+      "field": "games",
+      "value": 15
+    },
+    {
+      "player_id": "P4522C",
+      "season_end": 2003,
+      "field": "games",
+      "value": 47
+    },
+    {
+      "player_id": "P4522C",
+      "season_end": 2004,
+      "field": "games",
+      "value": 71
+    },
+    {
+      "player_id": "P4522C",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -3
+    },
+    {
+      "player_id": "P4522C",
+      "season_end": 2003,
+      "field": "bpm",
+      "value": -3.3
+    },
+    {
+      "player_id": "P4522C",
+      "season_end": 2004,
+      "field": "bpm",
+      "value": -1.8
+    },
+    {
+      "player_id": "P4522C",
+      "season_end": 2004,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P4522C",
+      "season_end": 2004,
+      "field": "true_shooting",
+      "value": 0.521
+    },
+    {
+      "player_id": "P4522C",
+      "season_end": 2004,
+      "field": "age",
+      "value": 27
+    }
+  ],
+  "unknowns": [
+    "No contracts, salaries, roster context or minutes allocation for the next two seasons are supplied; future minutes for each player are the main driver of total production and are unknown.",
+    "The reason for PBAB8A's 17-game 2003 season and reduced 2004 role is not given; the games count is not an injury diagnosis.",
+    "PBAB8A's 2004 WS/48 (0.177) and TS (0.605) come from only 625 minutes and may be noisy.",
+    "WS and BPM/VORP rank the players in opposite directions; there is no calibrated projection to settle which metric predicts better here.",
+    "Scenario weights such as the 3/2/1 recency weighting are assumptions, not measured probabilities.",
+    "Only three seasons of history are available for each player; no data before 2002.",
+    "No recognition of the anonymised players is claimed or used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical style: I gave equal attention to both players across WS totals, rate metrics (WS/48, BPM), VORP, availability and trends, without favouring a safe or high-upside reading. The WS-based views favour the incoming player, while the recent-window WS, box metrics and minutes trend favour the outgoing player. Because the gap is small and the metrics conflict, the decision is a narrow REJECT with confidence just above even. The neutral owner message had no effect.",
+  "calculations": [
+    {
+      "expression": "sum([4.5,0.2,2.3])",
+      "value": 7.0
+    },
+    {
+      "expression": "sum([0.5,0.8,2.2])",
+      "value": 3.5
+    },
+    {
+      "expression": "sum([4.5,0.2,2.3])*48/sum([2216,223,625])",
+      "value": 0.10966057441253264
+    },
+    {
+      "expression": "sum([0.5,0.8,2.2])*48/sum([279,575,1206])",
+      "value": 0.08155339805825243
+    },
+    {
+      "expression": "(3*2.3+2*0.2+1*4.5)/6",
+      "value": 1.9666666666666668
+    },
+    {
+      "expression": "(3*2.2+2*0.8+1*0.5)/6",
+      "value": 1.4500000000000002
+    },
+    {
+      "expression": "sum([0.2,2.3])",
+      "value": 2.5
+    },
+    {
+      "expression": "sum([0.8,2.2])",
+      "value": 3.0
+    },
+    {
+      "expression": "2.3*48/625",
+      "value": 0.17664
+    },
+    {
+      "expression": "2.2*48/1206",
+      "value": 0.08756218905472637
+    },
+    {
+      "expression": "(-2*2216+-4.4*223+-4*625)/sum([2216,223,625])",
+      "value": -2.5826370757180155
+    },
+    {
+      "expression": "(-3*279+-3.3*575+-1.8*1206)/sum([279,575,1206])",
+      "value": -2.38121359223301
+    },
+    {
+      "expression": "sum([77,17,56])",
+      "value": 150
+    },
+    {
+      "expression": "sum([15,47,71])",
+      "value": 133
+    },
+    {
+      "expression": "sum([0,-0.1,-0.3])",
+      "value": -0.4
+    },
+    {
+      "expression": "sum([0,-0.2,0])",
+      "value": -0.2
+    }
+  ]
+}

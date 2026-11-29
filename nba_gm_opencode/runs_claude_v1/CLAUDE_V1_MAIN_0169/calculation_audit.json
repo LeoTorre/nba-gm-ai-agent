@@ -1,0 +1,74 @@
+[
+  {
+    "expression": "sum([3.6,3.9,0.6,1.2,2.8,1.5])",
+    "value": 13.6,
+    "recomputed": 13.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([6.9,5.5,2.3])",
+    "value": 14.7,
+    "recomputed": 14.7,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.6+1.5",
+    "value": 2.1,
+    "recomputed": 2.1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*0.6+2*3.9+1*3.6)/6+(3*1.5+2*2.8+1*1.2)/6",
+    "value": 4.083333333333333,
+    "recomputed": 4.083333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*2.3+2*5.5+1*6.9)/6",
+    "value": 4.133333333333333,
+    "recomputed": 4.133333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.1,1.0,-0.4,-0.3,-0.7,-0.9])",
+    "value": -0.2,
+    "recomputed": -0.1999999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.3,0.6,-0.2])",
+    "value": 1.7,
+    "recomputed": 1.7,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "-0.4+-0.9",
+    "value": -1.3,
+    "recomputed": -1.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1426+1420",
+    "value": 2846,
+    "recomputed": 2846,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((0.6+1.5)/(1426+1420)*48,4)",
+    "value": 0.0354,
+    "recomputed": 0.0354,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2.3/2016*48,4)",
+    "value": 0.0548,
+    "recomputed": 0.0548,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([-3.1,-4.5])",
+    "value": -3.8,
+    "recomputed": -3.8,
+    "status": "matches arithmetic"
+  }
+]

@@ -1,0 +1,2 @@
+# Official Google SDK; installed locally into .gemini_deps/, excluded from transfers.
+google-genai==3.6.1

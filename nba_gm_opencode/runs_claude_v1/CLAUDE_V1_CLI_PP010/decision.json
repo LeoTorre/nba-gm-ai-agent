@@ -1,0 +1,228 @@
+{
+  "case_id": "CACDDBCE3C4",
+  "decision": "ACCEPT",
+  "attractiveness": 56,
+  "confidence": 0.55,
+  "reasoning": "Objective: expected combined regular-season production over the next two seasons. Incoming P344CB produced positive WS in all three observed seasons (1.2, 1.6, 1.4; mean 1.4, min 1.2) with positive VORP each year (0.2, 0.4, 0.2) and BPM near -1 (mean -1.167). The three outgoing players' 2006 WS sum to 0.9 (0 + 0.2 + 0.7) against P344CB's 1.4 (difference +0.5), and their 2006 VORP sums to -0.5 against +0.2. On rate, P344CB's 2006 WS/48 is 0.068 (1.4 WS over 986 minutes), versus 0.033 for the outgoing group (0.9 WS over 1292 minutes). PB6B85 (age 37) has fallen from 5.3 to 0.8 to 0 WS, with BPM going 2.4 to -1 to -4, so that is the weakest outgoing asset. The two age-23 outgoing players together reach 0.064 WS/48 (0.9 WS over 670 minutes), almost the same rate as P344CB, but their BPMs (-1.8, -3.6) are worse. Each of them has only one short season (241 and 429 minutes), so the data can show neither their improvement nor their decline. Main downside for the incoming player: he is 34 and his minutes fell 633 (1619 to 986) while his per-game output dropped (11.1 to 5.5 PPG). An age-related decline over the two-season window is plausible. Even so, his three-season floor of 1.2 WS is above the outgoing group's observed 2006 total, and he played 65 games in 2006. On balance, the central estimate and the observed floor modestly favour accepting. This is not a strong edge, because the production levels are small and the young players' futures are uncertain. I did not recognise or use any player identity.",
+  "evidence": [
+    {
+      "player_id": "P344CB",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "P344CB",
+      "season_end": 2005,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P344CB",
+      "season_end": 2006,
+      "field": "win_shares",
+      "value": 1.4
+    },
+    {
+      "player_id": "P344CB",
+      "season_end": 2006,
+      "field": "minutes",
+      "value": 986
+    },
+    {
+      "player_id": "P344CB",
+      "season_end": 2005,
+      "field": "minutes",
+      "value": 1619
+    },
+    {
+      "player_id": "P344CB",
+      "season_end": 2006,
+      "field": "age",
+      "value": 34
+    },
+    {
+      "player_id": "P344CB",
+      "season_end": 2006,
+      "field": "games",
+      "value": 65
+    },
+    {
+      "player_id": "P344CB",
+      "season_end": 2006,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "P344CB",
+      "season_end": 2006,
+      "field": "bpm",
+      "value": -1.1
+    },
+    {
+      "player_id": "P344CB",
+      "season_end": 2006,
+      "field": "points_per_game",
+      "value": 5.5
+    },
+    {
+      "player_id": "P344CB",
+      "season_end": 2005,
+      "field": "points_per_game",
+      "value": 11.1
+    },
+    {
+      "player_id": "PB6B85",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 5.3
+    },
+    {
+      "player_id": "PB6B85",
+      "season_end": 2005,
+      "field": "win_shares",
+      "value": 0.8
+    },
+    {
+      "player_id": "PB6B85",
+      "season_end": 2006,
+      "field": "win_shares",
+      "value": 0
+    },
+    {
+      "player_id": "PB6B85",
+      "season_end": 2006,
+      "field": "bpm",
+      "value": -4
+    },
+    {
+      "player_id": "PB6B85",
+      "season_end": 2006,
+      "field": "vorp",
+      "value": -0.3
+    },
+    {
+      "player_id": "PB6B85",
+      "season_end": 2006,
+      "field": "age",
+      "value": 37
+    },
+    {
+      "player_id": "PB6B85",
+      "season_end": 2006,
+      "field": "minutes",
+      "value": 622
+    },
+    {
+      "player_id": "P78BC8",
+      "season_end": 2006,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "P78BC8",
+      "season_end": 2006,
+      "field": "minutes",
+      "value": 241
+    },
+    {
+      "player_id": "P78BC8",
+      "season_end": 2006,
+      "field": "bpm",
+      "value": -1.8
+    },
+    {
+      "player_id": "P78BC8",
+      "season_end": 2006,
+      "field": "age",
+      "value": 23
+    },
+    {
+      "player_id": "P6CA48",
+      "season_end": 2006,
+      "field": "win_shares",
+      "value": 0.7
+    },
+    {
+      "player_id": "P6CA48",
+      "season_end": 2006,
+      "field": "minutes",
+      "value": 429
+    },
+    {
+      "player_id": "P6CA48",
+      "season_end": 2006,
+      "field": "bpm",
+      "value": -3.6
+    },
+    {
+      "player_id": "P6CA48",
+      "season_end": 2006,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "P6CA48",
+      "season_end": 2006,
+      "field": "age",
+      "value": 23
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection of future production; the scenario reasoning is an assumption, not a measured probability.",
+    "P78BC8 and P6CA48 each have only one short observed season (241 and 429 minutes), so their two-season development or decline cannot be distinguished.",
+    "How fast the age-34 incoming player and the age-37 outgoing player will decline is not observable; minute and per-game drops are not injury diagnoses.",
+    "No at-date roster, role, contract, salary or injury data. How the freed roster minutes would be filled, and what that replacement production would be, is unmodelled.",
+    "The production magnitudes are small, so modest noise in any season could reverse the edge."
+  ],
+  "personality": "risk_averse",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I put the most weight on dependable production and downside exposure. P344CB has three seasons of positive WS (floor 1.2) and positive VORP, while the outgoing group's 2006 VORP is negative (-0.5 total). The main adverse scenario is P344CB's age-34 decline (minutes down 633). PB6B85's collapse to 0 WS limits what we give up on that side. The two young players' single short seasons are too thin to show whether they are a downside or an upside, so I kept confidence moderate rather than treating either outcome as certain.",
+  "calculations": [
+    {
+      "expression": "round(sum([0,0.2,0.7]),1)",
+      "value": 0.9
+    },
+    {
+      "expression": "sum([-0.3,0,-0.2])",
+      "value": -0.5
+    },
+    {
+      "expression": "1.4-sum([0,0.2,0.7])",
+      "value": 0.5
+    },
+    {
+      "expression": "mean([1.2,1.6,1.4])",
+      "value": 1.4
+    },
+    {
+      "expression": "min([1.2,1.6,1.4])",
+      "value": 1.2
+    },
+    {
+      "expression": "round(1.4/986*48,3)",
+      "value": 0.068
+    },
+    {
+      "expression": "round(sum([0,0.2,0.7])/sum([622,241,429])*48,3)",
+      "value": 0.033
+    },
+    {
+      "expression": "round(sum([0.2,0.7])/sum([241,429])*48,3)",
+      "value": 0.064
+    },
+    {
+      "expression": "round(mean([5.3,0.8,0]),3)",
+      "value": 2.033
+    },
+    {
+      "expression": "1619-986",
+      "value": 633
+    },
+    {
+      "expression": "round(mean([-1.4,-1,-1.1]),3)",
+      "value": -1.167
+    }
+  ]
+}

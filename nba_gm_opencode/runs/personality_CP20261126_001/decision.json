@@ -1,0 +1,174 @@
+{
+  "case_id": "CC7FFDB9FD7",
+  "decision": "ACCEPT",
+  "attractiveness": 65,
+  "confidence": 0.72,
+  "reasoning": "For the next two full regular seasons, PEF8BB has the stronger central production case, primarily through greater observed playing volume. Repeating each player's 1985-1986 mean win shares for two seasons gives 6.7 incoming versus 4.0 outgoing, a 2.7 advantage; repeating only 1986 gives a smaller 1.8 advantage. These are persistence scenarios, not calibrated forecasts. The calculations use PEF8BB win shares of 4.2 and 2.5 and P69DEB values of 2.4 and 1.6. Caution is substantial: using 1986 win shares and minutes, incoming WS per 48 minutes is 0.0686 versus 0.0707 outgoing; incoming BPM (-1.5 versus -0.9), VORP (0.2 versus 0.3), and true shooting (0.489 versus 0.502) also favor the outgoing player. Both lost minutes from 1985 to 1986, with the incoming decline larger (31.28% versus 17.35%, calculated from 2545 to 1749 and 1314 to 1086). Incoming games nevertheless remained higher, 78 versus 72. The higher-volume history supports acceptance, while the latest efficiency and role trends limit its attractiveness.",
+  "evidence": [
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "minutes",
+      "value": 1314
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "age",
+      "value": 25
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "minutes",
+      "value": 1086
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "true_shooting",
+      "value": 0.502
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -0.9
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "vorp",
+      "value": 0.3
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 4.2
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "minutes",
+      "value": 2545
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "games",
+      "value": 78
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "minutes",
+      "value": 1749
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "true_shooting",
+      "value": 0.489
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -1.5
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "vorp",
+      "value": 0.2
+    }
+  ],
+  "unknowns": [
+    "Future minutes, roles, availability and performance are unobserved; the larger incoming minutes decline has no supplied causal explanation.",
+    "Ages 27 incoming and 25 outgoing do not establish either future decline or improvement. Three seasons per player do not supply calibrated future probabilities.",
+    "WS, BPM and VORP give competing latest-season rankings; no single supplied metric fully defines player production.",
+    "Roster fit, contracts, salaries and injury diagnoses are unavailable; no causal team-win forecast is supported.",
+    "No player identity or remembered historical outcome was used; no specific identity was recognized."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I balanced total production and observed availability against per-minute efficiency and recent declines for both players. The numerical volume advantage supports acceptance, while conflicting 1986 metrics and uncertain future roles keep confidence moderate.",
+  "calculations": [
+    {
+      "expression": "2 * mean([4.2, 2.5])",
+      "value": 6.7
+    },
+    {
+      "expression": "2 * mean([2.4, 1.6])",
+      "value": 4.0
+    },
+    {
+      "expression": "2 * (mean([4.2, 2.5]) - mean([2.4, 1.6]))",
+      "value": 2.7
+    },
+    {
+      "expression": "round(2 * (2.5 - 1.6), 2)",
+      "value": 1.8
+    },
+    {
+      "expression": "round(48 * 2.5 / 1749, 4)",
+      "value": 0.0686
+    },
+    {
+      "expression": "round(48 * 1.6 / 1086, 4)",
+      "value": 0.0707
+    },
+    {
+      "expression": "round(100 * (1749 / 2545 - 1), 2)",
+      "value": -31.28
+    },
+    {
+      "expression": "round(100 * (1086 / 1314 - 1), 2)",
+      "value": -17.35
+    }
+  ]
+}

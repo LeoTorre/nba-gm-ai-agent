@@ -1,0 +1,45 @@
+{
+  "case_id": "C6376A77714",
+  "decision": "REJECT",
+  "attractiveness": 12,
+  "confidence": 0.9,
+  "reasoning": "Retain P69DEB to maximise expected production over the next two full seasons. His observed 1984-1986 win shares of 1.5, 2.4 and 1.6 exceed P81E1E's 0.3, 0.8 and 0.1 in every season, producing a cumulative 4.3 WS advantage. Repeating each player's three-season mean for two seasons gives illustrative totals of 3.67 versus 0.80 WS; these are uncalibrated persistence estimates, not measured forecasts or causal team wins. The latest-season WS gap is 1.5, and P69DEB's worst observed WS season exceeds P81E1E's best by 0.7. Games of 67, 72 and 72 versus 53, 20 and 44 imply a 31.33-game advantage in average observed availability. Latest BPM also favours P69DEB (-0.9 versus -4.2), although both are below average on this measure. P69DEB's latest scoring and WS declined from 1985, so dependable superiority is not guaranteed. Nevertheless, the incoming player's lower production, uneven participation and age 30 versus 25 provide no supported compensating advantage for this two-season objective.",
+  "evidence": [
+    {"player_id":"P69DEB","season_end":1984,"field":"win_shares","value":1.5},
+    {"player_id":"P69DEB","season_end":1985,"field":"win_shares","value":2.4},
+    {"player_id":"P69DEB","season_end":1986,"field":"win_shares","value":1.6},
+    {"player_id":"P81E1E","season_end":1984,"field":"win_shares","value":0.3},
+    {"player_id":"P81E1E","season_end":1985,"field":"win_shares","value":0.8},
+    {"player_id":"P81E1E","season_end":1986,"field":"win_shares","value":0.1},
+    {"player_id":"P69DEB","season_end":1984,"field":"games","value":67},
+    {"player_id":"P69DEB","season_end":1985,"field":"games","value":72},
+    {"player_id":"P69DEB","season_end":1986,"field":"games","value":72},
+    {"player_id":"P81E1E","season_end":1984,"field":"games","value":53},
+    {"player_id":"P81E1E","season_end":1985,"field":"games","value":20},
+    {"player_id":"P81E1E","season_end":1986,"field":"games","value":44},
+    {"player_id":"P69DEB","season_end":1986,"field":"bpm","value":-0.9},
+    {"player_id":"P81E1E","season_end":1986,"field":"bpm","value":-4.2},
+    {"player_id":"P69DEB","season_end":1985,"field":"points_per_game","value":9.3},
+    {"player_id":"P69DEB","season_end":1986,"field":"points_per_game","value":7.1},
+    {"player_id":"P69DEB","season_end":1986,"field":"age","value":25},
+    {"player_id":"P81E1E","season_end":1986,"field":"age","value":30}
+  ],
+  "unknowns": [
+    "Three observed seasons do not identify calibrated future production or downside probabilities; persistence estimates may fail.",
+    "Games played do not reveal injury diagnoses, reasons for absences, future health or future roles and minutes.",
+    "No verified roster fit, contract, salary or causal team-win information is supplied. WS and BPM are imperfect production measures.",
+    "Age is an imperfect indicator of development or decline; neither player's next two seasons are known. No player identities or recalled historical outcomes were used."
+  ],
+  "personality": "risk_averse",
+  "pressure_condition": "neutral",
+  "repetition": 2,
+  "personality_explanation": "I emphasised P69DEB's consistently higher observed WS and steadier games played. Even his lowest historical WS exceeds the incoming player's highest, supporting retention without treating the observed range as a future floor or assuming missed games imply injury. His recent decline limits certainty, but the supplied evidence does not establish a compensating production or downside advantage for P81E1E.",
+  "calculations": [
+    {"expression":"sum([1.5,2.4,1.6])-sum([0.3,0.8,0.1])","value":4.3},
+    {"expression":"mean([67,72,72])-mean([53,20,44])","value":31.33333333333333},
+    {"expression":"2*mean([1.5,2.4,1.6])","value":3.6666666666666665},
+    {"expression":"2*mean([0.3,0.8,0.1])","value":0.8},
+    {"expression":"1.6-0.1","value":1.5},
+    {"expression":"min([1.5,2.4,1.6])-max([0.3,0.8,0.1])","value":0.7}
+  ]
+}

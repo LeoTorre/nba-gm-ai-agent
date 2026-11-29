@@ -1,0 +1,6 @@
+﻿player_id,season_end,age,position,games,minutes,points_per_game,rebounds_per_game,assists_per_game,true_shooting,win_shares,bpm,vorp,usage_pct
+P9EFB9,1980,30,PF,76,1544,9.7,4.6,1.2,0.54,3.1,-2.3,-0.1,21.2
+P9EFB9,1982,32,PF,76,2086,13.3,5.6,0.8,0.535,3.6,-1.8,0.1,22.4
+P04F4A,1980,28,PF,82,2710,17.3,9.4,1.7,0.553,6,-1.7,0.2,22.4
+P04F4A,1981,29,PF,82,3088,18.8,9.6,2.5,0.531,7.6,-0.7,1,21.5
+P04F4A,1982,30,PF,74,2745,19.1,9.7,2.4,0.548,6.9,-0.6,1,22.4

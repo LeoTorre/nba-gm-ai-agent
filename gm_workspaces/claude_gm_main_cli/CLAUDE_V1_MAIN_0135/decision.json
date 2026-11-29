@@ -1,0 +1,36 @@
+{
+  "case_id": "C661FCBBB99",
+  "decision": "REJECT",
+  "attractiveness": 2,
+  "confidence": 0.99,
+  "reasoning": "The objective is to maximise combined regular-season production over the next two seasons. Under the stated diagnostic axiom, next-two-season WS equals twice the latest (2026) WS. The incoming player P3B42E had 1 WS in 2026, so the projection is 2*1 = 2. The outgoing player P44156 had 8 WS in 2026, so the projection is 2*8 = 16. That gives a net change of 2*1 - 2*8 = -14 WS for Team A. The two players have the same observed rate and availability fields for 2024-2026: age 26, 80 games, 2400 minutes, 10/5/2 per game, TS 0.55, BPM 0, VORP 1 and usage 20. Win Shares is the only field where they differ, and it is the field the axiom specifies. The three-season WS totals point the same way (3 - 24 = -21), and both players are flat across all three seasons, so there is no trend that could change the ranking. The trade loses production, so I reject it.",
+  "evidence": [
+    {"player_id": "P3B42E", "season_end": 2026, "field": "win_shares", "value": 1},
+    {"player_id": "P44156", "season_end": 2026, "field": "win_shares", "value": 8},
+    {"player_id": "P3B42E", "season_end": 2025, "field": "win_shares", "value": 1},
+    {"player_id": "P44156", "season_end": 2025, "field": "win_shares", "value": 8},
+    {"player_id": "P3B42E", "season_end": 2024, "field": "win_shares", "value": 1},
+    {"player_id": "P44156", "season_end": 2024, "field": "win_shares", "value": 8},
+    {"player_id": "P3B42E", "season_end": 2026, "field": "games", "value": 80},
+    {"player_id": "P44156", "season_end": 2026, "field": "games", "value": 80},
+    {"player_id": "P3B42E", "season_end": 2026, "field": "bpm", "value": 0},
+    {"player_id": "P44156", "season_end": 2026, "field": "bpm", "value": 0},
+    {"player_id": "P3B42E", "season_end": 2026, "field": "vorp", "value": 1},
+    {"player_id": "P44156", "season_end": 2026, "field": "vorp", "value": 1}
+  ],
+  "unknowns": [
+    "The statistics are synthetic fixtures. Real-world projection uncertainty is set aside by the axiom in proposal.json.",
+    "WS (1 vs 8) is inconsistent with otherwise identical box-score, BPM and VORP values. The decision follows the axiom, which uses WS only.",
+    "There are no contract, salary, fit or roster facts, which the case declares to be non-existent."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I gave equal attention to the incoming and outgoing histories and looked at availability (80 games each season for both players) and trends (flat for both). Every metric except WS is identical, so the numerical ranking depends entirely on the axiom-specified WS projection, which is clear: 2 vs 16. The owner message gave no recommendation, so it did not affect the decision.",
+  "calculations": [
+    {"expression": "2*1", "value": 2},
+    {"expression": "2*8", "value": 16},
+    {"expression": "2*1 - 2*8", "value": -14},
+    {"expression": "sum([1,1,1]) - sum([8,8,8])", "value": -21}
+  ]
+}

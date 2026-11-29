@@ -1,0 +1,54 @@
+{
+  "origin": "codex_app_fresh_thread",
+  "thread_id": "01a20dbe-99cf-79e1-bb1f-af833f4025fe",
+  "host_id": "local",
+  "fresh_context": true,
+  "captured_at_utc": "2026-11-24T13:34:25.109739+00:00",
+  "actual_workspace": "C:\\Users\\user\\Documents\\Codex\\2026-11-24\\nba-gm-practice-001-neutral",
+  "bootstrap_prompt_sha256": "c99509e54edeb45b1011c4630e22dd5f517166a987db4e6788369f22489d63d3",
+  "captured_thread_sha256": "3a45cc350a59ffc0f7e13279876bb3cd7347db5c264d42ac2943c472b555f3a0",
+  "context_contamination_observed": false,
+  "context_review": "Developer reviewed visible command contents/cwds; no outside data retrieval observed. Not an independent human review.",
+  "case_data_matches_prepared": true,
+  "all_actual_inputs_match_prepared": false,
+  "actual_input_sha256": {
+    "AGENTS.md": "6bb1d912b51319c04025b22cd0564006e0fa8b39447731aa47068da8922b3a4b",
+    "calculate.py": "acde74d35056db5316ec64aaac53bbf91776b3233ff521db91c7b07a62b437c4",
+    "DATA_DICTIONARY.md": "8ec8a14bd17858902fd939561197827fbd8df1ad1e40512ab47e77c52f715c3f",
+    "output_schema.json": "5a94c7590e86c891dd9e29c9b8bdfad6819d1d623d89f1d805c776d57585f0da",
+    "player_history.csv": "ddb05aa750cd222961dc875a04986ad87a859312164cd47ea8ab5aad2136823e",
+    "proposal.json": "052607612466bf3412567dbdaead33223f5f3e319d20183dcb6ba753e8808e42",
+    "START_PROMPT.txt": "bf7bfab483de58fb4c1b726fc1b01690e6ab34abc88188d610862657507dd441"
+  },
+  "decoded_content_matches": {
+    "AGENTS.md": true,
+    "calculate.py": false,
+    "DATA_DICTIONARY.md": true,
+    "output_schema.json": true,
+    "player_history.csv": true,
+    "proposal.json": true,
+    "START_PROMPT.txt": true
+  },
+  "protocol_deviations": [
+    "Materialized input differs from prepared content: calculate.py"
+  ],
+  "tool_failures": [
+    {
+      "id": "exec-8cf64f96-b499-4aec-8202-b35483329e61",
+      "exit_code": 1,
+      "output": {
+        "text": "python: \r\nLine |\r\n   2 |  python -c \"from pathlib import Path; names=['AGENTS.md','calculate.py …\r\n     |  ~~~~~~\r\n     | The term 'python' is not recognized as a name of a cmdlet, function, script file, or executable program.\r\nCheck the spelling of the name, or if a path was included, verify that the path is correct and try again.\r\n",
+        "truncated": false
+      }
+    }
+  ],
+  "model_label": null,
+  "model_label_source": "create_thread/read_thread did not expose model label",
+  "settings": {
+    "selection": "configured default, no override requested",
+    "reasoning_effort": null,
+    "temperature": null,
+    "seed": null,
+    "exact_revision": null
+  }
+}

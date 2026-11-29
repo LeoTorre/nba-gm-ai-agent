@@ -1,0 +1,10 @@
+{
+  "run_id": "PP007",
+  "thread_id": "01a20dd9-c6e6-7041-a92a-1b7d4882a4bd",
+  "status": "usage_limit_without_final",
+  "error": {
+    "message": "You’ve hit your usage limit. Try again at 6:17 PM.",
+    "additionalDetails": null
+  },
+  "recorded_utc": "2026-11-24T17:24:39.775921+00:00"
+}

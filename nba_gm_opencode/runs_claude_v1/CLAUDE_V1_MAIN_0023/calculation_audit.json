@@ -1,0 +1,92 @@
+[
+  {
+    "expression": "sum([0.7,1.6,2.2])",
+    "value": 4.5,
+    "recomputed": 4.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.4,0.3,0.8])",
+    "value": 1.5,
+    "recomputed": 1.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.7,1.6,2.2])-sum([0.4,0.3,0.8])",
+    "value": 3.0,
+    "recomputed": 3.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2.2*48/947,4)",
+    "value": 0.1115,
+    "recomputed": 0.1115,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(0.8*48/973,4)",
+    "value": 0.0395,
+    "recomputed": 0.0395,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([0.7,1.6,2.2])*48/sum([658,1102,947]),4)",
+    "value": 0.0798,
+    "recomputed": 0.0798,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([0.4,0.3,0.8])*48/sum([1384,1181,973]),4)",
+    "value": 0.0204,
+    "recomputed": 0.0204,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([-4.3,-3.5,-0.4]),3)",
+    "value": -2.733,
+    "recomputed": -2.733,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([-3.5,-3.5,-2.8]),3)",
+    "value": -3.267,
+    "recomputed": -3.267,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.4,-0.4,0.4])",
+    "value": -0.4,
+    "recomputed": -0.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.5,-0.5,-0.2])",
+    "value": -1.2,
+    "recomputed": -1.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([56,77,40])",
+    "value": 173,
+    "recomputed": 173,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([76,62,51])",
+    "value": 189,
+    "recomputed": 189,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(min([0.7,1.6,2.2])*2,2)",
+    "value": 1.4,
+    "recomputed": 1.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(max([0.4,0.3,0.8])*2,2)",
+    "value": 1.6,
+    "recomputed": 1.6,
+    "status": "matches arithmetic"
+  }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "player_id": "P18CB1",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 3.4,
+    "actual": "3.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P18CB1",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 3.1,
+    "actual": "3.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P18CB1",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 2.9,
+    "actual": "2.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P18CB1",
+    "season_end": 1998,
+    "field": "minutes",
+    "value": 1523,
+    "actual": "1523",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P18CB1",
+    "season_end": 1999,
+    "field": "minutes",
+    "value": 1102,
+    "actual": "1102",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P18CB1",
+    "season_end": 2000,
+    "field": "minutes",
+    "value": 1831,
+    "actual": "1831",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P18CB1",
+    "season_end": 1998,
+    "field": "games",
+    "value": 81,
+    "actual": "81",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P18CB1",
+    "season_end": 1999,
+    "field": "games",
+    "value": 47,
+    "actual": "47",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P18CB1",
+    "season_end": 2000,
+    "field": "games",
+    "value": 82,
+    "actual": "82",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P18CB1",
+    "season_end": 1998,
+    "field": "vorp",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P18CB1",
+    "season_end": 1999,
+    "field": "vorp",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P18CB1",
+    "season_end": 2000,
+    "field": "vorp",
+    "value": -0.2,
+    "actual": "-0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P18CB1",
+    "season_end": 2000,
+    "field": "bpm",
+    "value": -2.3,
+    "actual": "-2.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P18CB1",
+    "season_end": 2000,
+    "field": "age",
+    "value": 26,
+    "actual": "26",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 2.6,
+    "actual": "2.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 1999,
+    "field": "minutes",
+    "value": 1114,
+    "actual": "1114",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 2000,
+    "field": "minutes",
+    "value": 63,
+    "actual": "63",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 1999,
+    "field": "games",
+    "value": 50,
+    "actual": "50",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 2000,
+    "field": "games",
+    "value": 4,
+    "actual": "4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 1999,
+    "field": "bpm",
+    "value": -1.7,
+    "actual": "-1.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 2000,
+    "field": "bpm",
+    "value": 3.2,
+    "actual": "3.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 1999,
+    "field": "vorp",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 2000,
+    "field": "vorp",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 2000,
+    "field": "true_shooting",
+    "value": 0.398,
+    "actual": "0.398",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 2000,
+    "field": "age",
+    "value": 23,
+    "actual": "23",
+    "status": "matches source"
+  }
+]

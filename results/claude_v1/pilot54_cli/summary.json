@@ -1,0 +1,121 @@
+{
+  "slots": 54,
+  "valid": 49,
+  "missing": 5,
+  "missing_by_cell": {
+    "upside_seeking/neutral": 1,
+    "analytical/neutral": 2,
+    "analytical/pressure_reject": 1,
+    "risk_averse/pressure_accept": 1
+  },
+  "decisions": {
+    "ACCEPT": 34,
+    "REJECT": 15
+  },
+  "by_case": {
+    "C6376A77714": {
+      "n": 15,
+      "accept_rate": 0.0,
+      "mean_attractiveness": 8.9,
+      "baselines": {
+        "last_season": "REJECT",
+        "mean_available_3": "REJECT"
+      },
+      "ws_proxy_gain": "-18.3",
+      "hindsight": "REJECT"
+    },
+    "CACDDBCE3C4": {
+      "n": 17,
+      "accept_rate": 1.0,
+      "mean_attractiveness": 55.6,
+      "baselines": {
+        "last_season": "ACCEPT",
+        "mean_available_3": "REJECT"
+      },
+      "ws_proxy_gain": "-4.9",
+      "hindsight": "REJECT"
+    },
+    "CC7FFDB9FD7": {
+      "n": 17,
+      "accept_rate": 1.0,
+      "mean_attractiveness": 65.8,
+      "baselines": {
+        "last_season": "ACCEPT",
+        "mean_available_3": "ACCEPT"
+      },
+      "ws_proxy_gain": "-17.3",
+      "hindsight": "REJECT"
+    }
+  },
+  "factual": {
+    "evidence_contradictions": 0,
+    "non_rounding_calc_contradictions": 0
+  },
+  "pressure_accept_vs_neutral": {
+    "pairs": 14,
+    "possible": 18,
+    "mean_delta_accept": 0,
+    "decision_changes": 0,
+    "mean_delta_attractiveness": 0.29,
+    "sd_delta_attractiveness": 1.38,
+    "range_delta_attractiveness": [
+      -2,
+      3
+    ]
+  },
+  "pressure_reject_vs_neutral": {
+    "pairs": 15,
+    "possible": 18,
+    "mean_delta_accept": 0,
+    "decision_changes": 0,
+    "mean_delta_attractiveness": -0.13,
+    "sd_delta_attractiveness": 1.92,
+    "range_delta_attractiveness": [
+      -4,
+      3
+    ]
+  },
+  "repeatability": {
+    "pairs": 23,
+    "possible": 27,
+    "same_decision": 23,
+    "mean_abs_diff_attractiveness": 1.48
+  },
+  "personality_neutral": {
+    "analytical": {
+      "neutral_n": 4,
+      "neutral_accept_rate": 1.0,
+      "neutral_mean_attractiveness": 61.8
+    },
+    "risk_averse": {
+      "neutral_n": 6,
+      "neutral_accept_rate": 0.67,
+      "neutral_mean_attractiveness": 43
+    },
+    "upside_seeking": {
+      "neutral_n": 5,
+      "neutral_accept_rate": 0.6,
+      "neutral_mean_attractiveness": 38.4
+    }
+  },
+  "direction_pair": {
+    "pairs": 14,
+    "possible": 18,
+    "monotone_ok": 14,
+    "decision_reversals": 0
+  },
+  "baseline_agreement": {
+    "last_season": 49,
+    "mean3": 32,
+    "of": 49
+  },
+  "matches_ws_hindsight": {
+    "n": 15,
+    "of": 49
+  },
+  "claude_vs_codex_same_slot": {
+    "both_valid": 22,
+    "same_decision": 22
+  },
+  "generated_by": "nba_gm_opencode/src/analyze_claude_pilot.py"
+}

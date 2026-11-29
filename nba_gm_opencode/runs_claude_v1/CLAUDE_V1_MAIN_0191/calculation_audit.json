@@ -1,0 +1,97 @@
+[
+  {
+    "expression": "sum([4.8,4.4])",
+    "value": 9.2,
+    "recomputed": 9.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.4,3.0])",
+    "value": 3.4,
+    "recomputed": 3.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.8,4.4]) - sum([0.4,3.0])",
+    "value": 5.8,
+    "recomputed": 5.799999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.1,4.8,4.4])",
+    "value": 9.1,
+    "recomputed": 9.1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.8,0.4,3.0])",
+    "value": 5.2,
+    "recomputed": 5.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.7,1.5]) - sum([-0.8,-0.4])",
+    "value": 4.4,
+    "recomputed": 4.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4.4*48/2940",
+    "value": 0.0718,
+    "recomputed": 0.07183673469387755,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "3.0*48/1442",
+    "value": 0.0999,
+    "recomputed": 0.09986130374479889,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "4.8*48/2254",
+    "value": 0.1022,
+    "recomputed": 0.10221827861579413,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "mean([2254,2940])",
+    "value": 2597,
+    "recomputed": 2597,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([620,1442])",
+    "value": 1031,
+    "recomputed": 1031,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.1 - (-3.2)",
+    "value": 3.3,
+    "recomputed": 3.3000000000000003,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([80,80])",
+    "value": 80,
+    "recomputed": 80,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([71,58,68])",
+    "value": 65.67,
+    "recomputed": 65.66666666666667,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "3.0*2940/1442",
+    "value": 6.12,
+    "recomputed": 6.116504854368932,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  }
+]

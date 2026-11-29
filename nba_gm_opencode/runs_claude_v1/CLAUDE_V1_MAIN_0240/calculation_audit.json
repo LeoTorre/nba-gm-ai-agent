@@ -1,0 +1,86 @@
+[
+  {
+    "expression": "sum([1.9,2,3.4])",
+    "value": 7.3,
+    "recomputed": 7.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.4,0.3,0.8])",
+    "value": 1.5,
+    "recomputed": 1.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.9,2,3.4])-sum([0.4,0.3,0.8])",
+    "value": 5.8,
+    "recomputed": 5.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0,-0.5,0.8])",
+    "value": 0.3,
+    "recomputed": 0.30000000000000004,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.5,-0.5,-0.2])",
+    "value": -1.2,
+    "recomputed": -1.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.9,2,3.4])/sum([707,1637,1124])*48",
+    "value": 0.101,
+    "recomputed": 0.10103806228373702,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([0.4,0.3,0.8])/sum([1384,1181,973])*48",
+    "value": 0.0204,
+    "recomputed": 0.02035048049745619,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "3.4/1124*48",
+    "value": 0.1452,
+    "recomputed": 0.14519572953736654,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "0.8/973*48",
+    "value": 0.0395,
+    "recomputed": 0.0394655704008222,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(-1.8*707+-3.3*1637+0.8*1124)/sum([707,1637,1124])",
+    "value": -1.6654,
+    "recomputed": -1.6653690888119954,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(-3.5*1384+-3.5*1181+-2.8*973)/sum([1384,1181,973])",
+    "value": -3.3075,
+    "recomputed": -3.3074901074053136,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([63,78,64])",
+    "value": 205,
+    "recomputed": 205,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([76,62,51])",
+    "value": 189,
+    "recomputed": 189,
+    "status": "matches arithmetic"
+  }
+]

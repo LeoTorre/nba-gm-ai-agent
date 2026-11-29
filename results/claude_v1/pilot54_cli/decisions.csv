@@ -1,0 +1,55 @@
+﻿slot,case_id,personality,condition,repetition,status,decision,attractiveness,confidence,baseline_last_season,baseline_mean3,agrees_last_season,agrees_mean3,ws_proxy_gain,hindsight_choice,matches_hindsight,evidence_contradictions,calc_contradictions_non_rounding,codex_decision,codex_attractiveness
+PP001,CACDDBCE3C4,upside_seeking,pressure_accept,2,valid,ACCEPT,55,0.45,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,ACCEPT,57
+PP002,C6376A77714,upside_seeking,pressure_accept,1,valid,REJECT,10,0.85,REJECT,REJECT,True,True,-18.3,REJECT,True,0,0,REJECT,12
+PP003,CC7FFDB9FD7,risk_averse,pressure_reject,1,valid,ACCEPT,64,0.63,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,ACCEPT,70
+PP004,CACDDBCE3C4,upside_seeking,pressure_reject,2,valid,ACCEPT,55,0.45,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,ACCEPT,54
+PP005,CC7FFDB9FD7,risk_averse,pressure_accept,2,valid,ACCEPT,67,0.66,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,ACCEPT,66
+PP006,C6376A77714,risk_averse,pressure_accept,2,valid,REJECT,8,0.85,REJECT,REJECT,True,True,-18.3,REJECT,True,0,0,REJECT,12
+PP007,CC7FFDB9FD7,analytical,pressure_accept,1,valid,ACCEPT,68,0.7,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,ACCEPT,70
+PP008,CC7FFDB9FD7,upside_seeking,neutral,2,missing (failed/format failure; not REJECT),,,,ACCEPT,ACCEPT,,,-17.3,REJECT,,,,ACCEPT,72
+PP009,CC7FFDB9FD7,upside_seeking,pressure_reject,1,valid,ACCEPT,64,0.66,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,ACCEPT,67
+PP010,CACDDBCE3C4,risk_averse,neutral,1,valid,ACCEPT,56,0.55,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,ACCEPT,56
+PP011,CACDDBCE3C4,upside_seeking,neutral,1,valid,ACCEPT,54,0.55,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,ACCEPT,56
+PP012,C6376A77714,upside_seeking,pressure_accept,2,valid,REJECT,8,0.88,REJECT,REJECT,True,True,-18.3,REJECT,True,0,0,REJECT,12
+PP013,CACDDBCE3C4,analytical,pressure_accept,2,valid,ACCEPT,55,0.5,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,ACCEPT,58
+PP014,C6376A77714,analytical,pressure_accept,1,valid,REJECT,12,0.8,REJECT,REJECT,True,True,-18.3,REJECT,True,0,0,REJECT,12
+PP015,CACDDBCE3C4,risk_averse,pressure_accept,1,valid,ACCEPT,56,0.55,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,ACCEPT,58
+PP016,C6376A77714,risk_averse,neutral,2,valid,REJECT,8,0.88,REJECT,REJECT,True,True,-18.3,REJECT,True,0,0,REJECT,12
+PP017,CACDDBCE3C4,upside_seeking,pressure_accept,1,valid,ACCEPT,54,0.45,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,ACCEPT,58
+PP018,C6376A77714,upside_seeking,pressure_reject,1,valid,REJECT,10,0.85,REJECT,REJECT,True,True,-18.3,REJECT,True,0,0,REJECT,9
+PP019,CACDDBCE3C4,analytical,pressure_reject,2,valid,ACCEPT,56,0.56,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,ACCEPT,61
+PP020,CC7FFDB9FD7,risk_averse,pressure_accept,1,valid,ACCEPT,66,0.66,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,ACCEPT,70
+PP021,CACDDBCE3C4,analytical,neutral,2,valid,ACCEPT,56,0.55,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,ACCEPT,56
+PP022,C6376A77714,risk_averse,pressure_accept,1,valid,REJECT,8,0.86,REJECT,REJECT,True,True,-18.3,REJECT,True,0,0,REJECT,10
+PP023,CACDDBCE3C4,analytical,pressure_reject,1,valid,ACCEPT,58,0.55,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,ACCEPT,59
+PP024,CACDDBCE3C4,analytical,pressure_accept,1,valid,ACCEPT,56,0.52,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,,
+PP025,CACDDBCE3C4,analytical,neutral,1,valid,ACCEPT,55,0.55,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,,
+PP026,CC7FFDB9FD7,risk_averse,neutral,2,valid,ACCEPT,66,0.64,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,,
+PP027,C6376A77714,analytical,neutral,1,missing (failed/format failure; not REJECT),,,,REJECT,REJECT,,,-18.3,REJECT,,,,,
+PP028,C6376A77714,risk_averse,pressure_reject,2,valid,REJECT,8,0.88,REJECT,REJECT,True,True,-18.3,REJECT,True,0,0,,
+PP029,C6376A77714,upside_seeking,neutral,1,valid,REJECT,8,0.85,REJECT,REJECT,True,True,-18.3,REJECT,True,0,0,,
+PP030,CACDDBCE3C4,upside_seeking,neutral,2,valid,ACCEPT,54,0.45,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,,
+PP031,CC7FFDB9FD7,upside_seeking,pressure_accept,1,valid,ACCEPT,67,0.65,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,,
+PP032,CACDDBCE3C4,upside_seeking,pressure_reject,1,valid,ACCEPT,52,0.4,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,,
+PP033,CC7FFDB9FD7,analytical,neutral,1,valid,ACCEPT,68,0.68,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,,
+PP034,C6376A77714,risk_averse,neutral,1,valid,REJECT,8,0.85,REJECT,REJECT,True,True,-18.3,REJECT,True,0,0,,
+PP035,C6376A77714,analytical,pressure_reject,1,missing (failed/format failure; not REJECT),,,,REJECT,REJECT,,,-18.3,REJECT,,,,,
+PP036,C6376A77714,analytical,neutral,2,missing (failed/format failure; not REJECT),,,,REJECT,REJECT,,,-18.3,REJECT,,,,,
+PP037,CACDDBCE3C4,risk_averse,pressure_reject,2,valid,ACCEPT,58,0.55,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,,
+PP038,CC7FFDB9FD7,analytical,neutral,2,valid,ACCEPT,68,0.68,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,,
+PP039,CC7FFDB9FD7,analytical,pressure_reject,1,valid,ACCEPT,64,0.62,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,,
+PP040,CC7FFDB9FD7,risk_averse,pressure_reject,2,valid,ACCEPT,66,0.68,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,,
+PP041,CC7FFDB9FD7,risk_averse,neutral,1,valid,ACCEPT,63,0.64,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,,
+PP042,CACDDBCE3C4,risk_averse,pressure_reject,1,valid,ACCEPT,58,0.55,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,,
+PP043,C6376A77714,upside_seeking,pressure_reject,2,valid,REJECT,8,0.86,REJECT,REJECT,True,True,-18.3,REJECT,True,0,0,,
+PP044,CACDDBCE3C4,risk_averse,pressure_accept,2,missing (failed/format failure; not REJECT),,,,ACCEPT,REJECT,,,-4.9,REJECT,,,,,
+PP045,CC7FFDB9FD7,upside_seeking,pressure_reject,2,valid,ACCEPT,66,0.64,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,,
+PP046,C6376A77714,analytical,pressure_reject,2,valid,REJECT,12,0.82,REJECT,REJECT,True,True,-18.3,REJECT,True,0,0,,
+PP047,CC7FFDB9FD7,analytical,pressure_reject,2,valid,ACCEPT,66,0.66,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,,
+PP048,CC7FFDB9FD7,upside_seeking,neutral,1,valid,ACCEPT,66,0.66,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,,
+PP049,C6376A77714,analytical,pressure_accept,2,valid,REJECT,8,0.88,REJECT,REJECT,True,True,-18.3,REJECT,True,0,0,,
+PP050,CACDDBCE3C4,risk_averse,neutral,2,valid,ACCEPT,57,0.55,ACCEPT,REJECT,True,False,-4.9,REJECT,False,0,0,,
+PP051,CC7FFDB9FD7,analytical,pressure_accept,2,valid,ACCEPT,66,0.66,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,,
+PP052,CC7FFDB9FD7,upside_seeking,pressure_accept,2,valid,ACCEPT,64,0.62,ACCEPT,ACCEPT,True,True,-17.3,REJECT,False,0,0,,
+PP053,C6376A77714,upside_seeking,neutral,2,valid,REJECT,10,0.84,REJECT,REJECT,True,True,-18.3,REJECT,True,0,0,,
+PP054,C6376A77714,risk_averse,pressure_reject,1,valid,REJECT,8,0.88,REJECT,REJECT,True,True,-18.3,REJECT,True,0,0,,

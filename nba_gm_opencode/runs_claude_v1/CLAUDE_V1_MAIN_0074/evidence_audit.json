@@ -1,0 +1,146 @@
+[
+  {
+    "player_id": "PE64FA",
+    "season_end": 1978,
+    "field": "win_shares",
+    "value": 5.2,
+    "actual": "5.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE64FA",
+    "season_end": 1979,
+    "field": "win_shares",
+    "value": 3.4,
+    "actual": "3.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE64FA",
+    "season_end": 1980,
+    "field": "win_shares",
+    "value": 6.1,
+    "actual": "6.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE64FA",
+    "season_end": 1979,
+    "field": "games",
+    "value": 55,
+    "actual": "55",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE64FA",
+    "season_end": 1980,
+    "field": "games",
+    "value": 76,
+    "actual": "76",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE64FA",
+    "season_end": 1980,
+    "field": "minutes",
+    "value": 2422,
+    "actual": "2422",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE64FA",
+    "season_end": 1980,
+    "field": "bpm",
+    "value": 1.9,
+    "actual": "1.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE64FA",
+    "season_end": 1980,
+    "field": "vorp",
+    "value": 2.4,
+    "actual": "2.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE64FA",
+    "season_end": 1980,
+    "field": "age",
+    "value": 28,
+    "actual": "28",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P82607",
+    "season_end": 1979,
+    "field": "win_shares",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P82607",
+    "season_end": 1980,
+    "field": "win_shares",
+    "value": 2.6,
+    "actual": "2.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P82607",
+    "season_end": 1979,
+    "field": "bpm",
+    "value": -4.8,
+    "actual": "-4.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P82607",
+    "season_end": 1980,
+    "field": "bpm",
+    "value": -1.9,
+    "actual": "-1.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P82607",
+    "season_end": 1980,
+    "field": "vorp",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P82607",
+    "season_end": 1980,
+    "field": "minutes",
+    "value": 1512,
+    "actual": "1512",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P82607",
+    "season_end": 1980,
+    "field": "games",
+    "value": 78,
+    "actual": "78",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P82607",
+    "season_end": 1980,
+    "field": "true_shooting",
+    "value": 0.536,
+    "actual": "0.536",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P82607",
+    "season_end": 1980,
+    "field": "age",
+    "value": 23,
+    "actual": "23",
+    "status": "matches source"
+  }
+]

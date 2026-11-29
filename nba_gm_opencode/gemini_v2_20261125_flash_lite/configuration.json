@@ -1,0 +1,46 @@
+{
+  "model_id": "gemini-3.1-flash-lite",
+  "sdk_version": "3.6.1",
+  "settings": {
+    "thinking_level": "LOW",
+    "include_thoughts": false,
+    "max_output_tokens": 8192,
+    "candidate_count": 1,
+    "temperature": null,
+    "seed": null,
+    "automatic_function_calling": false,
+    "sdk_attempts_including_original": 1,
+    "minimum_request_spacing_seconds": 6,
+    "built_in_web_or_code_execution": false
+  },
+  "model_fallback": null,
+  "provider": "Google Gemini Developer API",
+  "endpoint": "https://generativelanguage.googleapis.com",
+  "pilot_schedule_seed": 2026112401,
+  "pilot_planned_decisions": 54,
+  "practice_run_separate_from_pilot": "PRACTICE001",
+  "prepared_utc": "2026-11-24T18:04:55.537039+00:00",
+  "source_codex_schedule_sha256": "036e548c5a635d37d8821d6466ad5c748e5a2735231aefc3cbd3f0306bf486c5",
+  "protocol_change": "Different provider/harness, manual numerical tools over isolated case data, schema-constrained submit function. Facts/profiles/owner messages/scoring formulas retained; do not pool with Codex.",
+  "pricing_checked_date": "2026-11-25",
+  "pricing_url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite#pricing",
+  "published_free_tier_usd_per_million": {
+    "input": 0,
+    "output": 0
+  },
+  "experimental_version": "gemini_v2_20261125_flash_lite",
+  "previous_model_id": "gemini-3.8-flash",
+  "reason_for_switch": "User authorized replacement after six explicit HTTP503 failures; choose stable authenticated free-tier text model with numerical function calling and structured output.",
+  "created_utc": "2026-11-25T16:53:31.180279+00:00",
+  "published_paid_tier_reference_usd_per_million": {
+    "input": 0.25,
+    "output_including_thinking": 1.5
+  },
+  "compatibility_changes": [
+    "New provider model ID only; same LOW thinking and 8192 output limit supported. Original public instructions, schema, cases, profiles, owner messages and prompt bytes copied unchanged.",
+    "Separate run/session/checkpoint directories; do not resume V1 model contexts or pool results.",
+    "SDK implicit retry attempts remains1; bounded explicit resume and cross-run throttle are transport controls, not GM instruction changes."
+  ],
+  "maximum_same_request_retries": 2,
+  "maximum_consecutive_service_failures": 3
+}

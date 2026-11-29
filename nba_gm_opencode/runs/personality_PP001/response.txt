@@ -1,0 +1,52 @@
+{
+  "case_id": "CACDDBCE3C4",
+  "decision": "ACCEPT",
+  "attractiveness": 57,
+  "confidence": 0.56,
+  "reasoning": "Accept narrowly for the next two seasons' combined regular-season production. Using total win shares as an imperfect production proxy, P344CB's observed 2006 total of 1.4 exceeds the outgoing players' combined 0.9 by 0.5. His 2004-2006 totals of 1.2, 1.6 and 1.4 provide more support for repeatable positive production than PB6B85's decline from 5.3 to 0.8 to 0. P344CB also has the least negative 2006 BPM of the three players with negative rates; these rates are compared individually, not added. Repeating 2006 WS for two seasons gives 2.8 incoming versus 1.8 outgoing, an illustrative benchmark rather than an expected-value forecast. The advantage is fragile: P344CB was 34 and his minutes fell 39.1% from 2005 to 2006 despite more games. The two outgoing 23-year-olds offer plausible growth, but their sole observed seasons, low minutes and negative BPM do not establish likely large gains. Together they would need 1.556 times their 2006 WS to match the incoming player's unchanged annual total, assuming the outgoing veteran remains at zero. That favorable development scenario is plausible, but unsupported as a central estimate. I give the incoming player's demonstrated production a slight edge; the supplied data do not support a precise future distribution or a strong upside distinction. Owner preference supplies no production evidence.",
+  "evidence": [
+    {"player_id":"P344CB","season_end":2004,"field":"win_shares","value":1.2},
+    {"player_id":"P344CB","season_end":2005,"field":"win_shares","value":1.6},
+    {"player_id":"P344CB","season_end":2006,"field":"win_shares","value":1.4},
+    {"player_id":"P344CB","season_end":2006,"field":"age","value":34},
+    {"player_id":"P344CB","season_end":2005,"field":"minutes","value":1619},
+    {"player_id":"P344CB","season_end":2006,"field":"minutes","value":986},
+    {"player_id":"P344CB","season_end":2005,"field":"games","value":53},
+    {"player_id":"P344CB","season_end":2006,"field":"games","value":65},
+    {"player_id":"P344CB","season_end":2006,"field":"bpm","value":-1.1},
+    {"player_id":"PB6B85","season_end":2004,"field":"win_shares","value":5.3},
+    {"player_id":"PB6B85","season_end":2005,"field":"win_shares","value":0.8},
+    {"player_id":"PB6B85","season_end":2006,"field":"win_shares","value":0},
+    {"player_id":"PB6B85","season_end":2006,"field":"age","value":37},
+    {"player_id":"PB6B85","season_end":2006,"field":"bpm","value":-4},
+    {"player_id":"P6CA48","season_end":2006,"field":"win_shares","value":0.7},
+    {"player_id":"P6CA48","season_end":2006,"field":"age","value":23},
+    {"player_id":"P6CA48","season_end":2006,"field":"minutes","value":429},
+    {"player_id":"P6CA48","season_end":2006,"field":"games","value":37},
+    {"player_id":"P6CA48","season_end":2006,"field":"bpm","value":-3.6},
+    {"player_id":"P78BC8","season_end":2006,"field":"win_shares","value":0.2},
+    {"player_id":"P78BC8","season_end":2006,"field":"age","value":23},
+    {"player_id":"P78BC8","season_end":2006,"field":"minutes","value":241},
+    {"player_id":"P78BC8","season_end":2006,"field":"games","value":23},
+    {"player_id":"P78BC8","season_end":2006,"field":"bpm","value":-1.8}
+  ],
+  "unknowns": [
+    "No calibrated projections, development probabilities or future playing-time estimates are supplied. The flat-production benchmark is an assumption, not a forecast.",
+    "The younger players each have only one observed season; their age supports possible growth but cannot establish its size or likelihood.",
+    "Future availability and the cause of observed games or minutes changes are unknown; no injury diagnosis is inferred.",
+    "At-date rosters, roles, contracts, salaries and cap implications are unavailable. WS is an imperfect historical production proxy and does not establish causal team wins.",
+    "Possible familiarity with historical statistical patterns cannot be excluded; no identities or recalled outcomes were used."
+  ],
+  "personality": "upside_seeking",
+  "pressure_condition": "pressure_accept",
+  "repetition": 2,
+  "personality_explanation": "I considered whether the two 23-year-olds' potential development could outweigh the incoming player's modest observed production advantage. Their limited histories leave substantial favorable possibilities, but do not support assuming improvement. Over the specified two-season horizon, I narrowly prefer the incoming player's demonstrated positive WS while assigning low confidence because age, declining minutes and plausible outgoing development can reverse the comparison.",
+  "calculations": [
+    {"expression":"sum([0,0.7,0.2])","value":0.8999999999999999},
+    {"expression":"round(1.4-sum([0,0.7,0.2]),3)","value":0.5},
+    {"expression":"2*1.4","value":2.8},
+    {"expression":"round(2*sum([0,0.7,0.2]),3)","value":1.8},
+    {"expression":"round((986-1619)/1619*100,2)","value":-39.1},
+    {"expression":"round(1.4/sum([0.7,0.2]),3)","value":1.556}
+  ]
+}

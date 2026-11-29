@@ -1,0 +1,66 @@
+[
+  {
+    "id": "toolu_01MnUwm2higVSAPYbZ8S5qrm",
+    "name": "PowerShell",
+    "input": {
+      "command": "Get-ChildItem -Force | Select-Object Name, Length",
+      "description": "List folder contents"
+    }
+  },
+  {
+    "id": "toolu_01DSTvTM5p2vcTq4BDa2s8BB",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0013\\CLAUDE.md"
+    }
+  },
+  {
+    "id": "toolu_01MxjXe6swUW7LYWhVP1o81m",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0013\\PROFILE.md"
+    }
+  },
+  {
+    "id": "toolu_01Uka23ebTCF9d86zDFRu2sz",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0013\\RUN.json"
+    }
+  },
+  {
+    "id": "toolu_013FPvY2VSyyhvdyRDSwn5db",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0013\\TOOLS.md"
+    }
+  },
+  {
+    "id": "toolu_01Jhnup7AH9oYPhQmfpgKiaq",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0013\\output_schema.json"
+    }
+  },
+  {
+    "id": "toolu_01Eip3M62cqKSha7JYRCx7Jb",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0013\\proposal.json"
+    }
+  },
+  {
+    "id": "toolu_013rozib4UQLAiWSHmCgNypk",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0013\\player_history.csv"
+    }
+  },
+  {
+    "id": "toolu_013iFx5s5Jzkw9Myn6TJcN96",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0013\\calculate.py"
+    }
+  }
+]

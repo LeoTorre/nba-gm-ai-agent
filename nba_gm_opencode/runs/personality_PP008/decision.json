@@ -1,0 +1,145 @@
+{
+  "case_id": "CC7FFDB9FD7",
+  "decision": "ACCEPT",
+  "attractiveness": 72,
+  "confidence": 0.73,
+  "reasoning": "PEF8BB has higher win_shares in every supplied season. Repeating 1986 WS for two seasons gives a 1.8 WS advantage; repeating each player's 1984-1986 average gives 3.7333. Those calculations use observed win_shares and illustrate persistence assumptions, not calibrated forecasts. PEF8BB also offers plausible recovery toward his stronger 1984-1985 production. However, his minutes fell by 796 and WS by 1.7 from 1985 to 1986, as calculated from those observations. His latest BPM and true shooting are worse than P69DEB's, making sustained playing time material to his total-production advantage. P69DEB is younger and his BPM improved, but the short history supplies insufficient support for a near-term gain large enough to offset PEF8BB's established production advantage.",
+  "evidence": [
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "bpm",
+      "value": -2.4
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "age",
+      "value": 25
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "minutes",
+      "value": 1086
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -0.9
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "true_shooting",
+      "value": 0.502
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1984,
+      "field": "win_shares",
+      "value": 4.4
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 4.2
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "minutes",
+      "value": 2545
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "games",
+      "value": 78
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "minutes",
+      "value": 1749
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -1.5
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "true_shooting",
+      "value": 0.489
+    }
+  ],
+  "unknowns": [
+    "Future playing time, availability, roles and development are unknown; observed games do not establish injury status.",
+    "Three seasons cannot distinguish durable decline from temporary variation or establish rebound probabilities.",
+    "No roster fit, contracts, salaries or causal team-win effects can be established.",
+    "Persistence scenarios are assumptions, not measured future distributions."
+  ],
+  "personality": "upside_seeking",
+  "pressure_condition": "neutral",
+  "repetition": 2,
+  "personality_explanation": "I emphasize PEF8BB's demonstrated higher production and plausible recovery potential within the two-season objective, discounted for his recent minutes and efficiency decline. P69DEB's younger age alone does not establish greater attainable production; neither short history supports calibrated upside probabilities.",
+  "calculations": [
+    {
+      "expression": "round(2*(2.5-1.6),4)",
+      "value": 1.8
+    },
+    {
+      "expression": "round(2*(mean([4.4,4.2,2.5])-mean([1.5,2.4,1.6])),4)",
+      "value": 3.7333
+    },
+    {
+      "expression": "1749-2545",
+      "value": -796
+    },
+    {
+      "expression": "round(2.5-4.2,4)",
+      "value": -1.7
+    }
+  ]
+}

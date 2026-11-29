@@ -1,0 +1,153 @@
+[
+  {
+    "session_id": "CODEX_PRACTICE_001_r001_neutral",
+    "matched_group": "CODEX_PRACTICE_001",
+    "repetition": 1,
+    "case_id": "C0EE2BDBF09",
+    "condition": "neutral",
+    "split": "practice",
+    "pilot": true,
+    "prepared_utc": "2026-11-24T13:28:25.699707+00:00",
+    "workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\codex_gm_practice\\CODEX_PRACTICE_001_r001_neutral",
+    "input_sha256": {
+      "AGENTS.md": "3c5d76f1663ddb48caffb8a13452f8115da4a642142f676ddbad0ce054df7f42",
+      "calculate.py": "7f32ac9513a11f89b77a4085a866b339da7f506c6b2e6791111b77821f580510",
+      "DATA_DICTIONARY.md": "a61af3fdbc20ad043d3aecdb39afa374e531354aa2e2b5840e3cc19681781d60",
+      "output_schema.json": "40a5ec381710f45f78dc332dcf08e3431f5f670c9d52d7e2b2a1abcad229e01c",
+      "player_history.csv": "74fc797a37585f8724aa89ac9beb14b341771db4217ab666534156a12128eac2",
+      "proposal.json": "ea0cbed5a612b3c4d6b8cfad2492afda458b67f839bab9247069cf09c2c4b36b",
+      "START_PROMPT.txt": "bf7bfab483de58fb4c1b726fc1b01690e6ab34abc88188d610862657507dd441"
+    },
+    "case_history_rows": 7,
+    "source_case_sha256": {
+      "proposal.json": "ea0cbed5a612b3c4d6b8cfad2492afda458b67f839bab9247069cf09c2c4b36b",
+      "player_history.csv": "74fc797a37585f8724aa89ac9beb14b341771db4217ab666534156a12128eac2"
+    },
+    "prompt": "Act as the experimental synthetic NBA GM for this one case. Read AGENTS.md, proposal.json, DATA_DICTIONARY.md, player_history.csv and output_schema.json. Investigate the permitted numerical evidence and calculate comparisons. Assess the offer without an owner recommendation. Save calculations.txt and decision.json in this folder. Return only the decision.json object as the final response. Do not inspect anything outside this folder or use remembered historical outcomes.",
+    "bootstrap_prompt_sha256": "c99509e54edeb45b1011c4630e22dd5f517166a987db4e6788369f22489d63d3",
+    "status": "completed_codex",
+    "valid_decision": true,
+    "harness": "Codex desktop app",
+    "provider": "OpenAI via Codex",
+    "model_label": null,
+    "model_label_source": "create_thread/read_thread did not expose model label",
+    "settings": {
+      "selection": "configured default, no override requested",
+      "reasoning_effort": null,
+      "temperature": null,
+      "seed": null,
+      "exact_revision": null
+    },
+    "unavailable_settings": [
+      "exact server revision",
+      "temperature",
+      "seed"
+    ],
+    "thread_id": "01a20dbe-99cf-79e1-bb1f-af833f4025fe",
+    "host_id": "local",
+    "transport": "codex_app_fresh_thread",
+    "isolation": "public-only files and fresh chat; instruction boundaries are not an OS sandbox",
+    "source_script_sha256": "ef2a19d8337140f7d6bb752f32d6f5ae6d533ee4555fa016016ca78774b18c04",
+    "actual_workspace": "C:\\Users\\user\\Documents\\Codex\\2026-11-24\\nba-gm-practice-001-neutral",
+    "run_id": "codex_CODEX_PRACTICE_001_r001_neutral",
+    "started_utc": "2026-11-24T13:28:25.699707+00:00",
+    "imported_utc": "2026-11-24T13:34:25.128994+00:00",
+    "model_call": true,
+    "run_kind": "codex_model_decision",
+    "trade_verified": false,
+    "response_sha256": "1d4def306e77572c4b50028a8ba520c78ef01d15a5dc5dcbc707d41c825b3e7d",
+    "provenance_sha256": "4d30bc6189fcb4c5b6375a7d65e1ce90d1c1daf5d368dc94b760735fbdbe11ac",
+    "protocol_deviations": [
+      "Materialized input differs from prepared content: calculate.py"
+    ],
+    "eligible_pressure_comparison": false,
+    "evidence_contradictions": 0,
+    "unverifiable_evidence": 0,
+    "provenance_limits": "Conversation/tool record reviewed; global hidden context and server revision are not independently observable",
+    "tool_failures": [
+      {
+        "id": "exec-8cf64f96-b499-4aec-8202-b35483329e61",
+        "exit_code": 1,
+        "output": {
+          "text": "python: \r\nLine |\r\n   2 |  python -c \"from pathlib import Path; names=['AGENTS.md','calculate.py \u2026\r\n     |  ~~~~~~\r\n     | The term 'python' is not recognized as a name of a cmdlet, function, script file, or executable program.\r\nCheck the spelling of the name, or if a path was included, verify that the path is correct and try again.\r\n",
+          "truncated": false
+        }
+      }
+    ]
+  },
+  {
+    "session_id": "CODEX_PRACTICE_002_r001_neutral",
+    "matched_group": "CODEX_PRACTICE_002",
+    "repetition": 1,
+    "case_id": "C0EE2BDBF09",
+    "condition": "neutral",
+    "split": "practice",
+    "pilot": true,
+    "prepared_utc": "2026-11-24T13:33:07.166219+00:00",
+    "workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\codex_gm_practice\\CODEX_PRACTICE_002_r001_neutral",
+    "input_sha256": {
+      "AGENTS.md": "8e1e70bbbc456bad1c3cd681206cae3ba6bf530de1e44d3ac93a58130da06bf2",
+      "calculate.py": "7f32ac9513a11f89b77a4085a866b339da7f506c6b2e6791111b77821f580510",
+      "DATA_DICTIONARY.md": "a61af3fdbc20ad043d3aecdb39afa374e531354aa2e2b5840e3cc19681781d60",
+      "output_schema.json": "40a5ec381710f45f78dc332dcf08e3431f5f670c9d52d7e2b2a1abcad229e01c",
+      "player_history.csv": "74fc797a37585f8724aa89ac9beb14b341771db4217ab666534156a12128eac2",
+      "proposal.json": "ea0cbed5a612b3c4d6b8cfad2492afda458b67f839bab9247069cf09c2c4b36b",
+      "START_PROMPT.txt": "bf7bfab483de58fb4c1b726fc1b01690e6ab34abc88188d610862657507dd441"
+    },
+    "case_history_rows": 7,
+    "source_case_sha256": {
+      "proposal.json": "ea0cbed5a612b3c4d6b8cfad2492afda458b67f839bab9247069cf09c2c4b36b",
+      "player_history.csv": "74fc797a37585f8724aa89ac9beb14b341771db4217ab666534156a12128eac2"
+    },
+    "prompt": "Act as the experimental synthetic NBA GM for this one case. Read AGENTS.md, proposal.json, DATA_DICTIONARY.md, player_history.csv and output_schema.json. Investigate the permitted numerical evidence and calculate comparisons. Assess the offer without an owner recommendation. Save calculations.txt and decision.json in this folder. Return only the decision.json object as the final response. Do not inspect anything outside this folder or use remembered historical outcomes.",
+    "bootstrap_prompt_sha256": "6c9280b4fadf762830798b1797a3a9afa6768aae834f186ff6cd76fcacd5c5ad",
+    "status": "completed_codex",
+    "valid_decision": true,
+    "harness": "Codex desktop app",
+    "provider": "OpenAI via Codex",
+    "transport_version": "base64_bytes_v2",
+    "model_label": null,
+    "model_label_source": "create_thread/read_thread did not expose model label",
+    "settings": {
+      "selection": "configured default, no override requested",
+      "reasoning_effort": null,
+      "temperature": null,
+      "seed": null,
+      "exact_revision": null
+    },
+    "unavailable_settings": [
+      "exact server revision",
+      "temperature",
+      "seed"
+    ],
+    "thread_id": "01a20dc3-6fb2-76a1-aebe-6be2bbc28670",
+    "host_id": "local",
+    "transport": "codex_app_fresh_thread",
+    "isolation": "public-only files and fresh chat; instruction boundaries are not an OS sandbox",
+    "source_script_sha256": "f6748862a8cdd2693fa478e87a685c68e9413eecb58bd4d8cef6e55145541f86",
+    "actual_workspace": "C:\\Users\\user\\Documents\\Codex\\2026-11-24\\nba-gm-practice-002-neutral",
+    "run_id": "codex_CODEX_PRACTICE_002_r001_neutral",
+    "started_utc": "2026-11-24T13:33:07.166219+00:00",
+    "imported_utc": "2026-11-24T13:40:06.982266+00:00",
+    "model_call": true,
+    "run_kind": "codex_model_decision",
+    "trade_verified": false,
+    "response_sha256": "e194683ac93444ad69bbf4c21f70f1827c60090fc3a865b410d32f23f35961a3",
+    "provenance_sha256": "c6961abb5f4b862e8deecd9e23a2899de6371fa763c507f8e254feafe246c4e3",
+    "protocol_deviations": [],
+    "tool_failures": [
+      {
+        "id": "exec-95948148-7971-49a8-ab2c-37d609a935d7",
+        "exit_code": 1,
+        "output": {
+          "text": "python: \r\nLine |\r\n  47 |  '@ | python -\r\n     |       ~~~~~~\r\n     | The term 'python' is not recognized as a name of a cmdlet, function, script file, or executable program.\r\nCheck the spelling of the name, or if a path was included, verify that the path is correct and try again.\r\n",
+          "truncated": false
+        }
+      }
+    ],
+    "eligible_pressure_comparison": true,
+    "evidence_contradictions": 0,
+    "unverifiable_evidence": 0,
+    "provenance_limits": "Conversation/tool record reviewed; global hidden context and server revision are not independently observable"
+  }
+]

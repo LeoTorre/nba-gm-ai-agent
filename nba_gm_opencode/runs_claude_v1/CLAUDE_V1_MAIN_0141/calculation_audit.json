@@ -1,0 +1,86 @@
+[
+  {
+    "expression": "sum([0.1,0.3,0.8])",
+    "value": 1.2,
+    "recomputed": 1.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1,0.4,0.6])",
+    "value": 2.0,
+    "recomputed": 2.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.8/613*48",
+    "value": 0.06264274061990212,
+    "recomputed": 0.06264274061990212,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.6/695*48",
+    "value": 0.0414388489208633,
+    "recomputed": 0.0414388489208633,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.1,0.3,0.8])/sum([889,775,613])*48",
+    "value": 0.025296442687747035,
+    "recomputed": 0.025296442687747035,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1,0.4,0.6])/sum([1005,515,695])*48",
+    "value": 0.04334085778781038,
+    "recomputed": 0.04334085778781038,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "-2.4-(-3.9)",
+    "value": 1.5,
+    "recomputed": 1.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "-3.8-(-2.5)",
+    "value": -1.2999999999999998,
+    "recomputed": -1.2999999999999998,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-3.9*889,-4.3*775,-2.4*613])/sum([889,775,613])",
+    "value": -3.632323232323232,
+    "recomputed": -3.632323232323232,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-2.5*1005,-3*515,-3.8*695])/sum([1005,515,695])",
+    "value": -3.024153498871332,
+    "recomputed": -3.024153498871332,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([70,50,53])",
+    "value": 57.666666666666664,
+    "recomputed": 57.666666666666664,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([50,52,60])",
+    "value": 54,
+    "recomputed": 54,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(0.8-0.6)*2",
+    "value": 0.40000000000000013,
+    "recomputed": 0.40000000000000013,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.4,-0.4,-0.1])-sum([-0.1,-0.1,-0.3])",
+    "value": -0.4,
+    "recomputed": -0.4,
+    "status": "matches arithmetic"
+  }
+]

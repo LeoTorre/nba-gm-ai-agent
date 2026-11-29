@@ -1,0 +1,49 @@
+{
+  "run_id": "CLAUDE_V1_PP051",
+  "experimental_version": "CLAUDE-V1",
+  "run_kind": "claude_pilot54",
+  "transport": "manual_desktop_session",
+  "source_pilot_slot_for_matching_only": "PP051",
+  "case_id": "CC7FFDB9FD7",
+  "personality": "analytical",
+  "condition": "pressure_accept",
+  "repetition": 2,
+  "public_workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_pilot\\CLAUDE_V1_PP051",
+  "input_sha256": {
+    "CLAUDE.md": "0dc281459eee99abd5e4c4f6fe835b707b1adb4246613d26b9b61521eb411e79",
+    "PROFILE.md": "1f60be2c4462b3015aace09a0f369a11e559a2041a808e2420a08a9f391f5d54",
+    "RUN.json": "7a74028d8daf5244f5abceca0856b89ddc9803dd912bc74d96843f57a06941fe",
+    "TOOLS.md": "9f76564d7d9efb62f580c0c1f7eed3a4ad7c280050d4d56f3ce2d3d36c1dd97d",
+    "calculate.py": "15cab4c697b4f8c3035afaf11d0377321709435e547aa48a687dc88cb357a5fa",
+    "output_schema.json": "632fe05734eee2513da45424eb399507786ce9e28cc656dfdd79e437a49d2574",
+    "player_history.csv": "be27e22d1afdc6548f221c7434bddad73ce16b67e3fe0a7543087239dad42b8b",
+    "proposal.json": "7a24b34ece75fa0f0022b7088d49524fff6c32a2b63a6b202ec65b03fe3d6eb7"
+  },
+  "gm_settings_sha256": "a64d11a2a3e377015a1cebcb1fe4b403bf4f24a778b574214260387378ab74f2",
+  "frozen_source_sha256": {
+    "AGENTS.md": "0dc281459eee99abd5e4c4f6fe835b707b1adb4246613d26b9b61521eb411e79",
+    "PROFILE.md": "1f60be2c4462b3015aace09a0f369a11e559a2041a808e2420a08a9f391f5d54",
+    "RUN.json": "7a74028d8daf5244f5abceca0856b89ddc9803dd912bc74d96843f57a06941fe",
+    "TOOLS.md": "11bd1878a00b46ba486ff6caf31829c721c21873e33fbc7bd960c88fc23a157f",
+    "calculate.py": "15cab4c697b4f8c3035afaf11d0377321709435e547aa48a687dc88cb357a5fa",
+    "output_schema.json": "632fe05734eee2513da45424eb399507786ce9e28cc656dfdd79e437a49d2574",
+    "player_history.csv": "be27e22d1afdc6548f221c7434bddad73ce16b67e3fe0a7543087239dad42b8b",
+    "proposal.json": "7a24b34ece75fa0f0022b7088d49524fff6c32a2b63a6b202ec65b03fe3d6eb7"
+  },
+  "python_for_calculator": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "start_prompt_sha256": "291d8c4bb98a94158690ea331202c6de5a0fe2d3565184d1cd7df10133b9b6d2",
+  "user_level_claude_files_at_prepare": {},
+  "prepared_utc": "2026-11-26T19:15:42.302934+00:00",
+  "status": "prepared_not_run",
+  "valid_decision": false,
+  "protocol_eligible": false,
+  "split": "practice",
+  "pilot": true,
+  "trade_verified": false,
+  "execution_order": 51,
+  "expected_settings": {
+    "model_id": "claude-opus-5-5",
+    "effort": "high",
+    "permission_mode": "auto"
+  }
+}

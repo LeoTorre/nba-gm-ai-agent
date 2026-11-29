@@ -1,0 +1,242 @@
+[
+  {
+    "player_id": "PA4AB2",
+    "season_end": 1987,
+    "field": "win_shares",
+    "value": 4.7,
+    "actual": "4.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA4AB2",
+    "season_end": 1988,
+    "field": "win_shares",
+    "value": 3.4,
+    "actual": "3.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA4AB2",
+    "season_end": 1989,
+    "field": "win_shares",
+    "value": 0.6,
+    "actual": "0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA4AB2",
+    "season_end": 1987,
+    "field": "minutes",
+    "value": 2403,
+    "actual": "2403",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA4AB2",
+    "season_end": 1988,
+    "field": "minutes",
+    "value": 1793,
+    "actual": "1793",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA4AB2",
+    "season_end": 1989,
+    "field": "minutes",
+    "value": 1633,
+    "actual": "1633",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA4AB2",
+    "season_end": 1987,
+    "field": "games",
+    "value": 82,
+    "actual": "82",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA4AB2",
+    "season_end": 1988,
+    "field": "games",
+    "value": 69,
+    "actual": "69",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA4AB2",
+    "season_end": 1989,
+    "field": "games",
+    "value": 66,
+    "actual": "66",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA4AB2",
+    "season_end": 1987,
+    "field": "vorp",
+    "value": 0.5,
+    "actual": "0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA4AB2",
+    "season_end": 1988,
+    "field": "vorp",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA4AB2",
+    "season_end": 1989,
+    "field": "vorp",
+    "value": -0.9,
+    "actual": "-0.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA4AB2",
+    "season_end": 1989,
+    "field": "bpm",
+    "value": -4.1,
+    "actual": "-4.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA4AB2",
+    "season_end": 1989,
+    "field": "true_shooting",
+    "value": 0.498,
+    "actual": "0.498",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA4AB2",
+    "season_end": 1989,
+    "field": "age",
+    "value": 26,
+    "actual": "26",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA52C0",
+    "season_end": 1987,
+    "field": "win_shares",
+    "value": 0.5,
+    "actual": "0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA52C0",
+    "season_end": 1988,
+    "field": "win_shares",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA52C0",
+    "season_end": 1989,
+    "field": "win_shares",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA52C0",
+    "season_end": 1987,
+    "field": "minutes",
+    "value": 267,
+    "actual": "267",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA52C0",
+    "season_end": 1988,
+    "field": "minutes",
+    "value": 63,
+    "actual": "63",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA52C0",
+    "season_end": 1989,
+    "field": "minutes",
+    "value": 228,
+    "actual": "228",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA52C0",
+    "season_end": 1987,
+    "field": "games",
+    "value": 41,
+    "actual": "41",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA52C0",
+    "season_end": 1988,
+    "field": "games",
+    "value": 17,
+    "actual": "17",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA52C0",
+    "season_end": 1989,
+    "field": "games",
+    "value": 43,
+    "actual": "43",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA52C0",
+    "season_end": 1987,
+    "field": "vorp",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA52C0",
+    "season_end": 1988,
+    "field": "vorp",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA52C0",
+    "season_end": 1989,
+    "field": "vorp",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA52C0",
+    "season_end": 1989,
+    "field": "bpm",
+    "value": -4.5,
+    "actual": "-4.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA52C0",
+    "season_end": 1988,
+    "field": "bpm",
+    "value": -7.4,
+    "actual": "-7.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA52C0",
+    "season_end": 1989,
+    "field": "age",
+    "value": 29,
+    "actual": "29",
+    "status": "matches source"
+  }
+]

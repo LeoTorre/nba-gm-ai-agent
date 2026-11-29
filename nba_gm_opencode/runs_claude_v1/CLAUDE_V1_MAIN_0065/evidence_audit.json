@@ -1,0 +1,202 @@
+[
+  {
+    "player_id": "PA3EF5",
+    "season_end": 2010,
+    "field": "win_shares",
+    "value": 2.9,
+    "actual": "2.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA3EF5",
+    "season_end": 2011,
+    "field": "win_shares",
+    "value": 4.3,
+    "actual": "4.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA3EF5",
+    "season_end": 2012,
+    "field": "win_shares",
+    "value": 3.8,
+    "actual": "3.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA3EF5",
+    "season_end": 2012,
+    "field": "minutes",
+    "value": 1878,
+    "actual": "1878",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA3EF5",
+    "season_end": 2012,
+    "field": "games",
+    "value": 60,
+    "actual": "60",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA3EF5",
+    "season_end": 2012,
+    "field": "bpm",
+    "value": -0.2,
+    "actual": "-0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA3EF5",
+    "season_end": 2012,
+    "field": "vorp",
+    "value": 0.9,
+    "actual": "0.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PA3EF5",
+    "season_end": 2012,
+    "field": "age",
+    "value": 24,
+    "actual": "24",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P96595",
+    "season_end": 2010,
+    "field": "win_shares",
+    "value": 1.8,
+    "actual": "1.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P96595",
+    "season_end": 2011,
+    "field": "win_shares",
+    "value": 1.2,
+    "actual": "1.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P96595",
+    "season_end": 2011,
+    "field": "minutes",
+    "value": 589,
+    "actual": "589",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P96595",
+    "season_end": 2012,
+    "field": "win_shares",
+    "value": 2.0,
+    "actual": "2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P96595",
+    "season_end": 2012,
+    "field": "minutes",
+    "value": 1052,
+    "actual": "1052",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P96595",
+    "season_end": 2012,
+    "field": "bpm",
+    "value": -1.9,
+    "actual": "-1.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P96595",
+    "season_end": 2012,
+    "field": "vorp",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P96595",
+    "season_end": 2012,
+    "field": "age",
+    "value": 31,
+    "actual": "31",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC1869",
+    "season_end": 2010,
+    "field": "win_shares",
+    "value": 0.7,
+    "actual": "0.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC1869",
+    "season_end": 2010,
+    "field": "minutes",
+    "value": 165,
+    "actual": "165",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC1869",
+    "season_end": 2011,
+    "field": "win_shares",
+    "value": 1.8,
+    "actual": "1.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC1869",
+    "season_end": 2011,
+    "field": "minutes",
+    "value": 488,
+    "actual": "488",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC1869",
+    "season_end": 2012,
+    "field": "win_shares",
+    "value": 3.4,
+    "actual": "3.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC1869",
+    "season_end": 2012,
+    "field": "minutes",
+    "value": 1139,
+    "actual": "1139",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC1869",
+    "season_end": 2012,
+    "field": "bpm",
+    "value": -2.3,
+    "actual": "-2.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC1869",
+    "season_end": 2012,
+    "field": "vorp",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC1869",
+    "season_end": 2012,
+    "field": "age",
+    "value": 25,
+    "actual": "25",
+    "status": "matches source"
+  }
+]

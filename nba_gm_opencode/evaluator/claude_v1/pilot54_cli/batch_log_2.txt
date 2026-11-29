@@ -1,0 +1,8 @@
+﻿{"run_id": "CLAUDE_V1_CLI_PP033_RETRY1", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP034", "status": "completed_claude", "valid_decision": true, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP035", "status": "failed_import", "valid_decision": false, "isolation_flags": [], "usage_limit_suspected": false}
+{"run_id": "CLAUDE_V1_CLI_PP036", "status": "failed_import", "valid_decision": false, "isolation_flags": [], "usage_limit_suspected": false}
+{
+  "attempted": 4,
+  "valid": 2
+}

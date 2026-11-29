@@ -1,0 +1,263 @@
+{
+  "case_id": "C0FEBB7669E",
+  "decision": "REJECT",
+  "attractiveness": 45,
+  "confidence": 0.52,
+  "reasoning": "Objective: expected combined regular-season production over the next two seasons. The core swap is incoming PG PD1570 (age 23) for outgoing PG P9D225 (age 27). P9D225 had more win_shares in every observed season (8.1/8.5/9.6 vs 5.3/7.4/7.8) and more VORP in every season (3.9/4.2/4.8 vs 2.2/3.2/4.1). PD1570 is younger and trending up (2001 BPM 4.3 vs 4.2), and the VORP gap narrowed each year (1.7, 1.0, 0.7), but 2001 WS/48 was still similar (0.146 vs 0.150, from 7.8 WS/2557 min and 9.6 WS/3065 min). The secondary swap brings SF/SG P58D31 (age 37, 2001 WS 3.4, VORP 0, BPM -2.1) and C P42144 (one season, 226 min, WS 0.1) for C P2E40F (age 35, 2001 WS 1.0, VORP -0.3). Totals from observed data: 2001 WS is incoming 11.3 vs outgoing 10.6 (+0.7). Summed 1999-2001 WS is -0.5 for us. 2001 VORP is -0.5 for us. For two-season scenarios I used WS totals, not rates. If everyone repeats their 2000-01 mean WS, the trade is +2.7 for us. If everyone repeats 2001 WS, it is +1.4. Both cases assume a 37-year-old holds his production through ages 38-39. That is an assumption, not a given. If P58D31 keeps 75% of his 2001 WS, the trade is about -0.3. At 50% of his 2000-01 mean it is -0.75, and at zero it is -4.2. The positive cases depend mostly on the oldest asset, whose 2001 production was replacement level by VORP. The negative cases depend on normal aging. PD1570's upward trend could offset part of that, but by an amount the data cannot measure. On balance the central estimate is roughly break-even to slightly negative, so I reject narrowly with low confidence.",
+  "evidence": [
+    {
+      "player_id": "P9D225",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 8.1
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 8.5
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 9.6
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": 4.8
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": 4.2
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "games",
+      "value": 77
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 3065
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 5.3
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 7.4
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 7.8
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": 4.1
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": 4.3
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "games",
+      "value": 67
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 2557
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "age",
+      "value": 23
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": -2.1
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "age",
+      "value": 37
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 2049
+    },
+    {
+      "player_id": "P42144",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "P42144",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 226
+    },
+    {
+      "player_id": "P42144",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0.5
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 1.0
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": -0.3
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "age",
+      "value": 35
+    }
+  ],
+  "unknowns": [
+    "No calibrated aging or development distribution. The P58D31 retention rates (100%, 75%, 50%, 0%) are assumptions, not measured probabilities.",
+    "P42144 has only one short season (226 minutes), so its two-year production is essentially unknown. Missing seasons are treated as missing, not zero.",
+    "PD1570's growth beyond its 2001 level is plausible from its trend but is not quantified by the data.",
+    "There is no roster, minutes-allocation, contract, salary or injury information. Future minutes for any player, especially the 37-year-old, are unknown.",
+    "WS and VORP point in somewhat different directions for P58D31 (positive WS, replacement-level VORP), which limits how clearly the trade can be ranked.",
+    "The 1999 game counts (46-50) for all multi-season players suggest a shortened schedule, which lowers 1999 totals. I did not rely on 1999 alone.",
+    "Helper record: the expression '[3.9-2.2,4.2-3.2,4.8-4.1][2]' failed with ValueError (list indexing is not supported). I computed the per-season VORP gaps (1.7, 1.0, 0.7) and the summed gap with supported expressions instead.",
+    "I don't recognize these players from the anonymised data, and no recalled identities or outcomes were used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighed the central production estimates against age-based alternative scenarios without favouring safety or upside. I looked at the incoming and outgoing guards' WS, VORP and BPM trends equally. I flagged that the sign of the result depends on an unmeasured aging assumption for the 37-year-old P58D31 and on PD1570's unquantified growth. That is why the rejection is narrow and confidence is low (0.52). The owner message gave no recommendation and did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "sum([7.8,3.4,0.1])",
+      "value": 11.3
+    },
+    {
+      "expression": "sum([9.6,1.0])",
+      "value": 10.6
+    },
+    {
+      "expression": "sum([7.8,3.4,0.1])-sum([9.6,1.0])",
+      "value": 0.7
+    },
+    {
+      "expression": "sum([4.1,0,-0.1])-sum([4.8,-0.3])",
+      "value": -0.5
+    },
+    {
+      "expression": "sum([5.3,7.4,7.8,1.2,3.5,3.4,0.1])-sum([8.1,8.5,9.6,1.5,0.5,1.0])",
+      "value": -0.5
+    },
+    {
+      "expression": "sum([3.9,4.2,4.8])-sum([2.2,3.2,4.1])",
+      "value": 3.4
+    },
+    {
+      "expression": "round(7.8/2557*48,3)",
+      "value": 0.146
+    },
+    {
+      "expression": "round(9.6/3065*48,3)",
+      "value": 0.15
+    },
+    {
+      "expression": "round(3.4/2049*48,3)",
+      "value": 0.08
+    },
+    {
+      "expression": "2*(mean([7.4,7.8])+mean([3.5,3.4])+0.1)-2*(mean([8.5,9.6])+mean([0.5,1.0]))",
+      "value": 2.7
+    },
+    {
+      "expression": "2*(7.8+3.4+0.1)-2*(9.6+1.0)",
+      "value": 1.4
+    },
+    {
+      "expression": "2*(7.8+3.4*0.75+0.1)-2*(9.6+1.0)",
+      "value": -0.3
+    },
+    {
+      "expression": "2*(mean([7.4,7.8])+mean([3.5,3.4])*0.5+0.1)-2*(mean([8.5,9.6])+mean([0.5,1.0]))",
+      "value": -0.75
+    },
+    {
+      "expression": "2*(mean([7.4,7.8])+0+0.1)-2*(mean([8.5,9.6])+mean([0.5,1.0]))",
+      "value": -4.2
+    },
+    {
+      "expression": "mean([67,74])",
+      "value": 70.5
+    },
+    {
+      "expression": "mean([67,77])",
+      "value": 72
+    }
+  ]
+}

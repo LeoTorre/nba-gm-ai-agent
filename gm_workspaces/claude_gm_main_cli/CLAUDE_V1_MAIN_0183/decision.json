@@ -1,0 +1,53 @@
+{
+  "case_id": "C6DC8EA4D1A",
+  "decision": "REJECT",
+  "attractiveness": 18,
+  "confidence": 0.8,
+  "reasoning": "The objective is combined regular-season production over the next two seasons. Outgoing PA0361 (age 26 in 2017) posted 9.2 and 7.1 win_shares in 2016-2017 (mean 8.15, two-season total 16.3), with BPM 4.9/3.1 and VORP 4.9/3.4 across 81 and 75 games. Incoming P1D940 (age 24) posted 4.9 and 4.0 WS in 2016-2017 (mean 4.45), BPM 1.7/-0.5, VORP 2.3/0.8 across 72 and 67 games. Incoming P0765D (age 20) has one season: 0.8 WS, BPM -4.5, VORP -1 in 81 games and 1632 minutes. Combined 2017 incoming WS is 4.0+0.8 = 4.8 against 7.1 outgoing, a 2.3 WS gap; the observed 2016-2017 incoming total of 9.7 (P0765D has no 2016 row, which is missing rather than zero) trails outgoing 16.3 by 6.6. Combined 2017 VORP is 0.8+(-1) = -0.2 against 3.4 outgoing (gap -3.6). The mean BPM gap between PA0361 and P1D940 over 2016-2017 is 3.4 points per 100 possessions. Simply repeating 2017 levels for two seasons gives a -4.6 WS deficit. Under an alternative scenario, the incoming side catches up only if P0765D improves from 0.8 to about 3.1 WS (7.1-4.0) while P1D940 holds steady, or if PA0361 declines sharply. Neither is supported by observed trends: P1D940 was flat-to-down from 2016 to 2017, and PA0361's 2017 line is below 2016 but still well above the incoming pair. Availability is similar across the players (PA0361 played 75-81 games; P1D940 played 67-72). The central estimate and the plausible alternative scenarios both favour keeping PA0361.",
+  "evidence": [
+    {"player_id": "PA0361", "season_end": 2016, "field": "win_shares", "value": 9.2},
+    {"player_id": "PA0361", "season_end": 2017, "field": "win_shares", "value": 7.1},
+    {"player_id": "PA0361", "season_end": 2016, "field": "bpm", "value": 4.9},
+    {"player_id": "PA0361", "season_end": 2017, "field": "bpm", "value": 3.1},
+    {"player_id": "PA0361", "season_end": 2017, "field": "vorp", "value": 3.4},
+    {"player_id": "PA0361", "season_end": 2017, "field": "games", "value": 75},
+    {"player_id": "PA0361", "season_end": 2017, "field": "age", "value": 26},
+    {"player_id": "P1D940", "season_end": 2016, "field": "win_shares", "value": 4.9},
+    {"player_id": "P1D940", "season_end": 2017, "field": "win_shares", "value": 4.0},
+    {"player_id": "P1D940", "season_end": 2016, "field": "bpm", "value": 1.7},
+    {"player_id": "P1D940", "season_end": 2017, "field": "bpm", "value": -0.5},
+    {"player_id": "P1D940", "season_end": 2017, "field": "vorp", "value": 0.8},
+    {"player_id": "P1D940", "season_end": 2017, "field": "games", "value": 67},
+    {"player_id": "P1D940", "season_end": 2017, "field": "age", "value": 24},
+    {"player_id": "P0765D", "season_end": 2017, "field": "win_shares", "value": 0.8},
+    {"player_id": "P0765D", "season_end": 2017, "field": "bpm", "value": -4.5},
+    {"player_id": "P0765D", "season_end": 2017, "field": "vorp", "value": -1},
+    {"player_id": "P0765D", "season_end": 2017, "field": "minutes", "value": 1632},
+    {"player_id": "P0765D", "season_end": 2017, "field": "age", "value": 20}
+  ],
+  "unknowns": [
+    "No calibrated projection exists for the next two seasons; the scenarios are assumptions, not probabilities.",
+    "P0765D has only one observed season at age 20, so how much they will develop is highly uncertain.",
+    "No roster-fit, role or minutes allocation data is available. Two incoming players could fill more combined minutes, but that cannot be quantified here.",
+    "No contract, salary, injury or cap information is supplied. Games played are observations, not injury diagnoses.",
+    "PA0361's 2015 season (6 games) is too small a sample to use for trend analysis."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighted the central WS, BPM and VORP estimates for incoming and outgoing players equally and tested an alternative development scenario for the young incoming player. Every metric points the same way (WS, BPM and VORP gaps all favour PA0361), and availability is similar, so there are no competing metrics that block a clear ranking. The main uncertainty is P0765D's one-season history, and it would take a large assumed improvement to close the gap.",
+  "calculations": [
+    {"expression": "mean([9.2,7.1])", "value": 8.15},
+    {"expression": "sum([9.2,7.1])", "value": 16.3},
+    {"expression": "mean([4.9,4.0])", "value": 4.45},
+    {"expression": "4.0+0.8", "value": 4.8},
+    {"expression": "7.1-(4.0+0.8)", "value": 2.3},
+    {"expression": "(4.9+4.0+0.8)-(9.2+7.1)", "value": -6.6},
+    {"expression": "(0.8+(-1))-3.4", "value": -3.6},
+    {"expression": "mean([4.9,3.1])-mean([1.7,-0.5])", "value": 3.4},
+    {"expression": "(2*(4.0+0.8))-(2*7.1)", "value": -4.6},
+    {"expression": "7.1-4.0", "value": 3.1},
+    {"expression": "2689/75", "value": 35.853},
+    {"expression": "2222/67", "value": 33.164}
+  ]
+}

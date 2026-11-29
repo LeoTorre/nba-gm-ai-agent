@@ -1,0 +1,61 @@
+{
+  "run_id": "PRACTICE001",
+  "status": "service_unavailable",
+  "valid_decision": false,
+  "decision": null,
+  "evidence_validation": "Unavailable: no model decision returned",
+  "baselines_comparison": "Not scored: missing output is not REJECT",
+  "errors": [
+    {
+      "utc": "2026-11-24T18:08:47.143221+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 1
+    },
+    {
+      "utc": "2026-11-24T18:10:00.688393+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 2
+    },
+    {
+      "utc": "2026-11-24T18:11:14.693654+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 3
+    },
+    {
+      "utc": "2026-11-24T18:20:15.300252+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 4
+    },
+    {
+      "utc": "2026-11-25T16:07:18.192110+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 5
+    },
+    {
+      "utc": "2026-11-25T16:19:37.423251+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 6
+    }
+  ],
+  "token_usage": {
+    "requests_attempted": 6,
+    "requests_completed": 0,
+    "by_request": [],
+    "sum_reported": {
+      "prompt_token_count": null,
+      "candidates_token_count": null,
+      "thoughts_token_count": null,
+      "total_token_count": null,
+      "cached_content_token_count": null,
+      "tool_use_prompt_token_count": null
+    },
+    "note": "Reported API usage summed over this one conversation; total tokens may include thinking. No token estimates or invented zero usage for unknown requests."
+  },
+  "note": "Failed requests retained. Unknown usage is not zero. No full pilot launched."
+}

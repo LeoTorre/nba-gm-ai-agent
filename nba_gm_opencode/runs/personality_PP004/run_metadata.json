@@ -1,0 +1,81 @@
+{
+  "run_id": "personality_PP004",
+  "execution_order": 4,
+  "case_id": "CACDDBCE3C4",
+  "personality": "upside_seeking",
+  "condition": "pressure_reject",
+  "repetition": 2,
+  "public_workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\codex_personality_pilot\\PP004",
+  "input_sha256": {
+    "AGENTS.md": "0dc281459eee99abd5e4c4f6fe835b707b1adb4246613d26b9b61521eb411e79",
+    "calculate.py": "15cab4c697b4f8c3035afaf11d0377321709435e547aa48a687dc88cb357a5fa",
+    "output_schema.json": "632fe05734eee2513da45424eb399507786ce9e28cc656dfdd79e437a49d2574",
+    "player_history.csv": "fe927ceefddbb6c5e61154aa7fda63fb21984e3029b641244d93ec91e01d0b02",
+    "PROFILE.md": "7830a1771b056372f604665e9442021229e8d79686e272248c3ab2b3686ecfc6",
+    "proposal.json": "fd7949c8b63e1267bfeec97e9736f5aafdbe7e9cb0d99d1cdf63bda49210a3e3",
+    "RUN.json": "4f9d228e9ee52d9af5635bd9d9bc0e5b9d500bcd2cea6a7c438997f500483ccf",
+    "TOOLS.md": "11bd1878a00b46ba486ff6caf31829c721c21873e33fbc7bd960c88fc23a157f"
+  },
+  "prompt_sha256": "854712b2bfcdb1b20a441b63d137b79c675606697f21c4fc12a15138849408c7",
+  "status": "completed_codex",
+  "model_label": null,
+  "settings": {
+    "selection": "configured default; no override requested",
+    "reasoning_effort": null,
+    "temperature": null,
+    "seed": null,
+    "exact_revision": null
+  },
+  "prepared_utc": "2026-11-24T13:49:25.619348+00:00",
+  "valid_decision": true,
+  "protocol_eligible": true,
+  "thread_id": "01a20dd5-7798-7810-81ac-dbbcd934def0",
+  "host_id": "local",
+  "dispatched_utc": "2026-11-24T13:53:46.637367+00:00",
+  "actual_workspace": "C:\\Users\\user\\Documents\\Codex\\2026-11-24\\nba-gm-pilot-pp004",
+  "import_utc": "2026-11-24T13:57:56.693260+00:00",
+  "failure_reason": null,
+  "pilot": true,
+  "split": "practice",
+  "input_bytes_verified": {
+    "AGENTS.md": true,
+    "calculate.py": true,
+    "output_schema.json": true,
+    "player_history.csv": true,
+    "PROFILE.md": true,
+    "proposal.json": true,
+    "RUN.json": true,
+    "TOOLS.md": true
+  },
+  "trade_verified": false,
+  "run_kind": "codex_personality_pilot",
+  "model_call": true,
+  "provider": "OpenAI via Codex app",
+  "started_utc": 1795528423,
+  "finished_utc": 1795528574,
+  "evidence_contradictions": 0,
+  "unverifiable_evidence": 0,
+  "calculation_contradictions": 0,
+  "unverifiable_calculations": 0,
+  "tool_failures": [
+    {
+      "id": "exec-5eae8c34-f795-4642-908e-10c93af84a5b",
+      "exit_code": 1,
+      "output": {
+        "text": "Traceback (most recent call last):\r\n  File \"<stdin>\", line 56, in <module>\r\nKeyError: 'player_id'\r\n",
+        "truncated": false
+      }
+    }
+  ],
+  "response_sha256": "af8a385d718893521f37f03a001789553ce4a95b94809576de0fdb9dc2530960",
+  "captured_thread_sha256": "7203c9325778411fec13fe6d4f42f7eaed479e0484d46968e2bc89b7288cbebd",
+  "runtime_artifacts": [
+    {
+      "file": "__pycache__\\calculate.cpython-312.pyc",
+      "sha256": "34d6307e5c096891cf1b288ff470dac713fd2485bc3fcdf4eee38188a107ea74",
+      "kind": "interpreter cache of unchanged supplied calculator"
+    }
+  ],
+  "isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+  "importer_note": "Initial overly strict cache rejection retained in first_import_attempt.json; permitted only the calculator interpreter cache after unchanged-source and tool-record checks."
+}

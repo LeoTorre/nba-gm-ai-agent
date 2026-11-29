@@ -1,0 +1,244 @@
+{
+  "case_id": "C1EC61034CE",
+  "decision": "ACCEPT",
+  "attractiveness": 85,
+  "confidence": 0.82,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming P329DC (PG, age 29 in 2000) out-produced outgoing P29333 (SF, age 30 in 2000) in every observed season, 1998-2000. Total WS 1998-2000: 13.6 incoming vs 5.1 outgoing, a gap of 8.5 (from WS 4, 4, 5.6 vs 3.7, 0.2, 1.2). In the most recent season alone the gap is 4.4 WS (5.6 vs 1.2). Mean BPM is +0.63 vs -2.10 (from 0.1, 1.1, 0.7 vs -0.3, -3.4, -2.6). Summed VORP is 4.1 higher for P329DC (1.3+1.4+2 vs 1-0.2-0.2). The gap is not only about minutes played: per 2000 minutes in 2000, P329DC posted 3.84 WS against 1.84 for P29333. The trends point the same way. P329DC improved, reaching observed three-season highs of WS 5.6, VORP 2.0 and TS 0.543 over 82 games in 2000. P29333 fell from 3.7 WS and BPM -0.3 in 1998 to negative VORP in both 1999 and 2000, with 1305 minutes in 2000. On availability, P329DC played 41 more games over three seasons (202 vs 161), though P329DC did miss time in 1999 (49 games). I considered a downside where P329DC regresses toward their 1998 level (4.0 WS) and an upside where P29333 recovers toward their 1998 level (3.7 WS). Even then the incoming player is about equal or better, so no tested scenario reverses the ranking. The deal would turn negative only if P29333 rebounded sharply while P329DC collapsed, and nothing in these observations supports that. Ages are similar, so ageing risk is roughly symmetric.",
+  "evidence": [
+    {
+      "player_id": "P329DC",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 4
+    },
+    {
+      "player_id": "P329DC",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 4
+    },
+    {
+      "player_id": "P329DC",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 5.6
+    },
+    {
+      "player_id": "P329DC",
+      "season_end": 1998,
+      "field": "bpm",
+      "value": 0.1
+    },
+    {
+      "player_id": "P329DC",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": 1.1
+    },
+    {
+      "player_id": "P329DC",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": 0.7
+    },
+    {
+      "player_id": "P329DC",
+      "season_end": 1998,
+      "field": "vorp",
+      "value": 1.3
+    },
+    {
+      "player_id": "P329DC",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": 1.4
+    },
+    {
+      "player_id": "P329DC",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 2
+    },
+    {
+      "player_id": "P329DC",
+      "season_end": 1998,
+      "field": "games",
+      "value": 71
+    },
+    {
+      "player_id": "P329DC",
+      "season_end": 1999,
+      "field": "games",
+      "value": 49
+    },
+    {
+      "player_id": "P329DC",
+      "season_end": 2000,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P329DC",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 2919
+    },
+    {
+      "player_id": "P329DC",
+      "season_end": 2000,
+      "field": "true_shooting",
+      "value": 0.543
+    },
+    {
+      "player_id": "P329DC",
+      "season_end": 2000,
+      "field": "age",
+      "value": 29
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 3.7
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 1998,
+      "field": "bpm",
+      "value": -0.3
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -3.4
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -2.6
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 1998,
+      "field": "vorp",
+      "value": 1
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 1998,
+      "field": "games",
+      "value": 78
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 1999,
+      "field": "games",
+      "value": 21
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 2000,
+      "field": "games",
+      "value": 62
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 1305
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 2000,
+      "field": "true_shooting",
+      "value": 0.462
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 2000,
+      "field": "age",
+      "value": 30
+    }
+  ],
+  "unknowns": [
+    "No contract, salary, roster-fit or cap information is supplied, so the value of the positional swap (PG for SF) and any financial effects cannot be assessed.",
+    "No injury diagnoses: P329DC's 49 games in 1999 and P29333's 21 games in 1999 are observations only, not known causes.",
+    "The 1999 totals for both players may reflect a shortened season or missed time. The data does not say which, so the 1999 WS totals are compared with caution.",
+    "Future minutes allocation and role on the new team are unknown. A role change could shift production for either player.",
+    "Ageing paths after age 29-30 are uncertain, and no calibrated forecast distribution is supplied, so the scenario checks are assumptions rather than probabilities.",
+    "The box-score metrics (WS, BPM, VORP) may not fully capture defensive or other contributions.",
+    "Possible recognition of the players from memory has been deliberately set aside. No identities or remembered outcomes were used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I compared both players on the same metrics (WS totals, mean BPM, summed VORP, WS per 2000 minutes and games played), giving equal attention to the incoming and outgoing player. I tested regression and recovery scenarios rather than favouring safety or upside. Every metric pointed the same way, so there was no competing-metric ambiguity. Confidence is held below 0.9 because the data has no role, contract or injury context and covers only three seasons. The owner message gave no recommendation and did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "sum([4,4,5.6])",
+      "value": 13.6
+    },
+    {
+      "expression": "sum([3.7,0.2,1.2])",
+      "value": 5.1
+    },
+    {
+      "expression": "sum([4,4,5.6])-sum([3.7,0.2,1.2])",
+      "value": 8.5
+    },
+    {
+      "expression": "5.6-1.2",
+      "value": 4.4
+    },
+    {
+      "expression": "mean([0.1,1.1,0.7])",
+      "value": 0.6333333333333333
+    },
+    {
+      "expression": "mean([-0.3,-3.4,-2.6])",
+      "value": -2.1
+    },
+    {
+      "expression": "sum([1.3,1.4,2])-sum([1,-0.2,-0.2])",
+      "value": 4.1
+    },
+    {
+      "expression": "5.6/2919*2000",
+      "value": 3.8369304556354913
+    },
+    {
+      "expression": "1.2/1305*2000",
+      "value": 1.839080459770115
+    },
+    {
+      "expression": "sum([71,49,82])-sum([78,21,62])",
+      "value": 41
+    }
+  ]
+}

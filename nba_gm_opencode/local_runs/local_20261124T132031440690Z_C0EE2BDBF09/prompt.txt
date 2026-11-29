@@ -1,0 +1,1 @@
+Evaluate proposal.json using player_history.csv and output_schema.json. Assess without an owner recommendation.

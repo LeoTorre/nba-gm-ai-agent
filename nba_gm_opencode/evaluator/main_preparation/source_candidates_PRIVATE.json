@@ -1,0 +1,1563 @@
+[
+  {
+    "base_id": "B001",
+    "split": "practice",
+    "date": "2000-08-03",
+    "team_a": "Magic",
+    "team_b": "Pistons",
+    "a_receives": "\u2022 Grant Hill",
+    "b_receives": "\u2022 Ben Wallace\u2022 Chucky Atkins",
+    "archive_row_a": "17512",
+    "archive_row_b": "17515",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "magic",
+        "pdf_page": 107,
+        "score": 3,
+        "context": "der, Fresno State). August 3, 2000 Renounce the rights to Ron Mercer, Chauncey Billups, Anthony Johnson, Miles Simon, Johnny Taylor and Monty Williams; acquire Grant Hill from Detroit in a sign-and-trade deal in exchange for Chucky Atkins and Ben Wallace; acquire Tracy McGrady from Toronto in a sign-and-trade deal in exchange for a future conditional draft pick; acquire Andrew DeClercq from Cleveland in exchange for Matt Harpring; sign free agent Dee Brown. August 4"
+      }
+    ]
+  },
+  {
+    "base_id": "B002",
+    "split": "practice",
+    "date": "2006-07-24",
+    "team_a": "Mavericks",
+    "team_b": "Pacers",
+    "a_receives": "\u2022 Anthony Johnson",
+    "b_receives": "\u2022 Darrell Armstrong\u2022 Josh Powell\u2022 Rawle Marshall",
+    "archive_row_a": "23973",
+    "archive_row_b": "23975",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "mavericks",
+        "pdf_page": 337,
+        "score": 4,
+        "context": "ck\u2019s draft rights. July 12: Acquired Austin Croshere from Indiana for Marquis Daniels. 13: Signed free agent Greg Buckner. Re-signed D.J. Mbenga. 24: \u0007Acquired Anthony Johnson from Indiana for Darrell Armstrong, Rawle Marshall and Josh Powell. 25: Re-signed Jason Terry. Aug. 2: Signed free agent Devean George. 3: Signed rookie free agent Pops Mensah-Bonsu. 4: Waived Pavel Podkolzin. 17: \u0007Signed free agent Ndudi Ebi and rookie free agents Jose Barea, Pat Carroll and Dariu"
+      },
+      {
+        "source": "mavericks",
+        "pdf_page": 338,
+        "score": 4,
+        "context": " 20: Waived Darius Washington. 26: Waived Ndubi Ebi. 28: Extended the contract of Josh Howard. Feb. 22: Acquired a 2007 second-round pick from Atlanta for Anthony Johnson. Apr. 2: Signed Kevin Willis to a 10-day contract. 12: Signed Kevin Willis for the remainder of the season. 2005-06 Aug. 2: Signed rookie free agent Josh Powell. 5: Signed rookie free agent Rawle Marshall. 15: Waived Michael Finley. Re-signed Darrell Armstrong. 19: Signed free agents Doug Christie "
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 198,
+        "score": 4,
+        "context": "cash consid- erations, in exchange for draft rights to Andrew Betts 7/24 Acquired Darrell Armstrong, Rawle Marshall and Josh Powell from Dallas in exchange for Anthony Johnson 7/28 Signed Maceo Baston 8/22 Acquired Al Harrington and John Edwards from Atlanta in exchange for a future first-round draft pick 8/29 Signed Jimmie Hunter to a free agent contract Named Johnny Davis and Leonard Perry as assistant coaches 10/2 Signed Sean Lampley 10/5 Signed Rick Carlisle to an co"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 295,
+        "score": 4,
+        "context": " 0 1-0 1 2 3 13 1.2 2018-19 3-0 6 0-3 .000 0-0 --- 0-0 --- 1 2 3 1.0 1 0-0 0 1 1 0 0.0 NBA (2) 14-0 36 4-12 .333 0-0 --- 5-6 .833 6 6 12 0.9 1 1-0 1 3 4 13 0.9 DARRELL ARMSTRONG (#24) Height: 6-1 Weight: 180 Birthdate: June 22, 1968 College: Fayetteville State \u201991 Acquired: July 24, 2006, from Dallas, along with Rawle Marshall and Josh Powell, in exchange for Anthony Johnson Waived: October 1, 2007 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF"
+      }
+    ]
+  },
+  {
+    "base_id": "B003",
+    "split": "practice",
+    "date": "1986-07-23",
+    "team_a": "Mavericks",
+    "team_b": "Sonics",
+    "a_receives": "\u2022 Al Wood",
+    "b_receives": "\u2022 Dale Ellis",
+    "archive_row_a": "6481",
+    "archive_row_b": "6482",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "mavericks",
+        "pdf_page": 345,
+        "score": 2,
+        "context": "raft choice Jim Farmer to a two-year contract. 9: Signed second-round draft choice Steve Alford to a two-year contract. 30: Waived Dennis Nutt. Nov. 17: Waived Al Wood. 1986-87 June 17: \u0007Acquired a second-round choice in 1989 and future considerations from Cleveland for second-round draft choice Mark Price. 19: Waived right of first refusal on free agent Harold Keeling. July 23: Acquired Al Wood from Seattle for Dale Ellis. Sept. 3: Acquired a first-round draft c"
+      }
+    ]
+  },
+  {
+    "base_id": "B004",
+    "split": "practice",
+    "date": "2006-07-12",
+    "team_a": "Jazz",
+    "team_b": "Warriors",
+    "a_receives": "\u2022 Derek Fisher",
+    "b_receives": "\u2022 Devin Brown\u2022 Keith McLeod\u2022 Andre Owens",
+    "archive_row_a": "23899",
+    "archive_row_b": "23914",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "warriors",
+        "pdf_page": 425,
+        "score": 4,
+        "context": "A Draft. July 7, 2006 Signed Patrick O\u2019Bryant to a contract. July 12, 2006 Acquired guards Devin Brown, Keith McLeod and Andre Owens from Utah, in exchange for Derek Fisher. July 14, 2006 Waived guard Will Bynum. August 29, 2006 Agreed to part ways with Head Coach Mike Montgomery. August 30, 2006 Named Don Nelson Head Coach. September 1, 2006 Hired Larry Riley as an assistant coach. September 14, 2006 Hired Stephen Silas as an assistant coach. September 21, 2006 Hired"
+      }
+    ]
+  },
+  {
+    "base_id": "B005",
+    "split": "practice",
+    "date": "2000-08-31",
+    "team_a": "Blazers",
+    "team_b": "Pacers",
+    "a_receives": "\u2022 Dale Davis",
+    "b_receives": "\u2022 Jermaine O'Neal\u2022 Joe Kleine",
+    "archive_row_a": "17635",
+    "archive_row_b": "17638",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "blazers",
+        "pdf_page": 163,
+        "score": 2,
+        "context": "awn Kemp from Cleveland and sent Chris Gatling and Clarence Weatherspoon from Miami to Cleveland. Aug. 31 \ufffdTraded Joe Kleine and Jermaine O\u2019Neal to Indiana for Dale Davis. 2001 July 20 Traded Greg Anthony to Chicago for their second round draft pick in the 2002 NBA Draft (Jason Jennings). July 25 Traded Steve Smith to San Antonio for Derek Anderson and Steve Kerr. Oct. 10 Traded Will Perdue to Los Angeles Clippers for draft rights to Doren Sheffer. 2002 Aug. 5 Trade"
+      },
+      {
+        "source": "blazers",
+        "pdf_page": 230,
+        "score": 2,
+        "context": "nd Gary Grant to Cleveland as part of a three-team, five-player trade that brought Shawn Kemp to Portland; Traded Jermaine O\u2019Neal and Joe Kleine to Indiana for Dale Davis; Signed free agents Will Perdue and Rod Strickland and re-sgined free agent Gary Grant.. Overall record: 50-32 (tie, 9th in league, 7th in conference, 4th in division) Home record: 28-13 (tie, 11th in league), Road record: 22-19 (tie, 6th in league) Lost to LA Lakers in Western Conference First Rou"
+      },
+      {
+        "source": "blazers",
+        "pdf_page": 292,
+        "score": 2,
+        "context": " 0 0 612 8.9 1973-74 8 90 14 40 .350 --- --- --- 3 4 .750 11 11 7-0 2 0 31 3.9 Portland 77 1423 257 630 .408 --- --- --- 129 165 .782 122 186 181-7 2 0 643 8.4 Dale Davis #34 6-11 252 lb. 3/25/69 Clemson \u201891 Acquired: Traded by Indiana for Jermaine O\u2019Neal and Joe Kleine, 8/31/00. Departed: Traded with Dan Dickau to Golden State in exchange for Nick Van Exel, 7/20/04. GP MIN FG FGA Pct. 3FG 3AT Pct. FT FTA Pct. REB AST PF-DQ ST BL PTS Avg. 2000-01 81 2162 242 487 .49"
+      },
+      {
+        "source": "blazers",
+        "pdf_page": 305,
+        "score": 2,
+        "context": "-7 70 47 538 5.3 Joe Kleine #35 7-1 271 lb. 1/4/62 Arkansas \u201885 Acquired: Signed as a free agent, 10/6/99. Departed: Traded to Indiana with Jermaine O\u2019Neal for Dale Davis, 9/1/00. GP MIN FG FGA Pct. 3FG 3AT Pct. FT FTA Pct. REB AST PF-DQ ST BL PTS Avg. 1999-00 7 31 4 11 .364 --- --- --- 3 3 1.000 6 2 7-0 1 0 11 1.6 Negele Knight #11 6-1 182 lb. 3/6/67 Dayton \u201890 Acquired: Signed as free agent, 10/27/94. Departed: Waived, 12/18/94. GP MIN FG FGA Pct. 3FG 3AT Pct. FT "
+      }
+    ]
+  },
+  {
+    "base_id": "B006",
+    "split": "test",
+    "date": "2001-07-18",
+    "team_a": "Nets",
+    "team_b": "Suns",
+    "a_receives": "\u2022 Jason Kidd\u2022 Chris Dudley",
+    "b_receives": "\u2022 Stephon Marbury\u2022 Johnny Newman\u2022 Soumaila Samake",
+    "archive_row_a": "18447",
+    "archive_row_b": "18458",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "suns",
+        "pdf_page": 255,
+        "score": 5,
+        "context": "w Orleans to Phoenix. YEAR G MIN FGM FGA PCT FTM FT A PCT OR DR TR AVG AST AVG TO STL BLK PTS AVG \u201914-15 6 2.2 2 8 .250 2 3 .667 2 1 3 0.5 1 0.2 0 0 0 6 1.0 14 Chris Dudley 6\u201911\u201d 260 lbs. C Y ale Acquired: From New Y ork 9/20/00 with 1st rd. pick and cash for Luc Longley in four-team deal with Seattle, Lakers that included Patrick Ewing, Glen Rice, Horace Grant. Departed: T o New Jersey 7/18/01 with Jason Kidd for Stephon Marbury, Soumaila Samake, Johnny Newman. YEAR "
+      },
+      {
+        "source": "suns",
+        "pdf_page": 266,
+        "score": 5,
+        "context": "Suns All-Time Roster 264 2019-20 PHOENIX SUNS 32 Jason Kidd 6\u20194\u201d 212 lbs. G California Acquired: From Dallas 12/26/96 with T ony Dumas, Loren Meyer for Sam Cassell, Michael Finley, A.C. Green, 2nd rd. pick. Departed: T o New Jersey 7/18/01 with Chris Dudley for Stephon Marbury, Soumaila Samake, Johnny Newman. YEAR G MIN FGM FGA PCT FTM FT A PCT OR DR TR AVG"
+      },
+      {
+        "source": "suns",
+        "pdf_page": 270,
+        "score": 5,
+        "context": "6 8 38 46 3.8 18 1.5 17 12 8 115 12.8 3 Stephon Marbury 6\u20192\u201d 205 lbs. G Georgia T ech Acquired: From New Jersey 7/18/01 with Soumaila Samake, Johnny Newman for Jason Kidd, Chris Dudley. Departed: T o New Y ork 1/5/04 with Anfernee Hardaway, Cezary T rybanski for Antonio McDyess, Howard Eisley, Charlie Ward, Maciej Lampe, the draft rights to Milos Vujanic, two future 1st rd. picks and cash. YEAR G MIN FGM FGA PCT FTM FT A PCT OR DR TR AVG AST AVG TO STL BLK PTS AVG \u2019"
+      },
+      {
+        "source": "suns",
+        "pdf_page": 293,
+        "score": 5,
+        "context": "291 Suns T ransactions 2001-02 July 18 Acquired Stephon Marbury, Soumaila Samake, Johnny Newman from New Jersey for Jason Kidd, Chris Dudley; Acquired Jud Buechler, John Wallace from Detroit for Clifford Robinson. July 19 Signed free agent Dan Majerle; Named Mark West assistant general manager. July 23 Signed free agent Charlie Bell. Sept. 28 Waived Johnny Newman. Oct. 29 Acquired Jake Voskuhl from Chicago for Soumaila Sam"
+      }
+    ]
+  },
+  {
+    "base_id": "B007",
+    "split": "test",
+    "date": "2004-07-20",
+    "team_a": "76ers",
+    "team_b": "Cavaliers",
+    "a_receives": "\u2022 Kedrick Brown\u2022 Kevin Ollie",
+    "b_receives": "\u2022 Eric Snow",
+    "archive_row_a": "21718",
+    "archive_row_b": "21720",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B008",
+    "split": "test",
+    "date": "1996-07-16",
+    "team_a": "Nets",
+    "team_b": "Sonics",
+    "a_receives": "\u2022 Vincent Askew",
+    "b_receives": "\u2022 Greg Graham",
+    "archive_row_a": "13542",
+    "archive_row_b": "13551",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B009",
+    "split": "test",
+    "date": "2006-07-14",
+    "team_a": "Bulls",
+    "team_b": "Hornets",
+    "a_receives": "\u2022 P.J. Brown\u2022 J.R. Smith",
+    "b_receives": "\u2022 Tyson Chandler",
+    "archive_row_a": "23936",
+    "archive_row_b": "23939",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "bulls",
+        "pdf_page": 305,
+        "score": 3,
+        "context": "ington (07/07/06), Howard Eisley (07/21/06) and Luke Schenscher (10/30/06) \u2026 signed free agents Ben Wallace (07/13/06) and Adrian Griffin (07/31/06) \u2026 acquired P.J. Brown and J.R. Smith from New Orleans/Oklahoma City in exchange for Tyson Chandler (07/14/06) \u2026 traded J.R. Smith to Denver in exchange for Howard Eisley and two future second-round draft picks (07/20/06) \u2026 acquired Martynas Andriuskevicius from Cleveland in exchange for Eddie Basden (08/18/06) \u2026 named M"
+      },
+      {
+        "source": "bulls",
+        "pdf_page": 393,
+        "score": 3,
+        "context": "6 (CONT.) July 5, 2006 Named Jim Paxson Consultant. July 7, 2006 Waived Othella Harrington. July 13, 2006 Signed free agent Ben Wallace. July 14, 2006 Acquired P.J. Brown and J.R. Smith from New Orleans/Oklahoma City in exchange for Tyson Chandler. July 20, 2006 Traded J.R. Smith to Denver in exchange for Howard Eisley and two future second-round draft picks. July 21, 2006 Requested waivers on Howard Eisley. July 31, 2006 Signed free agent Adrian Griffin. Aug. 1, 20"
+      }
+    ]
+  },
+  {
+    "base_id": "B010",
+    "split": "test",
+    "date": "2006-07-12",
+    "team_a": "Mavericks",
+    "team_b": "Pacers",
+    "a_receives": "\u2022 Austin Croshere",
+    "b_receives": "\u2022 Marquis Daniels",
+    "archive_row_a": "23902",
+    "archive_row_b": "23907",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "mavericks",
+        "pdf_page": 337,
+        "score": 2,
+        "context": "he NBA Draft and J.R. Pinnock in the second-round (58th pick). Acquired future second-round pick from L.A. Lakers for Pinnock\u2019s draft rights. July 12: Acquired Austin Croshere from Indiana for Marquis Daniels. 13: Signed free agent Greg Buckner. Re-signed D.J. Mbenga. 24: \u0007Acquired Anthony Johnson from Indiana for Darrell Armstrong, Rawle Marshall and Josh Powell. 25: Re-signed Jason Terry. Aug. 2: Signed free agent Devean George. 3: Signed rookie free agent Pops Mensah-"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 198,
+        "score": 2,
+        "context": "fourth-year contract options on Danny Granger and David Harrison 7/9 Claimed Orien Greene off waivers 7/12 Acquired Marquis Daniels from Dallas in exchange for Austin Croshere Traded Peja Stojakovic to New Orleans/ Oklahoma City along with cash consid- erations, in exchange for draft rights to Andrew Betts 7/24 Acquired Darrell Armstrong, Rawle Marshall and Josh Powell from Dallas in exchange for Anthony Johnson 7/28 Signed Maceo Baston 8/22 Acquired Al Harrington and Jo"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 303,
+        "score": 2,
+        "context": "FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-DQ ST TO BKS PTS AVG 2021-22 51-14 1034 128-281 .456 46-138 .333 27-35 .771 59 136 195 4.3 58 95-0 24 39 19 329 6.5 AUSTIN CROSHERE (#44) Height: 6-9 Weight: 235 Birthdate: May 1, 1975 College: Providence \u201997 Drafted: First Round (12th pick) 1997 Traded: July 12, 2006, to Dallas, in exchange for Marquis Daniels 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-DQ ST TO BKS PTS AVG 1997-98 26-0 243 32-8"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 304,
+        "score": 2,
+        "context": " 84 73 370 5.1 MARQUIS DANIELS (#6) Height: 6-6 Weight: 200 Birthdate: January 7, 1981 College: Auburn \u201903 Acquired: July 12, 2006, from Dallas in exchange for Austin Croshere 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-DQ ST TO BKS PTS AVG 2006-07 45-4 800 129-281 .459 6-26 .231 56-80 .700 26 56 82 1.8 57 56-0 27 55 7 320 7.1 2007-08 74-1 1546 241-561 .430 27-102 .265 97-139 .698 66 146 212 2.9 137 121-0 79 112 18 606 8.2 2008-09 54-43 17"
+      }
+    ]
+  },
+  {
+    "base_id": "B011",
+    "split": "test",
+    "date": "2000-09-29",
+    "team_a": "Kings",
+    "team_b": "Raptors",
+    "a_receives": "\u2022 Doug Christie",
+    "b_receives": "\u2022 Corliss Williamson",
+    "archive_row_a": "17732",
+    "archive_row_b": "17739",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "kings",
+        "pdf_page": 281,
+        "score": 2,
+        "context": "hrough the 2001-02 season. Club also picked up the option on Vice President Wayne Cooper's contract through 2001-02. September 29, 2000 Acquir ed guard-forward Doug Christie from Toronto for forward Corliss Williamson. October 1, 2000 Signed free agent s Malik Allen (forward), J.R. Henderson (forward), Jerome James (center), Antonio Lang (forward) and Roy Rogers (forward). October 22, 2000 Waiv ed Jerome James and J.R. Henderson. October 30, 2000 Waiv ed Malik Allen, A"
+      }
+    ]
+  },
+  {
+    "base_id": "B012",
+    "split": "test",
+    "date": "2010-07-14",
+    "team_a": "Raptors",
+    "team_b": "Suns",
+    "a_receives": "\u2022 Leandro Barbosa\u2022 Dwayne Jones",
+    "b_receives": "\u2022 Hidayet Turkoglu / Hedo Turkoglu",
+    "archive_row_a": "28051",
+    "archive_row_b": "28053",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "suns",
+        "pdf_page": 247,
+        "score": 2,
+        "context": "5 \u201975-76 7 9.7 8 26 .308 5 5 1.000 7 16 23 3.3 3 0.4 \u2014 2 2 21 3.0 TOT ALS 165 26.0 740 1720 .430 331 477 .694 390 705 1095 6.6 325 2.0 \u2014 114 96 1811 11.0 10/19 Leandro Barbosa 6\u20193\u201d 202 lbs. G Bauru/Brazil Acquired: Draft rights from San Antonio 6/26/03 for a future protected 1st rd. pick; Signed to 10-day contracts 1/8/14 and 1/18/14 before signing for remainder of season 1/28/14; Signed as free agent 7/19/16. Departed: T o T oronto 7/14/10 with Dwayne Jones for Hedo T u"
+      },
+      {
+        "source": "suns",
+        "pdf_page": 265,
+        "score": 2,
+        "context": " 2.2 15 0.4 14 15 17 177 4.7 21 Dwayne Jones 6\u201911\u201d 251 lbs. F /C St. Joseph\u2019s (PA) Acquired: Signed as a free agent 4/5/10. Departed: T o T oronto 7/14/10 with Leandro Barbosa for Hedo T urkoglu. YEAR G MIN FGM FGA PCT FTM FT A PCT OR DR TR AVG AST AVG TO STL BLK PTS AVG \u201909-10 2 3.5 0 0 .000 0 0 .000 0 2 2 1.0 0 0.0 0 0 0 0 0.0 PLA YOFFS \u201909-10 2 5.0 1 2 .500 3 4 .750 1 4 5 2.5 0 0.0 1 0 0 5 2.5 22 James Jones 6\u20198\u201d 220 lbs. F Miami (FL) Acquired: From Indiana 8/25/05 fo"
+      },
+      {
+        "source": "suns",
+        "pdf_page": 283,
+        "score": 2,
+        "context": "2591 .433 491 649 .757 666 1569 2235 5.9 622 1.6 428 470 99 3032 8.0 19 Hedo T urkoglu 6\u201910\u201d 220 lbs. F Efes Pilsen/T urkey Acquired: From T oronto 7/14/10 for Leandro Barbosa and Dwayne Jones. Departed: T o Orlando 12/18/10 with Jason Richardson and Earl Clark for Vince Carter, Marcin Gortat, Mickael Pietrus, a 2011 firstround pick and cash considerations. YEAR G MIN FGM FGA PCT FTM FT A PCT OR DR TR AVG AST AVG TO STL BLK PTS AVG \u201910-11 25 630 85 193 .400 26 36 .722 20"
+      },
+      {
+        "source": "suns",
+        "pdf_page": 295,
+        "score": 2,
+        "context": "Atlanta Hawks in exchange for a 2012 2nd rd. pick. Childress signed a five-year contract. July 14 Acquired Hedo T urkoglu from T oronto Raptors in exchange for Leandro Barbosa and Dwayne Jones. July 20 Named sports attorney Lon Babby the club\u2019s president of basketball operations. July 26 Waived T aylor Griffin. Aug. 2 Signed draft pick Gani Lawal. Aug. 4 Signed Matt Janning. Aug. 5 Named former Spurs and Cavaliers executive Lance Blanks the club\u2019s general manager. Aug. 3"
+      }
+    ]
+  },
+  {
+    "base_id": "B013",
+    "split": "test",
+    "date": "2009-08-13",
+    "team_a": "Heat",
+    "team_b": "Timberwolves",
+    "a_receives": "\u2022 Quentin Richardson",
+    "b_receives": "\u2022 Mark Blount",
+    "archive_row_a": "27061",
+    "archive_row_b": "27066",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "heat",
+        "pdf_page": 417,
+        "score": 2,
+        "context": "HEAT declined to match the offer sheet Jamario Moon signed with the Cleveland Cavaliers, making him a member of the Cavaliers. August 13 Acquired guard/forward Quentin Richardson from the Minnesota Timberwolves in exchange for Mark Blount. September 24 The HEAT hired Alonzo Mourning as Vice President, Player Programs. September 28 Signed free agent forwards Alade Aminu, Andre Brown, Shavlik Randolph and Anthony Tolliver and free agent guard John Lucas III. October 4 Release"
+      },
+      {
+        "source": "heat",
+        "pdf_page": 448,
+        "score": 2,
+        "context": " overall selection in the 2008 NBA Draft) in exchange for cash considerations and a pair of 2009 second-round draft choices. August 13, 2009: The HEAT acquired Quentin Richardson from the Timberwolves in exchange for Mark Blount. July 12, 2010: The HEAT traded Michael Beasley to the Timberwolves in exchange for two future second- round picks (2011 and 2014). June 24, 2011: The HEAT acquired the draft rights to Norris Cole (28th overall selection in the 2011 NBA Draft) in ex"
+      },
+      {
+        "source": "heat",
+        "pdf_page": 515,
+        "score": 2,
+        "context": " 15 14 17-0 11 5 5 42 8.4 TOTALS 19-5 517 48 129 .372 16 21 .762 65 36 54-0 17 17 18 135 7.1 3FG: 15-16: 17-46 (.348); 17-18: 6-19 (.381); TOTALS: 23-65 (.354) QUENTIN RICHARDSON NO: 5 POS: Guard/Forward Hgt: 6-6 Wgt: 228 Born: 4-13-80 College: DePaul Acquired: From Minnesota in exchange for Mark Blount on August 13, 2009. Departed: Became an unrestricted free agent on July 1, 2010. GP-GS MIN FGM FGA PCT FTM FTA PCT REB AST PF-DQ ST TO BS PTS AVG 2009-10 76-75 2082 242 561 "
+      }
+    ]
+  },
+  {
+    "base_id": "B014",
+    "split": "test",
+    "date": "2012-07-11",
+    "team_a": "Mavericks",
+    "team_b": "Pacers",
+    "a_receives": "\u2022 Darren Collison\u2022 Dahntay Jones",
+    "b_receives": "\u2022 Ian Mahinmi",
+    "archive_row_a": "30436",
+    "archive_row_b": "30439",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "mavericks",
+        "pdf_page": 335,
+        "score": 3,
+        "context": "rd overall pick in the 2012 NBA Draft) from the L.A. Clippers to Houston. July 12: Waived Brendan Haywood and designated him as team\u2019s amnesty player. Acquired Darren Collison and Dahntay Jones from Indiana in exchange for Ian Mahinmi. 13: Awarded Elton Brand via amnesty waiver claim. Signed free agent Chris Kaman. 19: Signed free agent O.J. Mayo. 20: Signed rookie Jae Crowder. 21: Signed rookie Jared Cunningham. 25: Signed rookie Bernard James. 26: Re-signed Delonte Wes"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 303,
+        "score": 3,
+        "context": "303 2025-26 MEDIA GUIDE HISTORICAL ROSTER DARREN COLLISON (#2) Height: 6-2 Weight: 185 Birthdate: August, 23, 1987 College: UCLA Acquired: August 11, 2010, from New Orleans, along with James Posey, in a four-team trade that sent Troy Murphy from Indiana to New Jersey Traded: July 12, 2012, to Dallas, along with Dahntay Jones, in exchange for Ian Mahinmi S"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 318,
+        "score": 3,
+        "context": ".380 44-135 .326 40-54 .741 27 134 161 1.8 63 74-0 17 43 10 294 3.3 PLAYOFF STATISTICS 2012-13 12-0 28 2-11 .182 1-3 .333 5-9 .556 0 3 3 0.1 1 0-0 0 1 0 10 0.8 DAHNTAY JONES (#1) Height: 6-6 Weight: 210 Birthdate: December 27, 1980 College: Duke \u201803 Signed: July 14, 2009, as a free agent Traded: July 12, 2012, to Dallas, along with Darren Collison, in exchange for Ian Mahinmi 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-DQ ST TO BKS PTS A"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 323,
+        "score": 3,
+        "context": "1 3 0 4 1.0 IAN MAHINMI (#28) Height: 6-11 Weight: 230 Birthdate: November 5, 1986 Native Country: France Acquired: July 12, 2012, from Dallas, in exchange for Darren Collison and Dahntay Jones 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-DQ ST TO BKS PTS AVG 2012-13 80-2 1322 149-329 .453 0-2 .000 104-171 .608 115 196 311 3.9 27 201-0 39 92 66 402 5.0 2013-14 77-1 1248 91-189 .481 0-1 .000 90-145 .621 107 150 257 3.3 24 207-1 41 58 72 272 "
+      }
+    ]
+  },
+  {
+    "base_id": "B015",
+    "split": "test",
+    "date": "1996-07-15",
+    "team_a": "Blazers",
+    "team_b": "Bullets",
+    "a_receives": "\u2022 Rasheed Wallace\u2022 Mitchell Butler",
+    "b_receives": "\u2022 Rod Strickland\u2022 Harvey Grant",
+    "archive_row_a": "13509",
+    "archive_row_b": "13513",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "blazers",
+        "pdf_page": 163,
+        "score": 4,
+        "context": " June 27 \ufffdAcquired the draft rights to Jason Sasser from Sacramento for future considerations. July 15 Traded Rod Strickland and Harvey Grant to Washington for Rasheed Wallace and Mitchell Butler July 23 Traded James Robinson, Bill Curley and a 1997 1st round draft choice (Milwaukee\u2019s from Charlotte---Paul Grant) to Minnesota for Isaiah Rider. 1997 Jan. 24 Traded Randolph Childress, Reggie Jordan and Aaron McKie to Detroit for Stacey Augmon June 25 \ufffdTraded the draft righ"
+      },
+      {
+        "source": "blazers",
+        "pdf_page": 298,
+        "score": 4,
+        "context": " 18 2 127 4.1 Harvey Grant #44 6-9 225 lb. 7/4/65 Oklahoma \u201888 Acquired: Traded by Washington for Kevin Duckworth, 6/24/93. Departed: Traded to Washington with Rod Strickland for Rasheed Wallace and Mitchell Butler, 7/15/96. GP MIN FG FGA Pct. 3FG 3AT Pct. FT FTA Pct. REB AST PF-DQ ST BL PTS Avg. 1993-94 77 2112 356 774 .460 2 7 .286 84 131 .641 351 107 179-1 70 49 798 10.4 1994-95 75 1771 286 621 .461 8 26 .308 103 146 .705 284 82 163-0 56 53 683 9.1 1995-96 76 2394 31"
+      },
+      {
+        "source": "blazers",
+        "pdf_page": 325,
+        "score": 4,
+        "context": "0 0 1-0 0 0 4 4 Rod Strickland #1 6-3 185 lb. 7/11/66 DePaul \u201889 Acquired: Signed as a free agent, 7/3/92. Departed: Traded with Harvey Grant to Washington for Rasheed Wallace and Mitchell Butler, 7/15/96. Acquired: Signed as a free agent, 3/5/01. Departed: Became an unrestricted free agent, 7/1/01. GP MIN FG FGA Pct. 3FG 3AT Pct. FT FTA Pct. REB AST PF-DQ ST BL PTS Avg. 1992-93 78 2474 396 816 .485 4 30 .133 273 381 .717 337 559 153-1 131 24 1069 13.7 1993-94 82 2889 52"
+      },
+      {
+        "source": "blazers",
+        "pdf_page": 329,
+        "score": 4,
+        "context": " 42 1503 203 430 .472 26 98 .265 125 161 .776 277 115 107-1 62 25 557 13.3 Portland 65 2324 337 699 .482 53 178 .298 194 251 .773 452 172 170-2 108 40 921 14.2 Rasheed Wallace #30 6-11 230 lb. 9/1/74 North Carolina \u201897 Acquired: Traded by Washington with Mitchell Butler in exchange for Harvey Grant and Rod Strickland, 7/15/96. Departed: Traded to Atlanta with Wesley Person in exchange for Shareef-Abdur-Rahim, Dan Dickau and Theo Ratliff, 2/9/04. GP MIN FG FGA Pct. 3FG 3A"
+      }
+    ]
+  },
+  {
+    "base_id": "B016",
+    "split": "test",
+    "date": "2017-07-06",
+    "team_a": "Pacers",
+    "team_b": "Thunder",
+    "a_receives": "\u2022 Victor Oladipo\u2022 Domantas Sabonis / Domas Sabonis",
+    "b_receives": "\u2022 Paul George",
+    "archive_row_a": "37327",
+    "archive_row_b": "37338",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "pacers",
+        "pdf_page": 200,
+        "score": 3,
+        "context": "nwiddie to Senior Vice President of Basketball Operations Signed T.J. Leaf to a contract 7/5 Signed Edmond Sumner to a contract 7/6 Waived Monta Ellis\u2026Acquired Victor Oladipo and Domantas Sabonis from Oklahoma City in exchange for Paul George 7/7 Waived Rakeem Christmas Signed free agent Darren Collison 710 Signed free agent Bojan Bogdanovic 7/12 Signed Ike Anigbogu to a contract 7/14 Acquired Cory Joseph from Toronto in exchange for the draft rights to Emir Preldzic\u2026Wa"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 310,
+        "score": 3,
+        "context": " .000 116-162 .716 106 169 275 3.4 95 174-0 39 91 22 340 4.3 NBA (2) 145-15 2320 261-549 .475 0-4 .000 236-336 .702 204 357 561 3.9 162 370-3 67 183 37 758 5.2 PAUL GEORGE (#24, #13) Height: 6-9 Weight: 215 Birthdate: May 2, 1990 College: Fresno State Drafted: First Round (10th Pick), 2010 Traded: July 6, 2017, to Oklahoma City in exchange for Victor Oladipo and Domantas Sabonis 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-DQ ST TO BKS "
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 330,
+        "score": 3,
+        "context": "OINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-DQ ST TO BKS PTS AVG 2024-25 1-0 3 0-0 --- 0-0 --- 0-0 --- 0 1 1 1.0 1 0-0 0 0 0 0 0.0 VICTOR OLADIPO (#4) Height: 6-4 Weight: 210 Birthdate: May 4, 1992 College: Indiana Acquired: From Oklahoma City, along with Domantas Sabonis, in exchange for Paul George, July 6, 2017 Traded: January 13, 2021, To Houston as part of a four-team trade; in exchange the Pacers received Caris LeVert from Brooklyn and"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 336,
+        "score": 3,
+        "context": " 3.3 DOMANTAS SABONIS (#11) Height: 6-11 Weight: 240 Birthdate: May 3, 1996 College: Gonzaga Native Country: Lithuania Acquired: From Oklahoma City, along with Victor Oladipo, in exchange for Paul George, July 6, 2017 Traded: February 8, 2022, to Sacramento along with Justin Holiday, Jeremy Lamb and a future second-round draft pick in exchange for Tyrese Haliburton, Buddy Hield and Tristan Thompson 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST"
+      }
+    ]
+  },
+  {
+    "base_id": "B017",
+    "split": "test",
+    "date": "2004-07-19",
+    "team_a": "76ers",
+    "team_b": "Cavaliers",
+    "a_receives": "\u2022 Kevin Ollie\u2022 Kedrick Brown",
+    "b_receives": "\u2022 Eric Snow",
+    "archive_row_a": "21715",
+    "archive_row_b": "21716",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B018",
+    "split": "test",
+    "date": "2000-08-01",
+    "team_a": "Heat",
+    "team_b": "Hornets",
+    "a_receives": "\u2022 Eddie Jones\u2022 Anthony Mason Sr.\u2022 Ricky Davis\u2022 Dale Ellis",
+    "b_receives": "\u2022 Jamal Mashburn\u2022 P.J. Brown\u2022 Otis Thorpe\u2022 Tim James\u2022 Rodney Buford",
+    "archive_row_a": "17487",
+    "archive_row_b": "17488",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "heat",
+        "pdf_page": 470,
+        "score": 9,
+        "context": "4672023/24 MIAMI HEAT MEDIA GUIDE Media Opponents History All-Time Roster 22/23 Review Records Management NBA/G League Playoffs Players P.J. BROWN NO: 42 POS: Forward Hgt: 6-11 Wgt: 240 Born: 10-14-69 College: Louisiana Tech Acquired: Signed as a free agent on July 18, 1996. Departed: Traded along with Jamal Mashburn, Otis Thorpe, Rodney Buford and Tim James to Charlotte for Eddie Jones, Anthony Mason, Ricky Davis and Dale Ellis on August 1, "
+      },
+      {
+        "source": "heat",
+        "pdf_page": 401,
+        "score": 8,
+        "context": "ft. July 25 L. Jay Cross resigned as HEAT Group President, Business Operations. August 1 HEAT re-signed Anthony Carter and Bruce Bowen. August 2 Acquired guard Eddie Jones, forward Anthony Mason, guard Ricky Davis and guard Dale Ellis from the Charlotte Hornets for forward P .J. Brown, forward Jamal Mashburn, forward Tim James, forward/center Otis Thorpe and guard/forward Rodney Buford. August 7 HEAT team physician Dr. Harlan Selesnick was named to the five-person me"
+      },
+      {
+        "source": "heat",
+        "pdf_page": 445,
+        "score": 8,
+        "context": "ound draft choice. Charlotte used the pick it received from Miami (No. 16 overall) in the 1996 NBA Draft to select Tony Delk. August 2, 2000: The HEAT acquired Eddie Jones, Anthony Mason, Ricky Davis and Dale Ellis from the Hornets in exchange for P .J. Brown, Jamal Mashburn, Tim James, Otis Thorpe and Rodney Buford. February 24, 2005: The HEAT traded Malik Allen to the Bobcats in exchange for Steve Smith. June 26, 2014: The HEAT acquired the draft rights to Shabazz "
+      },
+      {
+        "source": "heat",
+        "pdf_page": 477,
+        "score": 8,
+        "context": "7 1 12-1 1 7 0 9 2.3 3FG: 98-99: 0-0 (.000) RICKY DAVIS NO: 31/21* POS: Guard Hgt: 6-6 Wgt: 195 Born: 9-23-79 College: Iowa Acquired: From Charlotte along with Eddie Jones, Anthony Mason and Dale Ellis in exchange for P .J. Brown, Jamal Mashburn, Otis Thorpe, Tim James and Rodney Buford on August 1, 2000. Departed: Traded to Cleveland on August 26, 2001 in a three-team deal that brought Chris Gatling to Miami and also sent Brian Skinner to Cleveland and Don MacLean t"
+      }
+    ]
+  },
+  {
+    "base_id": "B019",
+    "split": "test",
+    "date": "2004-07-20",
+    "team_a": "Blazers",
+    "team_b": "Warriors",
+    "a_receives": "\u2022 Nick Van Exel",
+    "b_receives": "\u2022 Dale Davis\u2022 Dan Dickau",
+    "archive_row_a": "21719",
+    "archive_row_b": "21721",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "blazers",
+        "pdf_page": 163,
+        "score": 3,
+        "context": "22 Traded Eddie Gill and cash considerations to New Jersey for the draft rights to Viktor Khryapa. July 20 Traded Dale Davis and Dan Dickau to Golden State for Nick Van Exel. 2005 June 28 Acquired 2005 NBA Draft\u2019s 6th pick (Martell Webster) and 27th pick (Linas Kleiza) and conditional 2006 1st round pick from Utah in exchange for 2005 3rd pick (Deron Williams). June 28 Traded draft rights for Linas Kleiza and 2005 2nd round pick (Ricky Sanchez) to Denver for draft righ"
+      },
+      {
+        "source": "blazers",
+        "pdf_page": 238,
+        "score": 3,
+        "context": " Russia; Ha Seung Jim, South Korea. KEY TRANSACTIONS \u2014 Traded Eddie Gill to New Jersey for Viktor Khryapa; Traded Dale Davis and Dan Dickau to Golden State for Nick Van Exel; Signed free agents Joel Przybilla, Richie Frahm, Geno Carlisle. Overall record: 27-55 (26th in league, 13th in conference, 4th division) Home record: 18-23 (tie, 26th in league), Road record: 9-32 (26th in league) 2004-05 PORTLAND TRAIL BLAZERS STATISTICS G St Min FG FGA Pct. 3FG 3AT Pct. FT FTA P"
+      },
+      {
+        "source": "blazers",
+        "pdf_page": 292,
+        "score": 3,
+        "context": " 0 0 612 8.9 1973-74 8 90 14 40 .350 --- --- --- 3 4 .750 11 11 7-0 2 0 31 3.9 Portland 77 1423 257 630 .408 --- --- --- 129 165 .782 122 186 181-7 2 0 643 8.4 Dale Davis #34 6-11 252 lb. 3/25/69 Clemson \u201891 Acquired: Traded by Indiana for Jermaine O\u2019Neal and Joe Kleine, 8/31/00. Departed: Traded with Dan Dickau to Golden State in exchange for Nick Van Exel, 7/20/04. GP MIN FG FGA Pct. 3FG 3AT Pct. FT FTA Pct. REB AST PF-DQ ST BL PTS Avg. 2000-01 81 2162 242 487 .49"
+      },
+      {
+        "source": "blazers",
+        "pdf_page": 293,
+        "score": 3,
+        "context": "ived, 10/29/91. GP MIN FG FGA Pct. 3FG 3AT Pct. FT FTA Pct. REB AST PF-DQ ST BL PTS Avg. 1990-91 32 439 87 195 .446 1 3 .333 21 23 .913 58 41 42-0 18 0 196 6.1 Dan Dickau #7, 2 6-0 190 lb. 9/16/78 Gonzaga \u201802 Acquired: Traded by Atlanta with Shareef-Abdur-Rahim and Theo Ratliff in exchange for Rasheed Wallace and Wesley Person, 2/9/04. Departed: Traded with Dale Davis to Golden State in exchange for Nick Van Exel, 7/20/04. Acquired: Traded by Boston with Raef LaFren"
+      }
+    ]
+  },
+  {
+    "base_id": "B020",
+    "split": "test",
+    "date": "2012-07-11",
+    "team_a": "Hawks",
+    "team_b": "Jazz",
+    "a_receives": "\u2022 Devin Harris",
+    "b_receives": "\u2022 Marvin Williams",
+    "archive_row_a": "30395",
+    "archive_row_b": "30401",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B021",
+    "split": "test",
+    "date": "1988-08-29",
+    "team_a": "Nets",
+    "team_b": "Spurs",
+    "a_receives": "\u2022 Walter Berry",
+    "b_receives": "\u2022 Dallas Comegys",
+    "archive_row_a": "7897",
+    "archive_row_b": "7898",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "nets",
+        "pdf_page": 145,
+        "score": 2,
+        "context": " draft choice (Stanley Brundy). June 23: Dwayne Washington is selected by Miami in the expansion draft. August 29: Nets trade Dallas Comegys to San Antonio for Walter Berry. October 31: Nets acquire Mike McGee from Sacramento for their 2nd round draft choices in 1991 (Randy Brown) and 1996. November 2: Nets trade Tony Brown, Frank Johnson, Tim McCormick and Lorenzo Romar to Houston for Joe Barry Carroll and Lester Conner. 1989 June 15: Keith Lee is selected by Orlando"
+      }
+    ]
+  },
+  {
+    "base_id": "B022",
+    "split": "test",
+    "date": "2009-07-20",
+    "team_a": "Clippers",
+    "team_b": "Timberwolves",
+    "a_receives": "\u2022 Sebastian Telfair\u2022 Craig Smith\u2022 Mark Madsen",
+    "b_receives": "\u2022 Quentin Richardson",
+    "archive_row_a": "26981",
+    "archive_row_b": "26985",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B023",
+    "split": "test",
+    "date": "1999-08-12",
+    "team_a": "Bulls",
+    "team_b": "Sonics",
+    "a_receives": "\u2022 Hersey Hawkins\u2022 James Cotton",
+    "b_receives": "\u2022 Brent Barry",
+    "archive_row_a": "16570",
+    "archive_row_b": "16574",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "bulls",
+        "pdf_page": 388,
+        "score": 3,
+        "context": "1 draft pick Elton Brand. Aug. 8, 1999 Waived Charles Jones. Aug. 10, 1999 Hired Bill Berry as Assistant Coach. Aug. 12, 1999 Traded Brent Barry to Seattle for Hersey Hawkins and James Cotton. 386 / Chicago Bulls 2022/23 Media Guide "
+      }
+    ]
+  },
+  {
+    "base_id": "B024",
+    "split": "test",
+    "date": "1997-08-12",
+    "team_a": "Pacers",
+    "team_b": "Warriors",
+    "a_receives": "\u2022 Chris Mullin",
+    "b_receives": "\u2022 Erick Dampier\u2022 Duane Ferrell",
+    "archive_row_a": "14685",
+    "archive_row_b": "14687",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "pacers",
+        "pdf_page": 198,
+        "score": 3,
+        "context": "ed Austin Croshere to a multi-year contract 7/10 Signed free agent Etdrick Bohannon 8/12 Traded Erick Dampier and Duane Ferrell to Golden State in exchange for Chris Mullin 9/8 Signed free agent Mark West Signed Mark Pope 1998 6/24 Selected Al Harrington in the first round (25th overall) in the 1998 NBA Draft 6/26 Signed Al Harrington 7/15 Named Larry Bird Executive Vice President/Head Coach; David Kahn General Manager; Billy Knight Senior Vice President/Basketball 19"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 304,
+        "score": 3,
+        "context": " MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-DQ ST TO BKS PTS AVG 2004-05 18-7 249 13-29 .448 0-0 --- 4-8 .500 8 19 27 1.5 15 39-0 5 5 4 30 1.7 ERICK DAMPIER (#25) Height: 6-11 Weight: 265 Birthdate: July 14, 1974 College: Mississippi State \u201997 Drafted: First Round (10th pick) 1996 Traded: August 12, 1997, to Golden State, along with Duane Ferrell, in exchange for Chris Mullin 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-D"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 308,
+        "score": 3,
+        "context": "9 .749 390 824 1214 7.9 157 551-19 203 258 269 1621 10.6 PLAYOFF STATISTICS 1968-69 9-0 85 19-44 .432 4-10 .400 4-6 .667 --- --- 21 2.3 3 13-0 --- 4 --- 46 5.1 DUANE FERRELL (#27) Height: 6-7 Weight: 215 Birthdate: February 28, 1965 College: Georgia Tech \u201988 Signed: September 30, 1994, as a free agent Traded: August 12, 1997, to Golden State, along with Erick Dampier, in exchange for Chris Mullin 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST "
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 328,
+        "score": 3,
+        "context": "78 .382 8-30 .267 33-39 .846 10 13 23 1.2 31 49-0 --- 23 --- 177 8.9 ABA (2) 30-6 516 93-251 .371 13-47 .277 38-46 .826 15 18 33 1.1 40 62-0 --- 28 --- 237 7.9 CHRIS MULLIN (#17) Height: 6-7 Weight: 215 Birthdate: July 30, 1963 College: St. John\u2019s (N.Y.) \u201985 Acquired: August 12, 1997, from Golden State in exchange for Erick Dampier and Duane Ferrell Waived: September 12, 2000 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-DQ ST TO BKS PTS "
+      }
+    ]
+  },
+  {
+    "base_id": "B025",
+    "split": "test",
+    "date": "1982-07-07",
+    "team_a": "Knicks",
+    "team_b": "Suns",
+    "a_receives": "\u2022 Leonard Robinson / Truck Robinson",
+    "b_receives": "\u2022 Maurice Lucas",
+    "archive_row_a": "3798",
+    "archive_row_b": "3800",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B026",
+    "split": "test",
+    "date": "2000-08-03",
+    "team_a": "Cavaliers",
+    "team_b": "Magic",
+    "a_receives": "\u2022 Matt Harpring",
+    "b_receives": "\u2022 Andrew DeClercq",
+    "archive_row_a": "17498",
+    "archive_row_b": "17508",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "magic",
+        "pdf_page": 107,
+        "score": 2,
+        "context": "ire Tracy McGrady from Toronto in a sign-and-trade deal in exchange for a future conditional draft pick; acquire Andrew DeClercq from Cleveland in exchange for Matt Harpring; sign free agent Dee Brown. August 4, 2000 Re-sign free agent Monty Williams; re-sign free agent Bo Outlaw. August 7, 2000 Re-sign free agent John Amaechi. August 10, 2000 Sign free agent Troy Hudson. August 11, 2000 Sign first round draft selection Mike Miller. August 15, 2000 Sign free agent Don "
+      }
+    ]
+  },
+  {
+    "base_id": "B027",
+    "split": "test",
+    "date": "2002-07-22",
+    "team_a": "Celtics",
+    "team_b": "Sonics",
+    "a_receives": "\u2022 Vin Baker\u2022 Shammond Williams",
+    "b_receives": "\u2022 Kenny Anderson\u2022 Joseph Forte\u2022 Vitaly Potapenko",
+    "archive_row_a": "19362",
+    "archive_row_b": "19366",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B028",
+    "split": "test",
+    "date": "2017-07-25",
+    "team_a": "Blazers",
+    "team_b": "Nets",
+    "a_receives": "\u2022 Andrew Nicholson",
+    "b_receives": "\u2022 Allen Crabbe",
+    "archive_row_a": "37494",
+    "archive_row_b": "37497",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "blazers",
+        "pdf_page": 165,
+        "score": 2,
+        "context": " for the draft rights to Justin Jackson and Harry Giles. June 28 Traded Tim Quarterman to Houston in exchange for cash considerations. July 25 Acquired forward Andrew Nicholson from the Brooklyn Nets in exchange for Allen Crabbe. 2018 Feb. 8 Acquired the draft rights to Milovan Rakovic from Chicago in exchange for Noah Vonleh and cash considerations. June 21 Acquired the draft rights to Gary Trent Jr. from Sacramento in exchange for two future second round picks and cash "
+      },
+      {
+        "source": "blazers",
+        "pdf_page": 264,
+        "score": 2,
+        "context": "ue. KEY TRANSACTIONS \u2014 Ac- quired the draft rights to Zach Collins from Sacramento in exchange for the draft rights to Justin Jackson and Harry Giles; acquired Andrew Nicholson and a traded player exception from Brooklyn in exchange for Allen Crabbe; signed C.J. Wilcox to a two-way contract; signed Wade Baldwin IV to a two-way contract; acquired the draft rights to Milovan Rakovic and a traded player exception from Chicago in exchange for Noah Vonleh; signed Brandon Rush "
+      },
+      {
+        "source": "blazers",
+        "pdf_page": 291,
+        "score": 2,
+        "context": "-22 48 1431 128 336 .381 79 230 .343 30 36 .833 274 68 132-0 74 63 365 7.6 Portland 118 3674 332 845 .393 214 586 .365 80 98 .816 740 185 327-0 175 147 958 8.1 Allen Crabbe #23 6-6 215 lb. 4/9/92 California \u201813 Acquired: Acquired from the Cleveland Cavaliers in exchange for a 2015 secound round pick and 2016 secound round pick on 6/27/13. Departed: Traded to the Brooklyn Nets in exchange for Andrew Nicholson on 6/25/17. GP MIN FG FGA Pct. 3FG 3AT Pct. FT FTA Pct. REB "
+      }
+    ]
+  },
+  {
+    "base_id": "B029",
+    "split": "test",
+    "date": "2009-07-28",
+    "team_a": "Bobcats",
+    "team_b": "Hornets",
+    "a_receives": "\u2022 Tyson Chandler",
+    "b_receives": "\u2022 Emeka Okafor",
+    "archive_row_a": "27005",
+    "archive_row_b": "27007",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B030",
+    "split": "test",
+    "date": "2003-09-30",
+    "team_a": "Grizzlies",
+    "team_b": "Suns",
+    "a_receives": "\u2022 Charles Outlaw / Bo Outlaw\u2022 Iakovos Tsakalidis / Jake Tsakalidis",
+    "b_receives": "\u2022 Brevin Knight\u2022 Robert Archibald\u2022 Cezary Trybanski",
+    "archive_row_a": "20732",
+    "archive_row_b": "20747",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "grizzlies",
+        "pdf_page": 79,
+        "score": 3,
+        "context": "g 2003-04 82 1 1606 159 312 .510 0 4 .000 61 116 .526 125 217 342 90 170 73 69 70 379 4.6 Acquired Traded by Phoenix along with Jake Tsakalidis in exchange for Brevin Knight, Cezary Trybanski and Robert Archibald on Sept. 30, 2003 Departed Waived Nov. 1, 2004 Moochie Norris Years 1996-97 College West Florida No 10 Pos G Season G GS Min FG FGA Pct 3fg Att Pct FT FTA Pct Off Def Total Ast PF St TO Bl Pts Avg 1996-97 8 0 89 4 22 .182 2 10 .200 2 5 .400 3 9 12 23 5 4 5 0 1"
+      },
+      {
+        "source": "grizzlies",
+        "pdf_page": 82,
+        "score": 3,
+        "context": " 54 2.3 Total 145 55 1801 219 412 .532 0 0 --- 121 190 .637 160 300 460 43 262 33 95 81 559 3.9 Acquired Traded by Phoenix along with Bo Outlaw in exchange for Brevin Knight, Cezary Trybanski and Robert Archibald on Sept. 30, 2003 Departed Traded to Houston in exchange for Scott Padgett on Feb. 13, 2007 Cezary Trybanski Years 2002-03 From Warsaw, Poland No 15 Pos C Season G GS Min FG FGA Pct 3fg Att Pct FT FTA Pct Off Def Total Ast PF St TO Bl Pts Avg 2002-03 15 0 86 5"
+      },
+      {
+        "source": "grizzlies",
+        "pdf_page": 87,
+        "score": 3,
+        "context": "s Owens. September 26 Signed Richard Jeter, Shelton Jones and Robert O\u2019Kelley. September 30 Acquired Jake Tsakalidis and Bo Outlaw from Phoenix in exchange for Brevin Knight, Cezary Trybanski and Robert Archibald. October 4 Signed Mike Miller to a six-year contract extension. October 5 Picked up the fourth-year option for the 2004-05 season on the contracts of Shane Battier and Pau Gasol. October 7 Waived Robert O\u2019Kelley, Shelton Jones and Richard Jeter. October 25 Mic"
+      },
+      {
+        "source": "suns",
+        "pdf_page": 247,
+        "score": 2,
+        "context": "Suns All-Time Roster 245 21 Robert Archibald 6\u201911\u201d 250 lbs. F Illinois/United Kingdom Acquired: From Memphis 9/30/03 with Brevin Knight, Cezary T rybanski for Bo Outlaw, Jake T sakalidis. Departed: T o Orlando 12/26/03 for a conditional 2005 2nd rd. pick. YEAR G MIN FGM FGA PCT FTM FT A PCT OR DR TR AVG AST AVG TO STL BLK PTS AVG \u201903-04 1 6.0 0 1 .000 1 2 .500 0 1 1 1.0 1 1.0 1 0 0 1 1.0 3 T revor Ariza 6\u20198\u201d 215 lbs. F UCLA Acquire"
+      }
+    ]
+  },
+  {
+    "base_id": "B031",
+    "split": "test",
+    "date": "2012-07-24",
+    "team_a": "Grizzlies",
+    "team_b": "Timberwolves",
+    "a_receives": "\u2022 Wayne Ellington",
+    "b_receives": "\u2022 Dante Cunningham",
+    "archive_row_a": "30541",
+    "archive_row_b": "30548",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "grizzlies",
+        "pdf_page": 90,
+        "score": 2,
+        "context": "hts to a multi-year contract. Re-signed Darrell Arthur to a multi-year contract. Signed first round pick Tony Wroten to a multi-year contract. July 24 Acquired Wayne Ellington from the Minnesota Timberwolves in exchange for Dante Cunningham. July 25 Acquired D.J. Kennedy from the Cleveland Cavaliers in exchange for Jeremy Pargo, a 2013 second round draft pick and cash considerations. July 28 Re-signed Hamed Haddadi to a multi-year contract. September 18 Waived D.J. Kenne"
+      }
+    ]
+  },
+  {
+    "base_id": "B032",
+    "split": "test",
+    "date": "1999-08-11",
+    "team_a": "Magic",
+    "team_b": "Wizards",
+    "a_receives": "\u2022 Terry Davis\u2022 Ben Wallace\u2022 Tim Legler\u2022 Jeff McInnis",
+    "b_receives": "\u2022 Isaac Austin / Ike Austin",
+    "archive_row_a": "16566",
+    "archive_row_b": "16568",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "magic",
+        "pdf_page": 106,
+        "score": 5,
+        "context": " Pat Garrity, forward Danny Manning and two future first round draft selections from Phoenix in exchange for Anfernee Hardaway. August 11, 1999 Acquire forward Terry Davis, forward Ben Wallace, guard Tim Legler and guard Jeff McInnis from Washington in exchange for Isaac Austin. August 13, 1999 Acquire forward Harvey Grant and guard Anthony Parker from Philadelphia in exchange for Billy Owens. August 19, 1999 Acquire forwards Chris Gatling and forward Armen Gilliam f"
+      }
+    ]
+  },
+  {
+    "base_id": "B033",
+    "split": "test",
+    "date": "2000-08-22",
+    "team_a": "Bucks",
+    "team_b": "Pistons",
+    "a_receives": "\u2022 Lindsey Hunter",
+    "b_receives": "\u2022 Billy Owens",
+    "archive_row_a": "17608",
+    "archive_row_b": "17612",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B034",
+    "split": "test",
+    "date": "1977-09-06",
+    "team_a": "Pacers",
+    "team_b": "Suns",
+    "a_receives": "\u2022 Ricky Sobers",
+    "b_receives": "\u2022 Don Buse",
+    "archive_row_a": "767",
+    "archive_row_b": "768",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "pacers",
+        "pdf_page": 196,
+        "score": 2,
+        "context": "Signed free agent Bobby Wilson 9/1 Traded Billy Knight to Buffalo in exchange for Mike Bantom and Adrian Dantley 9/6 Traded Don Buse to Phoenix in exchange for Ricky Sobers 10/14 Signed free agent Willie Smith 10/18 Acquired Johnny Neumann from Buf- falo in exchange for a third-round draft pick and cash 10/20 Waived Willie Smith 12/8 Waived Bobby Wilson 12/13 Traded Adrian Dantley and Dave Robisch to the L.A. Lakers in exchange for James Edwards, Earl Tatum and cash 1"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 301,
+        "score": 2,
+        "context": "301 2025-26 MEDIA GUIDE HISTORICAL ROSTER DON BUSE (#10) Height: 6-4 Weight: 190 Birthdate: August 10, 1950 College: Evansville \u201972 Signed: August 15, 1972, draft rights purchased from Virginia Traded: September 6, 1977, to Phoenix in exchange for Ricky Sobers Acquired: November 25, 1980, from Phoenix in exchange for two second-round draft picks Si"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 339,
+        "score": 2,
+        "context": " .000 35-40 .875 24 54 78 3.5 21 84-1 10 27 20 241 11.0 NBA (10) 104-96 2747 623-1230 .507 1-4 .250 290-350 .829 149 391 540 5.2 135 419-13 51 185 90 1537 14.8 RICKY SOBERS (#14) Height: 6-3 Weight: 198 Birthdate: January 15, 1953 College: UNLV \u201975 Acquired: September 6, 1977, from Phoenix in exchange for Don Buse Traded: August 28, 1979, to Chicago as compensation for signing Mickey Johnson 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-D"
+      },
+      {
+        "source": "suns",
+        "pdf_page": 162,
+        "score": 2,
+        "context": "160 2019-20 PHOENIX SUNS SeasonReview77-78 The Suns announced a blockbuster trade just before the opening of the season: Ricky Sobers to Indiana for Don Buse, an All-Star and the NBA leader in both assists and steals. With Buse and rookie Walter Davis in the starting lineup, the Suns bolted from the gate and were 19-11 by Christmas and 34-16 by the February All-Star break. They finished with a 49-33 record, fourth best in the lea"
+      }
+    ]
+  },
+  {
+    "base_id": "B035",
+    "split": "test",
+    "date": "1999-08-19",
+    "team_a": "Bucks",
+    "team_b": "Magic",
+    "a_receives": "\u2022 Danny Manning\u2022 Dale Ellis",
+    "b_receives": "\u2022 Chris Gatling\u2022 Armon Gilliam / Armen Gilliam",
+    "archive_row_a": "16598",
+    "archive_row_b": "16599",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "magic",
+        "pdf_page": 106,
+        "score": 3,
+        "context": "hiladelphia in exchange for Billy Owens. August 19, 1999 Acquire forwards Chris Gatling and forward Armen Gilliam from Milwaukee in exchange for Dale Ellis and Danny Manning. August 27, 1999 Acquire guard Lee Mayberry and forwards Makhtar Ndiaye, Rodrick Rhodes and Michael Smith from Vancouver in exchange for a future second round draft pick; also sent Don MacLean and a future first round draft pick to Houston as part of a three-team, 11-player deal. September 16, 1999"
+      },
+      {
+        "source": "heat",
+        "pdf_page": 477,
+        "score": 2,
+        "context": ": 0-0 (.000) RICKY DAVIS NO: 31/21* POS: Guard Hgt: 6-6 Wgt: 195 Born: 9-23-79 College: Iowa Acquired: From Charlotte along with Eddie Jones, Anthony Mason and Dale Ellis in exchange for P .J. Brown, Jamal Mashburn, Otis Thorpe, Tim James and Rodney Buford on August 1, 2000. Departed: Traded to Cleveland on August 26, 2001 in a three-team deal that brought Chris Gatling to Miami and also sent Brian Skinner to Cleveland and Don MacLean to Toronto. Re-Acquired: From M"
+      }
+    ]
+  },
+  {
+    "base_id": "B036",
+    "split": "test",
+    "date": "2009-07-17",
+    "team_a": "Clippers",
+    "team_b": "Grizzlies",
+    "a_receives": "\u2022 Quentin Richardson",
+    "b_receives": "\u2022 Zach Randolph",
+    "archive_row_a": "26975",
+    "archive_row_b": "26976",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "grizzlies",
+        "pdf_page": 33,
+        "score": 2,
+        "context": "ight Signed a multi-year contract with the Memphis Grizzlies on July 9, 2015. 50 Zach Randolph \u0007Traded by the Los Angeles Clippers to the Memphis Grizzlies for Quentin Richardson on July 17, 2009. "
+      },
+      {
+        "source": "grizzlies",
+        "pdf_page": 89,
+        "score": 2,
+        "context": "-team, eight-player trade also involving Orlando. July 10 Waived Jerry Stackhouse. July 17 Acquired Zach Randolph from the Los Angeles Clippers in exchange for Quentin Richardson. July 19 Signed 2009 first round draft pick Hasheem Thabeet to a multi-year contract. July 25 Renounced qualifying offer to Hakim Warrick. Signed 2009 first round draft pick DeMarre Carroll to a multi-year contract. July 29 Signed 2009 second round draft pick Sam Young to a multi-year contract. Aug"
+      }
+    ]
+  },
+  {
+    "base_id": "B037",
+    "split": "test",
+    "date": "1990-08-01",
+    "team_a": "Bucks",
+    "team_b": "Spurs",
+    "a_receives": "\u2022 Frank Brickowski",
+    "b_receives": "\u2022 Paul Pressey",
+    "archive_row_a": "9139",
+    "archive_row_b": "9143",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B038",
+    "split": "test",
+    "date": "1980-09-24",
+    "team_a": "Cavaliers",
+    "team_b": "Nets",
+    "a_receives": "\u2022 Roger Phegley",
+    "b_receives": "\u2022 Clarence Walker / Foots Walker",
+    "archive_row_a": "2774",
+    "archive_row_b": "2775",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B039",
+    "split": "test",
+    "date": "2004-07-26",
+    "team_a": "Mavericks",
+    "team_b": "Sonics",
+    "a_receives": "\u2022 Calvin Booth",
+    "b_receives": "\u2022 Danny Fortson",
+    "archive_row_a": "21745",
+    "archive_row_b": "21747",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "mavericks",
+        "pdf_page": 338,
+        "score": 2,
+        "context": "s for the draft rights to Luis Flores. July 2: Signed first-round pick Devin Harris. 14: Re-signed Marquis Daniels. Signed free agent D.J. Mbenga. 26: Acquired Calvin Booth from Seattle for Danny Fortson. 29: Signed rookie Pavel Podkolzin. Aug. 4: \u0007Acquired Alan Henderson, Jason Terry and a future first-round pick from Atlanta for Tony Delk and Antoine Walker. Aug. 24: \u0007Acquired Erick Dampier, Dan Dickau, Evan Eschmeyer and the draft rights to Steve Logan from Golden "
+      }
+    ]
+  },
+  {
+    "base_id": "B040",
+    "split": "test",
+    "date": "2005-08-02",
+    "team_a": "Grizzlies",
+    "team_b": "Kings",
+    "a_receives": "\u2022 Bobby Jackson\u2022 Greg Ostertag",
+    "b_receives": "\u2022 Bonzi Wells",
+    "archive_row_a": "22832",
+    "archive_row_b": "22833",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "grizzlies",
+        "pdf_page": 88,
+        "score": 3,
+        "context": "und draft pick Hakim Warrick to a multi-year contract. July 10 Signed 2005 second round draft pick Lawrence Roberts to a multi-year contract. August 2 Acquired Bobby Jackson and Greg Ostertag from Sacramento in exchange for Bonzi Wells. Acquired Eddie Jones and Raul Lopez in a five-team trade involving Miami, Utah, Boston and New Orleans in exchange for Andre Emmett, Greg Ostertag, James Posey and Jason Williams. August 5 Signed free agent Damon Stoudamire to a multi-y"
+      },
+      {
+        "source": "kings",
+        "pdf_page": 283,
+        "score": 3,
+        "context": "e second-round draft choice. Signed free agent guar d Ronnie Price to a contract. August 3, 2005 Ac quired guard Bonzi Wells from Memphis in exchange for guard Bobby Jackson and center Greg Ostertag. August 9, 2005 Signed free agent f orward-center Jamal Sampson to a contract. August 12, 2005 Signed free agent f orward Shareef Abdur-Rahim to a multi-year contract. August 24, 2005 Hired Daniel Shapir o as strength and conditioning coach. October 3, 2005 Signed free agen"
+      },
+      {
+        "source": "grizzlies",
+        "pdf_page": 75,
+        "score": 2,
+        "context": "uired In a three-team trade with Houston and Orlando in Aug. 1999 Departed Traded to New York in Feb. 2001 in exchange for Erick Strickland and two draft picks Bobby Jackson Years 2005-06 College Minnesota No 24 Pos G Season G GS Min FG FGA Pct 3fg Att Pct FT FTA Pct Off Def Total Ast PF St TO Bl Pts Avg 2005-06 71 15 1775 286 748 .382 129 332 .389 107 146 .733 44 179 223 195 155 61 101 1 808 11.4 Acquired Traded to Memphis from Sacramento with Greg Ostertag in exchang"
+      },
+      {
+        "source": "grizzlies",
+        "pdf_page": 83,
+        "score": 2,
+        "context": " 2003 in exchange for Wesley Person, a conditional first round pick in the 2004 NBA Draft and cash considerations Departed Traded to Sacramento in exchange for Bobby Jackson and Greg Ostertag on Aug. 2, 2005 Jason Williams Years 2001-02 to 2004-05, 2010-11 College Florida No 2 Pos G Season G GS Min FG FGA Pct 3fg Att Pct FT FTA Pct Off Def Total Ast PF St TO Bl Pts Avg 2001-02 65 65 2236 376 985 .382 127 430 .295 80 101 .792 22 173 195 519 102 111 214 7 959 14.8 2002-0"
+      }
+    ]
+  },
+  {
+    "base_id": "B041",
+    "split": "test",
+    "date": "2013-07-30",
+    "team_a": "Bucks",
+    "team_b": "Pistons",
+    "a_receives": "\u2022 Brandon Knight\u2022 Khris Middleton\u2022 Viacheslav Kravtsov / Viacheslav Kravstov / Sasha Kravtsov",
+    "b_receives": "\u2022 Brandon Jennings",
+    "archive_row_a": "31888",
+    "archive_row_b": "31889",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B042",
+    "split": "test",
+    "date": "1981-08-20",
+    "team_a": "Jazz",
+    "team_b": "Mavericks",
+    "a_receives": "\u2022 Bill Robinzine",
+    "b_receives": "\u2022 Allan Bristow\u2022 Wayne Cooper",
+    "archive_row_a": "3319",
+    "archive_row_b": "3320",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "mavericks",
+        "pdf_page": 346,
+        "score": 3,
+        "context": "tan Pietkiewicz on waivers. 25: Signed second-round pick Elston Turner to a three-year contract. Aug. 20: Acquired Allan Bristow and Wayne Cooper from Utah for Bill Robinzine. Oct. 5: Waived Chad Kinch. 27: Waived Abdul Jeelani. Dec. 22: Waived Oliver Mack. Re-signed Clarence Kea. 1980-81 June 9: \u0007Acquired a second-round pick in 1981 and future considerations from Phoenix for Wiley Peck. Signed rookie free agent Ralph Drollinger. Aug. 6: Signed free agent Jerome Whitehe"
+      },
+      {
+        "source": "mavericks",
+        "pdf_page": 268,
+        "score": 2,
+        "context": "BRISTOW, ALLAN #23 6-7 FORWARD \u2022 VIRGINIA TECH \u201973 \u2022 BORN 8/23/51 \u2022 ACQUIRED FROM UTAH WITH WAYNE COOPER FOR BILL ROBINZINE 8/20/81\u2022 COMPLETED CONTRACT 4/83 - REBOUNDS - YEAR GP-GS MIN AVG FGM-FGA PCT FTM-FTA PCT OFF DEF TOT AVG AST PF-D STL TO BLK PTS AVG HI 81-82 82-54 2035 24.8 218-499 .437 134-164 .817 119 220 339 5.5 448 222-2 65 165 6 573 7.0 16 82-83 37-0 371 10.0 44-99 .444 10-14 .714 24 35 59 1.9 70 46-0 6 31 1"
+      },
+      {
+        "source": "mavericks",
+        "pdf_page": 274,
+        "score": 2,
+        "context": " 12 6-0 1 8 0 27 5.4 10 Three-point FG: 5-14 (.357) COOPER, WAYNE #43 6-10 CENTER \u2022 NEW ORLEANS \u201978 \u2022 BORN 11/16/56 \u2022 ACQUIRED FROM UTAH WITH ALLAN BRISTOW FOR BILL ROBINZINE 8/20/81 \u2022 TRADED TO PORTLAND WITH 1985 FIRST-ROUND CHOICE FOR KELVIN RANSEY 6/28/82 - REBOUNDS - YEAR GP-GS MIN AVG FGM-FGA PCT FTM-FTA PCT OFF DEF TOT AVG AST PF-D STL TO BLK PTS AVG HI 81-82 76-38 1818 23.9 281-669 .420 119-160 .744 200 350 550 7.2 115 285-10 37 88 106 682 9.0 22 Three-point FG: "
+      },
+      {
+        "source": "mavericks",
+        "pdf_page": 307,
+        "score": 2,
+        "context": " FROM CLEVELAND WITH ATLANTA\u2019S 1983 FIRST AND CLEVELAND\u2019S 1986 FIRST FOR JEROME WHITEHEAD AND RICHARD WASHINGTON 10/30/80 \u2022 TRADED TO UTAH FOR WAYNE COOPER AND ALLAN BRISTOW 8/20/81 - REBOUNDS - YEAR GP-GS MIN AVG FGM-FGA PCT FTM-FTA PCT OFF DEF TOT AVG AST PF-D STL TO BLK PTS AVG HI 80-81 70-1 1932 27.6 378-794 .476 213-273 .780 164 356 520 7.4 113 256-5 71 177 9 970 13.9 26 THREE-POINT FG: 1-6 (.167) CONTENT THE ORGANIZATION PLAYERS THE NBA HISTORY RECORDS PLAYOFFS M"
+      }
+    ]
+  },
+  {
+    "base_id": "B043",
+    "split": "test",
+    "date": "1999-08-04",
+    "team_a": "Cavaliers",
+    "team_b": "Clippers",
+    "a_receives": "\u2022 Lamond Murray",
+    "b_receives": "\u2022 Derek Anderson\u2022 Johnny Newman",
+    "archive_row_a": "16514",
+    "archive_row_b": "16515",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B044",
+    "split": "test",
+    "date": "2004-08-05",
+    "team_a": "Bulls",
+    "team_b": "Knicks",
+    "a_receives": "\u2022 Othella Harrington\u2022 Frank Williams\u2022 Dikembe Mutombo\u2022 Cezary Trybanski",
+    "b_receives": "\u2022 Jamal Crawford\u2022 Jerome Williams",
+    "archive_row_a": "21811",
+    "archive_row_b": "21812",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "bulls",
+        "pdf_page": 301,
+        "score": 6,
+        "context": ". 7 pick Luol Deng (Duke). RECORD: 47-35 (SECOND PLACE) REGULAR SEASON: Re-signed Jamal Crawford and traded him and Jerome Williams to New York in exchange for Othella Harrington, Dikembe Mutombo, Cezary Trybanski and Frank Williams (08/08/04) \u2026 signed free agents Andr\u00e9s Nocioni (08/11/04) and Jared Reiner (09/30/04) \u2026 acquired Adrian Griffin, Eric Piatkowski and Mike Wilks from Houston in exchange for Dikembe Mutombo (09/08/04) \u2026 Scottie Pippen retired (10/05/04) \u2026 attempt"
+      },
+      {
+        "source": "bulls",
+        "pdf_page": 392,
+        "score": 5,
+        "context": "d draft pick Ben Gordon; signed draft pick Luol Deng. Aug. 5, 2004 Re-signed Jamal Crawford and traded him and Jerome Williams to New York for Dikembe Mutombo, Othella Harrington, Frank Williams and Cezary Trybankski. Aug. 11, 2004 Signed free agent Andr\u00e9s Nocioni. Aug. 20, 2004 Waived Paul Shirley. Sept. 8, 2004 Traded Dikembe Mutombo to the Houston Rockets for Eric Piatkowski, Adrian Griffin and Mike Wilks. Sept. 30, 2004 Signed undrafted free agent Jared Reiner. Oct. 4, "
+      }
+    ]
+  },
+  {
+    "base_id": "B045",
+    "split": "test",
+    "date": "2002-07-29",
+    "team_a": "Cavaliers",
+    "team_b": "Clippers",
+    "a_receives": "\u2022 Darius Miles\u2022 Harold Jamison",
+    "b_receives": "\u2022 Andre Miller\u2022 Bryant Stith",
+    "archive_row_a": "19387",
+    "archive_row_b": "19388",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B046",
+    "split": "test",
+    "date": "2002-08-06",
+    "team_a": "76ers",
+    "team_b": "Nets",
+    "a_receives": "\u2022 Keith Van Horn\u2022 Todd MacCulloch",
+    "b_receives": "\u2022 Dikembe Mutombo",
+    "archive_row_a": "19410",
+    "archive_row_b": "19413",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B047",
+    "split": "test",
+    "date": "1992-09-08",
+    "team_a": "Pacers",
+    "team_b": "Timberwolves",
+    "a_receives": "\u2022 Sam Mitchell\u2022 Jerome Richardson / Pooh Richardson",
+    "b_receives": "\u2022 Chuck Person\u2022 Micheal Williams",
+    "archive_row_a": "10598",
+    "archive_row_b": "10601",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "pacers",
+        "pdf_page": 327,
+        "score": 3,
+        "context": "MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-DQ ST TO BKS PTS AVG 2000-01 14-0 113 11-34 .324 3-17 .176 0-0 --- 4 17 21 1.5 5 20-1 3 10 1 25 1.8 SAM MITCHELL (#5) Height: 6-7 Weight: 210 Birthdate: September 2, 1963 College: Mercer \u201985 Acquired: September 8, 1992, from Minnesota, along with Pooh Richardson, in exchange for Chuck Person and Micheal Williams 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-DQ ST TO BKS PTS AVG 1"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 332,
+        "score": 3,
+        "context": "0 .829 24 49 73 2.7 97 108-3 --- 67 --- 365 13.5 PLAYOFF STATISTICS 1968-69 17-3 202 34-114 .298 11-38 .289 18-27 .667 --- --- 21 1.2 18 33-0 --- 19 --- 97 5.7 CHUCK PERSON (#45) Height: 6-8 Weight: 225 Birthdate: June 27, 1964 College: Auburn \u201986 Drafted: First Round (4th pick) 1986 Traded: September 8, 1992, to Minnesota, along with Micheal Williams, in exchange for Sam Mitchell and Pooh Richardson 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 334,
+        "score": 3,
+        "context": " 0 0.0 JEROME \u201cPOOH\u201d RICHARDSON (#24) Height: 6-1 Weight: 180 Birthdate: May 14, 1966 College: UCLA \u201989 Acquired: September 8, 1992, from Minnesota, along with Sam Mitchell, in exchange for Chuck Person and Micheal Williams Traded: June 30, 1994, to L.A. Clippers, along with Malik Sealy and the draft rights to Eric Piatkowski, in exchange for Mark Jackson and the draft rights to Greg Minor 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-DQ "
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 346,
+        "score": 3,
+        "context": " 2 1.0 1993-94 12-0 91 9-25 .360 0-0 --- 2-2 1.000 6 11 17 1.4 5 18-0 5 5 3 20 1.7 NBA (4) 17-0 105 10-26 .385 0-0 --- 2-6 .333 6 11 17 1.0 7 20-0 6 6 5 22 1.3 MICHEAL WILLIAMS (#4) Height: 6-2 Weight: 175 Birthdate: July 23, 1966 College: Baylor \u201988 Signed: August 7, 1990, as a free agent Traded: September 8, 1992, to Minnesota, along with Chuck Person, in exchange for Sam Mitchell and Pooh Richardson 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG A"
+      }
+    ]
+  },
+  {
+    "base_id": "B048",
+    "split": "test",
+    "date": "2004-07-15",
+    "team_a": "Hawks",
+    "team_b": "Pacers",
+    "a_receives": "\u2022 Al Harrington",
+    "b_receives": "\u2022 Stephen Jackson",
+    "archive_row_a": "21707",
+    "archive_row_b": "21708",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "pacers",
+        "pdf_page": 198,
+        "score": 2,
+        "context": "second round (59th overall) in the 2004 NBA Draft 7/7 Signed David Harrison to a multi-year contract 7/15 Acquired Stephen Jackson from Atlanta in exchange for Al Harrington 7/16 Re-signed free agent Anthony Johnson to a multi-year contract 7/28 Signed free agent Eddie Gill 8/17 Named Kevin O\u2019Neill assistant coach 9/14 Signed Rashad Wright and free agent John Edwards 9/20 Signed free agent Desmon Farmer 9/28 Signed free agent Randy Holcomb 10/28 Picked up the fourth-ye"
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 306,
+        "score": 2,
+        "context": "mber 11, 1981 College: Arizona State \u201906 Acquired: January 19, 2007, from Golden State, along with Mike Dunleavy, Keith McLeod and Troy Murphy, in exchange for Al Harrington, Stephen Jackson, Sarunas Jasikevicius and Josh Powell Traded: July 9, 2008, along with Jerryd Bayless, to Portland in exchange for Jarrett Jack, Josh McRoberts and Brandon Rush 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-DQ ST TO BKS PTS AVG 2006-07 42-2 538 83-183 "
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 313,
+        "score": 2,
+        "context": "200 182-270 .674 91 136 227 2.8 150 136-1 --- 97 --- 589 7.3 PLAYOFF STATISTICS 1967-68 3-0 32 4-12 .333 0-0 --- 2-2 1.000 --- --- 5 1.7 5 6-0 --- 3 --- 10 3.3 AL HARRINGTON (#3, #25, #32) Height: 6-9 Weight: 230 Birthdate: February 17, 1980 High School: St. Patrick\u2019s H.S. (N.J.) \u201998 Drafted: First Round (25th pick) 1998 Traded: July 15, 2004, to Atlanta in exchange for Stephen Jackson Acquired: August 22, 2006, from Atlanta, along with John Edwards, in exchange for a "
+      },
+      {
+        "source": "pacers",
+        "pdf_page": 316,
+        "score": 2,
+        "context": "STEPHEN JACKSON (#1) Height: 6-8 Weight: 218 Birthdate: April 5, 1978 High School: Oak Hill Academy (Va.) Acquired: July 15, 2004, from Atlanta in exchange for Al Harrington Traded: January 19, 2007, to Golden State, along with Al Harrington, Sarunas Jasikevicius and Josh Powell, in exchange for Ike Diogu, Mike Dun- leavy, Keith McLeod and Troy Murphy 3-POINT YR G-GS MIN FGM-FGA PCT FGM-FGA PCT FTM-FTA PCT OR DR TR AVG AST PF-DQ ST TO BKS PTS AVG 2004-05 51-49 1806 330"
+      }
+    ]
+  },
+  {
+    "base_id": "B049",
+    "split": "test",
+    "date": "2002-09-11",
+    "team_a": "Pistons",
+    "team_b": "Wizards",
+    "a_receives": "\u2022 Richard Hamilton\u2022 Hubert Davis\u2022 Bobby Simmons",
+    "b_receives": "\u2022 Jerry Stackhouse\u2022 Brian Cardinal\u2022 Ratko Varda",
+    "archive_row_a": "19512",
+    "archive_row_b": "19513",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "grizzlies",
+        "pdf_page": 71,
+        "score": 2,
+        "context": "ng with the draft rights to O.J. Mayo (third overall pick), Marko Jaric and Antoine Walker in exchange for the draft rights to Kevin Love (fifth), Mike Miller, Brian Cardinal and Jason Collins on June 26, 2008 Departed Traded to the Dallas Mavericks in exchange for a 2016 second round pick (from the Toronto Raptors) along with Jerry Stackhouse and cash considerations (from Dallas) as part of a four-team trade also involving the Orlando Magic on July 9, 2009 Kwame Brown "
+      }
+    ]
+  },
+  {
+    "base_id": "B050",
+    "split": "test",
+    "date": "2005-08-02",
+    "team_a": "Lakers",
+    "team_b": "Wizards",
+    "a_receives": "\u2022 Kwame Brown\u2022 Laron Profit",
+    "b_receives": "\u2022 Caron Butler\u2022 Chucky Atkins",
+    "archive_row_a": "22818",
+    "archive_row_b": "22826",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "lakers",
+        "pdf_page": 227,
+        "score": 4,
+        "context": ". 2005-06 6/14/05 Hired head coach Phil Jackson. 7/6/05 Signed 1st round draft pick Andrew Bynum. 8/1/05 Signed 2nd round draft pick Von Wafer. 8/2/05 Acquired Kwame Brown & Laron Profit from Washington for Caron Butler & Chucky Atkins. 8/2/05 Signed free agent William \u201cSmush\u201d Parker. 8/8/05 Re-signed Luke Walton. 8/10/05 Waived designated amnesty player Brian Grant. 8/26/05 Signed free agent Aaron McKie. 9/6/05 Signed free agent Devin Green. 9/19/05 Signed free agen"
+      },
+      {
+        "source": "magic",
+        "pdf_page": 106,
+        "score": 2,
+        "context": "ree agents John Amaechi and Chucky Atkins. September 22, 1999 Acquire a conditional second-round draft pick from Washington in exchange for the draft rights to LaRon Profit. September 29, 1999 Sign Louis Bullock; waive Michael Smith. October 2, 1999 Waive Harvey Grant. October 4, 1999 Waive Rodrick Rhodes. RETURN TO TOC RETURN TO TOC "
+      }
+    ]
+  },
+  {
+    "base_id": "B051",
+    "split": "test",
+    "date": "1989-09-27",
+    "team_a": "Kings",
+    "team_b": "Warriors",
+    "a_receives": "\u2022 Ralph Sampson",
+    "b_receives": "\u2022 Jim Petersen",
+    "archive_row_a": "8622",
+    "archive_row_b": "8629",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "warriors",
+        "pdf_page": 415,
+        "score": 2,
+        "context": "Bol to a four-year contract. September 22, 1989 Signed free agent Uwe Blab to a one-year contract. September 27, 1989 Acquired Jim Petersen from Sacramento for Ralph Sampson. September 29, 1989 Re-signed Chris Mullin to a nine-year contract. October 2, 1989 Acquired option to claim Cleveland\u2019s second-round pick in either 1990 or 1992 NBA Draft from Miami for Tellis Frank. October 6, 1989 Signed free agents Tom Tolbert, Leo Parent, Rico Washington and Richard Morton to "
+      }
+    ]
+  },
+  {
+    "base_id": "B052",
+    "split": "test",
+    "date": "2008-07-23",
+    "team_a": "Clippers",
+    "team_b": "Jazz",
+    "a_receives": "\u2022 Jason Hart",
+    "b_receives": "\u2022 Brevin Knight",
+    "archive_row_a": "25953",
+    "archive_row_b": "25955",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B053",
+    "split": "test",
+    "date": "2010-08-11",
+    "team_a": "Hornets",
+    "team_b": "Raptors",
+    "a_receives": "\u2022 Marco Belinelli",
+    "b_receives": "\u2022 Julian Wright",
+    "archive_row_a": "28189",
+    "archive_row_b": "28194",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": []
+  },
+  {
+    "base_id": "B054",
+    "split": "test",
+    "date": "2013-08-29",
+    "team_a": "Bucks",
+    "team_b": "Suns",
+    "a_receives": "\u2022 Caron Butler",
+    "b_receives": "\u2022 Ishmael Smith / Ish Smith\u2022 Viacheslav Kravtsov / Viacheslav Kravstov / Sasha Kravtsov",
+    "archive_row_a": "31952",
+    "archive_row_b": "31956",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "nuggets",
+        "pdf_page": 54,
+        "score": 2,
+        "context": "0/27/14 \u2026 Signed a contract with Houston on 7/18/14 \u2026 Waived by Phoenix on 7/15/14 \u2026 Traded by Milwaukee along with Viacheslav Kravtsov to the Phoenix Suns for Caron Butler on 8/29/13 \u2026 Traded by Orlando along with Gustavo Ayon and J.J. Redick to the Milwaukee Bucks for Tobias Harris, Doron Lamb and Beno Udrih on 2/21/13 \u2026 Signed as a free agent with the Orlando Magic on 2/2/12 \u2026 Waived by Golden State on 1/13/12 \u2026 Signed as a free agent with the Golden State Warriors"
+      }
+    ]
+  },
+  {
+    "base_id": "B055",
+    "split": "test",
+    "date": "1977-09-30",
+    "team_a": "Hawks",
+    "team_b": "Lakers",
+    "a_receives": "\u2022 Ollie Johnson",
+    "b_receives": "\u2022 Lou Hudson",
+    "archive_row_a": "865",
+    "archive_row_b": "866",
+    "reciprocity_check": "exact match",
+    "independent_verification_status": "PENDING",
+    "independent_source_url": "",
+    "reviewer": "",
+    "review_notes": "",
+    "source_candidates": [
+      {
+        "source": "lakers",
+        "pdf_page": 224,
+        "score": 2,
+        "context": " draft pick to Golden State as compensation. 9/7/77 Acquired Ernie DiGregorio from Buffalo for future considerations. 9/27/77 Waived C.J. Kupec. 9/30/77 Traded Ollie Johnson to Atlanta for Lou Hudson. 10/17/77 Traded Tony Robertson to Atlanta for a 1979 4th round draft pick. 10/17/77 Waived Cazzie Russell. 12/13/77 Acquired Adrian Dantley & Dave Robisch from Indiana for Earl Tatum & James Edwards. 12/27/77 Acquired Charlie Scott from Boston in exchange for Don Chaney, "
+      }
+    ]
+  }
+]

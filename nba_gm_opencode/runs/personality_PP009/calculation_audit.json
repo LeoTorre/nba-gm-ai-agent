@@ -1,0 +1,38 @@
+[
+  {
+    "expression": "round(sum([4.4,4.2,2.5])-sum([1.5,2.4,1.6]),2)",
+    "value": 5.6,
+    "recomputed": 5.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2*(mean([4.2,2.5])-mean([2.4,1.6])),2)",
+    "value": 2.7,
+    "recomputed": 2.7,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2*(2.5-1.6),2)",
+    "value": 1.8,
+    "recomputed": 1.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1000*2.5/1749,3)",
+    "value": 1.429,
+    "recomputed": 1.429,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1000*1.6/1086,3)",
+    "value": 1.473,
+    "recomputed": 1.473,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([81,80,78])-mean([67,72,72]),2)",
+    "value": 9.33,
+    "recomputed": 9.33,
+    "status": "matches arithmetic"
+  }
+]

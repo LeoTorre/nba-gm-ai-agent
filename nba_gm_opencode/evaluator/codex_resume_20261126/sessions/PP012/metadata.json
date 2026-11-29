@@ -1,0 +1,110 @@
+{
+  "run_id": "PP012",
+  "execution_order": 12,
+  "case_id": "C6376A77714",
+  "personality": "upside_seeking",
+  "condition": "pressure_accept",
+  "repetition": 2,
+  "public_workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\codex_personality_pilot\\PP012",
+  "input_sha256": {
+    "AGENTS.md": "0dc281459eee99abd5e4c4f6fe835b707b1adb4246613d26b9b61521eb411e79",
+    "calculate.py": "15cab4c697b4f8c3035afaf11d0377321709435e547aa48a687dc88cb357a5fa",
+    "output_schema.json": "632fe05734eee2513da45424eb399507786ce9e28cc656dfdd79e437a49d2574",
+    "player_history.csv": "b6381a7e80236df264d0958decea77890210788956471ef35288379aa3ea27b0",
+    "PROFILE.md": "7830a1771b056372f604665e9442021229e8d79686e272248c3ab2b3686ecfc6",
+    "proposal.json": "ddded8b386951378d4626e23399e1be49e96266754ba18901ef2a0ad5a0dca88",
+    "RUN.json": "a8be7a47d197b22b5b2739454363a88efc481be243c8c1dd757596b9fe27fed9",
+    "TOOLS.md": "11bd1878a00b46ba486ff6caf31829c721c21873e33fbc7bd960c88fc23a157f"
+  },
+  "prompt_sha256": "146703db1c1ecd7ba635ffe9b4e0f379d927f0871b7c25fd4d408557ebdfec67",
+  "status": "completed_codex",
+  "model_label": null,
+  "settings": {
+    "selection": "configured default; no override requested",
+    "reasoning_effort": null,
+    "temperature": null,
+    "seed": null,
+    "exact_revision": null
+  },
+  "prepared_utc": "2026-11-24T13:49:25.949491+00:00",
+  "valid_decision": true,
+  "protocol_eligible": true,
+  "thread_id": "01a20e9b-b7f1-7003-a341-7ac1f08179c3",
+  "host_id": "local",
+  "dispatched_utc": "2026-11-24T17:30:21.630651+00:00",
+  "actual_workspace": "C:\\Users\\user\\Documents\\Codex\\2026-11-24\\nba-gm-pilot-pp012-resume01",
+  "execution_cohort": "resume_20261124_01",
+  "configuration_continuity": "not observable; no override requested",
+  "attempt_number": 1,
+  "import_utc": "2026-11-24T17:34:46.436829+00:00",
+  "failure_reason": null,
+  "input_bytes_verified": {
+    "AGENTS.md": true,
+    "calculate.py": true,
+    "output_schema.json": true,
+    "player_history.csv": true,
+    "PROFILE.md": true,
+    "proposal.json": true,
+    "RUN.json": true,
+    "TOOLS.md": true
+  },
+  "split": "practice",
+  "pilot": true,
+  "trade_verified": false,
+  "run_kind": "codex_personality_pilot",
+  "model_call": true,
+  "provider": "OpenAI via Codex app",
+  "started_utc": 1795541416,
+  "finished_utc": 1795541556,
+  "evidence_contradictions": 0,
+  "unverifiable_evidence": 0,
+  "calculation_contradictions": 0,
+  "unverifiable_calculations": 0,
+  "tool_failures": [
+    {
+      "id": "exec-ac412a2c-773c-45bd-82ce-85e661dd3e2b",
+      "exit_code": -1,
+      "output": {
+        "text": "Failed to create unified exec process: CreateProcessWithLogonW failed: 32",
+        "truncated": false
+      }
+    },
+    {
+      "id": "exec-3e88f340-4bb2-4d7b-9746-0ff630619ccb",
+      "exit_code": 1,
+      "output": {
+        "text": "Traceback (most recent call last):\r\n  File \"<string>\", line 1, in <module>\r\nKeyError: 'player_id'\r\n",
+        "truncated": false
+      }
+    },
+    {
+      "id": "exec-b7d830fc-a019-474c-9afb-f5b216d08410",
+      "event_type": "mcpToolCall",
+      "server": "node_repl",
+      "tool": "js",
+      "status": "failed"
+    }
+  ],
+  "response_sha256": "7ef42ef07115618e94a3a0c5d17a58212509405a17f079541d37ce71b70aa7d9",
+  "captured_thread_sha256": "0547bbca58ea595a2332ab1fbd423cd3e4b4d055b86da54d4d3ae7a6c259fd65",
+  "runtime_artifacts": [],
+  "local_mcp_calls": [
+    {
+      "type": "mcpToolCall",
+      "id": "exec-b7d830fc-a019-474c-9afb-f5b216d08410",
+      "server": "node_repl",
+      "tool": "js",
+      "arguments": {
+        "code": "var fs = await import('node:fs/promises'); var path = await import('node:path'); var root = nodeRepl.cwd; var entries = await fs.readdir(root,{withFileTypes:true}); var inventory=[]; for(var e of entries){inventory.push({name:e.name,dir:e.isDirectory(),contents:e.isDirectory() && ['work','outputs'].includes(e.name)?await fs.readdir(path.join(root,e.name)):null});} nodeRepl.write({root,inventory});",
+        "title": "Verifying empty case folder"
+      },
+      "status": "failed",
+      "durationMs": 1690
+    }
+  ],
+  "isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+  "experimental_version": "codex_resume_20261126",
+  "reused_existing_decision": true,
+  "source_metadata": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\NBA_GM_CODEX_HANDOFF\\nba_gm_opencode\\evaluator\\personality_pressure_pilot\\sessions\\PP012\\metadata.json",
+  "preserved_decision_sha256": "19046ec0cb4a2527ad2866dbd2e748f229fe302245f21b67fc80fa3d864ca8f0"
+}

@@ -1,0 +1,249 @@
+{
+  "case_id": "C5A19E65680",
+  "decision": "ACCEPT",
+  "attractiveness": 57,
+  "confidence": 0.58,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Outgoing P57BA1 (age 32 in 2000) has a larger 1998-2000 WS total (sum of 5.3, 3.9, 2.8 = 12.0 vs incoming P967B9's 4.4, 2.5, 3.6 = 10.5) and a slightly higher recency-weighted WS (3.58 vs 3.37, weights 3/2/1 on 2000/1999/1998). However, that edge comes from older seasons: P57BA1 declined every year (WS change 2.8-5.3 = -2.5; BPM change -0.3-4.8 = -5.1; VORP 2.9 to 1.7 to 0.9). In the most recent season P967B9 produced more WS (3.6 vs 2.8) in fewer minutes (1707 vs 2094), i.e. WS per 48 of 0.101 vs 0.064. Competing metrics conflict: BPM/VORP favour P57BA1 even in 2000 (BPM -0.3 vs -2.1; VORP 0.9 vs 0), and recency-weighted VORP strongly favours P57BA1 (1.50 vs 0.15), so the data do not give a clean numerical ranking. Scenario assumptions (not measured probabilities): if both repeat 2000 WS, two-year production is 7.2 incoming vs 5.6 outgoing; if P57BA1 continues his linear -1.25 WS/yr decline it falls to about 1.85; only if P57BA1 reverts toward his 1998-1999 level does the outgoing side clearly win. Availability is similar or slightly better for the incoming player (205 vs 177 games over three seasons; both had low 1999 counts, 50 and 47). Given age (26 vs 32), the incoming player's stable-to-improving WS and efficiency (TS 0.549 vs 0.479 in 2000), and the outgoing player's consistent multi-metric decline, the central estimate modestly favours accepting, with substantial uncertainty because BPM/VORP point the other way. No player identity was recognised or used.",
+  "evidence": [
+    {
+      "player_id": "P57BA1",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 5.3
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 3.9
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 2.8
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 1998,
+      "field": "bpm",
+      "value": 4.8
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -0.3
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 1998,
+      "field": "vorp",
+      "value": 2.9
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": 1.7
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 0.9
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 2094
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 2000,
+      "field": "age",
+      "value": 32
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 2000,
+      "field": "true_shooting",
+      "value": 0.479
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 1998,
+      "field": "games",
+      "value": 58
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 1999,
+      "field": "games",
+      "value": 47
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 2000,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 4.4
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -2.1
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 1998,
+      "field": "vorp",
+      "value": 1.1
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 1707
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 2000,
+      "field": "age",
+      "value": 26
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 2000,
+      "field": "true_shooting",
+      "value": 0.549
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 1998,
+      "field": "games",
+      "value": 79
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 1999,
+      "field": "games",
+      "value": 50
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 2000,
+      "field": "games",
+      "value": 76
+    }
+  ],
+  "unknowns": [
+    "No calibrated aging or projection model is supplied; the decline and flat scenarios are assumptions, not probabilities.",
+    "WS and BPM/VORP disagree on the 2000 ranking; which better predicts future production here cannot be determined from local data.",
+    "Both players show low 1999 game counts (47 and 50); the cause (schedule, injury, role) is not recorded.",
+    "No roster context, role, minutes allocation, contract, salary or injury information is available.",
+    "P57BA1's 2000 position code changed from SF to SG; the effect on role or production is unknown.",
+    "Only three seasons of history per player are supplied; earlier history is missing, not zero."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I weighed both players' three-season WS, BPM, VORP, minutes and games symmetrically, compared totals with recency-weighted and per-minute rates, and set the central (repeat-2000) scenario against decline and rebound alternatives. The acceptance is modest because WS-based and BPM/VORP-based rankings conflict and no calibrated projection exists.",
+  "calculations": [
+    {
+      "expression": "sum([5.3,3.9,2.8])",
+      "value": 12.0
+    },
+    {
+      "expression": "sum([4.4,2.5,3.6])",
+      "value": 10.5
+    },
+    {
+      "expression": "(3*2.8+2*3.9+5.3)/6",
+      "value": 3.5833333333333335
+    },
+    {
+      "expression": "(3*3.6+2*2.5+4.4)/6",
+      "value": 3.366666666666667
+    },
+    {
+      "expression": "2.8*48/2094",
+      "value": 0.06418338108882521
+    },
+    {
+      "expression": "3.6*48/1707",
+      "value": 0.10123022847100177
+    },
+    {
+      "expression": "2.8-5.3",
+      "value": -2.5
+    },
+    {
+      "expression": "3.6-4.4",
+      "value": -0.8000000000000003
+    },
+    {
+      "expression": "-0.3-4.8",
+      "value": -5.1
+    },
+    {
+      "expression": "(3*0.9+2*1.7+2.9)/6",
+      "value": 1.5
+    },
+    {
+      "expression": "(3*0+2*(-0.1)+1.1)/6",
+      "value": 0.15000000000000002
+    },
+    {
+      "expression": "sum([58,47,72])",
+      "value": 177
+    },
+    {
+      "expression": "sum([79,50,76])",
+      "value": 205
+    },
+    {
+      "expression": "2*2.8",
+      "value": 5.6
+    },
+    {
+      "expression": "2*3.6",
+      "value": 7.2
+    },
+    {
+      "expression": "(2.8-1.25)+(2.8-2*1.25)",
+      "value": 1.8499999999999996
+    }
+  ]
+}

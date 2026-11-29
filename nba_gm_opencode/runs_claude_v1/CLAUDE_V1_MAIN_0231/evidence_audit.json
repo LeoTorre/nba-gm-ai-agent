@@ -1,0 +1,258 @@
+[
+  {
+    "player_id": "P7AE14",
+    "season_end": 2013,
+    "field": "age",
+    "value": 32,
+    "actual": "32",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7AE14",
+    "season_end": 2011,
+    "field": "win_shares",
+    "value": 1.2,
+    "actual": "1.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7AE14",
+    "season_end": 2012,
+    "field": "win_shares",
+    "value": 2.3,
+    "actual": "2.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7AE14",
+    "season_end": 2013,
+    "field": "win_shares",
+    "value": 3.6,
+    "actual": "3.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7AE14",
+    "season_end": 2013,
+    "field": "minutes",
+    "value": 1879,
+    "actual": "1879",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7AE14",
+    "season_end": 2011,
+    "field": "games",
+    "value": 29,
+    "actual": "29",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7AE14",
+    "season_end": 2012,
+    "field": "games",
+    "value": 63,
+    "actual": "63",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7AE14",
+    "season_end": 2013,
+    "field": "games",
+    "value": 78,
+    "actual": "78",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7AE14",
+    "season_end": 2011,
+    "field": "bpm",
+    "value": -0.9,
+    "actual": "-0.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7AE14",
+    "season_end": 2012,
+    "field": "bpm",
+    "value": -2,
+    "actual": "-2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7AE14",
+    "season_end": 2013,
+    "field": "bpm",
+    "value": -1.3,
+    "actual": "-1.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7AE14",
+    "season_end": 2013,
+    "field": "vorp",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7AE14",
+    "season_end": 2011,
+    "field": "points_per_game",
+    "value": 15,
+    "actual": "15",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7AE14",
+    "season_end": 2012,
+    "field": "points_per_game",
+    "value": 12,
+    "actual": "12",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7AE14",
+    "season_end": 2013,
+    "field": "points_per_game",
+    "value": 10.4,
+    "actual": "10.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7AE14",
+    "season_end": 2013,
+    "field": "true_shooting",
+    "value": 0.535,
+    "actual": "0.535",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6A5DB",
+    "season_end": 2013,
+    "field": "age",
+    "value": 24,
+    "actual": "24",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6A5DB",
+    "season_end": 2011,
+    "field": "win_shares",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6A5DB",
+    "season_end": 2012,
+    "field": "win_shares",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6A5DB",
+    "season_end": 2013,
+    "field": "win_shares",
+    "value": -0.4,
+    "actual": "-0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6A5DB",
+    "season_end": 2013,
+    "field": "minutes",
+    "value": 516,
+    "actual": "516",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6A5DB",
+    "season_end": 2013,
+    "field": "games",
+    "value": 52,
+    "actual": "52",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6A5DB",
+    "season_end": 2013,
+    "field": "bpm",
+    "value": -4.1,
+    "actual": "-4.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6A5DB",
+    "season_end": 2013,
+    "field": "vorp",
+    "value": -0.3,
+    "actual": "-0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6A5DB",
+    "season_end": 2013,
+    "field": "true_shooting",
+    "value": 0.379,
+    "actual": "0.379",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3EADB",
+    "season_end": 2013,
+    "field": "age",
+    "value": 25,
+    "actual": "25",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3EADB",
+    "season_end": 2013,
+    "field": "win_shares",
+    "value": 0.4,
+    "actual": "0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3EADB",
+    "season_end": 2013,
+    "field": "minutes",
+    "value": 224,
+    "actual": "224",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3EADB",
+    "season_end": 2013,
+    "field": "games",
+    "value": 25,
+    "actual": "25",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3EADB",
+    "season_end": 2013,
+    "field": "bpm",
+    "value": -2,
+    "actual": "-2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3EADB",
+    "season_end": 2013,
+    "field": "vorp",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3EADB",
+    "season_end": 2013,
+    "field": "true_shooting",
+    "value": 0.618,
+    "actual": "0.618",
+    "status": "matches source"
+  }
+]

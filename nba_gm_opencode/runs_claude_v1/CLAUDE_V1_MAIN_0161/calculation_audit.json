@@ -1,0 +1,90 @@
+[
+  {
+    "expression": "4.4+1.2",
+    "value": 5.6,
+    "recomputed": 5.6000000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4.0-(4.4+1.2)",
+    "value": -1.6,
+    "recomputed": -1.6000000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0+(0.3+0.3)",
+    "value": 0.6,
+    "recomputed": 0.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([8.1-6.9,6.9-4.4])",
+    "value": 1.85,
+    "recomputed": 1.8499999999999996,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(4.4-1.85)+(4.4-2*1.85)",
+    "value": 3.25,
+    "recomputed": 3.2500000000000004,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.2+1.2",
+    "value": 2.4,
+    "recomputed": 2.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(1.2+1.0)+(1.2+2*1.0)",
+    "value": 5.4,
+    "recomputed": 5.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "((4.4-1.85)+(4.4-2*1.85))+mean([1.2+1.2,(1.2+1.0)+(1.2+2*1.0)])",
+    "value": 7.15,
+    "recomputed": 7.15,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4.0+4.0",
+    "value": 8.0,
+    "recomputed": 8.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([2.9,3.6,4.0])*2",
+    "value": 7.0,
+    "recomputed": 7.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4.0*75/59*2",
+    "value": 10.169,
+    "recomputed": 10.169491525423728,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "4.0/1541*48",
+    "value": 0.1246,
+    "recomputed": 0.12459441920830629,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "4.4/2380*48",
+    "value": 0.0887,
+    "recomputed": 0.08873949579831934,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "1.2/989*48",
+    "value": 0.0582,
+    "recomputed": 0.05824064711830131,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  }
+]

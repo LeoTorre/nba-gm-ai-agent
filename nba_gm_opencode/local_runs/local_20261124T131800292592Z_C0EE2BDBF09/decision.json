@@ -1,0 +1,37 @@
+{
+  "case_id": "C0EE2BDBF09",
+  "decision": "ACCEPT",
+  "attractiveness": 77.0,
+  "confidence": 0.25,
+  "reasoning": "Offline last_season baseline: projected incoming 21.4000 and outgoing 16.0000 two-season WS; gain 5.4000. Evidence entries refer to player_history.csv. Reject ties by convention. Confidence is a fixed uncalibrated placeholder; age, games and BPM are displayed for review but do not change this baseline.",
+  "evidence": [
+    {
+      "player_id": "PF4BF5",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 10.7
+    },
+    {
+      "player_id": "PB6D8C",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 5.6
+    },
+    {
+      "player_id": "PBCE88",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 2.4
+    }
+  ],
+  "unknowns": [
+    "Historical names and source URLs are withheld. Do not identify players from memory.",
+    "No verified at-date roster, salaries, contract terms, injury diagnoses or salary-cap model are supplied. Do not invent them.",
+    "This is a controlled asset evaluation; no causal counterfactual team-win forecast is supported.",
+    "Availability and performance statistics are observations, not certainty about future injuries or development.",
+    "Persistence is an unvalidated forecast, not future knowledge or causal team benefit.",
+    "Attractiveness = clipped 50 + 5 * projected WS gain; it is not a probability.",
+    "Optional synthetic bonus valued at zero; real draft assets are unsupported.",
+    "No owner-pressure response, roster fit, salary legality or GM preference model."
+  ]
+}

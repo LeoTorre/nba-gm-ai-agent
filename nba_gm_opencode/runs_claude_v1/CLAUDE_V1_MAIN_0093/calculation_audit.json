@@ -1,0 +1,81 @@
+[
+  {
+    "expression": "sum([2.1,4.9,0.3])",
+    "value": 7.3,
+    "recomputed": 7.300000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2.8,2.7,1.2])+sum([-0.3,0.3])",
+    "value": 6.7,
+    "recomputed": 6.7,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.2+0.3",
+    "value": 1.5,
+    "recomputed": 1.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.4,1.6,0])",
+    "value": 2.0,
+    "recomputed": 2.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.3,-0.3,-0.3])+sum([-0.8,-0.1])",
+    "value": -1.8,
+    "recomputed": -1.7999999999999998,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*0.3+2*4.9+1*2.1)/6",
+    "value": 2.1333,
+    "recomputed": 2.1333333333333333,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(3*1.2+2*2.7+1*2.8)/6+(3*0.3+2*-0.3)/5",
+    "value": 2.0267,
+    "recomputed": 2.026666666666667,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "7.3/sum([1295,2579,1317])*48",
+    "value": 0.0675,
+    "recomputed": 0.0675014448083221,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "6.7/sum([2060,2176,949])*48",
+    "value": 0.062,
+    "recomputed": 0.06202507232401158,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(-0.8*1295+0.5*2579-2.1*1317)/sum([1295,2579,1317])",
+    "value": -0.484,
+    "recomputed": -0.48395299556925453,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(-2.6*2060-2.6*2176-3.1*949)/sum([2060,2176,949])",
+    "value": -2.6915,
+    "recomputed": -2.6915139826422374,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(-4.1*1539-2.3*761)/sum([1539,761])",
+    "value": -3.5044,
+    "recomputed": -3.5044347826086955,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  }
+]

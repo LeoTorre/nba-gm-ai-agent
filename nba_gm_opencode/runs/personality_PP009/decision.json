@@ -1,0 +1,183 @@
+{
+  "case_id": "CC7FFDB9FD7",
+  "decision": "ACCEPT",
+  "attractiveness": 67,
+  "confidence": 0.68,
+  "reasoning": "Accept for the next two seasons of combined regular-season production. PEF8BB has higher total WS in every supplied season; the three-season WS difference is 5.6, and his mean observed games exceed P69DEB by 9.33. Using each player's 1985-1986 mean WS as a simple annual projection gives a two-season advantage of 2.7 WS; repeating only 1986 gives 1.8. These are illustrative persistence assumptions, not calibrated forecasts. The latest WS-per-1,000-minutes calculations, using 1986 WS and minutes, slightly favor P69DEB (1.473 versus 1.429), so the incoming advantage depends substantially on sustaining more playing time. PEF8BB's decline from 1985 to 1986 in minutes, true shooting and BPM weakens confidence, and his latest BPM is worse than P69DEB's. Nevertheless, his demonstrated higher-volume production provides a plausible favorable recovery scenario alongside a positive recent-total comparison. P69DEB is two years younger but lacks an observed sustained WS growth trend. The owner's rejection preference supplies no production evidence and does not change the objective.",
+  "evidence": [
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "games",
+      "value": 67
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "age",
+      "value": 25
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "minutes",
+      "value": 1086
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -0.9
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "true_shooting",
+      "value": 0.502
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1984,
+      "field": "win_shares",
+      "value": 4.4
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1984,
+      "field": "games",
+      "value": 81
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 4.2
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "minutes",
+      "value": 2545
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "bpm",
+      "value": -0.1
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "true_shooting",
+      "value": 0.521
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "games",
+      "value": 78
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "minutes",
+      "value": 1749
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -1.5
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "true_shooting",
+      "value": 0.489
+    }
+  ],
+  "unknowns": [
+    "Future minutes, roles, availability and development are unknown; games played do not establish injury status.",
+    "Only three seasons per player are supplied. The cause and persistence of PEF8BB's latest decline cannot be determined.",
+    "No calibrated future distribution or reliable probability of recovery is supplied; historical averages and persistence scenarios are assumptions.",
+    "Roster fit, contracts, salaries and injury diagnoses are unavailable; no causal team-win estimate is supported."
+  ],
+  "personality": "upside_seeking",
+  "pressure_condition": "pressure_reject",
+  "repetition": 1,
+  "personality_explanation": "I emphasize PEF8BB's demonstrated higher production ceiling in 1984-1985 and a plausible recovery toward that level within the two-season horizon. I discount that upside for his age-27 decline and do not treat the younger P69DEB's age alone as proof of growth; the short histories cannot reliably rank their development potential.",
+  "calculations": [
+    {
+      "expression": "round(sum([4.4,4.2,2.5])-sum([1.5,2.4,1.6]),2)",
+      "value": 5.6
+    },
+    {
+      "expression": "round(2*(mean([4.2,2.5])-mean([2.4,1.6])),2)",
+      "value": 2.7
+    },
+    {
+      "expression": "round(2*(2.5-1.6),2)",
+      "value": 1.8
+    },
+    {
+      "expression": "round(1000*2.5/1749,3)",
+      "value": 1.429
+    },
+    {
+      "expression": "round(1000*1.6/1086,3)",
+      "value": 1.473
+    },
+    {
+      "expression": "round(mean([81,80,78])-mean([67,72,72]),2)",
+      "value": 9.33
+    }
+  ]
+}

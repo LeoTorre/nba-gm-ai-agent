@@ -1,0 +1,242 @@
+[
+  {
+    "player_id": "P7EAA7",
+    "season_end": 2015,
+    "field": "win_shares",
+    "value": 3.6,
+    "actual": "3.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7EAA7",
+    "season_end": 2017,
+    "field": "win_shares",
+    "value": 3.5,
+    "actual": "3.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7EAA7",
+    "season_end": 2015,
+    "field": "vorp",
+    "value": 0.9,
+    "actual": "0.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7EAA7",
+    "season_end": 2017,
+    "field": "vorp",
+    "value": 0.5,
+    "actual": "0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7EAA7",
+    "season_end": 2015,
+    "field": "bpm",
+    "value": -0.6,
+    "actual": "-0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7EAA7",
+    "season_end": 2017,
+    "field": "bpm",
+    "value": -1,
+    "actual": "-1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7EAA7",
+    "season_end": 2017,
+    "field": "age",
+    "value": 29,
+    "actual": "29",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7EAA7",
+    "season_end": 2015,
+    "field": "games",
+    "value": 78,
+    "actual": "78",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7EAA7",
+    "season_end": 2017,
+    "field": "games",
+    "value": 71,
+    "actual": "71",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7EAA7",
+    "season_end": 2017,
+    "field": "minutes",
+    "value": 2197,
+    "actual": "2197",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1D940",
+    "season_end": 2015,
+    "field": "win_shares",
+    "value": 3.5,
+    "actual": "3.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1D940",
+    "season_end": 2016,
+    "field": "win_shares",
+    "value": 4.9,
+    "actual": "4.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1D940",
+    "season_end": 2017,
+    "field": "win_shares",
+    "value": 4,
+    "actual": "4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1D940",
+    "season_end": 2015,
+    "field": "vorp",
+    "value": 1.1,
+    "actual": "1.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1D940",
+    "season_end": 2016,
+    "field": "vorp",
+    "value": 2.3,
+    "actual": "2.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1D940",
+    "season_end": 2017,
+    "field": "vorp",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1D940",
+    "season_end": 2015,
+    "field": "bpm",
+    "value": -0.4,
+    "actual": "-0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1D940",
+    "season_end": 2016,
+    "field": "bpm",
+    "value": 1.7,
+    "actual": "1.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1D940",
+    "season_end": 2017,
+    "field": "bpm",
+    "value": -0.5,
+    "actual": "-0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1D940",
+    "season_end": 2017,
+    "field": "age",
+    "value": 24,
+    "actual": "24",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1D940",
+    "season_end": 2015,
+    "field": "games",
+    "value": 72,
+    "actual": "72",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1D940",
+    "season_end": 2016,
+    "field": "games",
+    "value": 72,
+    "actual": "72",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1D940",
+    "season_end": 2017,
+    "field": "games",
+    "value": 67,
+    "actual": "67",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1D940",
+    "season_end": 2017,
+    "field": "minutes",
+    "value": 2222,
+    "actual": "2222",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0765D",
+    "season_end": 2017,
+    "field": "win_shares",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0765D",
+    "season_end": 2017,
+    "field": "vorp",
+    "value": -1,
+    "actual": "-1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0765D",
+    "season_end": 2017,
+    "field": "bpm",
+    "value": -4.5,
+    "actual": "-4.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0765D",
+    "season_end": 2017,
+    "field": "age",
+    "value": 20,
+    "actual": "20",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0765D",
+    "season_end": 2017,
+    "field": "games",
+    "value": 81,
+    "actual": "81",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0765D",
+    "season_end": 2017,
+    "field": "minutes",
+    "value": 1632,
+    "actual": "1632",
+    "status": "matches source"
+  }
+]

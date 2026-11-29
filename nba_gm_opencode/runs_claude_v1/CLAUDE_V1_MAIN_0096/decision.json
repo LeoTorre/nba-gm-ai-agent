@@ -1,0 +1,219 @@
+{
+  "case_id": "C46A654DE19",
+  "decision": "ACCEPT",
+  "attractiveness": 78,
+  "confidence": 0.78,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming P6DD15 produced 7.1 WS, 3.3 VORP and +2.8 BPM in 1997 over 79 games/2733 minutes, with TS 0.645. The two outgoing players combined for 0.9 + 1.9 = 2.8 WS and -0.4 + 0.3 = -0.1 VORP in 1997, so the incoming 1997 WS exceeds the outgoing total by 4.3. On a rate basis, P6DD15's 7.1 WS over 2733 minutes is about 0.125 WS/48, roughly double the outgoing pair's 2.8 WS over 2167 minutes (about 0.062 WS/48). P6DD15's BPM was positive every season (2.1, 2.1, 2.8), while both outgoing players had negative BPM in every observed season. Alternative scenario (an assumption, not a measured probability): if P6DD15 falls to half his 1997 WS each season (7.1*0.5*2 = 7.1 over two years), he still exceeds the outgoing pair repeating their 1997 totals (2.8*2 = 5.6). His three-season WS mean (1.7, 4, 7.1) of about 4.27 is also above the outgoing 1997 combined total. Main risks: P6DD15 is 33, so age-related decline is plausible; his availability varied (25, 55 and 79 games, mean 53), and 1997 may be a peak season. The 21-year-old outgoing center P145BA might improve, but his only observed season (TS 0.451, BPM -3.7, VORP -0.4) gives no numerical evidence of near-term production. Roster-slot depth from giving up two players for one cannot be measured with these data. Taken together, the central estimate and the downside scenario both favour accepting.",
+  "evidence": [
+    {
+      "player_id": "P6DD15",
+      "season_end": 1997,
+      "field": "win_shares",
+      "value": 7.1
+    },
+    {
+      "player_id": "P6DD15",
+      "season_end": 1997,
+      "field": "vorp",
+      "value": 3.3
+    },
+    {
+      "player_id": "P6DD15",
+      "season_end": 1997,
+      "field": "bpm",
+      "value": 2.8
+    },
+    {
+      "player_id": "P6DD15",
+      "season_end": 1997,
+      "field": "games",
+      "value": 79
+    },
+    {
+      "player_id": "P6DD15",
+      "season_end": 1997,
+      "field": "minutes",
+      "value": 2733
+    },
+    {
+      "player_id": "P6DD15",
+      "season_end": 1997,
+      "field": "true_shooting",
+      "value": 0.645
+    },
+    {
+      "player_id": "P6DD15",
+      "season_end": 1997,
+      "field": "age",
+      "value": 33
+    },
+    {
+      "player_id": "P6DD15",
+      "season_end": 1996,
+      "field": "win_shares",
+      "value": 4
+    },
+    {
+      "player_id": "P6DD15",
+      "season_end": 1996,
+      "field": "games",
+      "value": 55
+    },
+    {
+      "player_id": "P6DD15",
+      "season_end": 1996,
+      "field": "bpm",
+      "value": 2.1
+    },
+    {
+      "player_id": "P6DD15",
+      "season_end": 1995,
+      "field": "win_shares",
+      "value": 1.7
+    },
+    {
+      "player_id": "P6DD15",
+      "season_end": 1995,
+      "field": "games",
+      "value": 25
+    },
+    {
+      "player_id": "P6DD15",
+      "season_end": 1995,
+      "field": "bpm",
+      "value": 2.1
+    },
+    {
+      "player_id": "P145BA",
+      "season_end": 1997,
+      "field": "win_shares",
+      "value": 0.9
+    },
+    {
+      "player_id": "P145BA",
+      "season_end": 1997,
+      "field": "vorp",
+      "value": -0.4
+    },
+    {
+      "player_id": "P145BA",
+      "season_end": 1997,
+      "field": "bpm",
+      "value": -3.7
+    },
+    {
+      "player_id": "P145BA",
+      "season_end": 1997,
+      "field": "minutes",
+      "value": 1052
+    },
+    {
+      "player_id": "P145BA",
+      "season_end": 1997,
+      "field": "true_shooting",
+      "value": 0.451
+    },
+    {
+      "player_id": "P145BA",
+      "season_end": 1997,
+      "field": "age",
+      "value": 21
+    },
+    {
+      "player_id": "P7D814",
+      "season_end": 1997,
+      "field": "win_shares",
+      "value": 1.9
+    },
+    {
+      "player_id": "P7D814",
+      "season_end": 1997,
+      "field": "vorp",
+      "value": 0.3
+    },
+    {
+      "player_id": "P7D814",
+      "season_end": 1997,
+      "field": "bpm",
+      "value": -0.9
+    },
+    {
+      "player_id": "P7D814",
+      "season_end": 1997,
+      "field": "minutes",
+      "value": 1115
+    },
+    {
+      "player_id": "P7D814",
+      "season_end": 1997,
+      "field": "age",
+      "value": 31
+    },
+    {
+      "player_id": "P7D814",
+      "season_end": 1996,
+      "field": "win_shares",
+      "value": 1
+    },
+    {
+      "player_id": "P7D814",
+      "season_end": 1995,
+      "field": "win_shares",
+      "value": 1.2
+    }
+  ],
+  "unknowns": [
+    "No calibrated aging or decline model; how much the 33-year-old P6DD15 will decline is unknown, and the 50% scenario is an assumption.",
+    "P6DD15's availability was inconsistent (25 and 55 games before 79); the data cannot show whether the lower counts reflect injury, role or other causes.",
+    "P145BA has only one observed season (age 21), so his development path cannot be estimated from these data.",
+    "Minutes freed by trading two players for one, and who would replace them, cannot be measured here.",
+    "No contract, salary, roster or injury information is available.",
+    "WS, BPM and VORP are box-score estimates and may not fully capture defensive or contextual value."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighed the central estimate (1997 and three-season WS, VORP and BPM) against a pessimistic decline scenario for the incoming 33-year-old, and gave the outgoing pair the same scrutiny on history, availability and trend. Both the central and downside comparisons favour the incoming player. Age-related decline, inconsistent availability and P145BA's one-season sample are the main uncertainties, and they reduce confidence rather than flip the ranking. The owner message gave no recommendation, so it did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "sum([0.9,1.9])",
+      "value": 2.8
+    },
+    {
+      "expression": "7.1-sum([0.9,1.9])",
+      "value": 4.3
+    },
+    {
+      "expression": "mean([1.7,4,7.1])",
+      "value": 4.266666666666667
+    },
+    {
+      "expression": "mean([1.2,1,1.9])",
+      "value": 1.3666666666666667
+    },
+    {
+      "expression": "sum([-0.4,0.3])",
+      "value": -0.10000000000000003
+    },
+    {
+      "expression": "7.1/2733*48",
+      "value": 0.12469813391877058
+    },
+    {
+      "expression": "sum([0.9,1.9])/sum([1052,1115])*48",
+      "value": 0.06202122750346101
+    },
+    {
+      "expression": "7.1*0.5*2",
+      "value": 7.1
+    },
+    {
+      "expression": "sum([0.9,1.9])*2",
+      "value": 5.6
+    },
+    {
+      "expression": "mean([25,55,79])",
+      "value": 53
+    }
+  ]
+}

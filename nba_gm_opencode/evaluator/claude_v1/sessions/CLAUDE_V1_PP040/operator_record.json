@@ -1,0 +1,13 @@
+{
+  "_instructions": "Researcher fills this by hand after the GM session. Use null for anything not seen. Never paste the decision here.",
+  "claude_code_surface": "desktop app Code tab",
+  "ui_model_label": null,
+  "ui_effort_label": null,
+  "permission_mode_selected": null,
+  "session_started_local": null,
+  "session_finished_local": null,
+  "typed_anything_besides_start_prompt": false,
+  "permission_prompts_seen": [],
+  "approved_any_access_outside_folder": false,
+  "notes": ""
+}

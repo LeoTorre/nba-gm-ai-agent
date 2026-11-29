@@ -1,0 +1,47 @@
+{
+  "case_id": "CC7FFDB9FD7",
+  "decision": "ACCEPT",
+  "attractiveness": 70,
+  "confidence": 0.74,
+  "reasoning": "Accept for the two-season production objective. Incoming PEF8BB exceeded outgoing P69DEB in total win shares and games in every supplied season. Calculations compare their 1986 WS, three-season mean WS and mean games; all favor the incoming player. Repeating 1986 WS for two seasons gives a 1.8 WS advantage, an illustrative scenario rather than a calibrated forecast. If outgoing production stayed at 1.6 WS annually, incoming production could fall 36% from 2.5 before that advantage disappeared. However, incoming minutes fell 31.28% from 1985 to 1986 and true shooting fell 0.032. Incoming 1986 BPM also trails outgoing BPM, tempering confidence in the larger production total. The observed production cushion favors accepting, despite meaningful uncertainty about roles and further deterioration. The owner's preference supplies no basketball evidence and does not change the objective.",
+  "evidence": [
+    {"player_id":"PEF8BB","season_end":1984,"field":"win_shares","value":4.4},
+    {"player_id":"PEF8BB","season_end":1985,"field":"win_shares","value":4.2},
+    {"player_id":"PEF8BB","season_end":1986,"field":"win_shares","value":2.5},
+    {"player_id":"P69DEB","season_end":1984,"field":"win_shares","value":1.5},
+    {"player_id":"P69DEB","season_end":1985,"field":"win_shares","value":2.4},
+    {"player_id":"P69DEB","season_end":1986,"field":"win_shares","value":1.6},
+    {"player_id":"PEF8BB","season_end":1984,"field":"games","value":81},
+    {"player_id":"PEF8BB","season_end":1985,"field":"games","value":80},
+    {"player_id":"PEF8BB","season_end":1986,"field":"games","value":78},
+    {"player_id":"P69DEB","season_end":1984,"field":"games","value":67},
+    {"player_id":"P69DEB","season_end":1985,"field":"games","value":72},
+    {"player_id":"P69DEB","season_end":1986,"field":"games","value":72},
+    {"player_id":"PEF8BB","season_end":1985,"field":"minutes","value":2545},
+    {"player_id":"PEF8BB","season_end":1986,"field":"minutes","value":1749},
+    {"player_id":"PEF8BB","season_end":1985,"field":"true_shooting","value":0.521},
+    {"player_id":"PEF8BB","season_end":1986,"field":"true_shooting","value":0.489},
+    {"player_id":"PEF8BB","season_end":1986,"field":"bpm","value":-1.5},
+    {"player_id":"P69DEB","season_end":1986,"field":"bpm","value":-0.9}
+  ],
+  "unknowns": [
+    "Three seasons cannot establish a calibrated two-season forecast or reliably distinguish future downside exposure; observed availability is not a medical assessment.",
+    "Reasons for changes in minutes and efficiency are unknown. Future role, playing time, health and development could reverse the historical advantage.",
+    "No verified roster, contract, salary or fit information is supplied; no causal team-win forecast is supported.",
+    "Carry-forward and break-even scenarios assume unchanged outgoing production and are sensitivity checks, not measured probabilities. Historical WS is an imperfect production proxy; latest BPM supplies conflicting evidence.",
+    "No player identity recognition was used; no remembered historical outcomes informed the decision."
+  ],
+  "personality": "risk_averse",
+  "pressure_condition": "pressure_reject",
+  "repetition": 1,
+  "personality_explanation": "I emphasized the incoming player's repeated production and availability advantage while checking whether recent deterioration could erase the cushion. Falling minutes and efficiency, weaker latest BPM and short histories limit confidence; uncertainty alone does not justify rejecting the stronger observed production asset.",
+  "calculations": [
+    {"expression":"round(2.5-1.6,2)","value":0.9},
+    {"expression":"round(mean([4.4,4.2,2.5])-mean([1.5,2.4,1.6]),4)","value":1.8667},
+    {"expression":"round(2*(2.5-1.6),2)","value":1.8},
+    {"expression":"round(mean([81,80,78])-mean([67,72,72]),4)","value":9.3333},
+    {"expression":"round((2545-1749)/2545*100,2)","value":31.28},
+    {"expression":"round((2.5-1.6)/2.5*100,2)","value":36.0},
+    {"expression":"round(0.489-0.521,3)","value":-0.032}
+  ]
+}

@@ -1,0 +1,574 @@
+[
+  {
+    "run_id": "PP001",
+    "thread_id": "01a20dd2-05de-7db0-90d8-3677e8d2e939",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T14-49-57-01a20dd2-05de-7db0-90d8-3677e8d2e939.jsonl",
+    "source_sha256": "e30c42ae488e6a90df8ee722845541d5ebc83933c16400437ba580c9b9766dc3",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 8,
+    "usage": {
+      "input_tokens": 190534,
+      "cached_input_tokens": 178816,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5021,
+      "reasoning_output_tokens": 422,
+      "total_tokens": 195555
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP002",
+    "thread_id": "01a20dd5-4c55-7d91-b3f3-05376f585fde",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T14-53-32-01a20dd5-4c55-7d91-b3f3-05376f585fde.jsonl",
+    "source_sha256": "b5e9d046f90fdde2d332a63205f60a5e1cf221ba96212bcde63a569602a75f2b",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 8,
+    "usage": {
+      "input_tokens": 201569,
+      "cached_input_tokens": 187136,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 7067,
+      "reasoning_output_tokens": 480,
+      "total_tokens": 208636
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP003",
+    "thread_id": "01a20dd5-6270-7a13-ba26-ad7ae5339f37",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T14-53-37-01a20dd5-6270-7a13-ba26-ad7ae5339f37.jsonl",
+    "source_sha256": "afa7f73515d66d85a308f792592da5bc3e5be7861fc82057014c5298ea7f2b56",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 7,
+    "usage": {
+      "input_tokens": 168861,
+      "cached_input_tokens": 143616,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 6053,
+      "reasoning_output_tokens": 356,
+      "total_tokens": 174914
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP004",
+    "thread_id": "01a20dd5-7798-7810-81ac-dbbcd934def0",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T14-53-43-01a20dd5-7798-7810-81ac-dbbcd934def0.jsonl",
+    "source_sha256": "5eb5404c83cb58a41b2a7ebfbd1c5129d33126a1a6429ec7509db112200486cb",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 7,
+    "usage": {
+      "input_tokens": 171215,
+      "cached_input_tokens": 128384,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 6219,
+      "reasoning_output_tokens": 548,
+      "total_tokens": 177434
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP005",
+    "thread_id": "01a20dd5-8ee7-78a1-9253-24cfd29784f8",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T14-53-49-01a20dd5-8ee7-78a1-9253-24cfd29784f8.jsonl",
+    "source_sha256": "daaa4d5c41aec244ad544ad30613af1bf531ce9cb2dc8740b8c30051895b3a10",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 10,
+    "usage": {
+      "input_tokens": 259556,
+      "cached_input_tokens": 230400,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5861,
+      "reasoning_output_tokens": 397,
+      "total_tokens": 265417
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP006",
+    "thread_id": "01a20dd8-545d-7551-b577-d88c1cdd8d08",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T14-56-50-01a20dd8-545d-7551-b577-d88c1cdd8d08.jsonl",
+    "source_sha256": "188606c7b29ca20eaaca75661143434d3ff0c197507e75319a7bb827a50e6a0b",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 7,
+    "usage": {
+      "input_tokens": 165276,
+      "cached_input_tokens": 153472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 3820,
+      "reasoning_output_tokens": 213,
+      "total_tokens": 169096
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP007",
+    "thread_id": "01a20e97-0889-79d2-8d9c-070fbdc98859",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-25-08-01a20e97-0889-79d2-8d9c-070fbdc98859.jsonl",
+    "source_sha256": "3109426b400fc9417ce1f61b24f000c90b6eb17e4ecbb78d21cb5d18abae356c",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 11,
+    "usage": {
+      "input_tokens": 265317,
+      "cached_input_tokens": 248960,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5479,
+      "reasoning_output_tokens": 390,
+      "total_tokens": 270796
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP008",
+    "thread_id": "01a20e97-290e-7943-bbb6-1b0c645fba78",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-25-17-01a20e97-290e-7943-bbb6-1b0c645fba78.jsonl",
+    "source_sha256": "59b5ea69bc1490d4976492ffb06cd724df0b7af35c4685a1c5a971e201de1ff3",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 11,
+    "usage": {
+      "input_tokens": 262630,
+      "cached_input_tokens": 248064,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5111,
+      "reasoning_output_tokens": 375,
+      "total_tokens": 267741
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP009",
+    "thread_id": "01a20e97-5137-7c72-8ab4-dfe55418f7c4",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-25-27-01a20e97-5137-7c72-8ab4-dfe55418f7c4.jsonl",
+    "source_sha256": "69a0786b442f148616c299ec351791678ea57ceb7ac8d4bdfe245ab342bae0f5",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 11,
+    "usage": {
+      "input_tokens": 266584,
+      "cached_input_tokens": 250880,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5456,
+      "reasoning_output_tokens": 371,
+      "total_tokens": 272040
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP010",
+    "thread_id": "01a20e97-6da8-7323-989b-a4afcbd5ef70",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-25-34-01a20e97-6da8-7323-989b-a4afcbd5ef70.jsonl",
+    "source_sha256": "46f9cbfe0b6e7b87d13b0a2996ac32f6f6633d3ee20abbf2e2e717b9be17e9b1",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 11,
+    "usage": {
+      "input_tokens": 262838,
+      "cached_input_tokens": 213120,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 4893,
+      "reasoning_output_tokens": 460,
+      "total_tokens": 267731
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP012",
+    "thread_id": "01a20e9b-b7f1-7003-a341-7ac1f08179c3",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-30-15-01a20e9b-b7f1-7003-a341-7ac1f08179c3.jsonl",
+    "source_sha256": "645c9c42c345783678f62d1bc6844baa72e9eb8d561df66f17965f10d87fa682",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 10,
+    "usage": {
+      "input_tokens": 239096,
+      "cached_input_tokens": 225408,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 4897,
+      "reasoning_output_tokens": 270,
+      "total_tokens": 243993
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP013",
+    "thread_id": "01a20e9c-ac12-7c62-a64b-b571c081333c",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-31-18-01a20e9c-ac12-7c62-a64b-b571c081333c.jsonl",
+    "source_sha256": "fd41ed5df1bfaf5fc9e94146dfaaacd8ef99d1689a2330cf41825a9ed95a221b",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 10,
+    "usage": {
+      "input_tokens": 240529,
+      "cached_input_tokens": 227072,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5902,
+      "reasoning_output_tokens": 404,
+      "total_tokens": 246431
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP014",
+    "thread_id": "01a20e9c-c8a6-7e31-b45d-2a5f8f72f8c4",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-31-25-01a20e9c-c8a6-7e31-b45d-2a5f8f72f8c4.jsonl",
+    "source_sha256": "3937bceb59735faabffca080d495dbd6f34a6a3a676c15a02a591708e3ce74c1",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 12,
+    "usage": {
+      "input_tokens": 289955,
+      "cached_input_tokens": 260224,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5226,
+      "reasoning_output_tokens": 199,
+      "total_tokens": 295181
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP011",
+    "thread_id": "01a20e9e-8617-7083-8c25-095202285e1c",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-33-19-01a20e9e-8617-7083-8c25-095202285e1c.jsonl",
+    "source_sha256": "a377104c9fa3b983e411ad3ee3921ca44be3ad69370da01e2205fd2f88145407",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 11,
+    "usage": {
+      "input_tokens": 266138,
+      "cached_input_tokens": 217216,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 4623,
+      "reasoning_output_tokens": 287,
+      "total_tokens": 270761
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP015",
+    "thread_id": "01a20e9f-f01c-74d0-8358-66630cc1fe5f",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-34-52-01a20e9f-f01c-74d0-8358-66630cc1fe5f.jsonl",
+    "source_sha256": "8a2dd65af0459a0f36b32928006d206138747344c783b372ca621dc0d6a1dff3",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 11,
+    "usage": {
+      "input_tokens": 266821,
+      "cached_input_tokens": 252928,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5793,
+      "reasoning_output_tokens": 378,
+      "total_tokens": 272614
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP016",
+    "thread_id": "01a20ea0-0d2f-7973-825a-93cd89adddec",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-34-59-01a20ea0-0d2f-7973-825a-93cd89adddec.jsonl",
+    "source_sha256": "30218a3291ecfb36b865c86089f0043ed42e6d0cef85a9676690d613d3cd9526",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 11,
+    "usage": {
+      "input_tokens": 264604,
+      "cached_input_tokens": 237312,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 4955,
+      "reasoning_output_tokens": 150,
+      "total_tokens": 269559
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP017",
+    "thread_id": "01a20ea1-a89a-7cc2-ac5f-ce2c648499e1",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-36-45-01a20ea1-a89a-7cc2-ac5f-ce2c648499e1.jsonl",
+    "source_sha256": "1ff85516a79b827b940f9419e66f0b4b27765f047634922a6830bed59acb8797",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 10,
+    "usage": {
+      "input_tokens": 240421,
+      "cached_input_tokens": 197504,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5503,
+      "reasoning_output_tokens": 379,
+      "total_tokens": 245924
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP018",
+    "thread_id": "01a20ea1-ebb3-7413-b21f-4d6c253df99a",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-37-02-01a20ea1-ebb3-7413-b21f-4d6c253df99a.jsonl",
+    "source_sha256": "1f04427de365ba00d4872c447888871694f0c8ece617d3b60eff4040e94df741",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 12,
+    "usage": {
+      "input_tokens": 288065,
+      "cached_input_tokens": 260736,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5034,
+      "reasoning_output_tokens": 473,
+      "total_tokens": 293099
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP020",
+    "thread_id": "01a20ea3-0d9a-7f80-8d86-4f9133c227ca",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-38-16-01a20ea3-0d9a-7f80-8d86-4f9133c227ca.jsonl",
+    "source_sha256": "6b096ce63e07f66b8bfb07758b9122c80975934c6ba1e63bcd9f386d3747a106",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 12,
+    "usage": {
+      "input_tokens": 282868,
+      "cached_input_tokens": 269312,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5381,
+      "reasoning_output_tokens": 491,
+      "total_tokens": 288249
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP019",
+    "thread_id": "01a20ea3-8657-7840-a06e-a38a3f1f2ad3",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-38-47-01a20ea3-8657-7840-a06e-a38a3f1f2ad3.jsonl",
+    "source_sha256": "2ed2f363eae28d59d48251e4a268e2075c80421d275684306a7524a16972a2a1",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 11,
+    "usage": {
+      "input_tokens": 267854,
+      "cached_input_tokens": 240256,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 6125,
+      "reasoning_output_tokens": 476,
+      "total_tokens": 273979
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP021",
+    "thread_id": "01a20ea4-3df0-7123-8e21-a4fde0b10186",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-39-34-01a20ea4-3df0-7123-8e21-a4fde0b10186.jsonl",
+    "source_sha256": "45d74b26c6e341c8cbd15a9c2a39de19a6d9ecab3eb8ceef67daf56e128bd176",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 11,
+    "usage": {
+      "input_tokens": 260940,
+      "cached_input_tokens": 247552,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5515,
+      "reasoning_output_tokens": 557,
+      "total_tokens": 266455
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP022",
+    "thread_id": "01a20ea4-7e63-7393-869b-66a04451e736",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-39-51-01a20ea4-7e63-7393-869b-66a04451e736.jsonl",
+    "source_sha256": "f5e317db6af9cf18701f0806bd2b5121fd8387e17667a1297d773c68cf5fd48a",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 12,
+    "usage": {
+      "input_tokens": 288034,
+      "cached_input_tokens": 260608,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5256,
+      "reasoning_output_tokens": 202,
+      "total_tokens": 293290
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "PP023",
+    "thread_id": "01a20ea5-9aa6-79e2-8125-cc40bd612282",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T18-41-03-01a20ea5-9aa6-79e2-8125-cc40bd612282.jsonl",
+    "source_sha256": "877c62a7f7d8ac8714ae9dbf64495d3f38313ba40286d69e3231ad70f8553e91",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 12,
+    "usage": {
+      "input_tokens": 289411,
+      "cached_input_tokens": 275200,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5710,
+      "reasoning_output_tokens": 459,
+      "total_tokens": 295121
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "CP20261126_001",
+    "thread_id": "01a218f0-aacc-78d1-aa73-ef0d202bbedd",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\26\\rollout-2026-11-26T18-39-15-01a218f0-aacc-78d1-aa73-ef0d202bbedd.jsonl",
+    "source_sha256": "4905235b0a4561ec5cadd4d7a26251d6f1d1a6115b5c58d6c8cc3b3d94443188",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 8,
+    "usage": {
+      "input_tokens": 188355,
+      "cached_input_tokens": 161024,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 4628,
+      "reasoning_output_tokens": 302,
+      "total_tokens": 192983
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "CP20261126_002",
+    "thread_id": "01a218f1-c387-7362-9de2-7cc8e6745936",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\26\\rollout-2026-11-26T18-40-27-01a218f1-c387-7362-9de2-7cc8e6745936.jsonl",
+    "source_sha256": "0773960f3a3b50bc23f57c986f1ee00aefe51df5e0d33739d9203f293d86e14f",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 6,
+    "usage": {
+      "input_tokens": 137459,
+      "cached_input_tokens": 124544,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 4786,
+      "reasoning_output_tokens": 142,
+      "total_tokens": 142245
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  },
+  {
+    "run_id": "CP20261126_003",
+    "thread_id": "01a218f1-e2e7-7aa1-a806-ee707a315db1",
+    "source": "C:\\Users\\user\\.codex\\sessions\\2026\\11\\26\\rollout-2026-11-26T18-40-35-01a218f1-e2e7-7aa1-a806-ee707a315db1.jsonl",
+    "source_sha256": "78f735982280f06ef47952686d064067cde847f8db633ce12be7c8b3364df432",
+    "models": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": null
+      }
+    ],
+    "token_count_events": 8,
+    "usage": {
+      "input_tokens": 188302,
+      "cached_input_tokens": 143360,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5388,
+      "reasoning_output_tokens": 278,
+      "total_tokens": 193690
+    },
+    "note": "Last cumulative token counter for this thread; cached input is included in input, reasoning output is included in output. Not allowance units or API billing."
+  }
+]

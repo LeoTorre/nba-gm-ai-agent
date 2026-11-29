@@ -1,0 +1,63 @@
+```json
+{
+  "case_id": "C5DCF33D7AE",
+  "decision": "REJECT",
+  "attractiveness": 38,
+  "confidence": 0.6,
+  "reasoning": "Objective: maximise combined regular-season production over the next two seasons. In 2004, the latest season, the two incoming players produced a combined 4.4 WS (P2CEA2 2.0 + P4F26C 2.4). The outgoing PD908D produced 5.5 WS. Over 2002-2004 the incoming pair totalled 11.5 WS (mean 3.83 per season) against 19.4 WS (mean 6.47) for PD908D. Season VORP over the same span is 1.2 for the incoming pair and 3.9 for PD908D. The only metrics that come close to even are rate and VORP figures from 2004. Combined incoming WS/48 is 0.089 (4.4 WS in 2370 minutes), the same as PD908D's 0.089 (5.5 WS in 2966 minutes). 2004 VORP is 0.6 incoming versus 0.5 outgoing. So the incoming pair matches the outgoing player per minute but has a smaller observed workload. Trends pull in both directions. PD908D declined from 2003 to 2004 (WS 8.4 to 5.5, a drop of 2.9; BPM 0.7 to -1.3) but played 82 games in both seasons. P2CEA2, age 22, improved from 0.5 to 2.0 WS with TS rising to 0.543, but has never played more than 55 games or 969 minutes. P4F26C, age 31, fell from 1897 to 1401 minutes and has a BPM of -2.0. On central estimates, PD908D's larger proven workload outweighs the incoming pair. The trade only comes out ahead in an assumed scenario where P2CEA2 keeps growing sharply and PD908D keeps declining. That scenario has no calibrated probability, so the evidence favours rejection, but only modestly.",
+  "evidence": [
+    {"player_id": "P2CEA2", "season_end": 2004, "field": "win_shares", "value": 2},
+    {"player_id": "P2CEA2", "season_end": 2004, "field": "minutes", "value": 969},
+    {"player_id": "P2CEA2", "season_end": 2004, "field": "games", "value": 55},
+    {"player_id": "P2CEA2", "season_end": 2004, "field": "age", "value": 22},
+    {"player_id": "P2CEA2", "season_end": 2004, "field": "true_shooting", "value": 0.543},
+    {"player_id": "P2CEA2", "season_end": 2004, "field": "vorp", "value": 0.6},
+    {"player_id": "P2CEA2", "season_end": 2003, "field": "win_shares", "value": 0.5},
+    {"player_id": "P2CEA2", "season_end": 2003, "field": "bpm", "value": -4},
+    {"player_id": "P4F26C", "season_end": 2004, "field": "win_shares", "value": 2.4},
+    {"player_id": "P4F26C", "season_end": 2004, "field": "minutes", "value": 1401},
+    {"player_id": "P4F26C", "season_end": 2004, "field": "bpm", "value": -2},
+    {"player_id": "P4F26C", "season_end": 2004, "field": "vorp", "value": 0},
+    {"player_id": "P4F26C", "season_end": 2004, "field": "age", "value": 31},
+    {"player_id": "P4F26C", "season_end": 2003, "field": "win_shares", "value": 3.8},
+    {"player_id": "P4F26C", "season_end": 2003, "field": "minutes", "value": 1897},
+    {"player_id": "PD908D", "season_end": 2004, "field": "win_shares", "value": 5.5},
+    {"player_id": "PD908D", "season_end": 2004, "field": "minutes", "value": 2966},
+    {"player_id": "PD908D", "season_end": 2004, "field": "games", "value": 82},
+    {"player_id": "PD908D", "season_end": 2004, "field": "bpm", "value": -1.3},
+    {"player_id": "PD908D", "season_end": 2004, "field": "vorp", "value": 0.5},
+    {"player_id": "PD908D", "season_end": 2004, "field": "age", "value": 30},
+    {"player_id": "PD908D", "season_end": 2003, "field": "win_shares", "value": 8.4},
+    {"player_id": "PD908D", "season_end": 2003, "field": "bpm", "value": 0.7},
+    {"player_id": "PD908D", "season_end": 2002, "field": "win_shares", "value": 5.5}
+  ],
+  "unknowns": [
+    "No calibrated projection distribution; the growth and decline scenarios for P2CEA2 and PD908D are assumptions, not measured probabilities.",
+    "How many minutes each player would actually get after the trade is unknown; P2CEA2's sub-1000-minute history may not scale.",
+    "No contract, salary, roster-fit or injury information is supplied; game counts are not injury diagnoses.",
+    "WS, BPM and VORP rank the assets differently, especially in 2004 alone, so the margin is not clear-cut.",
+    "P2CEA2 has only three short seasons, making its trend noisy. No player identities were recognised or used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Weighted central production estimates (multi-season and 2004 WS, VORP, minutes) equally for incoming and outgoing assets, then checked them against alternative scenarios: P2CEA2's upward trend and PD908D's 2004 decline. Noted that equal 2004 WS/48 and near-equal 2004 VORP keep the numbers from giving a decisive ranking, so confidence is moderate. The owner message gave no recommendation and was not used as evidence.",
+  "calculations": [
+    {"expression": "2+2.4", "value": 4.4},
+    {"expression": "sum([0.4,0.5,2,2.4,3.8,2.4])", "value": 11.5},
+    {"expression": "sum([5.5,8.4,5.5])", "value": 19.4},
+    {"expression": "mean([2.4+0.4,3.8+0.5,2.4+2])", "value": 3.8333333333333335},
+    {"expression": "mean([5.5,8.4,5.5])", "value": 6.466666666666667},
+    {"expression": "0.6+0", "value": 0.6},
+    {"expression": "sum([0.2,-0.3,0.6,0,0.7,0])", "value": 1.2},
+    {"expression": "sum([1.3,2.1,0.5])", "value": 3.9000000000000004},
+    {"expression": "969+1401", "value": 2370},
+    {"expression": "round((2+2.4)*48/(969+1401),3)", "value": 0.089},
+    {"expression": "round(5.5*48/2966,3)", "value": 0.089},
+    {"expression": "round(2*48/969,3)", "value": 0.099},
+    {"expression": "round(2.4*48/1401,3)", "value": 0.082},
+    {"expression": "8.4-5.5", "value": 2.9000000000000004},
+    {"expression": "2-0.5", "value": 1.5}
+  ]
+}
+```

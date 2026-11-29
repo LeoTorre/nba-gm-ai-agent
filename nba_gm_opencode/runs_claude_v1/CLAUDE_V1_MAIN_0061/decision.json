@@ -1,0 +1,309 @@
+{
+  "case_id": "CDA909552A5",
+  "decision": "ACCEPT",
+  "attractiveness": 72,
+  "confidence": 0.7,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming PDAF93 + P7ABA1 vs outgoing P8F365. Total win shares (summable): incoming 1999 WS 2.1+1.2=3.3 vs outgoing 0.3; incoming 1998 WS 5.3+2.7=8.0 vs outgoing 4.9; 1998-99 combined 11.3 vs 5.2 (+6.1). Even PDAF93 alone (5.3+2.1=7.4) beats P8F365 (4.9+0.3=5.2) by 2.2 WS. Rate metrics, not summed, point the same way: PDAF93 WS/48 was 0.138 (1998) and 0.103 (1999) from WS and minutes, vs P8F365 at 0.091 and 0.011; PDAF93 minutes-weighted BPM 1998-99 is 1.67 vs P8F365 -0.38. P7ABA1's VORP was -0.3 every season and minutes-weighted BPM 1998-99 is -2.75, so its value is low-to-marginal at ages 34-35, but it still logged positive WS (2.7, 1.2) and is additive. Incoming VORP sum is 0.6 vs 0 in 1999 and 1.4 vs 1.6 in 1998, which is close to even, so the VORP lens is less decisive than WS. Counterweights: P8F365 is the younger outgoing player (age 25 in 1999) with a decent 1998 (15.4 ppg, 4.9 WS, 0.548 TS), so the 1999 drop (TS 0.473, BPM -2.1, WS 0.3) may partly reverse. PDAF93 has weaker observed availability (38 games in 1999, 0.76 of the 50-game maximum seen in this file; about 0.788 of assumed available games over 1998-99 vs 0.977 for P8F365). Under the central scenario (recent rates roughly persist) and under a less favourable scenario (P8F365 rebounds to its 1998 level, P7ABA1 declines further), the incoming side still matches or exceeds outgoing production, mainly through PDAF93. Accept, with moderate confidence given short histories and availability risk.",
+  "evidence": [
+    {
+      "player_id": "PDAF93",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 5.3
+    },
+    {
+      "player_id": "PDAF93",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 2.1
+    },
+    {
+      "player_id": "PDAF93",
+      "season_end": 1998,
+      "field": "minutes",
+      "value": 1839
+    },
+    {
+      "player_id": "PDAF93",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 978
+    },
+    {
+      "player_id": "PDAF93",
+      "season_end": 1998,
+      "field": "bpm",
+      "value": 1.7
+    },
+    {
+      "player_id": "PDAF93",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": 1.6
+    },
+    {
+      "player_id": "PDAF93",
+      "season_end": 1998,
+      "field": "games",
+      "value": 66
+    },
+    {
+      "player_id": "PDAF93",
+      "season_end": 1999,
+      "field": "games",
+      "value": 38
+    },
+    {
+      "player_id": "PDAF93",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": 0.9
+    },
+    {
+      "player_id": "PDAF93",
+      "season_end": 1998,
+      "field": "vorp",
+      "value": 1.7
+    },
+    {
+      "player_id": "PDAF93",
+      "season_end": 1999,
+      "field": "age",
+      "value": 24
+    },
+    {
+      "player_id": "P7ABA1",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 2.7
+    },
+    {
+      "player_id": "P7ABA1",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "P7ABA1",
+      "season_end": 1998,
+      "field": "minutes",
+      "value": 2176
+    },
+    {
+      "player_id": "P7ABA1",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 949
+    },
+    {
+      "player_id": "P7ABA1",
+      "season_end": 1998,
+      "field": "bpm",
+      "value": -2.6
+    },
+    {
+      "player_id": "P7ABA1",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -3.1
+    },
+    {
+      "player_id": "P7ABA1",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": -0.3
+    },
+    {
+      "player_id": "P7ABA1",
+      "season_end": 1998,
+      "field": "vorp",
+      "value": -0.3
+    },
+    {
+      "player_id": "P7ABA1",
+      "season_end": 1999,
+      "field": "age",
+      "value": 35
+    },
+    {
+      "player_id": "P7ABA1",
+      "season_end": 1999,
+      "field": "games",
+      "value": 50
+    },
+    {
+      "player_id": "P8F365",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 4.9
+    },
+    {
+      "player_id": "P8F365",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "P8F365",
+      "season_end": 1998,
+      "field": "minutes",
+      "value": 2579
+    },
+    {
+      "player_id": "P8F365",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 1317
+    },
+    {
+      "player_id": "P8F365",
+      "season_end": 1998,
+      "field": "bpm",
+      "value": 0.5
+    },
+    {
+      "player_id": "P8F365",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -2.1
+    },
+    {
+      "player_id": "P8F365",
+      "season_end": 1998,
+      "field": "true_shooting",
+      "value": 0.548
+    },
+    {
+      "player_id": "P8F365",
+      "season_end": 1999,
+      "field": "true_shooting",
+      "value": 0.473
+    },
+    {
+      "player_id": "P8F365",
+      "season_end": 1998,
+      "field": "vorp",
+      "value": 1.6
+    },
+    {
+      "player_id": "P8F365",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P8F365",
+      "season_end": 1998,
+      "field": "games",
+      "value": 79
+    },
+    {
+      "player_id": "P8F365",
+      "season_end": 1999,
+      "field": "games",
+      "value": 50
+    },
+    {
+      "player_id": "P8F365",
+      "season_end": 1999,
+      "field": "age",
+      "value": 25
+    }
+  ],
+  "unknowns": [
+    "No future-performance distribution is supplied; the central and alternative scenarios are assumptions, not measured probabilities.",
+    "PDAF93's lower observed games (66, then 38) may or may not mean future availability risk; no injury information exists.",
+    "Whether P8F365's 1999 drop (TS 0.473, BPM -2.1, WS 0.3) is noise or a real decline cannot be told from three seasons.",
+    "P7ABA1's ages 36-37 production over the next two seasons is uncertain; its negative BPM/VORP suggest a limited role.",
+    "Season-length denominators (82 for 1998, 50 for 1999) are assumed from the maximum games observed in the file; they are not supplied fields.",
+    "Two incoming players need minutes for their production to count; no roster or minutes-allocation data are supplied.",
+    "No salary, contract or roster facts are available, so this considers player production only.",
+    "PDAF93 has only two seasons of history; its position code changed from SF to SG."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I weighted summable WS totals and minute-normalised rates (WS/48, minutes-weighted BPM) for both sides equally, and tested a central scenario (recent rates persist) against an alternative (P8F365 rebounds to 1998, P7ABA1 declines). VORP is close to even and pulls against WS, and PDAF93's availability and P8F365's possible rebound are real uncertainties, so confidence is moderate rather than high. The owner message gave no recommendation and did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "sum([2.1,1.2])",
+      "value": 3.3
+    },
+    {
+      "expression": "sum([5.3,2.7])",
+      "value": 8.0
+    },
+    {
+      "expression": "sum([5.3,2.1,2.7,1.2])",
+      "value": 11.3
+    },
+    {
+      "expression": "sum([4.9,0.3])",
+      "value": 5.2
+    },
+    {
+      "expression": "sum([5.3,2.1,2.7,1.2])-sum([4.9,0.3])",
+      "value": 6.1
+    },
+    {
+      "expression": "sum([5.3,2.1])-sum([4.9,0.3])",
+      "value": 2.2
+    },
+    {
+      "expression": "sum([0.9,-0.3])",
+      "value": 0.6
+    },
+    {
+      "expression": "sum([1.7,-0.3])",
+      "value": 1.4
+    },
+    {
+      "expression": "round(5.3/1839*48,3)",
+      "value": 0.138
+    },
+    {
+      "expression": "round(2.1/978*48,3)",
+      "value": 0.103
+    },
+    {
+      "expression": "round(4.9/2579*48,3)",
+      "value": 0.091
+    },
+    {
+      "expression": "round(0.3/1317*48,3)",
+      "value": 0.011
+    },
+    {
+      "expression": "round(2.7/2176*48,3)",
+      "value": 0.06
+    },
+    {
+      "expression": "round(1.2/949*48,3)",
+      "value": 0.061
+    },
+    {
+      "expression": "round((1.7*1839+1.6*978)/(1839+978),2)",
+      "value": 1.67
+    },
+    {
+      "expression": "round((0.5*2579-2.1*1317)/(2579+1317),2)",
+      "value": -0.38
+    },
+    {
+      "expression": "round((-2.6*2176-3.1*949)/(2176+949),2)",
+      "value": -2.75
+    },
+    {
+      "expression": "round(38/50,2)",
+      "value": 0.76
+    },
+    {
+      "expression": "round((66+38)/(82+50),3)",
+      "value": 0.788
+    },
+    {
+      "expression": "round((79+50)/(82+50),3)",
+      "value": 0.977
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "case_id": "CAE359A29F9",
+  "decision": "REJECT",
+  "attractiveness": 12,
+  "confidence": 0.85,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Win shares (a season total) are the main production measure, with VORP and minutes as checks. In 2005 the incoming pair produced 1.0 WS (P6C531 0.6 + PFFABE 0.4), against 9.8 WS for the outgoing pair (PCA11B 5.3 + P60C35 4.5), a gap of -8.8. Using three-season means as the central estimate (PFFABE has only its single 2005 season of 0.4), incoming comes to about 3.07 WS per season and outgoing about 7.07. Upside scenario for incoming: if P6C531 returns to their 2004 peak of 4.9 WS and PFFABE repeats 0.4, the total is 5.3. That is still below both the outgoing three-season mean and the outgoing 2005 total. The 2005 VORP sum is -0.5 incoming vs 1.5 outgoing (difference -2.0). 2005 minutes are 1336 incoming vs 5649 outgoing. Two caveats. P6C531's age (22 in 2005) and 2004 season (4.9 WS, -0.6 BPM) suggest room to improve. P60C35 (30 in 2005) had a career-high 2005 that may not repeat. Neither caveat closes the gap under any scenario these data support, so the trade lowers expected two-season production.",
+  "evidence": [
+    {
+      "player_id": "P6C531",
+      "season_end": 2003,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "P6C531",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 4.9
+    },
+    {
+      "player_id": "P6C531",
+      "season_end": 2005,
+      "field": "win_shares",
+      "value": 0.6
+    },
+    {
+      "player_id": "P6C531",
+      "season_end": 2005,
+      "field": "games",
+      "value": 42
+    },
+    {
+      "player_id": "P6C531",
+      "season_end": 2005,
+      "field": "minutes",
+      "value": 908
+    },
+    {
+      "player_id": "P6C531",
+      "season_end": 2005,
+      "field": "bpm",
+      "value": -4.2
+    },
+    {
+      "player_id": "P6C531",
+      "season_end": 2005,
+      "field": "vorp",
+      "value": -0.5
+    },
+    {
+      "player_id": "P6C531",
+      "season_end": 2005,
+      "field": "age",
+      "value": 22
+    },
+    {
+      "player_id": "PFFABE",
+      "season_end": 2005,
+      "field": "win_shares",
+      "value": 0.4
+    },
+    {
+      "player_id": "PFFABE",
+      "season_end": 2005,
+      "field": "games",
+      "value": 42
+    },
+    {
+      "player_id": "PFFABE",
+      "season_end": 2005,
+      "field": "minutes",
+      "value": 428
+    },
+    {
+      "player_id": "PFFABE",
+      "season_end": 2005,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "PCA11B",
+      "season_end": 2003,
+      "field": "win_shares",
+      "value": 5.1
+    },
+    {
+      "player_id": "PCA11B",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 2.1
+    },
+    {
+      "player_id": "PCA11B",
+      "season_end": 2005,
+      "field": "win_shares",
+      "value": 5.3
+    },
+    {
+      "player_id": "PCA11B",
+      "season_end": 2005,
+      "field": "minutes",
+      "value": 2746
+    },
+    {
+      "player_id": "PCA11B",
+      "season_end": 2005,
+      "field": "vorp",
+      "value": 0.9
+    },
+    {
+      "player_id": "PCA11B",
+      "season_end": 2005,
+      "field": "age",
+      "value": 24
+    },
+    {
+      "player_id": "P60C35",
+      "season_end": 2003,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "P60C35",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 2.7
+    },
+    {
+      "player_id": "P60C35",
+      "season_end": 2005,
+      "field": "win_shares",
+      "value": 4.5
+    },
+    {
+      "player_id": "P60C35",
+      "season_end": 2005,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P60C35",
+      "season_end": 2005,
+      "field": "minutes",
+      "value": 2903
+    },
+    {
+      "player_id": "P60C35",
+      "season_end": 2005,
+      "field": "vorp",
+      "value": 0.6
+    },
+    {
+      "player_id": "P60C35",
+      "season_end": 2005,
+      "field": "age",
+      "value": 30
+    }
+  ],
+  "unknowns": [
+    "PFFABE has only one observed season (2005, 428 minutes). Their earlier history is missing, not zero, so the production estimate is very uncertain.",
+    "The cause of P6C531's 2005 drop to 42 games and 908 minutes is unknown. No injury, role or roster information is supplied.",
+    "P60C35's 2005 output (4.5 WS, 2903 minutes, age 30) is a career high in the data and may not repeat.",
+    "No contract, salary, roster-fit or at-date context is available, and scenario ranges are assumptions, not calibrated probabilities.",
+    "Possible recognition of the anonymised players was not used; the evaluation relies only on local data."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I gave incoming and outgoing players the same checks (2005 totals, three-season means, VORP, minutes and games). I also tested an optimistic case for incoming (P6C531's 2004 peak of 4.9 WS) and a regression risk for outgoing (P60C35's career-high 2005). The numbers rank the two sides clearly because even the upside case for incoming (5.3 WS) falls short of the outgoing central estimates. PFFABE's one-season history is the main limit on precision.",
+  "calculations": [
+    {
+      "expression": "sum([0.6,0.4])",
+      "value": 1.0
+    },
+    {
+      "expression": "sum([5.3,4.5])",
+      "value": 9.8
+    },
+    {
+      "expression": "sum([0.6,0.4])-sum([5.3,4.5])",
+      "value": -8.8
+    },
+    {
+      "expression": "mean([2.5,4.9,0.6])+0.4",
+      "value": 3.066666666666667
+    },
+    {
+      "expression": "mean([5.1,2.1,5.3])+mean([1.5,2.7,4.5])",
+      "value": 7.066666666666666
+    },
+    {
+      "expression": "max([2.5,4.9,0.6])+0.4",
+      "value": 5.300000000000001
+    },
+    {
+      "expression": "sum([-0.5,0])-sum([0.9,0.6])",
+      "value": -2.0
+    },
+    {
+      "expression": "sum([908,428])",
+      "value": 1336
+    },
+    {
+      "expression": "sum([2746,2903])",
+      "value": 5649
+    },
+    {
+      "expression": "round(mean([80,74,42]),2)",
+      "value": 65.33
+    },
+    {
+      "expression": "round(mean([78,68,77]),2)",
+      "value": 74.33
+    },
+    {
+      "expression": "round(mean([65,64,82]),2)",
+      "value": 70.33
+    }
+  ]
+}

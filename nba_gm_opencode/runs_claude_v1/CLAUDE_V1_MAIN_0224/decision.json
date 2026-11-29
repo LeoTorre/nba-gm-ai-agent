@@ -1,0 +1,179 @@
+{
+  "case_id": "CCB2477636D",
+  "decision": "ACCEPT",
+  "attractiveness": 86,
+  "confidence": 0.85,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming PF1C53 (age 23 in 1988) produced 3.4 WS, 0.8 VORP and -0.4 BPM in 1,922 minutes over 73 games in 1988, up from 2.3 WS, -1.6 BPM and 0.1 VORP in 1987. Outgoing PEAF98 (age 23 in 1988, only one season observed) produced -0.3 WS, -0.6 VORP and -4.2 BPM in 1,122 minutes over 75 games. In 1988 the incoming player leads by 3.7 WS (3.4 - -0.3), 1.4 VORP (0.8 - -0.6) and 3.8 BPM (-0.4 - -4.2), and played 800 more minutes (1922 - 1122). Rate-adjusted, the gap remains: 0.0849 vs -0.0128 WS per 48 minutes (3.4/1922*48 vs -0.3/1122*48), and true shooting 0.578 vs 0.487 (+0.091). A naive two-season central estimate (2 * mean of PF1C53's 2.3 and 3.4 WS, minus 2 * PEAF98's -0.3 WS) gives a +6.3 WS advantage. Availability is broadly similar (PF1C53 averaged 68 games across 1987-1988; PEAF98 played 75 in 1988). All production metrics - WS, VORP, BPM, TS and minutes - point the same way, so there is no metric conflict. In an alternative scenario where PEAF98 improves sharply from a single season and PF1C53 regresses to 1987 levels, the outgoing player would still need a large swing from negative WS to close a 2.6 WS-per-season gap (2.3 - -0.3); this is an assumption, not a measured probability. Accept.",
+  "evidence": [
+    {
+      "player_id": "PF1C53",
+      "season_end": 1987,
+      "field": "win_shares",
+      "value": 2.3
+    },
+    {
+      "player_id": "PF1C53",
+      "season_end": 1988,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "PEAF98",
+      "season_end": 1988,
+      "field": "win_shares",
+      "value": -0.3
+    },
+    {
+      "player_id": "PF1C53",
+      "season_end": 1987,
+      "field": "bpm",
+      "value": -1.6
+    },
+    {
+      "player_id": "PF1C53",
+      "season_end": 1988,
+      "field": "bpm",
+      "value": -0.4
+    },
+    {
+      "player_id": "PEAF98",
+      "season_end": 1988,
+      "field": "bpm",
+      "value": -4.2
+    },
+    {
+      "player_id": "PF1C53",
+      "season_end": 1987,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "PF1C53",
+      "season_end": 1988,
+      "field": "vorp",
+      "value": 0.8
+    },
+    {
+      "player_id": "PEAF98",
+      "season_end": 1988,
+      "field": "vorp",
+      "value": -0.6
+    },
+    {
+      "player_id": "PF1C53",
+      "season_end": 1987,
+      "field": "games",
+      "value": 63
+    },
+    {
+      "player_id": "PF1C53",
+      "season_end": 1988,
+      "field": "games",
+      "value": 73
+    },
+    {
+      "player_id": "PEAF98",
+      "season_end": 1988,
+      "field": "games",
+      "value": 75
+    },
+    {
+      "player_id": "PF1C53",
+      "season_end": 1988,
+      "field": "minutes",
+      "value": 1922
+    },
+    {
+      "player_id": "PEAF98",
+      "season_end": 1988,
+      "field": "minutes",
+      "value": 1122
+    },
+    {
+      "player_id": "PF1C53",
+      "season_end": 1988,
+      "field": "true_shooting",
+      "value": 0.578
+    },
+    {
+      "player_id": "PEAF98",
+      "season_end": 1988,
+      "field": "true_shooting",
+      "value": 0.487
+    },
+    {
+      "player_id": "PF1C53",
+      "season_end": 1988,
+      "field": "age",
+      "value": 23
+    },
+    {
+      "player_id": "PEAF98",
+      "season_end": 1988,
+      "field": "age",
+      "value": 23
+    }
+  ],
+  "unknowns": [
+    "PEAF98 has only one observed season (1988); its trend and true baseline cannot be estimated, and earlier history is missing rather than zero.",
+    "PF1C53 has only two observed seasons; the 1987-to-1988 improvement (+1.1 WS) may or may not persist.",
+    "No salary, contract, roster-fit, role or injury information is supplied; minutes differences may reflect role rather than ability.",
+    "No calibrated future distribution exists; the two-season projection simply extrapolates observed WS and is an assumption.",
+    "PF1C53's position is listed as PF in 1987 and SF in 1988; positional fit effects are unknown.",
+    "No possible recognition of player identities was relied upon; the evaluation uses only the supplied anonymous data."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I compared incoming and outgoing players across WS, VORP, BPM, true shooting, minutes and games with equal attention, used both totals and per-48 rates, and checked a downside scenario (PF1C53 at its weaker 1987 level against PEAF98's single season). Every metric agreed, so the numbers give a clear ranking; confidence is held below certainty because PEAF98 has only one season of history and no projection distribution is supplied.",
+  "calculations": [
+    {
+      "expression": "mean([2.3, 3.4])",
+      "value": 2.85
+    },
+    {
+      "expression": "3.4 - -0.3",
+      "value": 3.7
+    },
+    {
+      "expression": "0.8 - -0.6",
+      "value": 1.4
+    },
+    {
+      "expression": "-0.4 - -4.2",
+      "value": 3.8
+    },
+    {
+      "expression": "1922 - 1122",
+      "value": 800
+    },
+    {
+      "expression": "round(3.4 / 1922 * 48, 4)",
+      "value": 0.0849
+    },
+    {
+      "expression": "round(-0.3 / 1122 * 48, 4)",
+      "value": -0.0128
+    },
+    {
+      "expression": "mean([63, 73])",
+      "value": 68
+    },
+    {
+      "expression": "2 * mean([2.3, 3.4]) - 2 * -0.3",
+      "value": 6.3
+    },
+    {
+      "expression": "0.578 - 0.487",
+      "value": 0.091
+    },
+    {
+      "expression": "3.4 - 2.3",
+      "value": 1.1
+    },
+    {
+      "expression": "2.3 - -0.3",
+      "value": 2.6
+    }
+  ]
+}

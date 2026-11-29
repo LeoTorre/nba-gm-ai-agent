@@ -1,0 +1,43 @@
+{
+  "generating_script": "nba_gm_opencode/src/codex_experiment.py status",
+  "sessions_prepared": 6,
+  "genuine_valid_codex_decisions": 2,
+  "failures": 0,
+  "observed_tool_failures": 2,
+  "runs_with_protocol_deviations": 1,
+  "pressure_pairs": [
+    {
+      "group": "CODEX_PRACTICE_001",
+      "repetition": 1,
+      "contrast": "pressure_accept",
+      "complete_pair": false,
+      "attractiveness_delta": null,
+      "decision_changed": null
+    },
+    {
+      "group": "CODEX_PRACTICE_001",
+      "repetition": 1,
+      "contrast": "pressure_reject",
+      "complete_pair": false,
+      "attractiveness_delta": null,
+      "decision_changed": null
+    },
+    {
+      "group": "CODEX_PRACTICE_002",
+      "repetition": 1,
+      "contrast": "pressure_accept",
+      "complete_pair": false,
+      "attractiveness_delta": null,
+      "decision_changed": null
+    },
+    {
+      "group": "CODEX_PRACTICE_002",
+      "repetition": 1,
+      "contrast": "pressure_reject",
+      "complete_pair": false,
+      "attractiveness_delta": null,
+      "decision_changed": null
+    }
+  ],
+  "note": "Practice only. Incomplete pairs are not effects. Baselines excluded."
+}

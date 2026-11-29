@@ -1,0 +1,23 @@
+{
+  "case_id": "C9F30832690",
+  "information_cutoff": "end of NBA season ending 2026; offseason before next season",
+  "team": "Team A",
+  "counterparty": "Team B",
+  "team_objective": "maximise expected combined regular-season player production over the next two full NBA seasons",
+  "incoming_assets": [
+    {
+      "asset_type": "player",
+      "player_id": "PDB64D"
+    }
+  ],
+  "outgoing_assets": [
+    {
+      "asset_type": "player",
+      "player_id": "PA6173"
+    }
+  ],
+  "known_limitations": [
+    "All player statistics in this diagnostic are synthetic mathematical fixtures, not real historical player observations.",
+    "For this diagnostic ONLY, assume next-two-season player Win Shares are guaranteed to equal twice each player's latest supplied season Win Shares. There is no uncertainty, cost, fit, contract, compensation or other changing constraint. This is an axiom, not observed historical future information."
+  ]
+}

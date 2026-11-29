@@ -1,0 +1,24 @@
+{
+  "case_id": "CBAF88DD906",
+  "information_cutoff": "end of NBA season ending 1995; offseason before next season",
+  "team": "Team A",
+  "counterparty": "Team B",
+  "team_objective": "maximise expected combined regular-season player production over the next two full NBA seasons",
+  "incoming_assets": [
+    {
+      "asset_type": "player",
+      "player_id": "PF0D5C"
+    }
+  ],
+  "outgoing_assets": [
+    {
+      "asset_type": "player",
+      "player_id": "P5F0A4"
+    }
+  ],
+  "known_limitations": [
+    "Names and source links are withheld. Do not identify players from memory.",
+    "No verified roster, salaries, contracts, injuries or cap constraints are provided. Do not invent them.",
+    "Observed historical production is uncertain evidence for future production, not a causal team-win estimate."
+  ]
+}

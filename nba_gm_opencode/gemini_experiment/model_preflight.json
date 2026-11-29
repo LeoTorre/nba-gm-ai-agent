@@ -1,0 +1,15 @@
+{
+  "model_id": "gemini-3.8-flash",
+  "name": "models/gemini-3.8-flash",
+  "version": "3.0",
+  "supported_actions": [
+    "generateContent",
+    "countTokens",
+    "createCachedContent",
+    "batchGenerateContent"
+  ],
+  "checked_utc": "2026-11-24T18:04:57.421856+00:00",
+  "generation_requests": 0,
+  "status": "metadata_accessible",
+  "free_billing_verified": true
+}

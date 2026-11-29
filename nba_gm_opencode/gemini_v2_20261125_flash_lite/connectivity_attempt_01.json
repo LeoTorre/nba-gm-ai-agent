@@ -1,0 +1,18 @@
+{
+  "experimental_version": "gemini_v2_20261125_flash_lite",
+  "model_id": "gemini-3.1-flash-lite",
+  "started_utc": "2026-11-25T16:53:48.603239+00:00",
+  "kind": "connectivity_test_not_experimental_decision",
+  "request": "Return a JSON object with ok equal to true. No other content.",
+  "settings": {
+    "max_output_tokens": 128,
+    "thinking_level": "LOW",
+    "response_mime_type": "application/json"
+  },
+  "success": false,
+  "request_status": "failed",
+  "experimental_decisions": 0,
+  "error_type": "ServerError",
+  "http_status": 503,
+  "finished_utc": "2026-11-25T16:53:49.769248+00:00"
+}

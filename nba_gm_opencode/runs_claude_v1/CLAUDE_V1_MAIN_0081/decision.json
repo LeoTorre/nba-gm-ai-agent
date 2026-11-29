@@ -1,0 +1,231 @@
+{
+  "case_id": "C4F7DFCDE2F",
+  "decision": "ACCEPT",
+  "attractiveness": 60,
+  "confidence": 0.56,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Team A sends one C (P1EFA1) and receives three players (P22590, PEDF49, P4FECA). Most recent season (2006): the incoming WS sum is 2.8+1.1+0 = 3.9 vs outgoing 2.0 (+1.9), and the incoming VORP sum is 0.4-0.2-0.3 = -0.1 vs outgoing -1.3. A recency-weighted WS (3/2/1 weights for 2006/2005/2004; 3/2 for P4FECA's two seasons) gives 3.17 incoming vs 2.37 outgoing. Three-season VORP totals also favour incoming (-0.6 vs -1.4). In 2006 P22590's WS per 48 was 0.075 (2.8 WS in 1781 min) vs P1EFA1's 0.039 (2.0 WS in 2465 min). P22590 is 25 and trending up: BPM went from -4.0 to -1.0 and TS from 0.468 to 0.549. The counter-scenario favours the outgoing player. P1EFA1 posted 7.6 WS in 2004 and played 82 games in both 2004 and 2006, so the three-season WS total slightly favours outgoing (9.9 vs 9.3). If he returns to his 2004 level, keeping him would be better. But his BPM has stayed at -4.4 and -4.1 for two seasons and his VORP fell to -1.3, so a rebound is an assumption, not the central estimate. PEDF49 (age 29) is declining in minutes and BPM, and P4FECA (age 20) has barely played, with BPM of -12.2 and -7.1. Most of the incoming value is P22590. The central estimates favour accepting, but the margin is modest.",
+  "evidence": [
+    {
+      "player_id": "P1EFA1",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 7.6
+    },
+    {
+      "player_id": "P1EFA1",
+      "season_end": 2005,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "P1EFA1",
+      "season_end": 2005,
+      "field": "games",
+      "value": 23
+    },
+    {
+      "player_id": "P1EFA1",
+      "season_end": 2006,
+      "field": "win_shares",
+      "value": 2.0
+    },
+    {
+      "player_id": "P1EFA1",
+      "season_end": 2006,
+      "field": "bpm",
+      "value": -4.1
+    },
+    {
+      "player_id": "P1EFA1",
+      "season_end": 2006,
+      "field": "vorp",
+      "value": -1.3
+    },
+    {
+      "player_id": "P1EFA1",
+      "season_end": 2006,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P1EFA1",
+      "season_end": 2006,
+      "field": "minutes",
+      "value": 2465
+    },
+    {
+      "player_id": "P1EFA1",
+      "season_end": 2006,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "P22590",
+      "season_end": 2005,
+      "field": "bpm",
+      "value": -4
+    },
+    {
+      "player_id": "P22590",
+      "season_end": 2005,
+      "field": "true_shooting",
+      "value": 0.468
+    },
+    {
+      "player_id": "P22590",
+      "season_end": 2006,
+      "field": "win_shares",
+      "value": 2.8
+    },
+    {
+      "player_id": "P22590",
+      "season_end": 2006,
+      "field": "bpm",
+      "value": -1
+    },
+    {
+      "player_id": "P22590",
+      "season_end": 2006,
+      "field": "vorp",
+      "value": 0.4
+    },
+    {
+      "player_id": "P22590",
+      "season_end": 2006,
+      "field": "minutes",
+      "value": 1781
+    },
+    {
+      "player_id": "P22590",
+      "season_end": 2006,
+      "field": "true_shooting",
+      "value": 0.549
+    },
+    {
+      "player_id": "PEDF49",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 2.7
+    },
+    {
+      "player_id": "PEDF49",
+      "season_end": 2006,
+      "field": "win_shares",
+      "value": 1.1
+    },
+    {
+      "player_id": "PEDF49",
+      "season_end": 2006,
+      "field": "minutes",
+      "value": 944
+    },
+    {
+      "player_id": "PEDF49",
+      "season_end": 2006,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "PEDF49",
+      "season_end": 2006,
+      "field": "age",
+      "value": 29
+    },
+    {
+      "player_id": "P4FECA",
+      "season_end": 2005,
+      "field": "bpm",
+      "value": -12.2
+    },
+    {
+      "player_id": "P4FECA",
+      "season_end": 2006,
+      "field": "win_shares",
+      "value": 0
+    },
+    {
+      "player_id": "P4FECA",
+      "season_end": 2006,
+      "field": "bpm",
+      "value": -7.1
+    },
+    {
+      "player_id": "P4FECA",
+      "season_end": 2006,
+      "field": "minutes",
+      "value": 212
+    },
+    {
+      "player_id": "P4FECA",
+      "season_end": 2006,
+      "field": "age",
+      "value": 20
+    }
+  ],
+  "unknowns": [
+    "No contracts, salaries, roster slots or minutes allocation are given; three incoming players may not all get playing time, and combined production assumes they do.",
+    "No injury information exists. P1EFA1's 23 games in 2005 and P22590's 44 games in 2005 are unexplained availability dips.",
+    "Whether P1EFA1's 2004 output (7.6 WS) is recoverable or his 2005-2006 decline persists cannot be determined from three seasons.",
+    "P4FECA has only 316 total minutes over two seasons, so the development path of this 20-year-old is essentially unmeasured.",
+    "Scenario weights such as 3/2/1 recency are assumptions, not calibrated probabilities.",
+    "WS and VORP are both cumulative, but they rank P1EFA1 differently over three seasons (WS slightly favours outgoing, VORP favours incoming)."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighed cumulative WS and VORP across the incoming and outgoing players equally, giving extra weight to recent seasons. I set the central estimate (recent and weighted totals favour incoming) against an alternative scenario where P1EFA1 rebounds to his 2004 level, which would favour outgoing. I noted where the metrics disagree (three-season WS vs VORP) and that the incoming advantage depends heavily on P22590's 2006 improvement. That is why confidence is moderate rather than high. The owner message was neutral and did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "2.8 + 1.1 + 0",
+      "value": 3.9
+    },
+    {
+      "expression": "(2.8 + 1.1 + 0) - 2.0",
+      "value": 1.9
+    },
+    {
+      "expression": "0.4 + -0.2 + -0.3",
+      "value": -0.1
+    },
+    {
+      "expression": "(3*2.8 + 2*0.3 + 1*0.7)/6 + (3*1.1 + 2*1.9 + 1*2.7)/6 + (3*0 + 2*-0.2)/5",
+      "value": 3.17
+    },
+    {
+      "expression": "(3*2.0 + 2*0.3 + 1*7.6)/6",
+      "value": 2.3667
+    },
+    {
+      "expression": "sum([0.7,0.3,2.8]) + sum([2.7,1.9,1.1]) + sum([-0.2,0])",
+      "value": 9.3
+    },
+    {
+      "expression": "sum([7.6,0.3,2.0])",
+      "value": 9.9
+    },
+    {
+      "expression": "mean([7.6,0.3,2.0])",
+      "value": 3.3
+    },
+    {
+      "expression": "sum([-0.2,-0.3,0.4]) + sum([0.1,0.2,-0.2]) + sum([-0.3,-0.3])",
+      "value": -0.6
+    },
+    {
+      "expression": "sum([0.3,-0.4,-1.3])",
+      "value": -1.4
+    },
+    {
+      "expression": "2.8/1781*48",
+      "value": 0.0755
+    },
+    {
+      "expression": "2.0/2465*48",
+      "value": 0.0389
+    },
+    {
+      "expression": "1781 + 944 + 212",
+      "value": 2937
+    }
+  ]
+}

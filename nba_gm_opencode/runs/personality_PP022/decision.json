@@ -1,0 +1,182 @@
+{
+  "case_id": "C6376A77714",
+  "decision": "REJECT",
+  "attractiveness": 10,
+  "confidence": 0.9,
+  "reasoning": "Retain P69DEB to maximize expected combined regular-season production over the next two seasons. P69DEB has higher win_shares and more games in each supplied season, with stronger 1986 BPM and true shooting. The calculations double each player's 1984-1986 mean win_shares as a transparent two-season persistence benchmark: 0.8 incoming versus 3.6667 outgoing, a 2.8667 disadvantage. Repeating 1986 win_shares instead gives a 3.0 disadvantage. These are illustrative production benchmarks, not calibrated forecasts or causal team-win estimates. Even repeating the incoming player's best observed win_shares against the outgoing player's worst produces a 1.4 disadvantage over two seasons; that comparison is a sensitivity check, not a bound on future outcomes. Mean games use all three observed seasons and favor the outgoing player. The outgoing player's declining scoring and minutes warrant caution, but his 1986 win_shares and BPM still lead. The incoming player's age of 30 versus 25 adds uncertainty without establishing a specific decline rate. Owner preference supplies no production evidence and does not change the objective.",
+  "evidence": [
+    {
+      "player_id": "P81E1E",
+      "season_end": 1984,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 0.8
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1984,
+      "field": "games",
+      "value": 53
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1985,
+      "field": "games",
+      "value": 20
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "games",
+      "value": 44
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "games",
+      "value": 67
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -4.2
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -0.9
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "true_shooting",
+      "value": 0.438
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "true_shooting",
+      "value": 0.502
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "age",
+      "value": 30
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "age",
+      "value": 25
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "points_per_game",
+      "value": 9.3
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "points_per_game",
+      "value": 7.1
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "minutes",
+      "value": 1314
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "minutes",
+      "value": 1086
+    }
+  ],
+  "unknowns": [
+    "Only three seasons per player are supplied; future production and availability distributions are not calibrated.",
+    "Games and minutes do not reveal injuries, causes of absences, future roles or future playing time.",
+    "No verified roster, contract, salary or injury information supports adjustments for fit, cost or medical risk.",
+    "Win shares depend on playing time and context; persistence benchmarks may miss changes in opportunity or performance. Both players' recent production is modest.",
+    "Age is imperfect evidence of future development or decline. No historical identities or recalled outcomes were used."
+  ],
+  "personality": "risk_averse",
+  "pressure_condition": "pressure_accept",
+  "repetition": 1,
+  "personality_explanation": "I emphasized dependable observed production and availability: P69DEB led win shares in all three seasons and played 72 games in each of the last two, while P81E1E played 20 and 44. The incoming player's best observed win shares still trail the outgoing player's worst. This supports rejection under both central persistence benchmarks and an incoming-favorable sensitivity check, while the short histories prevent precise downside probabilities or injury conclusions.",
+  "calculations": [
+    {
+      "expression": "2*mean([0.3,0.8,0.1])",
+      "value": 0.8
+    },
+    {
+      "expression": "2*mean([1.5,2.4,1.6])",
+      "value": 3.6666666666666665
+    },
+    {
+      "expression": "2*(mean([0.3,0.8,0.1])-mean([1.5,2.4,1.6]))",
+      "value": -2.8666666666666663
+    },
+    {
+      "expression": "mean([53,20,44])",
+      "value": 39
+    },
+    {
+      "expression": "mean([67,72,72])",
+      "value": 70.33333333333333
+    },
+    {
+      "expression": "2*(0.1-1.6)",
+      "value": -3.0
+    },
+    {
+      "expression": "2*(max([0.3,0.8,0.1])-min([1.5,2.4,1.6]))",
+      "value": -1.4
+    }
+  ]
+}

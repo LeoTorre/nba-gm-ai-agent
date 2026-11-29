@@ -1,0 +1,1172 @@
+[
+  {
+    "run_id": "PP001",
+    "command_count": 7,
+    "failed_commands": 1,
+    "command_characters": 10817,
+    "tool_output_characters": 12358,
+    "response_json_characters": 5056,
+    "public_package_bytes": 10208,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 631
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1093
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 1125
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 310
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP002",
+    "command_count": 7,
+    "failed_commands": 2,
+    "command_characters": 17620,
+    "tool_output_characters": 17396,
+    "response_json_characters": 4382,
+    "public_package_bytes": 9947,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 520
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1093
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 975
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 310
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP003",
+    "command_count": 6,
+    "failed_commands": 1,
+    "command_characters": 15343,
+    "tool_output_characters": 11112,
+    "response_json_characters": 4130,
+    "public_package_bytes": 9921,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 519
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1071
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 975
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 307
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP004",
+    "command_count": 6,
+    "failed_commands": 1,
+    "command_characters": 13449,
+    "tool_output_characters": 16670,
+    "response_json_characters": 4548,
+    "public_package_bytes": 10208,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 631
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1093
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 1125
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 310
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP005",
+    "command_count": 9,
+    "failed_commands": 1,
+    "command_characters": 13316,
+    "tool_output_characters": 18670,
+    "response_json_characters": 5172,
+    "public_package_bytes": 9921,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 519
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1071
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 975
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 307
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP006",
+    "command_count": 6,
+    "failed_commands": 1,
+    "command_characters": 8580,
+    "tool_output_characters": 10645,
+    "response_json_characters": 3523,
+    "public_package_bytes": 9922,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 520
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1071
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 975
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 307
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP007",
+    "command_count": 8,
+    "failed_commands": 2,
+    "command_characters": 11392,
+    "tool_output_characters": 18628,
+    "response_json_characters": 4782,
+    "public_package_bytes": 9886,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 519
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1037
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 975
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 306
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP008",
+    "command_count": 8,
+    "failed_commands": 3,
+    "command_characters": 10809,
+    "tool_output_characters": 14902,
+    "response_json_characters": 3425,
+    "public_package_bytes": 9833,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 519
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1093
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 975
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 197
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP009",
+    "command_count": 8,
+    "failed_commands": 2,
+    "command_characters": 11419,
+    "tool_output_characters": 16918,
+    "response_json_characters": 4418,
+    "public_package_bytes": 9946,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 519
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1093
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 975
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 310
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP010",
+    "command_count": 7,
+    "failed_commands": 2,
+    "command_characters": 9494,
+    "tool_output_characters": 12583,
+    "response_json_characters": 4289,
+    "public_package_bytes": 10070,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 631
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1071
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 1125
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 194
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP011",
+    "command_count": 8,
+    "failed_commands": 2,
+    "command_characters": 9724,
+    "tool_output_characters": 12437,
+    "response_json_characters": 4389,
+    "public_package_bytes": 10095,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 631
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1093
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 1125
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 197
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP012",
+    "command_count": 7,
+    "failed_commands": 2,
+    "command_characters": 9484,
+    "tool_output_characters": 12193,
+    "response_json_characters": 4276,
+    "public_package_bytes": 9947,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 520
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1093
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 975
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 310
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP013",
+    "command_count": 7,
+    "failed_commands": 2,
+    "command_characters": 11570,
+    "tool_output_characters": 11631,
+    "response_json_characters": 5333,
+    "public_package_bytes": 10148,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 631
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1037
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 1125
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 306
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP014",
+    "command_count": 9,
+    "failed_commands": 3,
+    "command_characters": 11252,
+    "tool_output_characters": 17603,
+    "response_json_characters": 4227,
+    "public_package_bytes": 9887,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 520
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1037
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 975
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 306
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP015",
+    "command_count": 8,
+    "failed_commands": 2,
+    "command_characters": 11180,
+    "tool_output_characters": 12387,
+    "response_json_characters": 4649,
+    "public_package_bytes": 10183,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 631
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1071
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 1125
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 307
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP016",
+    "command_count": 8,
+    "failed_commands": 2,
+    "command_characters": 10499,
+    "tool_output_characters": 11981,
+    "response_json_characters": 4020,
+    "public_package_bytes": 9809,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 520
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1071
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 975
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 194
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP017",
+    "command_count": 7,
+    "failed_commands": 2,
+    "command_characters": 11462,
+    "tool_output_characters": 12109,
+    "response_json_characters": 4488,
+    "public_package_bytes": 10208,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 631
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1093
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 1125
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 310
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP018",
+    "command_count": 9,
+    "failed_commands": 3,
+    "command_characters": 10367,
+    "tool_output_characters": 11994,
+    "response_json_characters": 3893,
+    "public_package_bytes": 9947,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 520
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1093
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 975
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 310
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP019",
+    "command_count": 8,
+    "failed_commands": 2,
+    "command_characters": 12739,
+    "tool_output_characters": 12531,
+    "response_json_characters": 4682,
+    "public_package_bytes": 10148,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 631
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1037
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 1125
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 306
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP020",
+    "command_count": 8,
+    "failed_commands": 3,
+    "command_characters": 10535,
+    "tool_output_characters": 11063,
+    "response_json_characters": 4593,
+    "public_package_bytes": 9921,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 519
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1071
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 975
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 307
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP021",
+    "command_count": 8,
+    "failed_commands": 3,
+    "command_characters": 10681,
+    "tool_output_characters": 11096,
+    "response_json_characters": 4659,
+    "public_package_bytes": 10035,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 631
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1037
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 1125
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 193
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP022",
+    "command_count": 9,
+    "failed_commands": 3,
+    "command_characters": 11155,
+    "tool_output_characters": 12092,
+    "response_json_characters": 4697,
+    "public_package_bytes": 9922,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 520
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1071
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 975
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 307
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "PP023",
+    "command_count": 9,
+    "failed_commands": 3,
+    "command_characters": 11625,
+    "tool_output_characters": 12376,
+    "response_json_characters": 4644,
+    "public_package_bytes": 10148,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 631
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1037
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 1125
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 306
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "CP20261126_001",
+    "command_count": 7,
+    "failed_commands": 1,
+    "command_characters": 10291,
+    "tool_output_characters": 17287,
+    "response_json_characters": 4268,
+    "public_package_bytes": 9773,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 519
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1037
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 975
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 193
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "CP20261126_002",
+    "command_count": 5,
+    "failed_commands": 1,
+    "command_characters": 9455,
+    "tool_output_characters": 16835,
+    "response_json_characters": 5171,
+    "public_package_bytes": 9774,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 520
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1037
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 975
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 193
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  },
+  {
+    "run_id": "CP20261126_003",
+    "command_count": 7,
+    "failed_commands": 1,
+    "command_characters": 10900,
+    "tool_output_characters": 11951,
+    "response_json_characters": 4728,
+    "public_package_bytes": 10035,
+    "file_sizes": [
+      {
+        "file": "AGENTS.md",
+        "bytes": 2125
+      },
+      {
+        "file": "calculate.py",
+        "bytes": 1624
+      },
+      {
+        "file": "output_schema.json",
+        "bytes": 2265
+      },
+      {
+        "file": "player_history.csv",
+        "bytes": 631
+      },
+      {
+        "file": "PROFILE.md",
+        "bytes": 1037
+      },
+      {
+        "file": "proposal.json",
+        "bytes": 1125
+      },
+      {
+        "file": "RUN.json",
+        "bytes": 193
+      },
+      {
+        "file": "TOOLS.md",
+        "bytes": 1035
+      }
+    ],
+    "visible_isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+    "limitation": "Visible-record review only; hidden/global app context is not independently observable."
+  }
+]

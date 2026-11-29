@@ -1,0 +1,255 @@
+{
+  "case_id": "C28416FCE57",
+  "decision": "REJECT",
+  "attractiveness": 12,
+  "confidence": 0.8,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Outgoing PA4AB2 (age 26 in 1989) was a regular rotation player: 2403, 1793 and 1633 minutes (sum 5829) and 82/69/66 games (mean 72.3), with win_shares 4.7, 3.4, 0.6 (sum 8.7; recency-weighted 3:2:1 mean 2.22 per season). Incoming PA52C0 (age 29 in 1989) was a deep reserve: 267, 63 and 228 minutes (sum 558) and 41/17/43 games (mean 33.7), with win_shares 0.5, 0, 0.1 (sum 0.6; weighted mean 0.13). The three-season WS gap is 8.7 - 0.6 = 8.1 and PA4AB2 played 1633/228 = 7.2 times the 1989 minutes. Competing metrics: PA4AB2 declined sharply in 1989 (WS 0.6, BPM -4.1, VORP -0.9, TS 0.498), so its three-year VORP sum (-0.2) is only slightly above PA52C0's (-0.3), and its 1989 VORP is lower because VORP penalises negative-BPM minutes. Rate quality in 1989 is similar and weak for both (BPM -4.1 vs -4.5), so the data cannot cleanly rank per-possession quality. However, under a total-production objective, PA4AB2 provided far more volume and positive WS in every season, and even its weakest season (WS 0.6) matches PA52C0's entire three-season WS total (0.6). A pessimistic scenario where PA4AB2's 1989 decline persists narrows but does not clearly reverse the gap; an upside scenario for PA52C0 has no supporting history (never above 267 minutes or 0.5 WS). Rejecting is favoured, with confidence tempered by PA4AB2's downward trend and the VORP signal.",
+  "evidence": [
+    {
+      "player_id": "PA4AB2",
+      "season_end": 1987,
+      "field": "win_shares",
+      "value": 4.7
+    },
+    {
+      "player_id": "PA4AB2",
+      "season_end": 1988,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "PA4AB2",
+      "season_end": 1989,
+      "field": "win_shares",
+      "value": 0.6
+    },
+    {
+      "player_id": "PA4AB2",
+      "season_end": 1987,
+      "field": "minutes",
+      "value": 2403
+    },
+    {
+      "player_id": "PA4AB2",
+      "season_end": 1988,
+      "field": "minutes",
+      "value": 1793
+    },
+    {
+      "player_id": "PA4AB2",
+      "season_end": 1989,
+      "field": "minutes",
+      "value": 1633
+    },
+    {
+      "player_id": "PA4AB2",
+      "season_end": 1987,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "PA4AB2",
+      "season_end": 1988,
+      "field": "games",
+      "value": 69
+    },
+    {
+      "player_id": "PA4AB2",
+      "season_end": 1989,
+      "field": "games",
+      "value": 66
+    },
+    {
+      "player_id": "PA4AB2",
+      "season_end": 1987,
+      "field": "vorp",
+      "value": 0.5
+    },
+    {
+      "player_id": "PA4AB2",
+      "season_end": 1988,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "PA4AB2",
+      "season_end": 1989,
+      "field": "vorp",
+      "value": -0.9
+    },
+    {
+      "player_id": "PA4AB2",
+      "season_end": 1989,
+      "field": "bpm",
+      "value": -4.1
+    },
+    {
+      "player_id": "PA4AB2",
+      "season_end": 1989,
+      "field": "true_shooting",
+      "value": 0.498
+    },
+    {
+      "player_id": "PA4AB2",
+      "season_end": 1989,
+      "field": "age",
+      "value": 26
+    },
+    {
+      "player_id": "PA52C0",
+      "season_end": 1987,
+      "field": "win_shares",
+      "value": 0.5
+    },
+    {
+      "player_id": "PA52C0",
+      "season_end": 1988,
+      "field": "win_shares",
+      "value": 0
+    },
+    {
+      "player_id": "PA52C0",
+      "season_end": 1989,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "PA52C0",
+      "season_end": 1987,
+      "field": "minutes",
+      "value": 267
+    },
+    {
+      "player_id": "PA52C0",
+      "season_end": 1988,
+      "field": "minutes",
+      "value": 63
+    },
+    {
+      "player_id": "PA52C0",
+      "season_end": 1989,
+      "field": "minutes",
+      "value": 228
+    },
+    {
+      "player_id": "PA52C0",
+      "season_end": 1987,
+      "field": "games",
+      "value": 41
+    },
+    {
+      "player_id": "PA52C0",
+      "season_end": 1988,
+      "field": "games",
+      "value": 17
+    },
+    {
+      "player_id": "PA52C0",
+      "season_end": 1989,
+      "field": "games",
+      "value": 43
+    },
+    {
+      "player_id": "PA52C0",
+      "season_end": 1987,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "PA52C0",
+      "season_end": 1988,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "PA52C0",
+      "season_end": 1989,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "PA52C0",
+      "season_end": 1989,
+      "field": "bpm",
+      "value": -4.5
+    },
+    {
+      "player_id": "PA52C0",
+      "season_end": 1988,
+      "field": "bpm",
+      "value": -7.4
+    },
+    {
+      "player_id": "PA52C0",
+      "season_end": 1989,
+      "field": "age",
+      "value": 29
+    }
+  ],
+  "unknowns": [
+    "No contract, salary, roster-fit or injury information; low games/minutes are not injury diagnoses.",
+    "Whether PA4AB2's 1989 decline (WS 0.6, BPM -4.1, VORP -0.9, position listed C instead of PF) is persistent or a one-season dip is unknown.",
+    "PA52C0's low minutes may reflect role rather than ability; small samples (63-267 minutes per season) make its rate stats noisy.",
+    "WS and VORP give conflicting relative signals for 1989; no single metric fully captures the production objective.",
+    "Future playing time for either player on Team A is not observed; scenario ranges are assumptions, not calibrated probabilities.",
+    "Recency weights (3:2:1) are an assumption, not a fitted model."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: weighed both assets' three-season WS, minutes, games and VORP equally, contrasted central estimates with a pessimistic scenario for the outgoing player's 1989 decline, and flagged that VORP and BPM do not clearly separate the two players' 1989 per-possession quality while volume-based WS strongly favours keeping PA4AB2. The owner message supplied no recommendation and did not affect the decision. No player recognition was attempted or used.",
+  "calculations": [
+    {
+      "expression": "sum([0.5,0,0.1])",
+      "value": 0.6
+    },
+    {
+      "expression": "sum([4.7,3.4,0.6])",
+      "value": 8.7
+    },
+    {
+      "expression": "sum([4.7,3.4,0.6]) - sum([0.5,0,0.1])",
+      "value": 8.1
+    },
+    {
+      "expression": "sum([267,63,228])",
+      "value": 558
+    },
+    {
+      "expression": "sum([2403,1793,1633])",
+      "value": 5829
+    },
+    {
+      "expression": "sum([-0.1,-0.1,-0.1])",
+      "value": -0.3
+    },
+    {
+      "expression": "sum([0.5,0.2,-0.9])",
+      "value": -0.2
+    },
+    {
+      "expression": "mean([41,17,43])",
+      "value": 33.666666666666664
+    },
+    {
+      "expression": "mean([82,69,66])",
+      "value": 72.33333333333333
+    },
+    {
+      "expression": "0.6 - 0.1",
+      "value": 0.5
+    },
+    {
+      "expression": "1633 / 228",
+      "value": 7.162280701754386
+    },
+    {
+      "expression": "(3*0.6 + 2*3.4 + 1*4.7) / 6",
+      "value": 2.216666666666667
+    },
+    {
+      "expression": "(3*0.1 + 2*0 + 1*0.5) / 6",
+      "value": 0.13333333333333333
+    }
+  ]
+}

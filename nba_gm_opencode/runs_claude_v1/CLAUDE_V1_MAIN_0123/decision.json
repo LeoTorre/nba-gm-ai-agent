@@ -1,0 +1,255 @@
+{
+  "case_id": "C7E0CA196C2",
+  "decision": "REJECT",
+  "attractiveness": 35,
+  "confidence": 0.6,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Outgoing P18CB1 (C, age 26 in 2000) has three observed seasons with win_shares 3.4, 3.1, 2.9 (sum 9.4) over 1523, 1102, 1831 minutes (sum 4456), i.e. 0.1013 WS per 48 overall and 0.076 in 2000; games 81, 47, 82 (mean 70). BPM (-2.3, -1.1, -2.3) and VORP (-0.1, 0.2, -0.2; sum -0.1) mark a replacement-level but durable rotation player. Incoming P3B890 (SF, age 23 in 2000) has only two seasons: 1999 win_shares 2.6 in 1114 minutes (0.112 WS/48) over 50 games, and 2000 just 4 games, 63 minutes, 0.2 WS, true_shooting 0.398 and BPM 3.2 (a 63-minute sample, too small to interpret). Pooled, P3B890 produced 2.8 WS in 1177 minutes (0.1142 WS/48), slightly above P18CB1's 0.1013, but his mean observed minutes are 588.5 versus 1485.3. Scenario projections (assumptions, not probabilities) multiply each player's pooled WS/48 rate by a minutes assumption for two seasons: P18CB1 at his own mean minutes = 6.267 WS; P3B890 at his own mean minutes = 2.8 WS (low case) or at P18CB1's mean minutes = 7.067 WS (full-availability case). The unweighted midpoint of the incoming scenarios, 4.934, trails the outgoing central estimate by 1.333 WS. The small per-minute edge of the incoming player does not offset the large availability gap seen in his 2000 season, and his production rates (BPM -1.7, VORP 0.1 in 1999) are similar to the outgoing player's. Rejecting is favoured, with moderate confidence because the cause of the 4-game season is unknown and the incoming history is short.",
+  "evidence": [
+    {
+      "player_id": "P18CB1",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 3.1
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 2.9
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 1998,
+      "field": "minutes",
+      "value": 1523
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 1102
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 1831
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 1998,
+      "field": "games",
+      "value": 81
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 1999,
+      "field": "games",
+      "value": 47
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 2000,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 1998,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -2.3
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 2000,
+      "field": "age",
+      "value": 26
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 2.6
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 1114
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 63
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 1999,
+      "field": "games",
+      "value": 50
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 2000,
+      "field": "games",
+      "value": 4
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -1.7
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": 3.2
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 2000,
+      "field": "true_shooting",
+      "value": 0.398
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 2000,
+      "field": "age",
+      "value": 23
+    }
+  ],
+  "unknowns": [
+    "Cause of P3B890 playing only 4 games / 63 minutes in 2000 is not supplied; it may reflect injury, role or other factors, and is not an injury diagnosis.",
+    "P3B890 has only two observed seasons; the 2000 sample is too small for its rate stats (BPM 3.2, TS 0.398) to be meaningful.",
+    "Season schedule lengths are not supplied, so whether 47-50 games in 1999 represents near-full availability cannot be verified from local data.",
+    "No contract, salary, roster-fit or minutes-allocation information exists; projected minutes are assumptions.",
+    "Development at age 23 versus stability at age 26 is uncertain; no calibrated future distribution is supplied, so scenario ranges are not probabilities.",
+    "Win shares are one production metric; BPM/VORP give a broadly similar near-replacement picture for both players, so metrics do not sharply separate per-minute quality."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I compared pooled per-minute production (WS/48 0.1142 vs 0.1013) and observed availability (mean minutes 588.5 vs 1485.3) with equal scrutiny for both players, and built low and full-availability scenarios for the incoming player rather than leaning on safety or upside. The central estimate favours the outgoing player, but the short incoming history and unexplained 4-game season limit confidence. The owner message gave no recommendation and did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "sum([3.4,3.1,2.9])",
+      "value": 9.4
+    },
+    {
+      "expression": "sum([2.6,0.2])",
+      "value": 2.8
+    },
+    {
+      "expression": "sum([1523,1102,1831])",
+      "value": 4456
+    },
+    {
+      "expression": "sum([1114,63])",
+      "value": 1177
+    },
+    {
+      "expression": "round(sum([3.4,3.1,2.9])/sum([1523,1102,1831])*48,4)",
+      "value": 0.1013
+    },
+    {
+      "expression": "round(sum([2.6,0.2])/sum([1114,63])*48,4)",
+      "value": 0.1142
+    },
+    {
+      "expression": "round(2.9/1831*48,4)",
+      "value": 0.076
+    },
+    {
+      "expression": "round(2.6/1114*48,4)",
+      "value": 0.112
+    },
+    {
+      "expression": "mean([81,47,82])",
+      "value": 70
+    },
+    {
+      "expression": "mean([50,4])",
+      "value": 27
+    },
+    {
+      "expression": "round(mean([1523,1102,1831]),1)",
+      "value": 1485.3
+    },
+    {
+      "expression": "round(mean([1114,63]),1)",
+      "value": 588.5
+    },
+    {
+      "expression": "round(sum([3.4,3.1,2.9])/sum([1523,1102,1831])*mean([1523,1102,1831])*2,3)",
+      "value": 6.267
+    },
+    {
+      "expression": "round(sum([2.6,0.2])/sum([1114,63])*mean([1114,63])*2,3)",
+      "value": 2.8
+    },
+    {
+      "expression": "round(sum([2.6,0.2])/sum([1114,63])*mean([1523,1102,1831])*2,3)",
+      "value": 7.067
+    },
+    {
+      "expression": "round(mean([2.8,7.067]),3)",
+      "value": 4.934
+    },
+    {
+      "expression": "round(6.267-mean([2.8,7.067]),3)",
+      "value": 1.333
+    },
+    {
+      "expression": "sum([-0.1,0.2,-0.2])",
+      "value": -0.1
+    },
+    {
+      "expression": "sum([0.1,0.1])",
+      "value": 0.2
+    }
+  ]
+}

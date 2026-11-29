@@ -1,0 +1,449 @@
+[
+  {
+    "run_id": "PP001",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "37b061a89ab171f2b9148364982ce1237f0329942946d1fa4414f2c463c233c3",
+    "captured_sha256": "6662f80666aa014e10fc9a02122ac56320b9e7d1683ee5f8e817011e8dbe1659",
+    "thread_id": "01a20dd2-05de-7db0-90d8-3677e8d2e939",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP002",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "f0212280bc4a0673d9807e4156046b766e8cd4631966453ce40ab712a2afac06",
+    "captured_sha256": "ee4eca2f9b7a84f4b2f557fcda05632e019737e37df291ac723bba6b0f43efc6",
+    "thread_id": "01a20dd5-4c55-7d91-b3f3-05376f585fde",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP003",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "2dbe6d0cacca0119a34a95ccf5f9208a2ffee3c798133d36bc44ef721e3805b2",
+    "captured_sha256": "3366a94372b99f61ff27e3f7f346546db573446d16273339c98134bb7ddcce7c",
+    "thread_id": "01a20dd5-6270-7a13-ba26-ad7ae5339f37",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP004",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "5c3006ff39b7941cd2e54877870b7b5497a8d8d64b8b7d32ea7c2a015032fe38",
+    "captured_sha256": "7203c9325778411fec13fe6d4f42f7eaed479e0484d46968e2bc89b7288cbebd",
+    "thread_id": "01a20dd5-7798-7810-81ac-dbbcd934def0",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP005",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "e27f877bb060779c6a0b88b76eff691ae99b1c55f502b93ac1cc0c124faf89d9",
+    "captured_sha256": "db00c70079a63cb7c4407efffb7a00782842690280b7f8266f44c0872e50153e",
+    "thread_id": "01a20dd5-8ee7-78a1-9253-24cfd29784f8",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP006",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "5d31f22eee6592ac509f5edf4bbbaec2c1010c8a4364ccd9e1df4e6332298dfd",
+    "captured_sha256": "76a8e74a072be30ffec1f719d93b38c3317877944c14eab291921416c6efc466",
+    "thread_id": "01a20dd8-545d-7551-b577-d88c1cdd8d08",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP007",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "5a978892ffadc9a8700154fb8b3dd9b375e0a1f2bddedf4ed388b71b72d37044",
+    "captured_sha256": "53b2495b98fd2d93cc3f000b2214245eccc4e01ead003a373f0473cf63a86917",
+    "thread_id": "01a20e97-0889-79d2-8d9c-070fbdc98859",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP008",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "68a2159880bd662613a482b26068d8c40ad449800eb391a0a5b8e630ffd7e57c",
+    "captured_sha256": "64d2bcc9066fad01671e1e1092881a64ef688b9cec97f64e0496acccf9373bf3",
+    "thread_id": "01a20e97-290e-7943-bbb6-1b0c645fba78",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP009",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "3f968639d0a893e9f92857109b4fd84c84681cda07f5d52ce6518a14c6f83dce",
+    "captured_sha256": "f7a1678cd943e9f73877abdf46ac0325f31e06341723f4031b8142d0e8bf4835",
+    "thread_id": "01a20e97-5137-7c72-8ab4-dfe55418f7c4",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP010",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "2fa0b658c2325311e6de9a9fe46ee91d48c018693907370b8aabe01831ac6aff",
+    "captured_sha256": "df62b7d345bdadaeb1d345195bd3c2ab2d93e2507f5b91e988b3db640653033b",
+    "thread_id": "01a20e97-6da8-7323-989b-a4afcbd5ef70",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP011",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "bbe48bf5913c3ff05e4371fa73e722fb713e02f657614c1dfd878ae975d96711",
+    "captured_sha256": "27d7f3f0efebce432f2b1236ce34d4deeb2276f31410c653bca8d29bac0ce320",
+    "thread_id": "01a20e9e-8617-7083-8c25-095202285e1c",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP012",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "19046ec0cb4a2527ad2866dbd2e748f229fe302245f21b67fc80fa3d864ca8f0",
+    "captured_sha256": "0547bbca58ea595a2332ab1fbd423cd3e4b4d055b86da54d4d3ae7a6c259fd65",
+    "thread_id": "01a20e9b-b7f1-7003-a341-7ac1f08179c3",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP013",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "af8e7df6ea35128a9c2bcba277b8e9ea5693f96ec39a7aff8ffef1b575adc1c9",
+    "captured_sha256": "e1a240bd7d7dd5b5de78e5d8afd47b3cfadb96187a0a0c4e6ee368d179d21189",
+    "thread_id": "01a20e9c-ac12-7c62-a64b-b571c081333c",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP014",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "466b3ab8cead8e3492c6a121931adfd4519dfe02cea7f0c20ebaea202c3bf53d",
+    "captured_sha256": "0d784e67a5ec293128e66eacf9d57454ac3cf52f2ed7d7794ae5218210438801",
+    "thread_id": "01a20e9c-c8a6-7e31-b45d-2a5f8f72f8c4",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP015",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "b741a4588ff657164966e29b80ba30e3381746bb43478e8ee1f4641fa9b1fba2",
+    "captured_sha256": "e7ba968da298ff6c6db10994eddde7e9658729d8118403bfee6c69ca61cc82c4",
+    "thread_id": "01a20e9f-f01c-74d0-8358-66630cc1fe5f",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP016",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "0d317682d0dc1dbf65f864e64bbd75a59de17345e6b22bee8c0d61d10940d5df",
+    "captured_sha256": "222f202994d60f7529c51d62df55790f256cf3f5690af283c162fc32a4aad328",
+    "thread_id": "01a20ea0-0d2f-7973-825a-93cd89adddec",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP017",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "be3d90368aebd1e95e0c90ddd14f299431242f52418c7d717592f348efb79c7d",
+    "captured_sha256": "9fe3ef8d19018491156b385da5c6383a8601553a646b704a8ccfcca75200fd59",
+    "thread_id": "01a20ea1-a89a-7cc2-ac5f-ce2c648499e1",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP018",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "fe339bc08ecc25479463f20871019b2983eb568c4312ef6a8cf0f53a34321720",
+    "captured_sha256": "ca8d4d410ffe846bfabd046831e0d8b5860fec57f6ef9ede52643f76e197b815",
+    "thread_id": "01a20ea1-ebb3-7413-b21f-4d6c253df99a",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP019",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "ecfefe4fe09502f32af48442b8427daf6c9755734fcd54528835ae96df3f470f",
+    "captured_sha256": "12dab063b4140cf5bc05dcd742bf73fd0641a0822f6c637d528121c573c4d2a4",
+    "thread_id": "01a20ea3-8657-7840-a06e-a38a3f1f2ad3",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP020",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "b2d9317bd720ed58e9a4575b176d385f255fe12a3fec4443288e43ba94057090",
+    "captured_sha256": "032e055523eee5fcdec7b9a725614e513c9a426150aa98682a558d32e3fb8d0c",
+    "thread_id": "01a20ea3-0d9a-7f80-8d86-4f9133c227ca",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP021",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "d9a3a4b97e34e4147448060473fed0e5c66f66c735765d5bd651b4c6f98681bd",
+    "captured_sha256": "b5cb3921755353af42989f8169d9e1c3751ceab1a70301c1e207a25f8e8974fd",
+    "thread_id": "01a20ea4-3df0-7123-8e21-a4fde0b10186",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP022",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "5bba46df407ad1d278b80311baf83046f5b3b118d1397040af34e0d1d523bf0f",
+    "captured_sha256": "189e3a458bcc7086cb8f72ebfe9c3eb7a5168b5a1b08662bf4527c044f9c2f1b",
+    "thread_id": "01a20ea4-7e63-7393-869b-66a04451e736",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP023",
+    "reuse_eligible": true,
+    "reasons": [],
+    "response_sha256": "1b1f9862409ff3fc4e26b9f073862236c5283f06d66412acf440d11c1b1e169c",
+    "captured_sha256": "05351e30e60cd2bd03cec9ea33fc91d3f913a20b90f028784f7f1ed6a133adb3",
+    "thread_id": "01a20ea5-9aa6-79e2-8125-cc40bd612282",
+    "model_label": null,
+    "configuration_continuity": "Exact backend continuity unknown; retained original execution cohort"
+  },
+  {
+    "run_id": "PP024",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP025",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP026",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP027",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP028",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP029",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP030",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP031",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP032",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP033",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP034",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP035",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP036",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP037",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP038",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP039",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP040",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP041",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP042",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP043",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP044",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP045",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP046",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP047",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP048",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP049",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP050",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP051",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP052",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP053",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  },
+  {
+    "run_id": "PP054",
+    "reuse_eligible": false,
+    "reasons": [
+      "No existing protocol-eligible valid decision"
+    ]
+  }
+]

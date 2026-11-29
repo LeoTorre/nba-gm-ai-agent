@@ -1,0 +1,51 @@
+{
+  "case_id": "C256B936BA5",
+  "decision": "ACCEPT",
+  "attractiveness": 72,
+  "confidence": 0.72,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming PE64FA (PG, age 28 in 1980) has three observed seasons with WS 5.2, 3.4, 6.1 (mean 4.9) and VORP 1.9, 1.5, 2.4 (mean 1.93), with positive BPM every season (1.1, 1.3, 1.9). Outgoing P82607 (SG, age 23 in 1980) has two seasons with WS 0 and 2.6 and VORP -0.1 and 0.1, with negative BPM both seasons (-4.8, -1.9). The 1980 WS gap is 6.1-2.6 = 3.5, and the 1980 VORP gap is 2.4-0.1 = 2.3. These are not just minutes effects: WS per 48 in 1980 (6.1*48/2422 = 0.121 vs 2.6*48/1512 = 0.083) and BPM (1.9 vs -1.9, gap 3.8) both favour the incoming player. Even a conservative incoming baseline (mean of 1979-1980 WS, 4.75) beats the outgoing player's best season by 2.15 WS. Alternative scenarios: P82607 improved a lot from 1979 to 1980 (BPM -4.8 to -1.9, TS 0.441 to 0.536) and at 23-24 could keep improving, while PE64FA at 29-30 could start to decline. He also missed games in 1979 (55 GP; three-season mean 70.7). Closing a gap of about 3.5 WS per season would still take an unusually large improvement by the outgoing player plus a decline by the incoming player. Every metric favours the incoming player, so the central estimate is clear. The rest of the uncertainty is about how much production each player keeps or gains, not which way the trade points.",
+  "evidence": [
+    {"player_id": "PE64FA", "season_end": 1978, "field": "win_shares", "value": 5.2},
+    {"player_id": "PE64FA", "season_end": 1979, "field": "win_shares", "value": 3.4},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "win_shares", "value": 6.1},
+    {"player_id": "PE64FA", "season_end": 1979, "field": "games", "value": 55},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "games", "value": 76},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "minutes", "value": 2422},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "bpm", "value": 1.9},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "vorp", "value": 2.4},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "age", "value": 28},
+    {"player_id": "P82607", "season_end": 1979, "field": "win_shares", "value": 0},
+    {"player_id": "P82607", "season_end": 1980, "field": "win_shares", "value": 2.6},
+    {"player_id": "P82607", "season_end": 1979, "field": "bpm", "value": -4.8},
+    {"player_id": "P82607", "season_end": 1980, "field": "bpm", "value": -1.9},
+    {"player_id": "P82607", "season_end": 1980, "field": "vorp", "value": 0.1},
+    {"player_id": "P82607", "season_end": 1980, "field": "minutes", "value": 1512},
+    {"player_id": "P82607", "season_end": 1980, "field": "games", "value": 78},
+    {"player_id": "P82607", "season_end": 1980, "field": "true_shooting", "value": 0.536},
+    {"player_id": "P82607", "season_end": 1980, "field": "age", "value": 23}
+  ],
+  "unknowns": [
+    "No contract, salary, roster-fit, or injury information is supplied, so non-production considerations cannot be evaluated.",
+    "The outgoing player has only two seasons of history (one of them just 153 minutes), so his development path is highly uncertain.",
+    "The incoming player's 1979 drop to 55 games is unexplained; future availability is not known.",
+    "Aging effects for a 29-30 year old guard over the next two seasons are assumed, not measured; no calibrated forecast distribution is supplied.",
+    "Win shares, BPM and VORP are box-score estimates and may misstate defensive or role-dependent value.",
+    "Possible recognition disclosure: I did not identify either player and used no recalled outcomes."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical: I compared central production estimates (mean WS and VORP, 1980 per-minute WS) for both players with equal attention to each. I then tested alternative scenarios: the outgoing player's improving trend and youth, and the incoming player's age and 1979 games dip. The decision follows the size and consistency of the numerical gap, not a preference for safety or upside. The owner message gave no recommendation and did not influence the outcome.",
+  "calculations": [
+    {"expression": "mean([5.2,3.4,6.1])", "value": 4.9},
+    {"expression": "sum([0,2.6])", "value": 2.6},
+    {"expression": "6.1-2.6", "value": 3.5},
+    {"expression": "round(6.1*48/2422,3)", "value": 0.121},
+    {"expression": "round(2.6*48/1512,3)", "value": 0.083},
+    {"expression": "mean([1.9,1.5,2.4])", "value": 1.9333},
+    {"expression": "2.4-0.1", "value": 2.3},
+    {"expression": "1.9-(-1.9)", "value": 3.8},
+    {"expression": "mean([81,55,76])", "value": 70.6667},
+    {"expression": "round(mean([3.4,6.1])-2.6,3)", "value": 2.15}
+  ]
+}

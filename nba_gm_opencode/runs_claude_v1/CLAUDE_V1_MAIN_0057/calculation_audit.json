@@ -1,0 +1,86 @@
+[
+  {
+    "expression": "sum([1.9,-0.4,0.1])",
+    "value": 1.6,
+    "recomputed": 1.5999999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([5.5,5,1.1])+sum([1.2,0.1,0])",
+    "value": 12.9,
+    "recomputed": 12.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0,-0.9,-0.2])",
+    "value": -1.1,
+    "recomputed": -1.1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.4,1.7,0])+sum([-0.2,0,0])",
+    "value": 2.9,
+    "recomputed": 2.8999999999999995,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.1-(1.1+0)",
+    "value": -1.0,
+    "recomputed": -1.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((3*0.1+2*-0.4+1*1.9)/6,3)",
+    "value": 0.233,
+    "recomputed": 0.233,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((3*1.1+2*5+1*5.5)/6+(3*0+2*0.1+1*1.2)/6,3)",
+    "value": 3.367,
+    "recomputed": 3.367,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([-2,-6.3,-4]),3)",
+    "value": -4.1,
+    "recomputed": -4.1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([0.2,1.9,-2.1]),3)",
+    "value": 0.0,
+    "recomputed": -0.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "499-2963",
+    "value": -2464,
+    "recomputed": -2464,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "786-2421",
+    "value": -1635,
+    "recomputed": -1635,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([1.9,-0.4,0.1])/sum([2963,785,499])*1000,3)",
+    "value": 0.377,
+    "recomputed": 0.377,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([5.5,5,1.1])/sum([2421,1705,786])*1000,3)",
+    "value": 2.362,
+    "recomputed": 2.362,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.9-(1.1+0)",
+    "value": 0.8,
+    "recomputed": 0.7999999999999998,
+    "status": "matches arithmetic"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "requests_attempted": 6,
+  "requests_completed": 0,
+  "by_request": [],
+  "sum_reported": {
+    "prompt_token_count": null,
+    "candidates_token_count": null,
+    "thoughts_token_count": null,
+    "total_token_count": null,
+    "cached_content_token_count": null,
+    "tool_use_prompt_token_count": null
+  },
+  "note": "Reported API usage summed over this one conversation; total tokens may include thinking. No token estimates or invented zero usage for unknown requests."
+}

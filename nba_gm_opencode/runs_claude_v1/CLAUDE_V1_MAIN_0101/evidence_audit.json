@@ -1,0 +1,186 @@
+[
+  {
+    "player_id": "P17B9D",
+    "season_end": 1997,
+    "field": "win_shares",
+    "value": 5,
+    "actual": "5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P17B9D",
+    "season_end": 1996,
+    "field": "win_shares",
+    "value": 2.5,
+    "actual": "2.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P17B9D",
+    "season_end": 1995,
+    "field": "win_shares",
+    "value": 2.1,
+    "actual": "2.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P17B9D",
+    "season_end": 1997,
+    "field": "minutes",
+    "value": 2305,
+    "actual": "2305",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P17B9D",
+    "season_end": 1996,
+    "field": "minutes",
+    "value": 1284,
+    "actual": "1284",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P17B9D",
+    "season_end": 1997,
+    "field": "vorp",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P17B9D",
+    "season_end": 1997,
+    "field": "bpm",
+    "value": -0.4,
+    "actual": "-0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P17B9D",
+    "season_end": 1997,
+    "field": "age",
+    "value": 34,
+    "actual": "34",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P17B9D",
+    "season_end": 1997,
+    "field": "games",
+    "value": 70,
+    "actual": "70",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P145BA",
+    "season_end": 1997,
+    "field": "win_shares",
+    "value": 0.9,
+    "actual": "0.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P145BA",
+    "season_end": 1997,
+    "field": "minutes",
+    "value": 1052,
+    "actual": "1052",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P145BA",
+    "season_end": 1997,
+    "field": "vorp",
+    "value": -0.4,
+    "actual": "-0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P145BA",
+    "season_end": 1997,
+    "field": "bpm",
+    "value": -3.7,
+    "actual": "-3.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P145BA",
+    "season_end": 1997,
+    "field": "age",
+    "value": 21,
+    "actual": "21",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P145BA",
+    "season_end": 1997,
+    "field": "true_shooting",
+    "value": 0.451,
+    "actual": "0.451",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7D814",
+    "season_end": 1997,
+    "field": "win_shares",
+    "value": 1.9,
+    "actual": "1.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7D814",
+    "season_end": 1996,
+    "field": "win_shares",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7D814",
+    "season_end": 1995,
+    "field": "win_shares",
+    "value": 1.2,
+    "actual": "1.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7D814",
+    "season_end": 1997,
+    "field": "minutes",
+    "value": 1115,
+    "actual": "1115",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7D814",
+    "season_end": 1997,
+    "field": "vorp",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7D814",
+    "season_end": 1997,
+    "field": "bpm",
+    "value": -0.9,
+    "actual": "-0.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7D814",
+    "season_end": 1997,
+    "field": "age",
+    "value": 31,
+    "actual": "31",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P7D814",
+    "season_end": 1997,
+    "field": "games",
+    "value": 62,
+    "actual": "62",
+    "status": "matches source"
+  }
+]

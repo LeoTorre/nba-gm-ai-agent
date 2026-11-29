@@ -1,0 +1,16 @@
+{
+  "generating_script": "src/check_main_preparation.py",
+  "sample_distinct_verified_bases": 50,
+  "practice_overlap": 0,
+  "historical_case_views": 200,
+  "proposed_workspaces_checked": 620,
+  "model_calls_in_this_check": 0,
+  "main_launched": false,
+  "private_name_hits": 0,
+  "private_outcome_rows_recomputed": 1216,
+  "opposite_side_key_algebra": "passed",
+  "source_pdf_locators_and_hashes": "passed",
+  "proposed_snapshot_hashes": "passed",
+  "original_pilot_freeze": "passed",
+  "limits": "Structural and source-row checks; no human trade/statistic check claimed. Web-only source review is in the adjudication ledger."
+}

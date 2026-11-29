@@ -1,0 +1,11 @@
+{
+  "model_id": "gemini-3.8-flash",
+  "project_id": null,
+  "billing_tier": null,
+  "paid_billing_configured": null,
+  "standard_input_price_usd_per_million": 0,
+  "standard_output_price_usd_per_million": 0,
+  "source": null,
+  "verified_utc": null,
+  "note": "Example is NOT verification. Populate billing_evidence.json only from actual account evidence."
+}

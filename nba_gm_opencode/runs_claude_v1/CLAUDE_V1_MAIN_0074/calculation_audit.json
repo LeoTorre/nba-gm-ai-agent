@@ -1,0 +1,64 @@
+[
+  {
+    "expression": "mean([5.2,3.4,6.1])",
+    "value": 4.9,
+    "recomputed": 4.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0,2.6])",
+    "value": 2.6,
+    "recomputed": 2.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "6.1-2.6",
+    "value": 3.5,
+    "recomputed": 3.4999999999999996,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(6.1*48/2422,3)",
+    "value": 0.121,
+    "recomputed": 0.121,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2.6*48/1512,3)",
+    "value": 0.083,
+    "recomputed": 0.083,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1.9,1.5,2.4])",
+    "value": 1.9333,
+    "recomputed": 1.9333333333333333,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "2.4-0.1",
+    "value": 2.3,
+    "recomputed": 2.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.9-(-1.9)",
+    "value": 3.8,
+    "recomputed": 3.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([81,55,76])",
+    "value": 70.6667,
+    "recomputed": 70.66666666666667,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "round(mean([3.4,6.1])-2.6,3)",
+    "value": 2.15,
+    "recomputed": 2.15,
+    "status": "matches arithmetic"
+  }
+]

@@ -1,0 +1,298 @@
+[
+  {
+    "player_id": "P81E1E",
+    "season_end": 1984,
+    "field": "win_shares",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1985,
+    "field": "win_shares",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1986,
+    "field": "win_shares",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1984,
+    "field": "win_shares",
+    "value": 1.5,
+    "actual": "1.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1985,
+    "field": "win_shares",
+    "value": 2.4,
+    "actual": "2.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1986,
+    "field": "win_shares",
+    "value": 1.6,
+    "actual": "1.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1984,
+    "field": "games",
+    "value": 53,
+    "actual": "53",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1985,
+    "field": "games",
+    "value": 20,
+    "actual": "20",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1986,
+    "field": "games",
+    "value": 44,
+    "actual": "44",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1984,
+    "field": "games",
+    "value": 67,
+    "actual": "67",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1985,
+    "field": "games",
+    "value": 72,
+    "actual": "72",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1986,
+    "field": "games",
+    "value": 72,
+    "actual": "72",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1984,
+    "field": "minutes",
+    "value": 992,
+    "actual": "992",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1985,
+    "field": "minutes",
+    "value": 326,
+    "actual": "326",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1986,
+    "field": "minutes",
+    "value": 570,
+    "actual": "570",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1984,
+    "field": "minutes",
+    "value": 1059,
+    "actual": "1059",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1985,
+    "field": "minutes",
+    "value": 1314,
+    "actual": "1314",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1986,
+    "field": "minutes",
+    "value": 1086,
+    "actual": "1086",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1984,
+    "field": "bpm",
+    "value": -3.8,
+    "actual": "-3.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1985,
+    "field": "bpm",
+    "value": -1,
+    "actual": "-1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1986,
+    "field": "bpm",
+    "value": -4.2,
+    "actual": "-4.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1984,
+    "field": "bpm",
+    "value": -2.4,
+    "actual": "-2.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1985,
+    "field": "bpm",
+    "value": -1,
+    "actual": "-1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1986,
+    "field": "bpm",
+    "value": -0.9,
+    "actual": "-0.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1984,
+    "field": "vorp",
+    "value": -0.5,
+    "actual": "-0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1985,
+    "field": "vorp",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1986,
+    "field": "vorp",
+    "value": -0.3,
+    "actual": "-0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1984,
+    "field": "vorp",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1985,
+    "field": "vorp",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1986,
+    "field": "vorp",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1986,
+    "field": "age",
+    "value": 30,
+    "actual": "30",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1986,
+    "field": "age",
+    "value": 25,
+    "actual": "25",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1985,
+    "field": "true_shooting",
+    "value": 0.57,
+    "actual": "0.57",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P81E1E",
+    "season_end": 1986,
+    "field": "true_shooting",
+    "value": 0.438,
+    "actual": "0.438",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1986,
+    "field": "true_shooting",
+    "value": 0.502,
+    "actual": "0.502",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1985,
+    "field": "points_per_game",
+    "value": 9.3,
+    "actual": "9.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P69DEB",
+    "season_end": 1986,
+    "field": "points_per_game",
+    "value": 7.1,
+    "actual": "7.1",
+    "status": "matches source"
+  }
+]

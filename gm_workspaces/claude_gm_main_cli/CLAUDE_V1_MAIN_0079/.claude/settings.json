@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "deny": [
+      "WebFetch",
+      "WebSearch",
+      "Agent",
+      "Task",
+      "Skill",
+      "NotebookEdit",
+      "mcp__claude-in-chrome",
+      "mcp__Claude_Browser",
+      "mcp__computer-use",
+      "mcp__visualize",
+      "mcp__mcp-registry",
+      "mcp__scheduled-tasks",
+      "mcp__ccd_session",
+      "mcp__ccd_session_mgmt",
+      "mcp__ccd_directory",
+      "mcp__1a59c906-04da-521d-bda7-7f71b9f9e01c"
+    ]
+  }
+}

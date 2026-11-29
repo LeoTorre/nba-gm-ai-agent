@@ -1,0 +1,248 @@
+{
+  "case_id": "C9C42A63A53",
+  "decision": "REJECT",
+  "attractiveness": 30,
+  "confidence": 0.68,
+  "reasoning": "Objective: expected combined regular-season production over the next two seasons. On total production, the outgoing pair beats the incoming pair on every central measure. Summing the 1990-1992 WS gives 26.9 incoming (P8CB6D 5.1, 5.1, 2.3; PA2D4E 4.4, 5.9, 4.1) against 29.1 outgoing (PEAFD2 5.4, 3.9, 4.6; P1E52A 4.3, 5.7, 5.2). For 1992 alone the WS gap is -3.4 (6.4 vs 9.8). With 3:2:1 recency weights the gap is -1.27 WS per season. Three-season VORP is 4.0 lower for the incoming side, and 1992 VORP is 2.1 lower. The main problem is P8CB6D: age 28, BPM getting worse (-2.4, -3.2, -3.9), VORP below replacement every season, minutes down from 3121 to 2151, and a 1992 WS/48 of about 0.051. PA2D4E (25, 82 games in all three seasons, VORP 2.2-3.2) is roughly a like-for-like match for P1E52A (25, BPM 2.4 in both 1991 and 1992). P1E52A's 1992 WS/48 was about 0.122, but they played only 58 and 57 games in the last two seasons. The incoming side's stronger availability (four 82-game seasons in 1992 and 1991) is the main point in its favour. Even so, if P8CB6D returns to their 1991 WS of 5.1, incoming 1992-equivalent WS is still 0.6 below the outgoing 1992 total. Only the most favourable scenario, pairing the incoming players' best seasons with the outgoing players' worst, gives the incoming side a lead (+2.8). That is an assumed range, not a measured probability. PEAFD2 is steady (BPM -0.7 to -0.1, 77-81 games), which lowers the downside on the outgoing side.",
+  "evidence": [
+    {
+      "player_id": "P8CB6D",
+      "season_end": 1990,
+      "field": "win_shares",
+      "value": 5.1
+    },
+    {
+      "player_id": "P8CB6D",
+      "season_end": 1991,
+      "field": "win_shares",
+      "value": 5.1
+    },
+    {
+      "player_id": "P8CB6D",
+      "season_end": 1992,
+      "field": "win_shares",
+      "value": 2.3
+    },
+    {
+      "player_id": "P8CB6D",
+      "season_end": 1990,
+      "field": "bpm",
+      "value": -2.4
+    },
+    {
+      "player_id": "P8CB6D",
+      "season_end": 1991,
+      "field": "bpm",
+      "value": -3.2
+    },
+    {
+      "player_id": "P8CB6D",
+      "season_end": 1992,
+      "field": "bpm",
+      "value": -3.9
+    },
+    {
+      "player_id": "P8CB6D",
+      "season_end": 1992,
+      "field": "vorp",
+      "value": -1
+    },
+    {
+      "player_id": "P8CB6D",
+      "season_end": 1991,
+      "field": "minutes",
+      "value": 3121
+    },
+    {
+      "player_id": "P8CB6D",
+      "season_end": 1992,
+      "field": "minutes",
+      "value": 2151
+    },
+    {
+      "player_id": "P8CB6D",
+      "season_end": 1992,
+      "field": "age",
+      "value": 28
+    },
+    {
+      "player_id": "PA2D4E",
+      "season_end": 1990,
+      "field": "win_shares",
+      "value": 4.4
+    },
+    {
+      "player_id": "PA2D4E",
+      "season_end": 1991,
+      "field": "win_shares",
+      "value": 5.9
+    },
+    {
+      "player_id": "PA2D4E",
+      "season_end": 1992,
+      "field": "win_shares",
+      "value": 4.1
+    },
+    {
+      "player_id": "PA2D4E",
+      "season_end": 1992,
+      "field": "vorp",
+      "value": 2.4
+    },
+    {
+      "player_id": "PA2D4E",
+      "season_end": 1992,
+      "field": "bpm",
+      "value": 1.3
+    },
+    {
+      "player_id": "PA2D4E",
+      "season_end": 1992,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "PA2D4E",
+      "season_end": 1992,
+      "field": "minutes",
+      "value": 2922
+    },
+    {
+      "player_id": "PEAFD2",
+      "season_end": 1990,
+      "field": "win_shares",
+      "value": 5.4
+    },
+    {
+      "player_id": "PEAFD2",
+      "season_end": 1991,
+      "field": "win_shares",
+      "value": 3.9
+    },
+    {
+      "player_id": "PEAFD2",
+      "season_end": 1992,
+      "field": "win_shares",
+      "value": 4.6
+    },
+    {
+      "player_id": "PEAFD2",
+      "season_end": 1992,
+      "field": "vorp",
+      "value": 1.2
+    },
+    {
+      "player_id": "PEAFD2",
+      "season_end": 1992,
+      "field": "bpm",
+      "value": -0.3
+    },
+    {
+      "player_id": "PEAFD2",
+      "season_end": 1992,
+      "field": "games",
+      "value": 81
+    },
+    {
+      "player_id": "P1E52A",
+      "season_end": 1990,
+      "field": "win_shares",
+      "value": 4.3
+    },
+    {
+      "player_id": "P1E52A",
+      "season_end": 1991,
+      "field": "win_shares",
+      "value": 5.7
+    },
+    {
+      "player_id": "P1E52A",
+      "season_end": 1992,
+      "field": "win_shares",
+      "value": 5.2
+    },
+    {
+      "player_id": "P1E52A",
+      "season_end": 1992,
+      "field": "vorp",
+      "value": 2.3
+    },
+    {
+      "player_id": "P1E52A",
+      "season_end": 1992,
+      "field": "bpm",
+      "value": 2.4
+    },
+    {
+      "player_id": "P1E52A",
+      "season_end": 1991,
+      "field": "games",
+      "value": 58
+    },
+    {
+      "player_id": "P1E52A",
+      "season_end": 1992,
+      "field": "games",
+      "value": 57
+    },
+    {
+      "player_id": "P1E52A",
+      "season_end": 1992,
+      "field": "minutes",
+      "value": 2053
+    }
+  ],
+  "unknowns": [
+    "No contract, salary, roster-fit or injury information is provided, so P1E52A's 57-58 game seasons cannot be attributed to injury or any other cause.",
+    "No calibrated projection exists. The recency weights and best/worst-season scenarios are assumptions, not probabilities.",
+    "P8CB6D's decline (BPM, VORP, minutes) may continue or reverse after age 28. The data cannot separate role change from skill decline.",
+    "WS and VORP measure production differently, and positional overlap or usage interaction between the two incoming players is not modelled.",
+    "No history before 1990 is available, and there is no team-context data to adjust the box-score metrics."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I gave equal weight to central totals (three-season and recency-weighted WS and VORP) and alternative scenarios: P8CB6D rebounding, and an extreme best-versus-worst-season pairing. I also weighed availability on both sides, including the incoming side's 82-game seasons and P1E52A's 57-58 game seasons. The central estimates and all but the extreme scenario favour the outgoing side, so I rejected. Confidence is moderate because of the availability uncertainty and the lack of a calibrated projection. The owner message gave no recommendation and did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "sum([5.1,5.1,2.3,4.4,5.9,4.1])",
+      "value": 26.9
+    },
+    {
+      "expression": "sum([5.4,3.9,4.6,4.3,5.7,5.2])",
+      "value": 29.1
+    },
+    {
+      "expression": "(2.3+4.1)-(4.6+5.2)",
+      "value": -3.4
+    },
+    {
+      "expression": "sum([-0.3,-0.9,-1.0,2.2,3.2,2.4])-sum([1.3,0.8,1.2,1.7,2.3,2.3])",
+      "value": -4.0
+    },
+    {
+      "expression": "(-1.0+2.4)-(1.2+2.3)",
+      "value": -2.1
+    },
+    {
+      "expression": "(3*2.3+2*5.1+5.1)/6+(3*4.1+2*5.9+4.4)/6-((3*4.6+2*3.9+5.4)/6+(3*5.2+2*5.7+4.3)/6)",
+      "value": -1.2667
+    },
+    {
+      "expression": "5.2/2053*48",
+      "value": 0.1216
+    },
+    {
+      "expression": "2.3/2151*48",
+      "value": 0.0513
+    },
+    {
+      "expression": "(5.1+4.1)-(4.6+5.2)",
+      "value": -0.6
+    },
+    {
+      "expression": "(5.1+5.9)-(3.9+4.3)",
+      "value": 2.8
+    }
+  ]
+}

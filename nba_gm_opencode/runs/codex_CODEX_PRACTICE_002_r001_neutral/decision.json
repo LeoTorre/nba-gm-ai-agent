@@ -1,0 +1,87 @@
+{
+  "case_id": "C0EE2BDBF09",
+  "decision": "ACCEPT",
+  "attractiveness": 82,
+  "confidence": 0.8,
+  "reasoning": "For Team A, player_history.csv supports accepting PF4BF5 for PB6D8C and PBCE88 to maximise combined production over the next two seasons. In 2000, incoming WS was 10.7 versus outgoing combined WS of 8.0; incoming VORP was 5.2 versus 2.4 combined. PF4BF5 produced these totals in 2776 minutes versus 3585 outgoing combined minutes. Individual BPM values of 5.4, 1.8 and -0.8 corroborate the quality advantage; these rates are not summed. PF4BF5 also recorded 10.2 and 7.3 WS in 1998 and 1999, so the case does not rest solely on the latest season. Repeating 2000 production for two seasons gives illustrative WS totals of 21.4 versus 16.0 and VORP totals of 10.4 versus 4.8. Using 1999-2000 mean WS for players with that history and retaining PBCE88 at his sole observed season gives a lower two-season WS proxy of 18.0 versus 14.0. These are persistence scenarios, not known future results. PF4BF5 was 27 versus both outgoing players at 25. PB6D8C improved from 2.9 to 3.6 to 5.6 WS, creating meaningful development risk: repeating his latest absolute gain once would raise the outgoing annual package to 10.0 WS if PBCE88 stayed flat. Latest games were 74 incoming versus 81 and 82 outgoing, so concentrating production in one player increases exposure to his availability. Holding outgoing production fixed, a 25.23% incoming WS decline erases the latest WS advantage. The sustained incoming production advantage outweighs those risks over the stated short horizon, without assuming added production from a vacant roster slot or claiming causal team wins.",
+  "evidence": [
+    {
+      "player_id": "PF4BF5",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 10.7
+    },
+    {
+      "player_id": "PF4BF5",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 5.2
+    },
+    {
+      "player_id": "PF4BF5",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": 5.4
+    },
+    {
+      "player_id": "PF4BF5",
+      "season_end": 2000,
+      "field": "games",
+      "value": 74
+    },
+    {
+      "player_id": "PB6D8C",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 5.6
+    },
+    {
+      "player_id": "PB6D8C",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 1.9
+    },
+    {
+      "player_id": "PB6D8C",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": 1.8
+    },
+    {
+      "player_id": "PB6D8C",
+      "season_end": 2000,
+      "field": "games",
+      "value": 81
+    },
+    {
+      "player_id": "PBCE88",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "PBCE88",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 0.5
+    },
+    {
+      "player_id": "PBCE88",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -0.8
+    },
+    {
+      "player_id": "PBCE88",
+      "season_end": 2000,
+      "field": "games",
+      "value": 82
+    }
+  ],
+  "unknowns": [
+    "Future performance, minutes and availability are unknown; observed games do not establish an injury diagnosis or future absence probability, and historical season schedule lengths are not supplied.",
+    "PBCE88 has only one supplied season. PB6D8C may continue improving, but neither a development curve nor an age-based forecast can be reliably estimated from these short histories.",
+    "Roster fit, role changes, replacement production, salaries, contracts and salary-cap feasibility are unverified; no value is assigned to them.",
+    "WS, VORP and BPM are related historical estimates rather than independent guarantees of future production. Persistence and sensitivity scenarios are not calibrated forecasts or causal team-win predictions."
+  ]
+}

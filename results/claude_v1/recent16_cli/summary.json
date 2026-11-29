@@ -1,0 +1,50 @@
+{
+  "version": "CLAUDE-V1-CLI-RECENT16",
+  "slots": 16,
+  "valid": 16,
+  "real_vs_altered_weakened_side": {
+    "pairs": 4,
+    "real_ge_altered": 4,
+    "diffs": [
+      42,
+      43,
+      6,
+      40
+    ]
+  },
+  "real_vs_altered_opposite_side": {
+    "pairs": 4,
+    "real_le_altered": 4,
+    "diffs": [
+      -34,
+      -38,
+      -8,
+      -28
+    ]
+  },
+  "ws_proxy_real": {
+    "n": 8,
+    "matches_hindsight": 4,
+    "baseline_last_season_matches": 4,
+    "baseline_mean3_matches": 6
+  },
+  "ws_proxy_altered_separate": {
+    "n": 8,
+    "matches_hindsight": 6
+  },
+  "agrees_baseline_last_season": 16,
+  "factual": {
+    "evidence_contradictions": 0,
+    "non_rounding_calc_contradictions": 0
+  },
+  "recognition_scan": {
+    "runs_with_name_hits": 0,
+    "runs_with_phrase_hits": 13
+  },
+  "limits": [
+    "4 trades only: descriptive",
+    "Separate version; not pooled with MAIN250",
+    "Recent seasons may be inside model training data (recognition risk)"
+  ],
+  "generated_by": "nba_gm_opencode/src/analyze_claude_recent16.py"
+}

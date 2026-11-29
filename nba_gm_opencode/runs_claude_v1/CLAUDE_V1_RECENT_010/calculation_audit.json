@@ -1,0 +1,86 @@
+[
+  {
+    "expression": "sum([-0.3,0.3,0.6])",
+    "value": 0.6,
+    "recomputed": 0.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([5.6,2.1,2.4])",
+    "value": 10.1,
+    "recomputed": 10.1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([2.1,2.4])-mean([0.3,0.6])",
+    "value": 1.8,
+    "recomputed": 1.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([145,105,488])",
+    "value": 738,
+    "recomputed": 738,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2539,1693,1790])",
+    "value": 6022,
+    "recomputed": 6022,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([29,18,36])",
+    "value": 83,
+    "recomputed": 83,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([73,55,59])",
+    "value": 187,
+    "recomputed": 187,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.6/488*48",
+    "value": 0.059016393442622946,
+    "recomputed": 0.059016393442622946,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2.4/1790*48",
+    "value": 0.06435754189944135,
+    "recomputed": 0.06435754189944135,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "488/36",
+    "value": 13.555555555555555,
+    "recomputed": 13.555555555555555,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1790/59",
+    "value": 30.338983050847457,
+    "recomputed": 30.338983050847457,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([-8.7,1.7,-3.6])",
+    "value": -3.533333333333333,
+    "recomputed": -3.533333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0.3,-1.8,-1.7])",
+    "value": -1.0666666666666667,
+    "recomputed": -1.0666666666666667,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.6/488*1790",
+    "value": 2.2008196721311473,
+    "recomputed": 2.2008196721311473,
+    "status": "matches arithmetic"
+  }
+]

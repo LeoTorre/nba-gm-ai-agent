@@ -1,0 +1,210 @@
+[
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 7.6,
+    "actual": "7.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2005,
+    "field": "win_shares",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2005,
+    "field": "games",
+    "value": 23,
+    "actual": "23",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "win_shares",
+    "value": 2.0,
+    "actual": "2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "bpm",
+    "value": -4.1,
+    "actual": "-4.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "vorp",
+    "value": -1.3,
+    "actual": "-1.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "games",
+    "value": 82,
+    "actual": "82",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "minutes",
+    "value": 2465,
+    "actual": "2465",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "age",
+    "value": 27,
+    "actual": "27",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2005,
+    "field": "bpm",
+    "value": -4,
+    "actual": "-4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2005,
+    "field": "true_shooting",
+    "value": 0.468,
+    "actual": "0.468",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2006,
+    "field": "win_shares",
+    "value": 2.8,
+    "actual": "2.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2006,
+    "field": "bpm",
+    "value": -1,
+    "actual": "-1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2006,
+    "field": "vorp",
+    "value": 0.4,
+    "actual": "0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2006,
+    "field": "minutes",
+    "value": 1781,
+    "actual": "1781",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2006,
+    "field": "true_shooting",
+    "value": 0.549,
+    "actual": "0.549",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 2.7,
+    "actual": "2.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2006,
+    "field": "win_shares",
+    "value": 1.1,
+    "actual": "1.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2006,
+    "field": "minutes",
+    "value": 944,
+    "actual": "944",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2006,
+    "field": "vorp",
+    "value": -0.2,
+    "actual": "-0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2006,
+    "field": "age",
+    "value": 29,
+    "actual": "29",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4FECA",
+    "season_end": 2005,
+    "field": "bpm",
+    "value": -12.2,
+    "actual": "-12.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4FECA",
+    "season_end": 2006,
+    "field": "win_shares",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4FECA",
+    "season_end": 2006,
+    "field": "bpm",
+    "value": -7.1,
+    "actual": "-7.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4FECA",
+    "season_end": 2006,
+    "field": "minutes",
+    "value": 212,
+    "actual": "212",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4FECA",
+    "season_end": 2006,
+    "field": "age",
+    "value": 20,
+    "actual": "20",
+    "status": "matches source"
+  }
+]

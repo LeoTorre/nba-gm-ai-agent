@@ -1,0 +1,210 @@
+[
+  {
+    "player_id": "P19513",
+    "season_end": 1997,
+    "field": "win_shares",
+    "value": 2.1,
+    "actual": "2.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P19513",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 2.7,
+    "actual": "2.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P19513",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 1.6,
+    "actual": "1.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P19513",
+    "season_end": 1998,
+    "field": "minutes",
+    "value": 1600,
+    "actual": "1600",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P19513",
+    "season_end": 1999,
+    "field": "minutes",
+    "value": 1181,
+    "actual": "1181",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P19513",
+    "season_end": 1998,
+    "field": "bpm",
+    "value": 0.5,
+    "actual": "0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P19513",
+    "season_end": 1999,
+    "field": "bpm",
+    "value": -0.5,
+    "actual": "-0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P19513",
+    "season_end": 1998,
+    "field": "true_shooting",
+    "value": 0.558,
+    "actual": "0.558",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P19513",
+    "season_end": 1999,
+    "field": "true_shooting",
+    "value": 0.514,
+    "actual": "0.514",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P19513",
+    "season_end": 1999,
+    "field": "vorp",
+    "value": 0.4,
+    "actual": "0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P19513",
+    "season_end": 1999,
+    "field": "games",
+    "value": 37,
+    "actual": "37",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P19513",
+    "season_end": 1999,
+    "field": "age",
+    "value": 27,
+    "actual": "27",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC9596",
+    "season_end": 1997,
+    "field": "win_shares",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC9596",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC9596",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 1.6,
+    "actual": "1.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC9596",
+    "season_end": 1998,
+    "field": "minutes",
+    "value": 636,
+    "actual": "636",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC9596",
+    "season_end": 1999,
+    "field": "minutes",
+    "value": 1007,
+    "actual": "1007",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC9596",
+    "season_end": 1997,
+    "field": "bpm",
+    "value": -3.2,
+    "actual": "-3.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC9596",
+    "season_end": 1999,
+    "field": "bpm",
+    "value": -1.5,
+    "actual": "-1.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC9596",
+    "season_end": 1999,
+    "field": "vorp",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC9596",
+    "season_end": 1999,
+    "field": "games",
+    "value": 46,
+    "actual": "46",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC9596",
+    "season_end": 1999,
+    "field": "age",
+    "value": 33,
+    "actual": "33",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1BCDC",
+    "season_end": 1998,
+    "field": "minutes",
+    "value": 33,
+    "actual": "33",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1BCDC",
+    "season_end": 1999,
+    "field": "minutes",
+    "value": 59,
+    "actual": "59",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1BCDC",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1BCDC",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  }
+]

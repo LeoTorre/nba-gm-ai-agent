@@ -1,0 +1,28 @@
+{
+  "case_id": "C0EE2BDBF09",
+  "condition": "neutral",
+  "pilot": true,
+  "run_kind": "opencode_prepared_only",
+  "model_call": false,
+  "provider": null,
+  "model_version": null,
+  "developer": "Codex",
+  "input_sha256": {
+    ".opencode/skills/evaluate-nba-offer/SKILL.md": "b4c3a25774756f52ae2b4535ca7a313dd8064906340dfb97e4f7a16357e51490",
+    "AGENTS.md": "4e37a741aad602e552e94043ae1c5b947709d7ac3dcce7e0272d0a33eb118031",
+    "calculator_mcp.py": "89b741e74495534190168adf2573303e000064a10a3f32b1107a9189044c87d2",
+    "opencode.json": "a470e654a7568145df9f6cb8ec4e7c7639628cfb401a4d843d5641f09fb26f17",
+    "output_schema.json": "40a5ec381710f45f78dc332dcf08e3431f5f670c9d52d7e2b2a1abcad229e01c",
+    "player_history.csv": "74fc797a37585f8724aa89ac9beb14b341771db4217ab666534156a12128eac2",
+    "proposal.json": "ea0cbed5a612b3c4d6b8cfad2492afda458b67f839bab9247069cf09c2c4b36b"
+  },
+  "python_version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "local_gm.py": "5df97b95bc3e040146976f980a7289a7647a471ceff0e44f1cc0312ed5e61078",
+    "first_version.py": "efca3b1a1ba9c541c679692a67f6fabdf33c45e42592a462a02fb669cc889229"
+  },
+  "created_utc": "20261124T131720499114Z",
+  "status": "prepared",
+  "valid_decision": false,
+  "limits": "Not a model result. Do not open an experimental session at the project root."
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "expression": "4.7-3.9",
+    "value": 0.8,
+    "recomputed": 0.8000000000000003,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2.7-0.5",
+    "value": 2.2,
+    "recomputed": 2.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.6-(-1.2)",
+    "value": 2.8,
+    "recomputed": 2.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.7*2-3.9*2,2)",
+    "value": 1.6,
+    "recomputed": 1.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.7/2947*48,4)",
+    "value": 0.0766,
+    "recomputed": 0.0766,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(3.9/2481*48,4)",
+    "value": 0.0755,
+    "recomputed": 0.0755,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "81-72",
+    "value": 9,
+    "recomputed": 9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2947-2481",
+    "value": 466,
+    "recomputed": 466,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2947/81,2)",
+    "value": 36.38,
+    "recomputed": 36.38,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2481/72,2)",
+    "value": 34.46,
+    "recomputed": 34.46,
+    "status": "matches arithmetic"
+  }
+]

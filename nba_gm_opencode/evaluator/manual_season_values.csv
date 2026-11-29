@@ -1,0 +1,1369 @@
+﻿case_id,direction,anonymous_id,player_id,player,season_end,win_shares,raw_advanced_line,status
+C0EE2BDBF09,incoming,PF4BF5,hillgr01,Grant Hill,2001,0.3,16243,recorded NBA season
+C0EE2BDBF09,incoming,PF4BF5,hillgr01,Grant Hill,2002,1.2,15741,recorded NBA season
+C0EE2BDBF09,outgoing,PB6D8C,wallabe01,Ben Wallace,2001,7.0,16541,recorded NBA season
+C0EE2BDBF09,outgoing,PB6D8C,wallabe01,Ben Wallace,2002,11.6,16009,recorded NBA season
+C0EE2BDBF09,outgoing,PBCE88,atkinch01,Chucky Atkins,2001,2.8,16053,recorded NBA season
+C0EE2BDBF09,outgoing,PBCE88,atkinch01,Chucky Atkins,2002,5.1,15563,recorded NBA season
+C0F9FF7BDC1,incoming,PB6D8C,wallabe01,Ben Wallace,2001,7.0,16541,recorded NBA season
+C0F9FF7BDC1,incoming,PB6D8C,wallabe01,Ben Wallace,2002,11.6,16009,recorded NBA season
+C0F9FF7BDC1,incoming,PBCE88,atkinch01,Chucky Atkins,2001,2.8,16053,recorded NBA season
+C0F9FF7BDC1,incoming,PBCE88,atkinch01,Chucky Atkins,2002,5.1,15563,recorded NBA season
+C0F9FF7BDC1,outgoing,PF4BF5,hillgr01,Grant Hill,2001,0.3,16243,recorded NBA season
+C0F9FF7BDC1,outgoing,PF4BF5,hillgr01,Grant Hill,2002,1.2,15741,recorded NBA season
+C2F504C8B9F,incoming,PEFB15,cebalce01,Cedric Ceballos,2001,1.3,16115,recorded NBA season
+C2F504C8B9F,incoming,PEFB15,cebalce01,Cedric Ceballos,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C2F504C8B9F,outgoing,PB6D8C,wallabe01,Ben Wallace,2001,7.0,16541,recorded NBA season
+C2F504C8B9F,outgoing,PB6D8C,wallabe01,Ben Wallace,2002,11.6,16009,recorded NBA season
+C2F504C8B9F,outgoing,PBCE88,atkinch01,Chucky Atkins,2001,2.8,16053,recorded NBA season
+C2F504C8B9F,outgoing,PBCE88,atkinch01,Chucky Atkins,2002,5.1,15563,recorded NBA season
+C70F839D57F,incoming,PB6D8C,wallabe01,Ben Wallace,2001,7.0,16541,recorded NBA season
+C70F839D57F,incoming,PB6D8C,wallabe01,Ben Wallace,2002,11.6,16009,recorded NBA season
+C70F839D57F,incoming,PBCE88,atkinch01,Chucky Atkins,2001,2.8,16053,recorded NBA season
+C70F839D57F,incoming,PBCE88,atkinch01,Chucky Atkins,2002,5.1,15563,recorded NBA season
+C70F839D57F,outgoing,PEFB15,cebalce01,Cedric Ceballos,2001,1.3,16115,recorded NBA season
+C70F839D57F,outgoing,PEFB15,cebalce01,Cedric Ceballos,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C0334000B73,incoming,PB102A,johnsan02,Anthony Johnson,2007,1.2,13050,recorded NBA season
+C0334000B73,incoming,PB102A,johnsan02,Anthony Johnson,2008,2.0,12493,recorded NBA season
+C0334000B73,outgoing,PB6B85,armstda01,Darrell Armstrong,2007,3.2,12821,recorded NBA season
+C0334000B73,outgoing,PB6B85,armstda01,Darrell Armstrong,2008,0.3,12233,recorded NBA season
+C0334000B73,outgoing,P6CA48,poweljo01,Josh Powell,2007,0.3,13183,recorded NBA season
+C0334000B73,outgoing,P6CA48,poweljo01,Josh Powell,2008,1.1,12644,recorded NBA season
+C0334000B73,outgoing,P78BC8,marshra01,Rawle Marshall,2007,0.0,13098,recorded NBA season
+C0334000B73,outgoing,P78BC8,marshra01,Rawle Marshall,2008,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C8BE8BD70BF,incoming,PB6B85,armstda01,Darrell Armstrong,2007,3.2,12821,recorded NBA season
+C8BE8BD70BF,incoming,PB6B85,armstda01,Darrell Armstrong,2008,0.3,12233,recorded NBA season
+C8BE8BD70BF,incoming,P6CA48,poweljo01,Josh Powell,2007,0.3,13183,recorded NBA season
+C8BE8BD70BF,incoming,P6CA48,poweljo01,Josh Powell,2008,1.1,12644,recorded NBA season
+C8BE8BD70BF,incoming,P78BC8,marshra01,Rawle Marshall,2007,0.0,13098,recorded NBA season
+C8BE8BD70BF,incoming,P78BC8,marshra01,Rawle Marshall,2008,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C8BE8BD70BF,outgoing,PB102A,johnsan02,Anthony Johnson,2007,1.2,13050,recorded NBA season
+C8BE8BD70BF,outgoing,PB102A,johnsan02,Anthony Johnson,2008,2.0,12493,recorded NBA season
+CACDDBCE3C4,incoming,P344CB,vanexni01,Nick Van Exel,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CACDDBCE3C4,incoming,P344CB,vanexni01,Nick Van Exel,2008,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CACDDBCE3C4,outgoing,PB6B85,armstda01,Darrell Armstrong,2007,3.2,12821,recorded NBA season
+CACDDBCE3C4,outgoing,PB6B85,armstda01,Darrell Armstrong,2008,0.3,12233,recorded NBA season
+CACDDBCE3C4,outgoing,P6CA48,poweljo01,Josh Powell,2007,0.3,13183,recorded NBA season
+CACDDBCE3C4,outgoing,P6CA48,poweljo01,Josh Powell,2008,1.1,12644,recorded NBA season
+CACDDBCE3C4,outgoing,P78BC8,marshra01,Rawle Marshall,2007,0.0,13098,recorded NBA season
+CACDDBCE3C4,outgoing,P78BC8,marshra01,Rawle Marshall,2008,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C5CC333C582,incoming,PB6B85,armstda01,Darrell Armstrong,2007,3.2,12821,recorded NBA season
+C5CC333C582,incoming,PB6B85,armstda01,Darrell Armstrong,2008,0.3,12233,recorded NBA season
+C5CC333C582,incoming,P6CA48,poweljo01,Josh Powell,2007,0.3,13183,recorded NBA season
+C5CC333C582,incoming,P6CA48,poweljo01,Josh Powell,2008,1.1,12644,recorded NBA season
+C5CC333C582,incoming,P78BC8,marshra01,Rawle Marshall,2007,0.0,13098,recorded NBA season
+C5CC333C582,incoming,P78BC8,marshra01,Rawle Marshall,2008,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C5CC333C582,outgoing,P344CB,vanexni01,Nick Van Exel,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C5CC333C582,outgoing,P344CB,vanexni01,Nick Van Exel,2008,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC7FFDB9FD7,incoming,PEF8BB,woodal01,Al Wood,1987,1.0,23214,recorded NBA season
+CC7FFDB9FD7,incoming,PEF8BB,woodal01,Al Wood,1988,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC7FFDB9FD7,outgoing,P69DEB,ellisda01,Dale Ellis,1987,9.3,22940,recorded NBA season
+CC7FFDB9FD7,outgoing,P69DEB,ellisda01,Dale Ellis,1988,9.0,22520,recorded NBA season
+CEB76F72B1B,incoming,P69DEB,ellisda01,Dale Ellis,1987,9.3,22940,recorded NBA season
+CEB76F72B1B,incoming,P69DEB,ellisda01,Dale Ellis,1988,9.0,22520,recorded NBA season
+CEB76F72B1B,outgoing,PEF8BB,woodal01,Al Wood,1987,1.0,23214,recorded NBA season
+CEB76F72B1B,outgoing,PEF8BB,woodal01,Al Wood,1988,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6376A77714,incoming,P81E1E,brewero01,Ron Brewer,1987,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6376A77714,incoming,P81E1E,brewero01,Ron Brewer,1988,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6376A77714,outgoing,P69DEB,ellisda01,Dale Ellis,1987,9.3,22940,recorded NBA season
+C6376A77714,outgoing,P69DEB,ellisda01,Dale Ellis,1988,9.0,22520,recorded NBA season
+C681846190D,incoming,P69DEB,ellisda01,Dale Ellis,1987,9.3,22940,recorded NBA season
+C681846190D,incoming,P69DEB,ellisda01,Dale Ellis,1988,9.0,22520,recorded NBA season
+C681846190D,outgoing,P81E1E,brewero01,Ron Brewer,1987,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C681846190D,outgoing,P81E1E,brewero01,Ron Brewer,1988,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CDF00D96F46,incoming,P69F5F,fishede01,Derek Fisher,2007,3.9,12947,recorded NBA season
+CDF00D96F46,incoming,P69F5F,fishede01,Derek Fisher,2008,5.7,12378,recorded NBA season
+CDF00D96F46,outgoing,PFDB2F,brownde02,Devin Brown,2007,3.5,12869,recorded NBA season
+CDF00D96F46,outgoing,PFDB2F,brownde02,Devin Brown,2008,2.4,12284,recorded NBA season
+CDF00D96F46,outgoing,P986DD,mcleoke01,Keith McLeod,2007,0.8,13114,recorded NBA season
+CDF00D96F46,outgoing,P986DD,mcleoke01,Keith McLeod,2008,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CDF00D96F46,outgoing,P1E98F,owensan01,Andre Owens,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CDF00D96F46,outgoing,P1E98F,owensan01,Andre Owens,2008,0.4,12622,recorded NBA season
+C5BA9A940B1,incoming,PFDB2F,brownde02,Devin Brown,2007,3.5,12869,recorded NBA season
+C5BA9A940B1,incoming,PFDB2F,brownde02,Devin Brown,2008,2.4,12284,recorded NBA season
+C5BA9A940B1,incoming,P986DD,mcleoke01,Keith McLeod,2007,0.8,13114,recorded NBA season
+C5BA9A940B1,incoming,P986DD,mcleoke01,Keith McLeod,2008,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C5BA9A940B1,incoming,P1E98F,owensan01,Andre Owens,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C5BA9A940B1,incoming,P1E98F,owensan01,Andre Owens,2008,0.4,12622,recorded NBA season
+C5BA9A940B1,outgoing,P69F5F,fishede01,Derek Fisher,2007,3.9,12947,recorded NBA season
+C5BA9A940B1,outgoing,P69F5F,fishede01,Derek Fisher,2008,5.7,12378,recorded NBA season
+CE8358C36AD,incoming,PB7A2D,atkinch01,Chucky Atkins,2007,4.9,12825,recorded NBA season
+CE8358C36AD,incoming,PB7A2D,atkinch01,Chucky Atkins,2008,0.3,12237,recorded NBA season
+CE8358C36AD,outgoing,PFDB2F,brownde02,Devin Brown,2007,3.5,12869,recorded NBA season
+CE8358C36AD,outgoing,PFDB2F,brownde02,Devin Brown,2008,2.4,12284,recorded NBA season
+CE8358C36AD,outgoing,P986DD,mcleoke01,Keith McLeod,2007,0.8,13114,recorded NBA season
+CE8358C36AD,outgoing,P986DD,mcleoke01,Keith McLeod,2008,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CE8358C36AD,outgoing,P1E98F,owensan01,Andre Owens,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CE8358C36AD,outgoing,P1E98F,owensan01,Andre Owens,2008,0.4,12622,recorded NBA season
+CE52C2FFDFE,incoming,PFDB2F,brownde02,Devin Brown,2007,3.5,12869,recorded NBA season
+CE52C2FFDFE,incoming,PFDB2F,brownde02,Devin Brown,2008,2.4,12284,recorded NBA season
+CE52C2FFDFE,incoming,P986DD,mcleoke01,Keith McLeod,2007,0.8,13114,recorded NBA season
+CE52C2FFDFE,incoming,P986DD,mcleoke01,Keith McLeod,2008,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CE52C2FFDFE,incoming,P1E98F,owensan01,Andre Owens,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CE52C2FFDFE,incoming,P1E98F,owensan01,Andre Owens,2008,0.4,12622,recorded NBA season
+CE52C2FFDFE,outgoing,PB7A2D,atkinch01,Chucky Atkins,2007,4.9,12825,recorded NBA season
+CE52C2FFDFE,outgoing,PB7A2D,atkinch01,Chucky Atkins,2008,0.3,12237,recorded NBA season
+CA91DA34D8F,incoming,P7AF39,davisda01,Dale Davis,2001,6.6,16152,recorded NBA season
+CA91DA34D8F,incoming,P7AF39,davisda01,Dale Davis,2002,8.5,15657,recorded NBA season
+CA91DA34D8F,outgoing,PABB45,onealje01,Jermaine O'Neal,2001,6.4,16406,recorded NBA season
+CA91DA34D8F,outgoing,PABB45,onealje01,Jermaine O'Neal,2002,6.4,15882,recorded NBA season
+CA91DA34D8F,outgoing,PBF86F,kleinjo01,Joe Kleine,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CA91DA34D8F,outgoing,PBF86F,kleinjo01,Joe Kleine,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CE3EA46ABD0,incoming,PABB45,onealje01,Jermaine O'Neal,2001,6.4,16406,recorded NBA season
+CE3EA46ABD0,incoming,PABB45,onealje01,Jermaine O'Neal,2002,6.4,15882,recorded NBA season
+CE3EA46ABD0,incoming,PBF86F,kleinjo01,Joe Kleine,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CE3EA46ABD0,incoming,PBF86F,kleinjo01,Joe Kleine,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CE3EA46ABD0,outgoing,P7AF39,davisda01,Dale Davis,2001,6.6,16152,recorded NBA season
+CE3EA46ABD0,outgoing,P7AF39,davisda01,Dale Davis,2002,8.5,15657,recorded NBA season
+C46CFD6F291,incoming,P86441,geigema01,Matt Geiger,2001,0.7,16208,recorded NBA season
+C46CFD6F291,incoming,P86441,geigema01,Matt Geiger,2002,-0.1,15707,recorded NBA season
+C46CFD6F291,outgoing,PABB45,onealje01,Jermaine O'Neal,2001,6.4,16406,recorded NBA season
+C46CFD6F291,outgoing,PABB45,onealje01,Jermaine O'Neal,2002,6.4,15882,recorded NBA season
+C46CFD6F291,outgoing,PBF86F,kleinjo01,Joe Kleine,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C46CFD6F291,outgoing,PBF86F,kleinjo01,Joe Kleine,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CFECD5A0658,incoming,PABB45,onealje01,Jermaine O'Neal,2001,6.4,16406,recorded NBA season
+CFECD5A0658,incoming,PABB45,onealje01,Jermaine O'Neal,2002,6.4,15882,recorded NBA season
+CFECD5A0658,incoming,PBF86F,kleinjo01,Joe Kleine,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CFECD5A0658,incoming,PBF86F,kleinjo01,Joe Kleine,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CFECD5A0658,outgoing,P86441,geigema01,Matt Geiger,2001,0.7,16208,recorded NBA season
+CFECD5A0658,outgoing,P86441,geigema01,Matt Geiger,2002,-0.1,15707,recorded NBA season
+C391362FEBE,incoming,P9D225,kiddja01,Jason Kidd,2002,8.9,15788,recorded NBA season
+C391362FEBE,incoming,P9D225,kiddja01,Jason Kidd,2003,11.3,15291,recorded NBA season
+C391362FEBE,incoming,P2E40F,dudlech02,Chris Dudley,2002,0.3,15676,recorded NBA season
+C391362FEBE,incoming,P2E40F,dudlech02,Chris Dudley,2003,0.0,15176,recorded NBA season
+C391362FEBE,outgoing,PD1570,marbust01,Stephon Marbury,2002,7.1,15818,recorded NBA season
+C391362FEBE,outgoing,PD1570,marbust01,Stephon Marbury,2003,9.6,15318,recorded NBA season
+C391362FEBE,outgoing,P58D31,newmajo01,Johnny Newman,2002,0.9,15871,recorded NBA season
+C391362FEBE,outgoing,P58D31,newmajo01,Johnny Newman,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C391362FEBE,outgoing,P42144,samakso01,Soumaila Samake,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C391362FEBE,outgoing,P42144,samakso01,Soumaila Samake,2003,0.2,15435,recorded NBA season
+C0FEBB7669E,incoming,PD1570,marbust01,Stephon Marbury,2002,7.1,15818,recorded NBA season
+C0FEBB7669E,incoming,PD1570,marbust01,Stephon Marbury,2003,9.6,15318,recorded NBA season
+C0FEBB7669E,incoming,P58D31,newmajo01,Johnny Newman,2002,0.9,15871,recorded NBA season
+C0FEBB7669E,incoming,P58D31,newmajo01,Johnny Newman,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C0FEBB7669E,incoming,P42144,samakso01,Soumaila Samake,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C0FEBB7669E,incoming,P42144,samakso01,Soumaila Samake,2003,0.2,15435,recorded NBA season
+C0FEBB7669E,outgoing,P9D225,kiddja01,Jason Kidd,2002,8.9,15788,recorded NBA season
+C0FEBB7669E,outgoing,P9D225,kiddja01,Jason Kidd,2003,11.3,15291,recorded NBA season
+C0FEBB7669E,outgoing,P2E40F,dudlech02,Chris Dudley,2002,0.3,15676,recorded NBA season
+C0FEBB7669E,outgoing,P2E40F,dudlech02,Chris Dudley,2003,0.0,15176,recorded NBA season
+C4DE997E0B2,incoming,P35AB9,snower01,Eric Snow,2002,5.5,15968,recorded NBA season
+C4DE997E0B2,incoming,P35AB9,snower01,Eric Snow,2003,8.4,15454,recorded NBA season
+C4DE997E0B2,incoming,P2E40F,dudlech02,Chris Dudley,2002,0.3,15676,recorded NBA season
+C4DE997E0B2,incoming,P2E40F,dudlech02,Chris Dudley,2003,0.0,15176,recorded NBA season
+C4DE997E0B2,outgoing,PD1570,marbust01,Stephon Marbury,2002,7.1,15818,recorded NBA season
+C4DE997E0B2,outgoing,PD1570,marbust01,Stephon Marbury,2003,9.6,15318,recorded NBA season
+C4DE997E0B2,outgoing,P58D31,newmajo01,Johnny Newman,2002,0.9,15871,recorded NBA season
+C4DE997E0B2,outgoing,P58D31,newmajo01,Johnny Newman,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C4DE997E0B2,outgoing,P42144,samakso01,Soumaila Samake,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C4DE997E0B2,outgoing,P42144,samakso01,Soumaila Samake,2003,0.2,15435,recorded NBA season
+C73228A3162,incoming,PD1570,marbust01,Stephon Marbury,2002,7.1,15818,recorded NBA season
+C73228A3162,incoming,PD1570,marbust01,Stephon Marbury,2003,9.6,15318,recorded NBA season
+C73228A3162,incoming,P58D31,newmajo01,Johnny Newman,2002,0.9,15871,recorded NBA season
+C73228A3162,incoming,P58D31,newmajo01,Johnny Newman,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C73228A3162,incoming,P42144,samakso01,Soumaila Samake,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C73228A3162,incoming,P42144,samakso01,Soumaila Samake,2003,0.2,15435,recorded NBA season
+C73228A3162,outgoing,P35AB9,snower01,Eric Snow,2002,5.5,15968,recorded NBA season
+C73228A3162,outgoing,P35AB9,snower01,Eric Snow,2003,8.4,15454,recorded NBA season
+C73228A3162,outgoing,P2E40F,dudlech02,Chris Dudley,2002,0.3,15676,recorded NBA season
+C73228A3162,outgoing,P2E40F,dudlech02,Chris Dudley,2003,0.0,15176,recorded NBA season
+C5DCF33D7AE,incoming,P2CEA2,brownke01,Kedrick Brown,2005,0.1,13962,recorded NBA season
+C5DCF33D7AE,incoming,P2CEA2,brownke01,Kedrick Brown,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C5DCF33D7AE,incoming,P4F26C,ollieke01,Kevin Ollie,2005,0.1,14272,recorded NBA season
+C5DCF33D7AE,incoming,P4F26C,ollieke01,Kevin Ollie,2006,1.1,13694,recorded NBA season
+C5DCF33D7AE,outgoing,PD908D,snower01,Eric Snow,2005,1.9,14360,recorded NBA season
+C5DCF33D7AE,outgoing,PD908D,snower01,Eric Snow,2006,2.1,13781,recorded NBA season
+C418CCC7D9B,incoming,PD908D,snower01,Eric Snow,2005,1.9,14360,recorded NBA season
+C418CCC7D9B,incoming,PD908D,snower01,Eric Snow,2006,2.1,13781,recorded NBA season
+C418CCC7D9B,outgoing,P2CEA2,brownke01,Kedrick Brown,2005,0.1,13962,recorded NBA season
+C418CCC7D9B,outgoing,P2CEA2,brownke01,Kedrick Brown,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C418CCC7D9B,outgoing,P4F26C,ollieke01,Kevin Ollie,2005,0.1,14272,recorded NBA season
+C418CCC7D9B,outgoing,P4F26C,ollieke01,Kevin Ollie,2006,1.1,13694,recorded NBA season
+CC6216ED881,incoming,P2CEA2,brownke01,Kedrick Brown,2005,0.1,13962,recorded NBA season
+CC6216ED881,incoming,P2CEA2,brownke01,Kedrick Brown,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC6216ED881,incoming,P4F26C,ollieke01,Kevin Ollie,2005,0.1,14272,recorded NBA season
+CC6216ED881,incoming,P4F26C,ollieke01,Kevin Ollie,2006,1.1,13694,recorded NBA season
+CC6216ED881,outgoing,PC927B,besttr01,Travis Best,2005,2.5,13933,recorded NBA season
+CC6216ED881,outgoing,PC927B,besttr01,Travis Best,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CF114BC6FB9,incoming,PC927B,besttr01,Travis Best,2005,2.5,13933,recorded NBA season
+CF114BC6FB9,incoming,PC927B,besttr01,Travis Best,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CF114BC6FB9,outgoing,P2CEA2,brownke01,Kedrick Brown,2005,0.1,13962,recorded NBA season
+CF114BC6FB9,outgoing,P2CEA2,brownke01,Kedrick Brown,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CF114BC6FB9,outgoing,P4F26C,ollieke01,Kevin Ollie,2005,0.1,14272,recorded NBA season
+CF114BC6FB9,outgoing,P4F26C,ollieke01,Kevin Ollie,2006,1.1,13694,recorded NBA season
+C5CD1561866,incoming,P31114,askewvi01,Vincent Askew,1997,1.5,18141,recorded NBA season
+C5CD1561866,incoming,P31114,askewvi01,Vincent Askew,1998,0.2,17596,recorded NBA season
+C5CD1561866,outgoing,PCF883,grahagr01,Greg Graham,1997,0.3,18308,recorded NBA season
+C5CD1561866,outgoing,PCF883,grahagr01,Greg Graham,1998,-0.1,17753,recorded NBA season
+C276E6FA202,incoming,PCF883,grahagr01,Greg Graham,1997,0.3,18308,recorded NBA season
+C276E6FA202,incoming,PCF883,grahagr01,Greg Graham,1998,-0.1,17753,recorded NBA season
+C276E6FA202,outgoing,P31114,askewvi01,Vincent Askew,1997,1.5,18141,recorded NBA season
+C276E6FA202,outgoing,P31114,askewvi01,Vincent Askew,1998,0.2,17596,recorded NBA season
+C5DA9DBB33F,incoming,P6F19F,wingada01,David Wingate,1997,1.7,18687,recorded NBA season
+C5DA9DBB33F,incoming,P6F19F,wingada01,David Wingate,1998,0.3,18115,recorded NBA season
+C5DA9DBB33F,outgoing,PCF883,grahagr01,Greg Graham,1997,0.3,18308,recorded NBA season
+C5DA9DBB33F,outgoing,PCF883,grahagr01,Greg Graham,1998,-0.1,17753,recorded NBA season
+C76BBDF6A37,incoming,PCF883,grahagr01,Greg Graham,1997,0.3,18308,recorded NBA season
+C76BBDF6A37,incoming,PCF883,grahagr01,Greg Graham,1998,-0.1,17753,recorded NBA season
+C76BBDF6A37,outgoing,P6F19F,wingada01,David Wingate,1997,1.7,18687,recorded NBA season
+C76BBDF6A37,outgoing,P6F19F,wingada01,David Wingate,1998,0.3,18115,recorded NBA season
+CE280111571,incoming,P5B4D5,brownpj01,P.J. Brown,2007,2.3,12872,recorded NBA season
+CE280111571,incoming,P5B4D5,brownpj01,P.J. Brown,2008,0.5,12288,recorded NBA season
+CE280111571,incoming,P0BD05,smithjr01,J.R. Smith,2007,3.7,13236,recorded NBA season
+CE280111571,incoming,P0BD05,smithjr01,J.R. Smith,2008,3.7,12694,recorded NBA season
+CE280111571,outgoing,P828A7,chandty01,Tyson Chandler,2007,7.9,12890,recorded NBA season
+CE280111571,outgoing,P828A7,chandty01,Tyson Chandler,2008,10.0,12307,recorded NBA season
+C504C0F96A0,incoming,P828A7,chandty01,Tyson Chandler,2007,7.9,12890,recorded NBA season
+C504C0F96A0,incoming,P828A7,chandty01,Tyson Chandler,2008,10.0,12307,recorded NBA season
+C504C0F96A0,outgoing,P5B4D5,brownpj01,P.J. Brown,2007,2.3,12872,recorded NBA season
+C504C0F96A0,outgoing,P5B4D5,brownpj01,P.J. Brown,2008,0.5,12288,recorded NBA season
+C504C0F96A0,outgoing,P0BD05,smithjr01,J.R. Smith,2007,3.7,13236,recorded NBA season
+C504C0F96A0,outgoing,P0BD05,smithjr01,J.R. Smith,2008,3.7,12694,recorded NBA season
+CADCB2FDFDE,incoming,P5B4D5,brownpj01,P.J. Brown,2007,2.3,12872,recorded NBA season
+CADCB2FDFDE,incoming,P5B4D5,brownpj01,P.J. Brown,2008,0.5,12288,recorded NBA season
+CADCB2FDFDE,incoming,P0BD05,smithjr01,J.R. Smith,2007,3.7,13236,recorded NBA season
+CADCB2FDFDE,incoming,P0BD05,smithjr01,J.R. Smith,2008,3.7,12694,recorded NBA season
+CADCB2FDFDE,outgoing,P280C3,mihmch01,Chris Mihm,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CADCB2FDFDE,outgoing,P280C3,mihmch01,Chris Mihm,2008,0.0,12572,recorded NBA season
+C6C31AD192C,incoming,P280C3,mihmch01,Chris Mihm,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6C31AD192C,incoming,P280C3,mihmch01,Chris Mihm,2008,0.0,12572,recorded NBA season
+C6C31AD192C,outgoing,P5B4D5,brownpj01,P.J. Brown,2007,2.3,12872,recorded NBA season
+C6C31AD192C,outgoing,P5B4D5,brownpj01,P.J. Brown,2008,0.5,12288,recorded NBA season
+C6C31AD192C,outgoing,P0BD05,smithjr01,J.R. Smith,2007,3.7,13236,recorded NBA season
+C6C31AD192C,outgoing,P0BD05,smithjr01,J.R. Smith,2008,3.7,12694,recorded NBA season
+CE8DF21E9E8,incoming,P6FC74,croshau01,Austin Croshere,2007,1.3,12903,recorded NBA season
+CE8DF21E9E8,incoming,P6FC74,croshau01,Austin Croshere,2008,1.1,12325,recorded NBA season
+CE8DF21E9E8,outgoing,P79A98,daniema01,Marquis Daniels,2007,0.6,12908,recorded NBA season
+CE8DF21E9E8,outgoing,P79A98,daniema01,Marquis Daniels,2008,0.9,12330,recorded NBA season
+C605EE3AB40,incoming,P79A98,daniema01,Marquis Daniels,2007,0.6,12908,recorded NBA season
+C605EE3AB40,incoming,P79A98,daniema01,Marquis Daniels,2008,0.9,12330,recorded NBA season
+C605EE3AB40,outgoing,P6FC74,croshau01,Austin Croshere,2007,1.3,12903,recorded NBA season
+C605EE3AB40,outgoing,P6FC74,croshau01,Austin Croshere,2008,1.1,12325,recorded NBA season
+CF2F89FBD63,incoming,P6FC74,croshau01,Austin Croshere,2007,1.3,12903,recorded NBA season
+CF2F89FBD63,incoming,P6FC74,croshau01,Austin Croshere,2008,1.1,12325,recorded NBA season
+CF2F89FBD63,outgoing,P5B5C9,hughela01,Larry Hughes,2007,3.9,13016,recorded NBA season
+CF2F89FBD63,outgoing,P5B5C9,hughela01,Larry Hughes,2008,1.8,12463,recorded NBA season
+C121F4D60E1,incoming,P5B5C9,hughela01,Larry Hughes,2007,3.9,13016,recorded NBA season
+C121F4D60E1,incoming,P5B5C9,hughela01,Larry Hughes,2008,1.8,12463,recorded NBA season
+C121F4D60E1,outgoing,P6FC74,croshau01,Austin Croshere,2007,1.3,12903,recorded NBA season
+C121F4D60E1,outgoing,P6FC74,croshau01,Austin Croshere,2008,1.1,12325,recorded NBA season
+CEFC13970CB,incoming,P12D05,chrisdo01,Doug Christie,2001,8.7,16122,recorded NBA season
+CEFC13970CB,incoming,P12D05,chrisdo01,Doug Christie,2002,8.6,15632,recorded NBA season
+CEFC13970CB,outgoing,P967B9,willico02,Corliss Williamson,2001,3.2,16554,recorded NBA season
+CEFC13970CB,outgoing,P967B9,willico02,Corliss Williamson,2002,5.1,16024,recorded NBA season
+CF102BE162A,incoming,P967B9,willico02,Corliss Williamson,2001,3.2,16554,recorded NBA season
+CF102BE162A,incoming,P967B9,willico02,Corliss Williamson,2002,5.1,16024,recorded NBA season
+CF102BE162A,outgoing,P12D05,chrisdo01,Doug Christie,2001,8.7,16122,recorded NBA season
+CF102BE162A,outgoing,P12D05,chrisdo01,Doug Christie,2002,8.6,15632,recorded NBA season
+C20DF2531D8,incoming,P57BA1,anderni01,Nick Anderson,2001,0.0,16048,recorded NBA season
+C20DF2531D8,incoming,P57BA1,anderni01,Nick Anderson,2002,-0.4,15549,recorded NBA season
+C20DF2531D8,outgoing,P967B9,willico02,Corliss Williamson,2001,3.2,16554,recorded NBA season
+C20DF2531D8,outgoing,P967B9,willico02,Corliss Williamson,2002,5.1,16024,recorded NBA season
+C5A19E65680,incoming,P967B9,willico02,Corliss Williamson,2001,3.2,16554,recorded NBA season
+C5A19E65680,incoming,P967B9,willico02,Corliss Williamson,2002,5.1,16024,recorded NBA season
+C5A19E65680,outgoing,P57BA1,anderni01,Nick Anderson,2001,0.0,16048,recorded NBA season
+C5A19E65680,outgoing,P57BA1,anderni01,Nick Anderson,2002,-0.4,15549,recorded NBA season
+C6A6B594CA4,incoming,PBB64F,barbole01,Leandro Barbosa,2011,1.5,10467,recorded NBA season
+C6A6B594CA4,incoming,PBB64F,barbole01,Leandro Barbosa,2012,1.7,9900,recorded NBA season
+C6A6B594CA4,incoming,P52DFD,jonesdw02,Dwayne Jones,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6A6B594CA4,incoming,P52DFD,jonesdw02,Dwayne Jones,2012,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6A6B594CA4,outgoing,PE3FD3,turkohe01,Hedo Türkoğlu,2011,6.8,10980,recorded NBA season
+C6A6B594CA4,outgoing,PE3FD3,turkohe01,Hedo Türkoğlu,2012,2.1,10358,recorded NBA season
+C8BE95A48CF,incoming,PE3FD3,turkohe01,Hedo Türkoğlu,2011,6.8,10980,recorded NBA season
+C8BE95A48CF,incoming,PE3FD3,turkohe01,Hedo Türkoğlu,2012,2.1,10358,recorded NBA season
+C8BE95A48CF,outgoing,PBB64F,barbole01,Leandro Barbosa,2011,1.5,10467,recorded NBA season
+C8BE95A48CF,outgoing,PBB64F,barbole01,Leandro Barbosa,2012,1.7,9900,recorded NBA season
+C8BE95A48CF,outgoing,P52DFD,jonesdw02,Dwayne Jones,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C8BE95A48CF,outgoing,P52DFD,jonesdw02,Dwayne Jones,2012,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C8537F8AB27,incoming,PBB64F,barbole01,Leandro Barbosa,2011,1.5,10467,recorded NBA season
+C8537F8AB27,incoming,PBB64F,barbole01,Leandro Barbosa,2012,1.7,9900,recorded NBA season
+C8537F8AB27,incoming,P52DFD,jonesdw02,Dwayne Jones,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C8537F8AB27,incoming,P52DFD,jonesdw02,Dwayne Jones,2012,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C8537F8AB27,outgoing,P802D0,davisri01,Ricky Davis,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C8537F8AB27,outgoing,P802D0,davisri01,Ricky Davis,2012,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C67D6386575,incoming,P802D0,davisri01,Ricky Davis,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C67D6386575,incoming,P802D0,davisri01,Ricky Davis,2012,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C67D6386575,outgoing,PBB64F,barbole01,Leandro Barbosa,2011,1.5,10467,recorded NBA season
+C67D6386575,outgoing,PBB64F,barbole01,Leandro Barbosa,2012,1.7,9900,recorded NBA season
+C67D6386575,outgoing,P52DFD,jonesdw02,Dwayne Jones,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C67D6386575,outgoing,P52DFD,jonesdw02,Dwayne Jones,2012,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C850ABE54B5,incoming,P22E7A,richaqu01,Quentin Richardson,2010,5.8,11505,recorded NBA season
+C850ABE54B5,incoming,P22E7A,richaqu01,Quentin Richardson,2011,1.3,10909,recorded NBA season
+C850ABE54B5,outgoing,PCB437,blounma01,Mark Blount,2010,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C850ABE54B5,outgoing,PCB437,blounma01,Mark Blount,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C70F99D3E29,incoming,PCB437,blounma01,Mark Blount,2010,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C70F99D3E29,incoming,PCB437,blounma01,Mark Blount,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C70F99D3E29,outgoing,P22E7A,richaqu01,Quentin Richardson,2010,5.8,11505,recorded NBA season
+C70F99D3E29,outgoing,P22E7A,richaqu01,Quentin Richardson,2011,1.3,10909,recorded NBA season
+CB05AB2EEB4,incoming,P40670,brownde02,Devin Brown,2010,0.4,11127,recorded NBA season
+CB05AB2EEB4,incoming,P40670,brownde02,Devin Brown,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CB05AB2EEB4,outgoing,PCB437,blounma01,Mark Blount,2010,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CB05AB2EEB4,outgoing,PCB437,blounma01,Mark Blount,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6A51C52102,incoming,PCB437,blounma01,Mark Blount,2010,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6A51C52102,incoming,PCB437,blounma01,Mark Blount,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6A51C52102,outgoing,P40670,brownde02,Devin Brown,2010,0.4,11127,recorded NBA season
+C6A51C52102,outgoing,P40670,brownde02,Devin Brown,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6CD67CDC52,incoming,PA3EF5,collida01,Darren Collison,2013,5.6,9399,recorded NBA season
+C6CD67CDC52,incoming,PA3EF5,collida01,Darren Collison,2014,5.9,8818,recorded NBA season
+C6CD67CDC52,incoming,P96595,jonesda02,Dahntay Jones,2013,0.6,9575,recorded NBA season
+C6CD67CDC52,incoming,P96595,jonesda02,Dahntay Jones,2014,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6CD67CDC52,outgoing,PC1869,mahinia01,Ian Mahinmi,2013,2.3,9632,recorded NBA season
+C6CD67CDC52,outgoing,PC1869,mahinia01,Ian Mahinmi,2014,3.3,9046,recorded NBA season
+C2FDC0C1C1D,incoming,PC1869,mahinia01,Ian Mahinmi,2013,2.3,9632,recorded NBA season
+C2FDC0C1C1D,incoming,PC1869,mahinia01,Ian Mahinmi,2014,3.3,9046,recorded NBA season
+C2FDC0C1C1D,outgoing,PA3EF5,collida01,Darren Collison,2013,5.6,9399,recorded NBA season
+C2FDC0C1C1D,outgoing,PA3EF5,collida01,Darren Collison,2014,5.9,8818,recorded NBA season
+C2FDC0C1C1D,outgoing,P96595,jonesda02,Dahntay Jones,2013,0.6,9575,recorded NBA season
+C2FDC0C1C1D,outgoing,P96595,jonesda02,Dahntay Jones,2014,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CB232ADDB71,incoming,P3930C,feltora01,Raymond Felton,2013,4.2,9461,recorded NBA season
+CB232ADDB71,incoming,P3930C,feltora01,Raymond Felton,2014,2.2,8889,recorded NBA season
+CB232ADDB71,incoming,P96595,jonesda02,Dahntay Jones,2013,0.6,9575,recorded NBA season
+CB232ADDB71,incoming,P96595,jonesda02,Dahntay Jones,2014,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CB232ADDB71,outgoing,PC1869,mahinia01,Ian Mahinmi,2013,2.3,9632,recorded NBA season
+CB232ADDB71,outgoing,PC1869,mahinia01,Ian Mahinmi,2014,3.3,9046,recorded NBA season
+CA077CE45B9,incoming,PC1869,mahinia01,Ian Mahinmi,2013,2.3,9632,recorded NBA season
+CA077CE45B9,incoming,PC1869,mahinia01,Ian Mahinmi,2014,3.3,9046,recorded NBA season
+CA077CE45B9,outgoing,P3930C,feltora01,Raymond Felton,2013,4.2,9461,recorded NBA season
+CA077CE45B9,outgoing,P3930C,feltora01,Raymond Felton,2014,2.2,8889,recorded NBA season
+CA077CE45B9,outgoing,P96595,jonesda02,Dahntay Jones,2013,0.6,9575,recorded NBA season
+CA077CE45B9,outgoing,P96595,jonesda02,Dahntay Jones,2014,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C907F28925C,incoming,PD9175,wallara01,Rasheed Wallace,1997,6.4,18651,recorded NBA season
+C907F28925C,incoming,PD9175,wallara01,Rasheed Wallace,1998,7.6,18074,recorded NBA season
+C907F28925C,incoming,P67975,butlemi02,Mitchell Butler,1997,0.6,18192,recorded NBA season
+C907F28925C,incoming,P67975,butlemi02,Mitchell Butler,1998,0.1,17647,recorded NBA season
+C907F28925C,outgoing,P76D96,stricro02,Rod Strickland,1997,8.8,18625,recorded NBA season
+C907F28925C,outgoing,P76D96,stricro02,Rod Strickland,1998,8.1,18035,recorded NBA season
+C907F28925C,outgoing,PC3B9A,grantha01,Harvey Grant,1997,2.7,18311,recorded NBA season
+C907F28925C,outgoing,PC3B9A,grantha01,Harvey Grant,1998,0.7,17756,recorded NBA season
+C93C191C667,incoming,P76D96,stricro02,Rod Strickland,1997,8.8,18625,recorded NBA season
+C93C191C667,incoming,P76D96,stricro02,Rod Strickland,1998,8.1,18035,recorded NBA season
+C93C191C667,incoming,PC3B9A,grantha01,Harvey Grant,1997,2.7,18311,recorded NBA season
+C93C191C667,incoming,PC3B9A,grantha01,Harvey Grant,1998,0.7,17756,recorded NBA season
+C93C191C667,outgoing,PD9175,wallara01,Rasheed Wallace,1997,6.4,18651,recorded NBA season
+C93C191C667,outgoing,PD9175,wallara01,Rasheed Wallace,1998,7.6,18074,recorded NBA season
+C93C191C667,outgoing,P67975,butlemi02,Mitchell Butler,1997,0.6,18192,recorded NBA season
+C93C191C667,outgoing,P67975,butlemi02,Mitchell Butler,1998,0.1,17647,recorded NBA season
+C20E606F272,incoming,PD9175,wallara01,Rasheed Wallace,1997,6.4,18651,recorded NBA season
+C20E606F272,incoming,PD9175,wallara01,Rasheed Wallace,1998,7.6,18074,recorded NBA season
+C20E606F272,incoming,P67975,butlemi02,Mitchell Butler,1997,0.6,18192,recorded NBA season
+C20E606F272,incoming,P67975,butlemi02,Mitchell Butler,1998,0.1,17647,recorded NBA season
+C20E606F272,outgoing,P1AF69,richapo01,Pooh Richardson,1997,1.0,18548,recorded NBA season
+C20E606F272,outgoing,P1AF69,richapo01,Pooh Richardson,1998,0.2,17953,recorded NBA season
+C20E606F272,outgoing,PC3B9A,grantha01,Harvey Grant,1997,2.7,18311,recorded NBA season
+C20E606F272,outgoing,PC3B9A,grantha01,Harvey Grant,1998,0.7,17756,recorded NBA season
+C543ADAD525,incoming,P1AF69,richapo01,Pooh Richardson,1997,1.0,18548,recorded NBA season
+C543ADAD525,incoming,P1AF69,richapo01,Pooh Richardson,1998,0.2,17953,recorded NBA season
+C543ADAD525,incoming,PC3B9A,grantha01,Harvey Grant,1997,2.7,18311,recorded NBA season
+C543ADAD525,incoming,PC3B9A,grantha01,Harvey Grant,1998,0.7,17756,recorded NBA season
+C543ADAD525,outgoing,PD9175,wallara01,Rasheed Wallace,1997,6.4,18651,recorded NBA season
+C543ADAD525,outgoing,PD9175,wallara01,Rasheed Wallace,1998,7.6,18074,recorded NBA season
+C543ADAD525,outgoing,P67975,butlemi02,Mitchell Butler,1997,0.6,18192,recorded NBA season
+C543ADAD525,outgoing,P67975,butlemi02,Mitchell Butler,1998,0.1,17647,recorded NBA season
+C6DC8EA4D1A,incoming,P1D940,oladivi01,Victor Oladipo,2018,8.2,6671,recorded NBA season
+C6DC8EA4D1A,incoming,P1D940,oladivi01,Victor Oladipo,2019,2.3,6008,recorded NBA season
+C6DC8EA4D1A,incoming,P0765D,sabondo01,Domantas Sabonis,2018,4.7,6742,recorded NBA season
+C6DC8EA4D1A,incoming,P0765D,sabondo01,Domantas Sabonis,2019,7.6,6068,recorded NBA season
+C6DC8EA4D1A,outgoing,PA0361,georgpa01,Paul George,2018,8.9,6411,recorded NBA season
+C6DC8EA4D1A,outgoing,PA0361,georgpa01,Paul George,2019,11.9,5733,recorded NBA season
+C970AFF8A40,incoming,PA0361,georgpa01,Paul George,2018,8.9,6411,recorded NBA season
+C970AFF8A40,incoming,PA0361,georgpa01,Paul George,2019,11.9,5733,recorded NBA season
+C970AFF8A40,outgoing,P1D940,oladivi01,Victor Oladipo,2018,8.2,6671,recorded NBA season
+C970AFF8A40,outgoing,P1D940,oladivi01,Victor Oladipo,2019,2.3,6008,recorded NBA season
+C970AFF8A40,outgoing,P0765D,sabondo01,Domantas Sabonis,2018,4.7,6742,recorded NBA season
+C970AFF8A40,outgoing,P0765D,sabondo01,Domantas Sabonis,2019,7.6,6068,recorded NBA season
+CB018597A8C,incoming,P1D940,oladivi01,Victor Oladipo,2018,8.2,6671,recorded NBA season
+CB018597A8C,incoming,P1D940,oladivi01,Victor Oladipo,2019,2.3,6008,recorded NBA season
+CB018597A8C,incoming,P0765D,sabondo01,Domantas Sabonis,2018,4.7,6742,recorded NBA season
+CB018597A8C,incoming,P0765D,sabondo01,Domantas Sabonis,2019,7.6,6068,recorded NBA season
+CB018597A8C,outgoing,P7EAA7,chandwi01,Wilson Chandler,2018,3.3,6314,recorded NBA season
+CB018597A8C,outgoing,P7EAA7,chandwi01,Wilson Chandler,2019,1.5,5621,recorded NBA season
+C61D8B21A6D,incoming,P7EAA7,chandwi01,Wilson Chandler,2018,3.3,6314,recorded NBA season
+C61D8B21A6D,incoming,P7EAA7,chandwi01,Wilson Chandler,2019,1.5,5621,recorded NBA season
+C61D8B21A6D,outgoing,P1D940,oladivi01,Victor Oladipo,2018,8.2,6671,recorded NBA season
+C61D8B21A6D,outgoing,P1D940,oladivi01,Victor Oladipo,2019,2.3,6008,recorded NBA season
+C61D8B21A6D,outgoing,P0765D,sabondo01,Domantas Sabonis,2018,4.7,6742,recorded NBA season
+C61D8B21A6D,outgoing,P0765D,sabondo01,Domantas Sabonis,2019,7.6,6068,recorded NBA season
+C6813193DE8,incoming,P0DA63,ollieke01,Kevin Ollie,2005,0.1,14272,recorded NBA season
+C6813193DE8,incoming,P0DA63,ollieke01,Kevin Ollie,2006,1.1,13694,recorded NBA season
+C6813193DE8,incoming,PB9E50,brownke01,Kedrick Brown,2005,0.1,13962,recorded NBA season
+C6813193DE8,incoming,PB9E50,brownke01,Kedrick Brown,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6813193DE8,outgoing,P6B012,snower01,Eric Snow,2005,1.9,14360,recorded NBA season
+C6813193DE8,outgoing,P6B012,snower01,Eric Snow,2006,2.1,13781,recorded NBA season
+C530E21EA25,incoming,P6B012,snower01,Eric Snow,2005,1.9,14360,recorded NBA season
+C530E21EA25,incoming,P6B012,snower01,Eric Snow,2006,2.1,13781,recorded NBA season
+C530E21EA25,outgoing,P0DA63,ollieke01,Kevin Ollie,2005,0.1,14272,recorded NBA season
+C530E21EA25,outgoing,P0DA63,ollieke01,Kevin Ollie,2006,1.1,13694,recorded NBA season
+C530E21EA25,outgoing,PB9E50,brownke01,Kedrick Brown,2005,0.1,13962,recorded NBA season
+C530E21EA25,outgoing,PB9E50,brownke01,Kedrick Brown,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C7D3318B9CD,incoming,P0DA63,ollieke01,Kevin Ollie,2005,0.1,14272,recorded NBA season
+C7D3318B9CD,incoming,P0DA63,ollieke01,Kevin Ollie,2006,1.1,13694,recorded NBA season
+C7D3318B9CD,incoming,PB9E50,brownke01,Kedrick Brown,2005,0.1,13962,recorded NBA season
+C7D3318B9CD,incoming,PB9E50,brownke01,Kedrick Brown,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C7D3318B9CD,outgoing,PBB6C4,besttr01,Travis Best,2005,2.5,13933,recorded NBA season
+C7D3318B9CD,outgoing,PBB6C4,besttr01,Travis Best,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C24530A673B,incoming,PBB6C4,besttr01,Travis Best,2005,2.5,13933,recorded NBA season
+C24530A673B,incoming,PBB6C4,besttr01,Travis Best,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C24530A673B,outgoing,P0DA63,ollieke01,Kevin Ollie,2005,0.1,14272,recorded NBA season
+C24530A673B,outgoing,P0DA63,ollieke01,Kevin Ollie,2006,1.1,13694,recorded NBA season
+C24530A673B,outgoing,PB9E50,brownke01,Kedrick Brown,2005,0.1,13962,recorded NBA season
+C24530A673B,outgoing,PB9E50,brownke01,Kedrick Brown,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C625768FEC0,incoming,P4E645,jonesed02,Eddie Jones,2001,7.9,16278,recorded NBA season
+C625768FEC0,incoming,P4E645,jonesed02,Eddie Jones,2002,10.5,15782,recorded NBA season
+C625768FEC0,incoming,P82072,masonan01,Anthony Mason,2001,11.6,16331,recorded NBA season
+C625768FEC0,incoming,P82072,masonan01,Anthony Mason,2002,6.4,15826,recorded NBA season
+C625768FEC0,incoming,PE8B86,davisri01,Ricky Davis,2001,0.2,16157,recorded NBA season
+C625768FEC0,incoming,PE8B86,davisri01,Ricky Davis,2002,2.8,15660,recorded NBA season
+C625768FEC0,incoming,P78672,ellisda01,Dale Ellis,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C625768FEC0,incoming,P78672,ellisda01,Dale Ellis,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C625768FEC0,outgoing,P8D0C7,mashbja01,Jamal Mashburn,2001,7.3,16330,recorded NBA season
+C625768FEC0,outgoing,P8D0C7,mashbja01,Jamal Mashburn,2002,3.4,15825,recorded NBA season
+C625768FEC0,outgoing,P2A2D6,brownpj01,P.J. Brown,2001,8.0,16093,recorded NBA season
+C625768FEC0,outgoing,P2A2D6,brownpj01,P.J. Brown,2002,8.2,15608,recorded NBA season
+C625768FEC0,outgoing,P0C7C5,thorpot01,Otis Thorpe,2001,1.0,16526,recorded NBA season
+C625768FEC0,outgoing,P0C7C5,thorpot01,Otis Thorpe,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C625768FEC0,outgoing,P72AF8,jamesti01,Tim James,2001,0.1,16268,recorded NBA season
+C625768FEC0,outgoing,P72AF8,jamesti01,Tim James,2002,-0.1,15767,recorded NBA season
+C625768FEC0,outgoing,PF503F,buforro01,Rodney Buford,2001,0.8,16102,recorded NBA season
+C625768FEC0,outgoing,PF503F,buforro01,Rodney Buford,2002,0.8,15618,recorded NBA season
+CC9FF1B71D5,incoming,P8D0C7,mashbja01,Jamal Mashburn,2001,7.3,16330,recorded NBA season
+CC9FF1B71D5,incoming,P8D0C7,mashbja01,Jamal Mashburn,2002,3.4,15825,recorded NBA season
+CC9FF1B71D5,incoming,P2A2D6,brownpj01,P.J. Brown,2001,8.0,16093,recorded NBA season
+CC9FF1B71D5,incoming,P2A2D6,brownpj01,P.J. Brown,2002,8.2,15608,recorded NBA season
+CC9FF1B71D5,incoming,P0C7C5,thorpot01,Otis Thorpe,2001,1.0,16526,recorded NBA season
+CC9FF1B71D5,incoming,P0C7C5,thorpot01,Otis Thorpe,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC9FF1B71D5,incoming,P72AF8,jamesti01,Tim James,2001,0.1,16268,recorded NBA season
+CC9FF1B71D5,incoming,P72AF8,jamesti01,Tim James,2002,-0.1,15767,recorded NBA season
+CC9FF1B71D5,incoming,PF503F,buforro01,Rodney Buford,2001,0.8,16102,recorded NBA season
+CC9FF1B71D5,incoming,PF503F,buforro01,Rodney Buford,2002,0.8,15618,recorded NBA season
+CC9FF1B71D5,outgoing,P4E645,jonesed02,Eddie Jones,2001,7.9,16278,recorded NBA season
+CC9FF1B71D5,outgoing,P4E645,jonesed02,Eddie Jones,2002,10.5,15782,recorded NBA season
+CC9FF1B71D5,outgoing,P82072,masonan01,Anthony Mason,2001,11.6,16331,recorded NBA season
+CC9FF1B71D5,outgoing,P82072,masonan01,Anthony Mason,2002,6.4,15826,recorded NBA season
+CC9FF1B71D5,outgoing,PE8B86,davisri01,Ricky Davis,2001,0.2,16157,recorded NBA season
+CC9FF1B71D5,outgoing,PE8B86,davisri01,Ricky Davis,2002,2.8,15660,recorded NBA season
+CC9FF1B71D5,outgoing,P78672,ellisda01,Dale Ellis,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC9FF1B71D5,outgoing,P78672,ellisda01,Dale Ellis,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C7037BF8DCE,incoming,P2CA81,hardaan01,Anfernee Hardaway,2001,0.4,16226,recorded NBA season
+C7037BF8DCE,incoming,P2CA81,hardaan01,Anfernee Hardaway,2002,2.9,15723,recorded NBA season
+C7037BF8DCE,incoming,P82072,masonan01,Anthony Mason,2001,11.6,16331,recorded NBA season
+C7037BF8DCE,incoming,P82072,masonan01,Anthony Mason,2002,6.4,15826,recorded NBA season
+C7037BF8DCE,incoming,PE8B86,davisri01,Ricky Davis,2001,0.2,16157,recorded NBA season
+C7037BF8DCE,incoming,PE8B86,davisri01,Ricky Davis,2002,2.8,15660,recorded NBA season
+C7037BF8DCE,incoming,P78672,ellisda01,Dale Ellis,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C7037BF8DCE,incoming,P78672,ellisda01,Dale Ellis,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C7037BF8DCE,outgoing,P8D0C7,mashbja01,Jamal Mashburn,2001,7.3,16330,recorded NBA season
+C7037BF8DCE,outgoing,P8D0C7,mashbja01,Jamal Mashburn,2002,3.4,15825,recorded NBA season
+C7037BF8DCE,outgoing,P2A2D6,brownpj01,P.J. Brown,2001,8.0,16093,recorded NBA season
+C7037BF8DCE,outgoing,P2A2D6,brownpj01,P.J. Brown,2002,8.2,15608,recorded NBA season
+C7037BF8DCE,outgoing,P0C7C5,thorpot01,Otis Thorpe,2001,1.0,16526,recorded NBA season
+C7037BF8DCE,outgoing,P0C7C5,thorpot01,Otis Thorpe,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C7037BF8DCE,outgoing,P72AF8,jamesti01,Tim James,2001,0.1,16268,recorded NBA season
+C7037BF8DCE,outgoing,P72AF8,jamesti01,Tim James,2002,-0.1,15767,recorded NBA season
+C7037BF8DCE,outgoing,PF503F,buforro01,Rodney Buford,2001,0.8,16102,recorded NBA season
+C7037BF8DCE,outgoing,PF503F,buforro01,Rodney Buford,2002,0.8,15618,recorded NBA season
+C38557E38BE,incoming,P8D0C7,mashbja01,Jamal Mashburn,2001,7.3,16330,recorded NBA season
+C38557E38BE,incoming,P8D0C7,mashbja01,Jamal Mashburn,2002,3.4,15825,recorded NBA season
+C38557E38BE,incoming,P2A2D6,brownpj01,P.J. Brown,2001,8.0,16093,recorded NBA season
+C38557E38BE,incoming,P2A2D6,brownpj01,P.J. Brown,2002,8.2,15608,recorded NBA season
+C38557E38BE,incoming,P0C7C5,thorpot01,Otis Thorpe,2001,1.0,16526,recorded NBA season
+C38557E38BE,incoming,P0C7C5,thorpot01,Otis Thorpe,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C38557E38BE,incoming,P72AF8,jamesti01,Tim James,2001,0.1,16268,recorded NBA season
+C38557E38BE,incoming,P72AF8,jamesti01,Tim James,2002,-0.1,15767,recorded NBA season
+C38557E38BE,incoming,PF503F,buforro01,Rodney Buford,2001,0.8,16102,recorded NBA season
+C38557E38BE,incoming,PF503F,buforro01,Rodney Buford,2002,0.8,15618,recorded NBA season
+C38557E38BE,outgoing,P2CA81,hardaan01,Anfernee Hardaway,2001,0.4,16226,recorded NBA season
+C38557E38BE,outgoing,P2CA81,hardaan01,Anfernee Hardaway,2002,2.9,15723,recorded NBA season
+C38557E38BE,outgoing,P82072,masonan01,Anthony Mason,2001,11.6,16331,recorded NBA season
+C38557E38BE,outgoing,P82072,masonan01,Anthony Mason,2002,6.4,15826,recorded NBA season
+C38557E38BE,outgoing,PE8B86,davisri01,Ricky Davis,2001,0.2,16157,recorded NBA season
+C38557E38BE,outgoing,PE8B86,davisri01,Ricky Davis,2002,2.8,15660,recorded NBA season
+C38557E38BE,outgoing,P78672,ellisda01,Dale Ellis,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C38557E38BE,outgoing,P78672,ellisda01,Dale Ellis,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6E0C6DCBF7,incoming,PBB984,vanexni01,Nick Van Exel,2005,1.6,14405,recorded NBA season
+C6E0C6DCBF7,incoming,PBB984,vanexni01,Nick Van Exel,2006,1.4,13829,recorded NBA season
+C6E0C6DCBF7,outgoing,P9EBA5,davisda01,Dale Davis,2005,3.4,14021,recorded NBA season
+C6E0C6DCBF7,outgoing,P9EBA5,davisda01,Dale Davis,2006,0.4,13445,recorded NBA season
+C6E0C6DCBF7,outgoing,P259FE,dickada01,Dan Dickau,2005,3.5,14031,recorded NBA season
+C6E0C6DCBF7,outgoing,P259FE,dickada01,Dan Dickau,2006,0.4,13459,recorded NBA season
+CDF3A77A9D1,incoming,P9EBA5,davisda01,Dale Davis,2005,3.4,14021,recorded NBA season
+CDF3A77A9D1,incoming,P9EBA5,davisda01,Dale Davis,2006,0.4,13445,recorded NBA season
+CDF3A77A9D1,incoming,P259FE,dickada01,Dan Dickau,2005,3.5,14031,recorded NBA season
+CDF3A77A9D1,incoming,P259FE,dickada01,Dan Dickau,2006,0.4,13459,recorded NBA season
+CDF3A77A9D1,outgoing,PBB984,vanexni01,Nick Van Exel,2005,1.6,14405,recorded NBA season
+CDF3A77A9D1,outgoing,PBB984,vanexni01,Nick Van Exel,2006,1.4,13829,recorded NBA season
+C9E37C3769C,incoming,PBB984,vanexni01,Nick Van Exel,2005,1.6,14405,recorded NBA season
+C9E37C3769C,incoming,PBB984,vanexni01,Nick Van Exel,2006,1.4,13829,recorded NBA season
+C9E37C3769C,outgoing,P440BA,willisc01,Scott Williams,2005,0.1,14462,recorded NBA season
+C9E37C3769C,outgoing,P440BA,willisc01,Scott Williams,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C9E37C3769C,outgoing,P259FE,dickada01,Dan Dickau,2005,3.5,14031,recorded NBA season
+C9E37C3769C,outgoing,P259FE,dickada01,Dan Dickau,2006,0.4,13459,recorded NBA season
+C2AF62EE157,incoming,P440BA,willisc01,Scott Williams,2005,0.1,14462,recorded NBA season
+C2AF62EE157,incoming,P440BA,willisc01,Scott Williams,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C2AF62EE157,incoming,P259FE,dickada01,Dan Dickau,2005,3.5,14031,recorded NBA season
+C2AF62EE157,incoming,P259FE,dickada01,Dan Dickau,2006,0.4,13459,recorded NBA season
+C2AF62EE157,outgoing,PBB984,vanexni01,Nick Van Exel,2005,1.6,14405,recorded NBA season
+C2AF62EE157,outgoing,PBB984,vanexni01,Nick Van Exel,2006,1.4,13829,recorded NBA season
+C53DFFC0049,incoming,P641B8,harride01,Devin Harris,2013,3.3,9511,recorded NBA season
+C53DFFC0049,incoming,P641B8,harride01,Devin Harris,2014,1.6,8944,recorded NBA season
+C53DFFC0049,outgoing,PF91C1,willima02,Marvin Williams,2013,2.3,9861,recorded NBA season
+C53DFFC0049,outgoing,PF91C1,willima02,Marvin Williams,2014,2.9,9287,recorded NBA season
+CC75C02D984,incoming,PF91C1,willima02,Marvin Williams,2013,2.3,9861,recorded NBA season
+CC75C02D984,incoming,PF91C1,willima02,Marvin Williams,2014,2.9,9287,recorded NBA season
+CC75C02D984,outgoing,P641B8,harride01,Devin Harris,2013,3.3,9511,recorded NBA season
+CC75C02D984,outgoing,P641B8,harride01,Devin Harris,2014,1.6,8944,recorded NBA season
+CC28D322042,incoming,P641B8,harride01,Devin Harris,2013,3.3,9511,recorded NBA season
+CC28D322042,incoming,P641B8,harride01,Devin Harris,2014,1.6,8944,recorded NBA season
+CC28D322042,outgoing,P73611,webstma02,Martell Webster,2013,6.3,9850,recorded NBA season
+CC28D322042,outgoing,P73611,webstma02,Martell Webster,2014,5.0,9275,recorded NBA season
+C8653E937A9,incoming,P73611,webstma02,Martell Webster,2013,6.3,9850,recorded NBA season
+C8653E937A9,incoming,P73611,webstma02,Martell Webster,2014,5.0,9275,recorded NBA season
+C8653E937A9,outgoing,P641B8,harride01,Devin Harris,2013,3.3,9511,recorded NBA season
+C8653E937A9,outgoing,P641B8,harride01,Devin Harris,2014,1.6,8944,recorded NBA season
+CCB2477636D,incoming,PF1C53,berrywa01,Walter Berry,1989,2.4,22009,recorded NBA season
+CCB2477636D,incoming,PF1C53,berrywa01,Walter Berry,1990,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CCB2477636D,outgoing,PEAF98,comegda01,Dallas Comegys,1989,1.4,22045,recorded NBA season
+CCB2477636D,outgoing,PEAF98,comegda01,Dallas Comegys,1990,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CEE67BFC46F,incoming,PEAF98,comegda01,Dallas Comegys,1989,1.4,22045,recorded NBA season
+CEE67BFC46F,incoming,PEAF98,comegda01,Dallas Comegys,1990,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CEE67BFC46F,outgoing,PF1C53,berrywa01,Walter Berry,1989,2.4,22009,recorded NBA season
+CEE67BFC46F,outgoing,PF1C53,berrywa01,Walter Berry,1990,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CF71DADE669,incoming,P1FF25,thompbe01,Bernard Thompson,1989,0.0,22347,recorded NBA season
+CF71DADE669,incoming,P1FF25,thompbe01,Bernard Thompson,1990,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CF71DADE669,outgoing,PEAF98,comegda01,Dallas Comegys,1989,1.4,22045,recorded NBA season
+CF71DADE669,outgoing,PEAF98,comegda01,Dallas Comegys,1990,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C92E96F9364,incoming,PEAF98,comegda01,Dallas Comegys,1989,1.4,22045,recorded NBA season
+C92E96F9364,incoming,PEAF98,comegda01,Dallas Comegys,1990,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C92E96F9364,outgoing,P1FF25,thompbe01,Bernard Thompson,1989,0.0,22347,recorded NBA season
+C92E96F9364,outgoing,P1FF25,thompbe01,Bernard Thompson,1990,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CE6165B1D88,incoming,P07157,telfase01,Sebastian Telfair,2010,0.3,11550,recorded NBA season
+CE6165B1D88,incoming,P07157,telfase01,Sebastian Telfair,2011,0.1,10959,recorded NBA season
+CE6165B1D88,incoming,P0E3F0,smithcr01,Craig Smith,2010,3.0,11533,recorded NBA season
+CE6165B1D88,incoming,P0E3F0,smithcr01,Craig Smith,2011,1.5,10931,recorded NBA season
+CE6165B1D88,incoming,P2217B,madsema01,Mark Madsen,2010,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CE6165B1D88,incoming,P2217B,madsema01,Mark Madsen,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CE6165B1D88,outgoing,P3C4C9,richaqu01,Quentin Richardson,2010,5.8,11505,recorded NBA season
+CE6165B1D88,outgoing,P3C4C9,richaqu01,Quentin Richardson,2011,1.3,10909,recorded NBA season
+CAA49E07188,incoming,P3C4C9,richaqu01,Quentin Richardson,2010,5.8,11505,recorded NBA season
+CAA49E07188,incoming,P3C4C9,richaqu01,Quentin Richardson,2011,1.3,10909,recorded NBA season
+CAA49E07188,outgoing,P07157,telfase01,Sebastian Telfair,2010,0.3,11550,recorded NBA season
+CAA49E07188,outgoing,P07157,telfase01,Sebastian Telfair,2011,0.1,10959,recorded NBA season
+CAA49E07188,outgoing,P0E3F0,smithcr01,Craig Smith,2010,3.0,11533,recorded NBA season
+CAA49E07188,outgoing,P0E3F0,smithcr01,Craig Smith,2011,1.5,10931,recorded NBA season
+CAA49E07188,outgoing,P2217B,madsema01,Mark Madsen,2010,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CAA49E07188,outgoing,P2217B,madsema01,Mark Madsen,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C17F06CA556,incoming,P07157,telfase01,Sebastian Telfair,2010,0.3,11550,recorded NBA season
+C17F06CA556,incoming,P07157,telfase01,Sebastian Telfair,2011,0.1,10959,recorded NBA season
+C17F06CA556,incoming,P7157C,fryech01,Channing Frye,2010,6.4,11219,recorded NBA season
+C17F06CA556,incoming,P7157C,fryech01,Channing Frye,2011,4.7,10641,recorded NBA season
+C17F06CA556,incoming,P2217B,madsema01,Mark Madsen,2010,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C17F06CA556,incoming,P2217B,madsema01,Mark Madsen,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C17F06CA556,outgoing,P3C4C9,richaqu01,Quentin Richardson,2010,5.8,11505,recorded NBA season
+C17F06CA556,outgoing,P3C4C9,richaqu01,Quentin Richardson,2011,1.3,10909,recorded NBA season
+C296E4C9960,incoming,P3C4C9,richaqu01,Quentin Richardson,2010,5.8,11505,recorded NBA season
+C296E4C9960,incoming,P3C4C9,richaqu01,Quentin Richardson,2011,1.3,10909,recorded NBA season
+C296E4C9960,outgoing,P07157,telfase01,Sebastian Telfair,2010,0.3,11550,recorded NBA season
+C296E4C9960,outgoing,P07157,telfase01,Sebastian Telfair,2011,0.1,10959,recorded NBA season
+C296E4C9960,outgoing,P7157C,fryech01,Channing Frye,2010,6.4,11219,recorded NBA season
+C296E4C9960,outgoing,P7157C,fryech01,Channing Frye,2011,4.7,10641,recorded NBA season
+C296E4C9960,outgoing,P2217B,madsema01,Mark Madsen,2010,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C296E4C9960,outgoing,P2217B,madsema01,Mark Madsen,2011,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C629907CA26,incoming,P3767F,hawkihe01,Hersey Hawkins,2000,2.6,16767,recorded NBA season
+C629907CA26,incoming,P3767F,hawkihe01,Hersey Hawkins,2001,2.3,16238,recorded NBA season
+C629907CA26,incoming,P1BCDC,cottoja02,James Cotton,2000,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C629907CA26,incoming,P1BCDC,cottoja02,James Cotton,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C629907CA26,outgoing,P19513,barrybr01,Brent Barry,2000,7.5,16599,recorded NBA season
+C629907CA26,outgoing,P19513,barrybr01,Brent Barry,2001,5.8,16061,recorded NBA season
+C76236A0A93,incoming,P19513,barrybr01,Brent Barry,2000,7.5,16599,recorded NBA season
+C76236A0A93,incoming,P19513,barrybr01,Brent Barry,2001,5.8,16061,recorded NBA season
+C76236A0A93,outgoing,P3767F,hawkihe01,Hersey Hawkins,2000,2.6,16767,recorded NBA season
+C76236A0A93,outgoing,P3767F,hawkihe01,Hersey Hawkins,2001,2.3,16238,recorded NBA season
+C76236A0A93,outgoing,P1BCDC,cottoja02,James Cotton,2000,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C76236A0A93,outgoing,P1BCDC,cottoja02,James Cotton,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CB621A7769B,incoming,PC9596,maxweve01,Vernon Maxwell,2000,0.8,16869,recorded NBA season
+CB621A7769B,incoming,PC9596,maxweve01,Vernon Maxwell,2001,0.0,16334,recorded NBA season
+CB621A7769B,incoming,P1BCDC,cottoja02,James Cotton,2000,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CB621A7769B,incoming,P1BCDC,cottoja02,James Cotton,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CB621A7769B,outgoing,P19513,barrybr01,Brent Barry,2000,7.5,16599,recorded NBA season
+CB621A7769B,outgoing,P19513,barrybr01,Brent Barry,2001,5.8,16061,recorded NBA season
+C4A4BA379F0,incoming,P19513,barrybr01,Brent Barry,2000,7.5,16599,recorded NBA season
+C4A4BA379F0,incoming,P19513,barrybr01,Brent Barry,2001,5.8,16061,recorded NBA season
+C4A4BA379F0,outgoing,PC9596,maxweve01,Vernon Maxwell,2000,0.8,16869,recorded NBA season
+C4A4BA379F0,outgoing,PC9596,maxweve01,Vernon Maxwell,2001,0.0,16334,recorded NBA season
+C4A4BA379F0,outgoing,P1BCDC,cottoja02,James Cotton,2000,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C4A4BA379F0,outgoing,P1BCDC,cottoja02,James Cotton,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C46A654DE19,incoming,P6DD15,mullich01,Chris Mullin,1998,7.6,17892,recorded NBA season
+C46A654DE19,incoming,P6DD15,mullich01,Chris Mullin,1999,4.1,17384,recorded NBA season
+C46A654DE19,outgoing,P145BA,dampier01,Erick Dampier,1998,4.0,17688,recorded NBA season
+C46A654DE19,outgoing,P145BA,dampier01,Erick Dampier,1999,1.5,17177,recorded NBA season
+C46A654DE19,outgoing,P7D814,ferredu01,Duane Ferrell,1998,0.0,17733,recorded NBA season
+C46A654DE19,outgoing,P7D814,ferredu01,Duane Ferrell,1999,-0.2,17217,recorded NBA season
+C319D811FA3,incoming,P145BA,dampier01,Erick Dampier,1998,4.0,17688,recorded NBA season
+C319D811FA3,incoming,P145BA,dampier01,Erick Dampier,1999,1.5,17177,recorded NBA season
+C319D811FA3,incoming,P7D814,ferredu01,Duane Ferrell,1998,0.0,17733,recorded NBA season
+C319D811FA3,incoming,P7D814,ferredu01,Duane Ferrell,1999,-0.2,17217,recorded NBA season
+C319D811FA3,outgoing,P6DD15,mullich01,Chris Mullin,1998,7.6,17892,recorded NBA season
+C319D811FA3,outgoing,P6DD15,mullich01,Chris Mullin,1999,4.1,17384,recorded NBA season
+CF6102C8680,incoming,P17B9D,corbity01,Tyrone Corbin,1998,5.5,17674,recorded NBA season
+CF6102C8680,incoming,P17B9D,corbity01,Tyrone Corbin,1999,2.2,17163,recorded NBA season
+CF6102C8680,outgoing,P145BA,dampier01,Erick Dampier,1998,4.0,17688,recorded NBA season
+CF6102C8680,outgoing,P145BA,dampier01,Erick Dampier,1999,1.5,17177,recorded NBA season
+CF6102C8680,outgoing,P7D814,ferredu01,Duane Ferrell,1998,0.0,17733,recorded NBA season
+CF6102C8680,outgoing,P7D814,ferredu01,Duane Ferrell,1999,-0.2,17217,recorded NBA season
+C0B8B43B573,incoming,P145BA,dampier01,Erick Dampier,1998,4.0,17688,recorded NBA season
+C0B8B43B573,incoming,P145BA,dampier01,Erick Dampier,1999,1.5,17177,recorded NBA season
+C0B8B43B573,incoming,P7D814,ferredu01,Duane Ferrell,1998,0.0,17733,recorded NBA season
+C0B8B43B573,incoming,P7D814,ferredu01,Duane Ferrell,1999,-0.2,17217,recorded NBA season
+C0B8B43B573,outgoing,P17B9D,corbity01,Tyrone Corbin,1998,5.5,17674,recorded NBA season
+C0B8B43B573,outgoing,P17B9D,corbity01,Tyrone Corbin,1999,2.2,17163,recorded NBA season
+C9C7C7BFFB8,incoming,P04F4A,robintr01,Truck Robinson,1983,3.3,24598,recorded NBA season
+C9C7C7BFFB8,incoming,P04F4A,robintr01,Truck Robinson,1984,3.2,24211,recorded NBA season
+C9C7C7BFFB8,outgoing,PA08D3,lucasma01,Maurice Lucas,1983,7.1,24525,recorded NBA season
+C9C7C7BFFB8,outgoing,PA08D3,lucasma01,Maurice Lucas,1984,6.4,24148,recorded NBA season
+C139997A2A8,incoming,PA08D3,lucasma01,Maurice Lucas,1983,7.1,24525,recorded NBA season
+C139997A2A8,incoming,PA08D3,lucasma01,Maurice Lucas,1984,6.4,24148,recorded NBA season
+C139997A2A8,outgoing,P04F4A,robintr01,Truck Robinson,1983,3.3,24598,recorded NBA season
+C139997A2A8,outgoing,P04F4A,robintr01,Truck Robinson,1984,3.2,24211,recorded NBA season
+C8397F01AF3,incoming,P04F4A,robintr01,Truck Robinson,1983,3.3,24598,recorded NBA season
+C8397F01AF3,incoming,P04F4A,robintr01,Truck Robinson,1984,3.2,24211,recorded NBA season
+C8397F01AF3,outgoing,P9EFB9,haywosp01,Spencer Haywood,1983,0.4,24445,recorded NBA season
+C8397F01AF3,outgoing,P9EFB9,haywosp01,Spencer Haywood,1984,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C780EBAE0C1,incoming,P9EFB9,haywosp01,Spencer Haywood,1983,0.4,24445,recorded NBA season
+C780EBAE0C1,incoming,P9EFB9,haywosp01,Spencer Haywood,1984,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C780EBAE0C1,outgoing,P04F4A,robintr01,Truck Robinson,1983,3.3,24598,recorded NBA season
+C780EBAE0C1,outgoing,P04F4A,robintr01,Truck Robinson,1984,3.2,24211,recorded NBA season
+C7E0CA196C2,incoming,P3B890,harprma01,Matt Harpring,2001,2.6,16229,recorded NBA season
+C7E0CA196C2,incoming,P3B890,harprma01,Matt Harpring,2002,6.1,15727,recorded NBA season
+C7E0CA196C2,outgoing,P18CB1,declean01,Andrew DeClercq,2001,2.5,16160,recorded NBA season
+C7E0CA196C2,outgoing,P18CB1,declean01,Andrew DeClercq,2002,1.0,15661,recorded NBA season
+CCE6C60B635,incoming,P18CB1,declean01,Andrew DeClercq,2001,2.5,16160,recorded NBA season
+CCE6C60B635,incoming,P18CB1,declean01,Andrew DeClercq,2002,1.0,15661,recorded NBA season
+CCE6C60B635,outgoing,P3B890,harprma01,Matt Harpring,2001,2.6,16229,recorded NBA season
+CCE6C60B635,outgoing,P3B890,harprma01,Matt Harpring,2002,6.1,15727,recorded NBA season
+CB2FA352F4D,incoming,P3B890,harprma01,Matt Harpring,2001,2.6,16229,recorded NBA season
+CB2FA352F4D,incoming,P3B890,harprma01,Matt Harpring,2002,6.1,15727,recorded NBA season
+CB2FA352F4D,outgoing,P6D7CE,reevebr01,Bryant Reeves,2001,2.9,16451,recorded NBA season
+CB2FA352F4D,outgoing,P6D7CE,reevebr01,Bryant Reeves,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CA9BE1462C6,incoming,P6D7CE,reevebr01,Bryant Reeves,2001,2.9,16451,recorded NBA season
+CA9BE1462C6,incoming,P6D7CE,reevebr01,Bryant Reeves,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CA9BE1462C6,outgoing,P3B890,harprma01,Matt Harpring,2001,2.6,16229,recorded NBA season
+CA9BE1462C6,outgoing,P3B890,harprma01,Matt Harpring,2002,6.1,15727,recorded NBA season
+C8F3AD2EB79,incoming,PB4D1B,bakervi01,Vin Baker,2003,1.6,15077,recorded NBA season
+C8F3AD2EB79,incoming,PB4D1B,bakervi01,Vin Baker,2004,2.8,14492,recorded NBA season
+C8F3AD2EB79,incoming,PB8228,willish01,Shammond Williams,2003,3.1,15526,recorded NBA season
+C8F3AD2EB79,incoming,PB8228,willish01,Shammond Williams,2004,1.0,15044,recorded NBA season
+C8F3AD2EB79,outgoing,P3EF45,anderke01,Kenny Anderson,2003,1.6,15064,recorded NBA season
+C8F3AD2EB79,outgoing,P3EF45,anderke01,Kenny Anderson,2004,1.5,14476,recorded NBA season
+C8F3AD2EB79,outgoing,P2D522,fortejo01,Joseph Forte,2003,-0.3,15189,recorded NBA season
+C8F3AD2EB79,outgoing,P2D522,fortejo01,Joseph Forte,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C8F3AD2EB79,outgoing,PCB8A7,potapvi01,Vitaly Potapenko,2003,0.2,15407,recorded NBA season
+C8F3AD2EB79,outgoing,PCB8A7,potapvi01,Vitaly Potapenko,2004,1.1,14896,recorded NBA season
+CA8037FB5D8,incoming,P3EF45,anderke01,Kenny Anderson,2003,1.6,15064,recorded NBA season
+CA8037FB5D8,incoming,P3EF45,anderke01,Kenny Anderson,2004,1.5,14476,recorded NBA season
+CA8037FB5D8,incoming,P2D522,fortejo01,Joseph Forte,2003,-0.3,15189,recorded NBA season
+CA8037FB5D8,incoming,P2D522,fortejo01,Joseph Forte,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CA8037FB5D8,incoming,PCB8A7,potapvi01,Vitaly Potapenko,2003,0.2,15407,recorded NBA season
+CA8037FB5D8,incoming,PCB8A7,potapvi01,Vitaly Potapenko,2004,1.1,14896,recorded NBA season
+CA8037FB5D8,outgoing,PB4D1B,bakervi01,Vin Baker,2003,1.6,15077,recorded NBA season
+CA8037FB5D8,outgoing,PB4D1B,bakervi01,Vin Baker,2004,2.8,14492,recorded NBA season
+CA8037FB5D8,outgoing,PB8228,willish01,Shammond Williams,2003,3.1,15526,recorded NBA season
+CA8037FB5D8,outgoing,PB8228,willish01,Shammond Williams,2004,1.0,15044,recorded NBA season
+C8039E06527,incoming,PB4D1B,bakervi01,Vin Baker,2003,1.6,15077,recorded NBA season
+C8039E06527,incoming,PB4D1B,bakervi01,Vin Baker,2004,2.8,14492,recorded NBA season
+C8039E06527,incoming,PB8228,willish01,Shammond Williams,2003,3.1,15526,recorded NBA season
+C8039E06527,incoming,PB8228,willish01,Shammond Williams,2004,1.0,15044,recorded NBA season
+C8039E06527,outgoing,P3125D,anthogr01,Greg Anthony,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C8039E06527,outgoing,P3125D,anthogr01,Greg Anthony,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C8039E06527,outgoing,P2D522,fortejo01,Joseph Forte,2003,-0.3,15189,recorded NBA season
+C8039E06527,outgoing,P2D522,fortejo01,Joseph Forte,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C8039E06527,outgoing,PCB8A7,potapvi01,Vitaly Potapenko,2003,0.2,15407,recorded NBA season
+C8039E06527,outgoing,PCB8A7,potapvi01,Vitaly Potapenko,2004,1.1,14896,recorded NBA season
+C08835A247B,incoming,P3125D,anthogr01,Greg Anthony,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C08835A247B,incoming,P3125D,anthogr01,Greg Anthony,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C08835A247B,incoming,P2D522,fortejo01,Joseph Forte,2003,-0.3,15189,recorded NBA season
+C08835A247B,incoming,P2D522,fortejo01,Joseph Forte,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C08835A247B,incoming,PCB8A7,potapvi01,Vitaly Potapenko,2003,0.2,15407,recorded NBA season
+C08835A247B,incoming,PCB8A7,potapvi01,Vitaly Potapenko,2004,1.1,14896,recorded NBA season
+C08835A247B,outgoing,PB4D1B,bakervi01,Vin Baker,2003,1.6,15077,recorded NBA season
+C08835A247B,outgoing,PB4D1B,bakervi01,Vin Baker,2004,2.8,14492,recorded NBA season
+C08835A247B,outgoing,PB8228,willish01,Shammond Williams,2003,3.1,15526,recorded NBA season
+C08835A247B,outgoing,PB8228,willish01,Shammond Williams,2004,1.0,15044,recorded NBA season
+C441B3D3A08,incoming,P1DEBC,nichoan01,Andrew Nicholson,2018,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C441B3D3A08,incoming,P1DEBC,nichoan01,Andrew Nicholson,2019,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C441B3D3A08,outgoing,PE0A47,crabbal01,Allen Crabbe,2018,3.2,6337,recorded NBA season
+C441B3D3A08,outgoing,PE0A47,crabbal01,Allen Crabbe,2019,0.8,5643,recorded NBA season
+C0B603D17F0,incoming,PE0A47,crabbal01,Allen Crabbe,2018,3.2,6337,recorded NBA season
+C0B603D17F0,incoming,PE0A47,crabbal01,Allen Crabbe,2019,0.8,5643,recorded NBA season
+C0B603D17F0,outgoing,P1DEBC,nichoan01,Andrew Nicholson,2018,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C0B603D17F0,outgoing,P1DEBC,nichoan01,Andrew Nicholson,2019,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CAEA30B171F,incoming,P1DEBC,nichoan01,Andrew Nicholson,2018,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CAEA30B171F,incoming,P1DEBC,nichoan01,Andrew Nicholson,2019,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CAEA30B171F,outgoing,P08DB6,shumpim01,Iman Shumpert,2018,0.0,6753,recorded NBA season
+CAEA30B171F,outgoing,P08DB6,shumpim01,Iman Shumpert,2019,1.4,6087,recorded NBA season
+CCD11C9A21A,incoming,P08DB6,shumpim01,Iman Shumpert,2018,0.0,6753,recorded NBA season
+CCD11C9A21A,incoming,P08DB6,shumpim01,Iman Shumpert,2019,1.4,6087,recorded NBA season
+CCD11C9A21A,outgoing,P1DEBC,nichoan01,Andrew Nicholson,2018,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CCD11C9A21A,outgoing,P1DEBC,nichoan01,Andrew Nicholson,2019,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CE6C39C7606,incoming,P8BFD8,chandty01,Tyson Chandler,2010,2.9,11153,recorded NBA season
+CE6C39C7606,incoming,P8BFD8,chandty01,Tyson Chandler,2011,9.4,10551,recorded NBA season
+CE6C39C7606,outgoing,P3356B,okafoem01,Emeka Okafor,2010,5.5,11461,recorded NBA season
+CE6C39C7606,outgoing,P3356B,okafoem01,Emeka Okafor,2011,6.5,10856,recorded NBA season
+CE82A6FBE90,incoming,P3356B,okafoem01,Emeka Okafor,2010,5.5,11461,recorded NBA season
+CE82A6FBE90,incoming,P3356B,okafoem01,Emeka Okafor,2011,6.5,10856,recorded NBA season
+CE82A6FBE90,outgoing,P8BFD8,chandty01,Tyson Chandler,2010,2.9,11153,recorded NBA season
+CE82A6FBE90,outgoing,P8BFD8,chandty01,Tyson Chandler,2011,9.4,10551,recorded NBA season
+CA423A7393D,incoming,P8BFD8,chandty01,Tyson Chandler,2010,2.9,11153,recorded NBA season
+CA423A7393D,incoming,P8BFD8,chandty01,Tyson Chandler,2011,9.4,10551,recorded NBA season
+CA423A7393D,outgoing,P49A37,dalemsa01,Samuel Dalembert,2010,5.2,11170,recorded NBA season
+CA423A7393D,outgoing,P49A37,dalemsa01,Samuel Dalembert,2011,2.9,10579,recorded NBA season
+CC5388A3B61,incoming,P49A37,dalemsa01,Samuel Dalembert,2010,5.2,11170,recorded NBA season
+CC5388A3B61,incoming,P49A37,dalemsa01,Samuel Dalembert,2011,2.9,10579,recorded NBA season
+CC5388A3B61,outgoing,P8BFD8,chandty01,Tyson Chandler,2010,2.9,11153,recorded NBA season
+CC5388A3B61,outgoing,P8BFD8,chandty01,Tyson Chandler,2011,9.4,10551,recorded NBA season
+CF1B6F3341C,incoming,P72A79,outlabo01,Bo Outlaw,2004,3.6,14860,recorded NBA season
+CF1B6F3341C,incoming,P72A79,outlabo01,Bo Outlaw,2005,0.2,14277,recorded NBA season
+CF1B6F3341C,incoming,P221F8,tsakaja01,Jake Tsakalidis,2004,1.2,14984,recorded NBA season
+CF1B6F3341C,incoming,P221F8,tsakaja01,Jake Tsakalidis,2005,0.6,14399,recorded NBA season
+CF1B6F3341C,outgoing,P85ED6,knighbr01,Brevin Knight,2004,1.7,14755,recorded NBA season
+CF1B6F3341C,outgoing,P85ED6,knighbr01,Brevin Knight,2005,4.5,14181,recorded NBA season
+CF1B6F3341C,outgoing,P8E905,archiro01,Robert Archibald,2004,0.2,14479,recorded NBA season
+CF1B6F3341C,outgoing,P8E905,archiro01,Robert Archibald,2005,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CF1B6F3341C,outgoing,P847B5,trybace01,Cezary Trybański,2004,-0.1,14981,recorded NBA season
+CF1B6F3341C,outgoing,P847B5,trybace01,Cezary Trybański,2005,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC0729BEEF0,incoming,P85ED6,knighbr01,Brevin Knight,2004,1.7,14755,recorded NBA season
+CC0729BEEF0,incoming,P85ED6,knighbr01,Brevin Knight,2005,4.5,14181,recorded NBA season
+CC0729BEEF0,incoming,P8E905,archiro01,Robert Archibald,2004,0.2,14479,recorded NBA season
+CC0729BEEF0,incoming,P8E905,archiro01,Robert Archibald,2005,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC0729BEEF0,incoming,P847B5,trybace01,Cezary Trybański,2004,-0.1,14981,recorded NBA season
+CC0729BEEF0,incoming,P847B5,trybace01,Cezary Trybański,2005,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC0729BEEF0,outgoing,P72A79,outlabo01,Bo Outlaw,2004,3.6,14860,recorded NBA season
+CC0729BEEF0,outgoing,P72A79,outlabo01,Bo Outlaw,2005,0.2,14277,recorded NBA season
+CC0729BEEF0,outgoing,P221F8,tsakaja01,Jake Tsakalidis,2004,1.2,14984,recorded NBA season
+CC0729BEEF0,outgoing,P221F8,tsakaja01,Jake Tsakalidis,2005,0.6,14399,recorded NBA season
+CDCCADFFEE7,incoming,PD631D,davisan01,Antonio Davis,2004,3.8,14597,recorded NBA season
+CDCCADFFEE7,incoming,PD631D,davisan01,Antonio Davis,2005,3.9,14017,recorded NBA season
+CDCCADFFEE7,incoming,P221F8,tsakaja01,Jake Tsakalidis,2004,1.2,14984,recorded NBA season
+CDCCADFFEE7,incoming,P221F8,tsakaja01,Jake Tsakalidis,2005,0.6,14399,recorded NBA season
+CDCCADFFEE7,outgoing,P85ED6,knighbr01,Brevin Knight,2004,1.7,14755,recorded NBA season
+CDCCADFFEE7,outgoing,P85ED6,knighbr01,Brevin Knight,2005,4.5,14181,recorded NBA season
+CDCCADFFEE7,outgoing,P8E905,archiro01,Robert Archibald,2004,0.2,14479,recorded NBA season
+CDCCADFFEE7,outgoing,P8E905,archiro01,Robert Archibald,2005,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CDCCADFFEE7,outgoing,P847B5,trybace01,Cezary Trybański,2004,-0.1,14981,recorded NBA season
+CDCCADFFEE7,outgoing,P847B5,trybace01,Cezary Trybański,2005,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CEC6C5CFD69,incoming,P85ED6,knighbr01,Brevin Knight,2004,1.7,14755,recorded NBA season
+CEC6C5CFD69,incoming,P85ED6,knighbr01,Brevin Knight,2005,4.5,14181,recorded NBA season
+CEC6C5CFD69,incoming,P8E905,archiro01,Robert Archibald,2004,0.2,14479,recorded NBA season
+CEC6C5CFD69,incoming,P8E905,archiro01,Robert Archibald,2005,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CEC6C5CFD69,incoming,P847B5,trybace01,Cezary Trybański,2004,-0.1,14981,recorded NBA season
+CEC6C5CFD69,incoming,P847B5,trybace01,Cezary Trybański,2005,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CEC6C5CFD69,outgoing,PD631D,davisan01,Antonio Davis,2004,3.8,14597,recorded NBA season
+CEC6C5CFD69,outgoing,PD631D,davisan01,Antonio Davis,2005,3.9,14017,recorded NBA season
+CEC6C5CFD69,outgoing,P221F8,tsakaja01,Jake Tsakalidis,2004,1.2,14984,recorded NBA season
+CEC6C5CFD69,outgoing,P221F8,tsakaja01,Jake Tsakalidis,2005,0.6,14399,recorded NBA season
+CC2CFE58FEF,incoming,P0C0B7,ellinwa01,Wayne Ellington,2013,3.2,9450,recorded NBA season
+CC2CFE58FEF,incoming,P0C0B7,ellinwa01,Wayne Ellington,2014,0.7,8876,recorded NBA season
+CC2CFE58FEF,outgoing,PC2D1A,cunnida01,Dante Cunningham,2013,3.5,9416,recorded NBA season
+CC2CFE58FEF,outgoing,PC2D1A,cunnida01,Dante Cunningham,2014,2.9,8831,recorded NBA season
+C307F2FCFD3,incoming,PC2D1A,cunnida01,Dante Cunningham,2013,3.5,9416,recorded NBA season
+C307F2FCFD3,incoming,PC2D1A,cunnida01,Dante Cunningham,2014,2.9,8831,recorded NBA season
+C307F2FCFD3,outgoing,P0C0B7,ellinwa01,Wayne Ellington,2013,3.2,9450,recorded NBA season
+C307F2FCFD3,outgoing,P0C0B7,ellinwa01,Wayne Ellington,2014,0.7,8876,recorded NBA season
+C50151C1282,incoming,P0C0B7,ellinwa01,Wayne Ellington,2013,3.2,9450,recorded NBA season
+C50151C1282,incoming,P0C0B7,ellinwa01,Wayne Ellington,2014,0.7,8876,recorded NBA season
+C50151C1282,outgoing,PA9EB1,smithja02,Jason Smith,2013,1.7,9774,recorded NBA season
+C50151C1282,outgoing,PA9EB1,smithja02,Jason Smith,2014,0.9,9198,recorded NBA season
+CA77CB32971,incoming,PA9EB1,smithja02,Jason Smith,2013,1.7,9774,recorded NBA season
+CA77CB32971,incoming,PA9EB1,smithja02,Jason Smith,2014,0.9,9198,recorded NBA season
+CA77CB32971,outgoing,P0C0B7,ellinwa01,Wayne Ellington,2013,3.2,9450,recorded NBA season
+CA77CB32971,outgoing,P0C0B7,ellinwa01,Wayne Ellington,2014,0.7,8876,recorded NBA season
+C24C6417D99,incoming,P09A00,daviste01,Terry Davis,2000,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C24C6417D99,incoming,P09A00,daviste01,Terry Davis,2001,0.2,16158,recorded NBA season
+C24C6417D99,incoming,P17A83,wallabe01,Ben Wallace,2000,5.6,17036,recorded NBA season
+C24C6417D99,incoming,P17A83,wallabe01,Ben Wallace,2001,7.0,16541,recorded NBA season
+C24C6417D99,incoming,P2860E,legleti01,Tim Legler,2000,0.1,16842,recorded NBA season
+C24C6417D99,incoming,P2860E,legleti01,Tim Legler,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C24C6417D99,incoming,P80901,mcinnje01,Jeff McInnis,2000,0.3,16876,recorded NBA season
+C24C6417D99,incoming,P80901,mcinnje01,Jeff McInnis,2001,6.9,16344,recorded NBA season
+C24C6417D99,outgoing,P89470,austiis01,Isaac Austin,2000,0.0,16592,recorded NBA season
+C24C6417D99,outgoing,P89470,austiis01,Isaac Austin,2001,-0.5,16055,recorded NBA season
+C0A0A6E51AD,incoming,P89470,austiis01,Isaac Austin,2000,0.0,16592,recorded NBA season
+C0A0A6E51AD,incoming,P89470,austiis01,Isaac Austin,2001,-0.5,16055,recorded NBA season
+C0A0A6E51AD,outgoing,P09A00,daviste01,Terry Davis,2000,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C0A0A6E51AD,outgoing,P09A00,daviste01,Terry Davis,2001,0.2,16158,recorded NBA season
+C0A0A6E51AD,outgoing,P17A83,wallabe01,Ben Wallace,2000,5.6,17036,recorded NBA season
+C0A0A6E51AD,outgoing,P17A83,wallabe01,Ben Wallace,2001,7.0,16541,recorded NBA season
+C0A0A6E51AD,outgoing,P2860E,legleti01,Tim Legler,2000,0.1,16842,recorded NBA season
+C0A0A6E51AD,outgoing,P2860E,legleti01,Tim Legler,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C0A0A6E51AD,outgoing,P80901,mcinnje01,Jeff McInnis,2000,0.3,16876,recorded NBA season
+C0A0A6E51AD,outgoing,P80901,mcinnje01,Jeff McInnis,2001,6.9,16344,recorded NBA season
+C8C666BC6E2,incoming,P09A00,daviste01,Terry Davis,2000,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C8C666BC6E2,incoming,P09A00,daviste01,Terry Davis,2001,0.2,16158,recorded NBA season
+C8C666BC6E2,incoming,P6D809,catoke01,Kelvin Cato,2000,4.2,16659,recorded NBA season
+C8C666BC6E2,incoming,P6D809,catoke01,Kelvin Cato,2001,1.7,16113,recorded NBA season
+C8C666BC6E2,incoming,P2860E,legleti01,Tim Legler,2000,0.1,16842,recorded NBA season
+C8C666BC6E2,incoming,P2860E,legleti01,Tim Legler,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C8C666BC6E2,incoming,P80901,mcinnje01,Jeff McInnis,2000,0.3,16876,recorded NBA season
+C8C666BC6E2,incoming,P80901,mcinnje01,Jeff McInnis,2001,6.9,16344,recorded NBA season
+C8C666BC6E2,outgoing,P89470,austiis01,Isaac Austin,2000,0.0,16592,recorded NBA season
+C8C666BC6E2,outgoing,P89470,austiis01,Isaac Austin,2001,-0.5,16055,recorded NBA season
+C9186295548,incoming,P89470,austiis01,Isaac Austin,2000,0.0,16592,recorded NBA season
+C9186295548,incoming,P89470,austiis01,Isaac Austin,2001,-0.5,16055,recorded NBA season
+C9186295548,outgoing,P09A00,daviste01,Terry Davis,2000,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C9186295548,outgoing,P09A00,daviste01,Terry Davis,2001,0.2,16158,recorded NBA season
+C9186295548,outgoing,P6D809,catoke01,Kelvin Cato,2000,4.2,16659,recorded NBA season
+C9186295548,outgoing,P6D809,catoke01,Kelvin Cato,2001,1.7,16113,recorded NBA season
+C9186295548,outgoing,P2860E,legleti01,Tim Legler,2000,0.1,16842,recorded NBA season
+C9186295548,outgoing,P2860E,legleti01,Tim Legler,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C9186295548,outgoing,P80901,mcinnje01,Jeff McInnis,2000,0.3,16876,recorded NBA season
+C9186295548,outgoing,P80901,mcinnje01,Jeff McInnis,2001,6.9,16344,recorded NBA season
+C1EC61034CE,incoming,P329DC,hunteli01,Lindsey Hunter,2001,4.6,16254,recorded NBA season
+C1EC61034CE,incoming,P329DC,hunteli01,Lindsey Hunter,2002,2.0,15752,recorded NBA season
+C1EC61034CE,outgoing,P29333,owensbi01,Billy Owens,2001,0.8,16414,recorded NBA season
+C1EC61034CE,outgoing,P29333,owensbi01,Billy Owens,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CD8DBB7DCA3,incoming,P29333,owensbi01,Billy Owens,2001,0.8,16414,recorded NBA season
+CD8DBB7DCA3,incoming,P29333,owensbi01,Billy Owens,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CD8DBB7DCA3,outgoing,P329DC,hunteli01,Lindsey Hunter,2001,4.6,16254,recorded NBA season
+CD8DBB7DCA3,outgoing,P329DC,hunteli01,Lindsey Hunter,2002,2.0,15752,recorded NBA season
+CE437220C48,incoming,P49A39,colesbi01,Bimbo Coles,2001,0.0,16129,recorded NBA season
+CE437220C48,incoming,P49A39,colesbi01,Bimbo Coles,2002,0.4,15637,recorded NBA season
+CE437220C48,outgoing,P29333,owensbi01,Billy Owens,2001,0.8,16414,recorded NBA season
+CE437220C48,outgoing,P29333,owensbi01,Billy Owens,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CDDF14DBEEE,incoming,P29333,owensbi01,Billy Owens,2001,0.8,16414,recorded NBA season
+CDDF14DBEEE,incoming,P29333,owensbi01,Billy Owens,2002,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CDDF14DBEEE,outgoing,P49A39,colesbi01,Bimbo Coles,2001,0.0,16129,recorded NBA season
+CDDF14DBEEE,outgoing,P49A39,colesbi01,Bimbo Coles,2002,0.4,15637,recorded NBA season
+C821D526381,incoming,PE91AD,soberri01,Ricky Sobers,1978,4.8,26454,recorded NBA season
+C821D526381,incoming,PE91AD,soberri01,Ricky Sobers,1979,4.3,26084,recorded NBA season
+C821D526381,outgoing,PFE871,busedo01,Don Buse,1978,6.0,26191,recorded NBA season
+C821D526381,outgoing,PFE871,busedo01,Don Buse,1979,5.4,25840,recorded NBA season
+CA594168195,incoming,PFE871,busedo01,Don Buse,1978,6.0,26191,recorded NBA season
+CA594168195,incoming,PFE871,busedo01,Don Buse,1979,5.4,25840,recorded NBA season
+CA594168195,outgoing,PE91AD,soberri01,Ricky Sobers,1978,4.8,26454,recorded NBA season
+CA594168195,outgoing,PE91AD,soberri01,Ricky Sobers,1979,4.3,26084,recorded NBA season
+C64DF834705,incoming,P3CE8E,willijo01,John Williamson,1978,3.4,26497,recorded NBA season
+C64DF834705,incoming,P3CE8E,willijo01,John Williamson,1979,5.1,26130,recorded NBA season
+C64DF834705,outgoing,PFE871,busedo01,Don Buse,1978,6.0,26191,recorded NBA season
+C64DF834705,outgoing,PFE871,busedo01,Don Buse,1979,5.4,25840,recorded NBA season
+C5AC4D71C7C,incoming,PFE871,busedo01,Don Buse,1978,6.0,26191,recorded NBA season
+C5AC4D71C7C,incoming,PFE871,busedo01,Don Buse,1979,5.4,25840,recorded NBA season
+C5AC4D71C7C,outgoing,P3CE8E,willijo01,John Williamson,1978,3.4,26497,recorded NBA season
+C5AC4D71C7C,outgoing,P3CE8E,willijo01,John Williamson,1979,5.1,26130,recorded NBA season
+C52021ADB68,incoming,P0D172,mannida01,Danny Manning,2000,1.0,16859,recorded NBA season
+C52021ADB68,incoming,P0D172,mannida01,Danny Manning,2001,2.6,16324,recorded NBA season
+C52021ADB68,incoming,P31D66,ellisda01,Dale Ellis,2000,0.5,16716,recorded NBA season
+C52021ADB68,incoming,P31D66,ellisda01,Dale Ellis,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C52021ADB68,outgoing,P6CB71,gatlich01,Chris Gatling,2000,4.0,16740,recorded NBA season
+C52021ADB68,outgoing,P6CB71,gatlich01,Chris Gatling,2001,2.4,16207,recorded NBA season
+C52021ADB68,outgoing,PB430A,gilliar01,Armen Gilliam,2000,1.2,16745,recorded NBA season
+C52021ADB68,outgoing,PB430A,gilliar01,Armen Gilliam,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C61B49A786F,incoming,P6CB71,gatlich01,Chris Gatling,2000,4.0,16740,recorded NBA season
+C61B49A786F,incoming,P6CB71,gatlich01,Chris Gatling,2001,2.4,16207,recorded NBA season
+C61B49A786F,incoming,PB430A,gilliar01,Armen Gilliam,2000,1.2,16745,recorded NBA season
+C61B49A786F,incoming,PB430A,gilliar01,Armen Gilliam,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C61B49A786F,outgoing,P0D172,mannida01,Danny Manning,2000,1.0,16859,recorded NBA season
+C61B49A786F,outgoing,P0D172,mannida01,Danny Manning,2001,2.6,16324,recorded NBA season
+C61B49A786F,outgoing,P31D66,ellisda01,Dale Ellis,2000,0.5,16716,recorded NBA season
+C61B49A786F,outgoing,P31D66,ellisda01,Dale Ellis,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C04507AFB46,incoming,PB821A,bryanma01,Mark Bryant,2000,2.4,16642,recorded NBA season
+C04507AFB46,incoming,PB821A,bryanma01,Mark Bryant,2001,0.0,16099,recorded NBA season
+C04507AFB46,incoming,P31D66,ellisda01,Dale Ellis,2000,0.5,16716,recorded NBA season
+C04507AFB46,incoming,P31D66,ellisda01,Dale Ellis,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C04507AFB46,outgoing,P6CB71,gatlich01,Chris Gatling,2000,4.0,16740,recorded NBA season
+C04507AFB46,outgoing,P6CB71,gatlich01,Chris Gatling,2001,2.4,16207,recorded NBA season
+C04507AFB46,outgoing,PB430A,gilliar01,Armen Gilliam,2000,1.2,16745,recorded NBA season
+C04507AFB46,outgoing,PB430A,gilliar01,Armen Gilliam,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CF1C4757A85,incoming,P6CB71,gatlich01,Chris Gatling,2000,4.0,16740,recorded NBA season
+CF1C4757A85,incoming,P6CB71,gatlich01,Chris Gatling,2001,2.4,16207,recorded NBA season
+CF1C4757A85,incoming,PB430A,gilliar01,Armen Gilliam,2000,1.2,16745,recorded NBA season
+CF1C4757A85,incoming,PB430A,gilliar01,Armen Gilliam,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CF1C4757A85,outgoing,PB821A,bryanma01,Mark Bryant,2000,2.4,16642,recorded NBA season
+CF1C4757A85,outgoing,PB821A,bryanma01,Mark Bryant,2001,0.0,16099,recorded NBA season
+CF1C4757A85,outgoing,P31D66,ellisda01,Dale Ellis,2000,0.5,16716,recorded NBA season
+CF1C4757A85,outgoing,P31D66,ellisda01,Dale Ellis,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C01C375281D,incoming,PB49AE,richaqu01,Quentin Richardson,2010,5.8,11505,recorded NBA season
+C01C375281D,incoming,PB49AE,richaqu01,Quentin Richardson,2011,1.3,10909,recorded NBA season
+C01C375281D,outgoing,P8361C,randoza01,Zach Randolph,2010,9.7,11497,recorded NBA season
+C01C375281D,outgoing,P8361C,randoza01,Zach Randolph,2011,10.5,10901,recorded NBA season
+C0F4D79F88E,incoming,P8361C,randoza01,Zach Randolph,2010,9.7,11497,recorded NBA season
+C0F4D79F88E,incoming,P8361C,randoza01,Zach Randolph,2011,10.5,10901,recorded NBA season
+C0F4D79F88E,outgoing,PB49AE,richaqu01,Quentin Richardson,2010,5.8,11505,recorded NBA season
+C0F4D79F88E,outgoing,PB49AE,richaqu01,Quentin Richardson,2011,1.3,10909,recorded NBA season
+CF80839FAD9,incoming,PB49AE,richaqu01,Quentin Richardson,2010,5.8,11505,recorded NBA season
+CF80839FAD9,incoming,PB49AE,richaqu01,Quentin Richardson,2011,1.3,10909,recorded NBA season
+CF80839FAD9,outgoing,P88461,brandel01,Elton Brand,2010,3.5,11114,recorded NBA season
+CF80839FAD9,outgoing,P88461,brandel01,Elton Brand,2011,9.4,10510,recorded NBA season
+CD80CA37FD2,incoming,P88461,brandel01,Elton Brand,2010,3.5,11114,recorded NBA season
+CD80CA37FD2,incoming,P88461,brandel01,Elton Brand,2011,9.4,10510,recorded NBA season
+CD80CA37FD2,outgoing,PB49AE,richaqu01,Quentin Richardson,2010,5.8,11505,recorded NBA season
+CD80CA37FD2,outgoing,PB49AE,richaqu01,Quentin Richardson,2011,1.3,10909,recorded NBA season
+C56DC4C6932,incoming,PDDE8A,brickfr01,Frank Brickowski,1991,4.7,21125,recorded NBA season
+C56DC4C6932,incoming,PDDE8A,brickfr01,Frank Brickowski,1992,3.4,20675,recorded NBA season
+C56DC4C6932,outgoing,P0361A,presspa01,Paul Pressey,1991,3.2,21395,recorded NBA season
+C56DC4C6932,outgoing,P0361A,presspa01,Paul Pressey,1992,0.3,20950,recorded NBA season
+C5250BF6A0C,incoming,P0361A,presspa01,Paul Pressey,1991,3.2,21395,recorded NBA season
+C5250BF6A0C,incoming,P0361A,presspa01,Paul Pressey,1992,0.3,20950,recorded NBA season
+C5250BF6A0C,outgoing,PDDE8A,brickfr01,Frank Brickowski,1991,4.7,21125,recorded NBA season
+C5250BF6A0C,outgoing,PDDE8A,brickfr01,Frank Brickowski,1992,3.4,20675,recorded NBA season
+C5A15A8699E,incoming,P31230,carrojo01,Joe Barry Carroll,1991,0.0,21144,recorded NBA season
+C5A15A8699E,incoming,P31230,carrojo01,Joe Barry Carroll,1992,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C5A15A8699E,outgoing,P0361A,presspa01,Paul Pressey,1991,3.2,21395,recorded NBA season
+C5A15A8699E,outgoing,P0361A,presspa01,Paul Pressey,1992,0.3,20950,recorded NBA season
+C83E5973710,incoming,P0361A,presspa01,Paul Pressey,1991,3.2,21395,recorded NBA season
+C83E5973710,incoming,P0361A,presspa01,Paul Pressey,1992,0.3,20950,recorded NBA season
+C83E5973710,outgoing,P31230,carrojo01,Joe Barry Carroll,1991,0.0,21144,recorded NBA season
+C83E5973710,outgoing,P31230,carrojo01,Joe Barry Carroll,1992,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C26497D3DCF,incoming,P82607,pheglro01,Roger Phegley,1981,3.7,25336,recorded NBA season
+C26497D3DCF,incoming,P82607,pheglro01,Roger Phegley,1982,1.6,24965,recorded NBA season
+C26497D3DCF,outgoing,PE64FA,walkefo01,Foots Walker,1981,1.5,25401,recorded NBA season
+C26497D3DCF,outgoing,PE64FA,walkefo01,Foots Walker,1982,4.2,25035,recorded NBA season
+C256B936BA5,incoming,PE64FA,walkefo01,Foots Walker,1981,1.5,25401,recorded NBA season
+C256B936BA5,incoming,PE64FA,walkefo01,Foots Walker,1982,4.2,25035,recorded NBA season
+C256B936BA5,outgoing,P82607,pheglro01,Roger Phegley,1981,3.7,25336,recorded NBA season
+C256B936BA5,outgoing,P82607,pheglro01,Roger Phegley,1982,1.6,24965,recorded NBA season
+CC58F9EFC7B,incoming,P82607,pheglro01,Roger Phegley,1981,3.7,25336,recorded NBA season
+CC58F9EFC7B,incoming,P82607,pheglro01,Roger Phegley,1982,1.6,24965,recorded NBA season
+CC58F9EFC7B,outgoing,P82DE0,galemi01,Mike Gale,1981,2.4,25174,recorded NBA season
+CC58F9EFC7B,outgoing,P82DE0,galemi01,Mike Gale,1982,2.4,24805,recorded NBA season
+CADC78C1FD3,incoming,P82DE0,galemi01,Mike Gale,1981,2.4,25174,recorded NBA season
+CADC78C1FD3,incoming,P82DE0,galemi01,Mike Gale,1982,2.4,24805,recorded NBA season
+CADC78C1FD3,outgoing,P82607,pheglro01,Roger Phegley,1981,3.7,25336,recorded NBA season
+CADC78C1FD3,outgoing,P82607,pheglro01,Roger Phegley,1982,1.6,24965,recorded NBA season
+C2802155AE8,incoming,P4522C,boothca01,Calvin Booth,2005,1.0,13942,recorded NBA season
+C2802155AE8,incoming,P4522C,boothca01,Calvin Booth,2006,0.4,13388,recorded NBA season
+C2802155AE8,outgoing,PBAB8A,fortsda01,Danny Fortson,2005,4.3,14061,recorded NBA season
+C2802155AE8,outgoing,PBAB8A,fortsda01,Danny Fortson,2006,0.2,13490,recorded NBA season
+CCB78190222,incoming,PBAB8A,fortsda01,Danny Fortson,2005,4.3,14061,recorded NBA season
+CCB78190222,incoming,PBAB8A,fortsda01,Danny Fortson,2006,0.2,13490,recorded NBA season
+CCB78190222,outgoing,P4522C,boothca01,Calvin Booth,2005,1.0,13942,recorded NBA season
+CCB78190222,outgoing,P4522C,boothca01,Calvin Booth,2006,0.4,13388,recorded NBA season
+C7A9DFE71E6,incoming,P4522C,boothca01,Calvin Booth,2005,1.0,13942,recorded NBA season
+C7A9DFE71E6,incoming,P4522C,boothca01,Calvin Booth,2006,0.4,13388,recorded NBA season
+C7A9DFE71E6,outgoing,PB6080,ndiayma02,Mamadou N'Diaye,2005,0.2,14260,recorded NBA season
+C7A9DFE71E6,outgoing,PB6080,ndiayma02,Mamadou N'Diaye,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C94CCF2CF89,incoming,PB6080,ndiayma02,Mamadou N'Diaye,2005,0.2,14260,recorded NBA season
+C94CCF2CF89,incoming,PB6080,ndiayma02,Mamadou N'Diaye,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C94CCF2CF89,outgoing,P4522C,boothca01,Calvin Booth,2005,1.0,13942,recorded NBA season
+C94CCF2CF89,outgoing,P4522C,boothca01,Calvin Booth,2006,0.4,13388,recorded NBA season
+CA9B26351FD,incoming,P7319F,jacksbo01,Bobby Jackson,2006,3.5,13567,recorded NBA season
+CA9B26351FD,incoming,P7319F,jacksbo01,Bobby Jackson,2007,2.5,13029,recorded NBA season
+CA9B26351FD,incoming,P0D177,ostergr01,Greg Ostertag,2006,1.3,13700,recorded NBA season
+CA9B26351FD,incoming,P0D177,ostergr01,Greg Ostertag,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CA9B26351FD,outgoing,P4FEFA,wellsbo01,Bonzi Wells,2006,3.4,13852,recorded NBA season
+CA9B26351FD,outgoing,P4FEFA,wellsbo01,Bonzi Wells,2007,-0.1,13291,recorded NBA season
+C0AD3032276,incoming,P4FEFA,wellsbo01,Bonzi Wells,2006,3.4,13852,recorded NBA season
+C0AD3032276,incoming,P4FEFA,wellsbo01,Bonzi Wells,2007,-0.1,13291,recorded NBA season
+C0AD3032276,outgoing,P7319F,jacksbo01,Bobby Jackson,2006,3.5,13567,recorded NBA season
+C0AD3032276,outgoing,P7319F,jacksbo01,Bobby Jackson,2007,2.5,13029,recorded NBA season
+C0AD3032276,outgoing,P0D177,ostergr01,Greg Ostertag,2006,1.3,13700,recorded NBA season
+C0AD3032276,outgoing,P0D177,ostergr01,Greg Ostertag,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C51389EE6FB,incoming,P7319F,jacksbo01,Bobby Jackson,2006,3.5,13567,recorded NBA season
+C51389EE6FB,incoming,P7319F,jacksbo01,Bobby Jackson,2007,2.5,13029,recorded NBA season
+C51389EE6FB,incoming,P0D177,ostergr01,Greg Ostertag,2006,1.3,13700,recorded NBA season
+C51389EE6FB,incoming,P0D177,ostergr01,Greg Ostertag,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C51389EE6FB,outgoing,P96705,delkto01,Tony Delk,2006,0.9,13454,recorded NBA season
+C51389EE6FB,outgoing,P96705,delkto01,Tony Delk,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C11A29DDB96,incoming,P96705,delkto01,Tony Delk,2006,0.9,13454,recorded NBA season
+C11A29DDB96,incoming,P96705,delkto01,Tony Delk,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C11A29DDB96,outgoing,P7319F,jacksbo01,Bobby Jackson,2006,3.5,13567,recorded NBA season
+C11A29DDB96,outgoing,P7319F,jacksbo01,Bobby Jackson,2007,2.5,13029,recorded NBA season
+C11A29DDB96,outgoing,P0D177,ostergr01,Greg Ostertag,2006,1.3,13700,recorded NBA season
+C11A29DDB96,outgoing,P0D177,ostergr01,Greg Ostertag,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C02F3381090,incoming,P0BC55,knighbr03,Brandon Knight,2014,2.8,9016,recorded NBA season
+C02F3381090,incoming,P0BC55,knighbr03,Brandon Knight,2015,4.5,8365,recorded NBA season
+C02F3381090,incoming,PB837C,middlkh01,Khris Middleton,2014,2.7,9071,recorded NBA season
+C02F3381090,incoming,PB837C,middlkh01,Khris Middleton,2015,6.7,8424,recorded NBA season
+C02F3381090,incoming,P84DAD,kravtvi01,Viacheslav Kravtsov,2014,0.0,9019,recorded NBA season
+C02F3381090,incoming,P84DAD,kravtvi01,Viacheslav Kravtsov,2015,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C02F3381090,outgoing,PF8191,jennibr01,Brandon Jennings,2014,3.9,8993,recorded NBA season
+C02F3381090,outgoing,PF8191,jennibr01,Brandon Jennings,2015,3.3,8331,recorded NBA season
+C7847036095,incoming,PF8191,jennibr01,Brandon Jennings,2014,3.9,8993,recorded NBA season
+C7847036095,incoming,PF8191,jennibr01,Brandon Jennings,2015,3.3,8331,recorded NBA season
+C7847036095,outgoing,P0BC55,knighbr03,Brandon Knight,2014,2.8,9016,recorded NBA season
+C7847036095,outgoing,P0BC55,knighbr03,Brandon Knight,2015,4.5,8365,recorded NBA season
+C7847036095,outgoing,PB837C,middlkh01,Khris Middleton,2014,2.7,9071,recorded NBA season
+C7847036095,outgoing,PB837C,middlkh01,Khris Middleton,2015,6.7,8424,recorded NBA season
+C7847036095,outgoing,P84DAD,kravtvi01,Viacheslav Kravtsov,2014,0.0,9019,recorded NBA season
+C7847036095,outgoing,P84DAD,kravtvi01,Viacheslav Kravtsov,2015,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC3374DC605,incoming,P0BC55,knighbr03,Brandon Knight,2014,2.8,9016,recorded NBA season
+CC3374DC605,incoming,P0BC55,knighbr03,Brandon Knight,2015,4.5,8365,recorded NBA season
+CC3374DC605,incoming,PB837C,middlkh01,Khris Middleton,2014,2.7,9071,recorded NBA season
+CC3374DC605,incoming,PB837C,middlkh01,Khris Middleton,2015,6.7,8424,recorded NBA season
+CC3374DC605,incoming,P84DAD,kravtvi01,Viacheslav Kravtsov,2014,0.0,9019,recorded NBA season
+CC3374DC605,incoming,P84DAD,kravtvi01,Viacheslav Kravtsov,2015,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC3374DC605,outgoing,P1A912,vasqugr01,Greivis Vásquez,2014,3.6,9257,recorded NBA season
+CC3374DC605,outgoing,P1A912,vasqugr01,Greivis Vásquez,2015,2.8,8635,recorded NBA season
+CADDFFBD809,incoming,P1A912,vasqugr01,Greivis Vásquez,2014,3.6,9257,recorded NBA season
+CADDFFBD809,incoming,P1A912,vasqugr01,Greivis Vásquez,2015,2.8,8635,recorded NBA season
+CADDFFBD809,outgoing,P0BC55,knighbr03,Brandon Knight,2014,2.8,9016,recorded NBA season
+CADDFFBD809,outgoing,P0BC55,knighbr03,Brandon Knight,2015,4.5,8365,recorded NBA season
+CADDFFBD809,outgoing,PB837C,middlkh01,Khris Middleton,2014,2.7,9071,recorded NBA season
+CADDFFBD809,outgoing,PB837C,middlkh01,Khris Middleton,2015,6.7,8424,recorded NBA season
+CADDFFBD809,outgoing,P84DAD,kravtvi01,Viacheslav Kravtsov,2014,0.0,9019,recorded NBA season
+CADDFFBD809,outgoing,P84DAD,kravtvi01,Viacheslav Kravtsov,2015,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C518353C435,incoming,P98616,robinbi01,Bill Robinzine,1982,-0.2,24981,recorded NBA season
+C518353C435,incoming,P98616,robinbi01,Bill Robinzine,1983,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C518353C435,outgoing,P2D300,bristal01,Allan Bristow,1982,2.5,24731,recorded NBA season
+C518353C435,outgoing,P2D300,bristal01,Allan Bristow,1983,0.2,24340,recorded NBA season
+C518353C435,outgoing,PD9E5A,coopewa01,Wayne Cooper,1982,2.9,24761,recorded NBA season
+C518353C435,outgoing,PD9E5A,coopewa01,Wayne Cooper,1983,2.9,24370,recorded NBA season
+C88FE07F674,incoming,P2D300,bristal01,Allan Bristow,1982,2.5,24731,recorded NBA season
+C88FE07F674,incoming,P2D300,bristal01,Allan Bristow,1983,0.2,24340,recorded NBA season
+C88FE07F674,incoming,PD9E5A,coopewa01,Wayne Cooper,1982,2.9,24761,recorded NBA season
+C88FE07F674,incoming,PD9E5A,coopewa01,Wayne Cooper,1983,2.9,24370,recorded NBA season
+C88FE07F674,outgoing,P98616,robinbi01,Bill Robinzine,1982,-0.2,24981,recorded NBA season
+C88FE07F674,outgoing,P98616,robinbi01,Bill Robinzine,1983,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C882896468B,incoming,P98616,robinbi01,Bill Robinzine,1982,-0.2,24981,recorded NBA season
+C882896468B,incoming,P98616,robinbi01,Bill Robinzine,1983,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C882896468B,outgoing,PF0C15,vanbrja01,Jan van Breda Kolff,1982,1.1,25030,recorded NBA season
+C882896468B,outgoing,PF0C15,vanbrja01,Jan van Breda Kolff,1983,0.1,24660,recorded NBA season
+C882896468B,outgoing,PD9E5A,coopewa01,Wayne Cooper,1982,2.9,24761,recorded NBA season
+C882896468B,outgoing,PD9E5A,coopewa01,Wayne Cooper,1983,2.9,24370,recorded NBA season
+CF507990927,incoming,PF0C15,vanbrja01,Jan van Breda Kolff,1982,1.1,25030,recorded NBA season
+CF507990927,incoming,PF0C15,vanbrja01,Jan van Breda Kolff,1983,0.1,24660,recorded NBA season
+CF507990927,incoming,PD9E5A,coopewa01,Wayne Cooper,1982,2.9,24761,recorded NBA season
+CF507990927,incoming,PD9E5A,coopewa01,Wayne Cooper,1983,2.9,24370,recorded NBA season
+CF507990927,outgoing,P98616,robinbi01,Bill Robinzine,1982,-0.2,24981,recorded NBA season
+CF507990927,outgoing,P98616,robinbi01,Bill Robinzine,1983,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C5A85401E5A,incoming,P8F365,murrala01,Lamond Murray,2000,3.3,16900,recorded NBA season
+C5A85401E5A,incoming,P8F365,murrala01,Lamond Murray,2001,2.3,16380,recorded NBA season
+C5A85401E5A,outgoing,PDAF93,anderde01,Derek Anderson,2000,3.3,16581,recorded NBA season
+C5A85401E5A,outgoing,PDAF93,anderde01,Derek Anderson,2001,9.9,16046,recorded NBA season
+C5A85401E5A,outgoing,P7ABA1,newmajo01,Johnny Newman,2000,3.5,16906,recorded NBA season
+C5A85401E5A,outgoing,P7ABA1,newmajo01,Johnny Newman,2001,3.4,16396,recorded NBA season
+CDA909552A5,incoming,PDAF93,anderde01,Derek Anderson,2000,3.3,16581,recorded NBA season
+CDA909552A5,incoming,PDAF93,anderde01,Derek Anderson,2001,9.9,16046,recorded NBA season
+CDA909552A5,incoming,P7ABA1,newmajo01,Johnny Newman,2000,3.5,16906,recorded NBA season
+CDA909552A5,incoming,P7ABA1,newmajo01,Johnny Newman,2001,3.4,16396,recorded NBA season
+CDA909552A5,outgoing,P8F365,murrala01,Lamond Murray,2000,3.3,16900,recorded NBA season
+CDA909552A5,outgoing,P8F365,murrala01,Lamond Murray,2001,2.3,16380,recorded NBA season
+CC18A88629E,incoming,P8F365,murrala01,Lamond Murray,2000,3.3,16900,recorded NBA season
+CC18A88629E,incoming,P8F365,murrala01,Lamond Murray,2001,2.3,16380,recorded NBA season
+CC18A88629E,outgoing,PDB348,washier01,Eric Washington,2000,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC18A88629E,outgoing,PDB348,washier01,Eric Washington,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC18A88629E,outgoing,P7ABA1,newmajo01,Johnny Newman,2000,3.5,16906,recorded NBA season
+CC18A88629E,outgoing,P7ABA1,newmajo01,Johnny Newman,2001,3.4,16396,recorded NBA season
+CCC9E421927,incoming,PDB348,washier01,Eric Washington,2000,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CCC9E421927,incoming,PDB348,washier01,Eric Washington,2001,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CCC9E421927,incoming,P7ABA1,newmajo01,Johnny Newman,2000,3.5,16906,recorded NBA season
+CCC9E421927,incoming,P7ABA1,newmajo01,Johnny Newman,2001,3.4,16396,recorded NBA season
+CCC9E421927,outgoing,P8F365,murrala01,Lamond Murray,2000,3.3,16900,recorded NBA season
+CCC9E421927,outgoing,P8F365,murrala01,Lamond Murray,2001,2.3,16380,recorded NBA season
+CB54E2C8A0D,incoming,P8ADEE,harriot01,Othella Harrington,2005,3.6,14107,recorded NBA season
+CB54E2C8A0D,incoming,P8ADEE,harriot01,Othella Harrington,2006,1.1,13538,recorded NBA season
+CB54E2C8A0D,incoming,PE1A69,willifr02,Frank Williams,2005,-0.2,14457,recorded NBA season
+CB54E2C8A0D,incoming,PE1A69,willifr02,Frank Williams,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CB54E2C8A0D,incoming,PF84E6,mutomdi01,Dikembe Mutombo,2005,4.7,14251,recorded NBA season
+CB54E2C8A0D,incoming,PF84E6,mutomdi01,Dikembe Mutombo,2006,3.1,13674,recorded NBA season
+CB54E2C8A0D,incoming,P5FED4,trybace01,Cezary Trybański,2005,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CB54E2C8A0D,incoming,P5FED4,trybace01,Cezary Trybański,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CB54E2C8A0D,outgoing,PB02C4,crawfja01,Jamal Crawford,2005,4.2,14008,recorded NBA season
+CB54E2C8A0D,outgoing,PB02C4,crawfja01,Jamal Crawford,2006,4.5,13434,recorded NBA season
+CB54E2C8A0D,outgoing,PD0619,willije01,Jerome Williams,2005,2.6,14459,recorded NBA season
+CB54E2C8A0D,outgoing,PD0619,willije01,Jerome Williams,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC9D33BB3DD,incoming,PB02C4,crawfja01,Jamal Crawford,2005,4.2,14008,recorded NBA season
+CC9D33BB3DD,incoming,PB02C4,crawfja01,Jamal Crawford,2006,4.5,13434,recorded NBA season
+CC9D33BB3DD,incoming,PD0619,willije01,Jerome Williams,2005,2.6,14459,recorded NBA season
+CC9D33BB3DD,incoming,PD0619,willije01,Jerome Williams,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC9D33BB3DD,outgoing,P8ADEE,harriot01,Othella Harrington,2005,3.6,14107,recorded NBA season
+CC9D33BB3DD,outgoing,P8ADEE,harriot01,Othella Harrington,2006,1.1,13538,recorded NBA season
+CC9D33BB3DD,outgoing,PE1A69,willifr02,Frank Williams,2005,-0.2,14457,recorded NBA season
+CC9D33BB3DD,outgoing,PE1A69,willifr02,Frank Williams,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC9D33BB3DD,outgoing,PF84E6,mutomdi01,Dikembe Mutombo,2005,4.7,14251,recorded NBA season
+CC9D33BB3DD,outgoing,PF84E6,mutomdi01,Dikembe Mutombo,2006,3.1,13674,recorded NBA season
+CC9D33BB3DD,outgoing,P5FED4,trybace01,Cezary Trybański,2005,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CC9D33BB3DD,outgoing,P5FED4,trybace01,Cezary Trybański,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C2617C8C145,incoming,P8ADEE,harriot01,Othella Harrington,2005,3.6,14107,recorded NBA season
+C2617C8C145,incoming,P8ADEE,harriot01,Othella Harrington,2006,1.1,13538,recorded NBA season
+C2617C8C145,incoming,PE1A69,willifr02,Frank Williams,2005,-0.2,14457,recorded NBA season
+C2617C8C145,incoming,PE1A69,willifr02,Frank Williams,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C2617C8C145,incoming,PF84E6,mutomdi01,Dikembe Mutombo,2005,4.7,14251,recorded NBA season
+C2617C8C145,incoming,PF84E6,mutomdi01,Dikembe Mutombo,2006,3.1,13674,recorded NBA season
+C2617C8C145,incoming,P5FED4,trybace01,Cezary Trybański,2005,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C2617C8C145,incoming,P5FED4,trybace01,Cezary Trybański,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C2617C8C145,outgoing,PB02C4,crawfja01,Jamal Crawford,2005,4.2,14008,recorded NBA season
+C2617C8C145,outgoing,PB02C4,crawfja01,Jamal Crawford,2006,4.5,13434,recorded NBA season
+C2617C8C145,outgoing,P28F27,webbech01,Chris Webber,2005,3.4,14429,recorded NBA season
+C2617C8C145,outgoing,P28F27,webbech01,Chris Webber,2006,4.4,13850,recorded NBA season
+C4B1A4E8A00,incoming,PB02C4,crawfja01,Jamal Crawford,2005,4.2,14008,recorded NBA season
+C4B1A4E8A00,incoming,PB02C4,crawfja01,Jamal Crawford,2006,4.5,13434,recorded NBA season
+C4B1A4E8A00,incoming,P28F27,webbech01,Chris Webber,2005,3.4,14429,recorded NBA season
+C4B1A4E8A00,incoming,P28F27,webbech01,Chris Webber,2006,4.4,13850,recorded NBA season
+C4B1A4E8A00,outgoing,P8ADEE,harriot01,Othella Harrington,2005,3.6,14107,recorded NBA season
+C4B1A4E8A00,outgoing,P8ADEE,harriot01,Othella Harrington,2006,1.1,13538,recorded NBA season
+C4B1A4E8A00,outgoing,PE1A69,willifr02,Frank Williams,2005,-0.2,14457,recorded NBA season
+C4B1A4E8A00,outgoing,PE1A69,willifr02,Frank Williams,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C4B1A4E8A00,outgoing,PF84E6,mutomdi01,Dikembe Mutombo,2005,4.7,14251,recorded NBA season
+C4B1A4E8A00,outgoing,PF84E6,mutomdi01,Dikembe Mutombo,2006,3.1,13674,recorded NBA season
+C4B1A4E8A00,outgoing,P5FED4,trybace01,Cezary Trybański,2005,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C4B1A4E8A00,outgoing,P5FED4,trybace01,Cezary Trybański,2006,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C124EB32C75,incoming,PB4C73,milesda01,Darius Miles,2003,-1.3,15340,recorded NBA season
+C124EB32C75,incoming,PB4C73,milesda01,Darius Miles,2004,3.6,14812,recorded NBA season
+C124EB32C75,incoming,P28438,jamisha01,Harold Jamison,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C124EB32C75,incoming,P28438,jamisha01,Harold Jamison,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C124EB32C75,outgoing,P9300B,millean02,Andre Miller,2003,4.6,15341,recorded NBA season
+C124EB32C75,outgoing,P9300B,millean02,Andre Miller,2004,8.8,14816,recorded NBA season
+C124EB32C75,outgoing,P8309B,stithbr01,Bryant Stith,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C124EB32C75,outgoing,P8309B,stithbr01,Bryant Stith,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C323AE385DA,incoming,P9300B,millean02,Andre Miller,2003,4.6,15341,recorded NBA season
+C323AE385DA,incoming,P9300B,millean02,Andre Miller,2004,8.8,14816,recorded NBA season
+C323AE385DA,incoming,P8309B,stithbr01,Bryant Stith,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C323AE385DA,incoming,P8309B,stithbr01,Bryant Stith,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C323AE385DA,outgoing,PB4C73,milesda01,Darius Miles,2003,-1.3,15340,recorded NBA season
+C323AE385DA,outgoing,PB4C73,milesda01,Darius Miles,2004,3.6,14812,recorded NBA season
+C323AE385DA,outgoing,P28438,jamisha01,Harold Jamison,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C323AE385DA,outgoing,P28438,jamisha01,Harold Jamison,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CA0DD3CE2FB,incoming,PB4C73,milesda01,Darius Miles,2003,-1.3,15340,recorded NBA season
+CA0DD3CE2FB,incoming,PB4C73,milesda01,Darius Miles,2004,3.6,14812,recorded NBA season
+CA0DD3CE2FB,incoming,P28438,jamisha01,Harold Jamison,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CA0DD3CE2FB,incoming,P28438,jamisha01,Harold Jamison,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CA0DD3CE2FB,outgoing,PF5FFF,stoudda01,Damon Stoudamire,2003,1.6,15463,recorded NBA season
+CA0DD3CE2FB,outgoing,PF5FFF,stoudda01,Damon Stoudamire,2004,5.9,14955,recorded NBA season
+CA0DD3CE2FB,outgoing,P8309B,stithbr01,Bryant Stith,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CA0DD3CE2FB,outgoing,P8309B,stithbr01,Bryant Stith,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C630A931FED,incoming,PF5FFF,stoudda01,Damon Stoudamire,2003,1.6,15463,recorded NBA season
+C630A931FED,incoming,PF5FFF,stoudda01,Damon Stoudamire,2004,5.9,14955,recorded NBA season
+C630A931FED,incoming,P8309B,stithbr01,Bryant Stith,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C630A931FED,incoming,P8309B,stithbr01,Bryant Stith,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C630A931FED,outgoing,PB4C73,milesda01,Darius Miles,2003,-1.3,15340,recorded NBA season
+C630A931FED,outgoing,PB4C73,milesda01,Darius Miles,2004,3.6,14812,recorded NBA season
+C630A931FED,outgoing,P28438,jamisha01,Harold Jamison,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C630A931FED,outgoing,P28438,jamisha01,Harold Jamison,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6BB75B3DC4,incoming,P71C05,vanhoke01,Keith Van Horn,2003,6.5,15489,recorded NBA season
+C6BB75B3DC4,incoming,P71C05,vanhoke01,Keith Van Horn,2004,6.3,14989,recorded NBA season
+C6BB75B3DC4,incoming,P21710,maccuto01,Todd MacCulloch,2003,2.2,15310,recorded NBA season
+C6BB75B3DC4,incoming,P21710,maccuto01,Todd MacCulloch,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6BB75B3DC4,outgoing,P5E61A,mutomdi01,Dikembe Mutombo,2003,0.8,15361,recorded NBA season
+C6BB75B3DC4,outgoing,P5E61A,mutomdi01,Dikembe Mutombo,2004,3.8,14835,recorded NBA season
+C315294FC96,incoming,P5E61A,mutomdi01,Dikembe Mutombo,2003,0.8,15361,recorded NBA season
+C315294FC96,incoming,P5E61A,mutomdi01,Dikembe Mutombo,2004,3.8,14835,recorded NBA season
+C315294FC96,outgoing,P71C05,vanhoke01,Keith Van Horn,2003,6.5,15489,recorded NBA season
+C315294FC96,outgoing,P71C05,vanhoke01,Keith Van Horn,2004,6.3,14989,recorded NBA season
+C315294FC96,outgoing,P21710,maccuto01,Todd MacCulloch,2003,2.2,15310,recorded NBA season
+C315294FC96,outgoing,P21710,maccuto01,Todd MacCulloch,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C41E949AF2D,incoming,P71C05,vanhoke01,Keith Van Horn,2003,6.5,15489,recorded NBA season
+C41E949AF2D,incoming,P71C05,vanhoke01,Keith Van Horn,2004,6.3,14989,recorded NBA season
+C41E949AF2D,incoming,P21710,maccuto01,Todd MacCulloch,2003,2.2,15310,recorded NBA season
+C41E949AF2D,incoming,P21710,maccuto01,Todd MacCulloch,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C41E949AF2D,outgoing,P90F4C,dudlech02,Chris Dudley,2003,0.0,15176,recorded NBA season
+C41E949AF2D,outgoing,P90F4C,dudlech02,Chris Dudley,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C78D3B66126,incoming,P90F4C,dudlech02,Chris Dudley,2003,0.0,15176,recorded NBA season
+C78D3B66126,incoming,P90F4C,dudlech02,Chris Dudley,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C78D3B66126,outgoing,P71C05,vanhoke01,Keith Van Horn,2003,6.5,15489,recorded NBA season
+C78D3B66126,outgoing,P71C05,vanhoke01,Keith Van Horn,2004,6.3,14989,recorded NBA season
+C78D3B66126,outgoing,P21710,maccuto01,Todd MacCulloch,2003,2.2,15310,recorded NBA season
+C78D3B66126,outgoing,P21710,maccuto01,Todd MacCulloch,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C76E9647F6A,incoming,P8CB6D,mitchsa01,Sam Mitchell,1993,2.8,20437,recorded NBA season
+C76E9647F6A,incoming,P8CB6D,mitchsa01,Sam Mitchell,1994,2.2,19998,recorded NBA season
+C76E9647F6A,incoming,PA2D4E,richapo01,Pooh Richardson,1993,4.0,20503,recorded NBA season
+C76E9647F6A,incoming,PA2D4E,richapo01,Pooh Richardson,1994,1.4,20060,recorded NBA season
+C76E9647F6A,outgoing,PEAFD2,persoch01,Chuck Person,1993,0.0,20479,recorded NBA season
+C76E9647F6A,outgoing,PEAFD2,persoch01,Chuck Person,1994,1.2,20043,recorded NBA season
+C76E9647F6A,outgoing,P68400,willimi02,Micheal Williams,1993,7.6,20607,recorded NBA season
+C76E9647F6A,outgoing,P68400,willimi02,Micheal Williams,1994,5.6,20161,recorded NBA season
+C9AF10D7047,incoming,PEAFD2,persoch01,Chuck Person,1993,0.0,20479,recorded NBA season
+C9AF10D7047,incoming,PEAFD2,persoch01,Chuck Person,1994,1.2,20043,recorded NBA season
+C9AF10D7047,incoming,P68400,willimi02,Micheal Williams,1993,7.6,20607,recorded NBA season
+C9AF10D7047,incoming,P68400,willimi02,Micheal Williams,1994,5.6,20161,recorded NBA season
+C9AF10D7047,outgoing,P8CB6D,mitchsa01,Sam Mitchell,1993,2.8,20437,recorded NBA season
+C9AF10D7047,outgoing,P8CB6D,mitchsa01,Sam Mitchell,1994,2.2,19998,recorded NBA season
+C9AF10D7047,outgoing,PA2D4E,richapo01,Pooh Richardson,1993,4.0,20503,recorded NBA season
+C9AF10D7047,outgoing,PA2D4E,richapo01,Pooh Richardson,1994,1.4,20060,recorded NBA season
+C9C42A63A53,incoming,P8CB6D,mitchsa01,Sam Mitchell,1993,2.8,20437,recorded NBA season
+C9C42A63A53,incoming,P8CB6D,mitchsa01,Sam Mitchell,1994,2.2,19998,recorded NBA season
+C9C42A63A53,incoming,PA2D4E,richapo01,Pooh Richardson,1993,4.0,20503,recorded NBA season
+C9C42A63A53,incoming,PA2D4E,richapo01,Pooh Richardson,1994,1.4,20060,recorded NBA season
+C9C42A63A53,outgoing,PEAFD2,persoch01,Chuck Person,1993,0.0,20479,recorded NBA season
+C9C42A63A53,outgoing,PEAFD2,persoch01,Chuck Person,1994,1.2,20043,recorded NBA season
+C9C42A63A53,outgoing,P1E52A,stricro02,Rod Strickland,1993,7.4,20563,recorded NBA season
+C9C42A63A53,outgoing,P1E52A,stricro02,Rod Strickland,1994,9.3,20114,recorded NBA season
+C0CE256725E,incoming,PEAFD2,persoch01,Chuck Person,1993,0.0,20479,recorded NBA season
+C0CE256725E,incoming,PEAFD2,persoch01,Chuck Person,1994,1.2,20043,recorded NBA season
+C0CE256725E,incoming,P1E52A,stricro02,Rod Strickland,1993,7.4,20563,recorded NBA season
+C0CE256725E,incoming,P1E52A,stricro02,Rod Strickland,1994,9.3,20114,recorded NBA season
+C0CE256725E,outgoing,P8CB6D,mitchsa01,Sam Mitchell,1993,2.8,20437,recorded NBA season
+C0CE256725E,outgoing,P8CB6D,mitchsa01,Sam Mitchell,1994,2.2,19998,recorded NBA season
+C0CE256725E,outgoing,PA2D4E,richapo01,Pooh Richardson,1993,4.0,20503,recorded NBA season
+C0CE256725E,outgoing,PA2D4E,richapo01,Pooh Richardson,1994,1.4,20060,recorded NBA season
+C9960A4B212,incoming,P072FB,harrial01,Al Harrington,2005,1.6,14102,recorded NBA season
+C9960A4B212,incoming,P072FB,harrial01,Al Harrington,2006,3.8,13535,recorded NBA season
+C9960A4B212,outgoing,P1FEE7,jacksst02,Stephen Jackson,2005,3.1,14146,recorded NBA season
+C9960A4B212,outgoing,P1FEE7,jacksst02,Stephen Jackson,2006,4.4,13576,recorded NBA season
+CF516509EC1,incoming,P1FEE7,jacksst02,Stephen Jackson,2005,3.1,14146,recorded NBA season
+CF516509EC1,incoming,P1FEE7,jacksst02,Stephen Jackson,2006,4.4,13576,recorded NBA season
+CF516509EC1,outgoing,P072FB,harrial01,Al Harrington,2005,1.6,14102,recorded NBA season
+CF516509EC1,outgoing,P072FB,harrial01,Al Harrington,2006,3.8,13535,recorded NBA season
+CD6F1D334E6,incoming,PBCD78,medvest01,Stanislav Medvedenko,2005,0.5,14223,recorded NBA season
+CD6F1D334E6,incoming,PBCD78,medvest01,Stanislav Medvedenko,2006,0.0,13649,recorded NBA season
+CD6F1D334E6,outgoing,P1FEE7,jacksst02,Stephen Jackson,2005,3.1,14146,recorded NBA season
+CD6F1D334E6,outgoing,P1FEE7,jacksst02,Stephen Jackson,2006,4.4,13576,recorded NBA season
+C5296F0BAFE,incoming,P1FEE7,jacksst02,Stephen Jackson,2005,3.1,14146,recorded NBA season
+C5296F0BAFE,incoming,P1FEE7,jacksst02,Stephen Jackson,2006,4.4,13576,recorded NBA season
+C5296F0BAFE,outgoing,PBCD78,medvest01,Stanislav Medvedenko,2005,0.5,14223,recorded NBA season
+C5296F0BAFE,outgoing,PBCD78,medvest01,Stanislav Medvedenko,2006,0.0,13649,recorded NBA season
+CF96345DB81,incoming,P1F07D,hamilri01,Richard Hamilton,2003,7.3,15223,recorded NBA season
+CF96345DB81,incoming,P1F07D,hamilri01,Richard Hamilton,2004,8.1,14680,recorded NBA season
+CF96345DB81,incoming,PF8893,davishu01,Hubert Davis,2003,0.5,15163,recorded NBA season
+CF96345DB81,incoming,PF8893,davishu01,Hubert Davis,2004,-0.1,14602,recorded NBA season
+CF96345DB81,incoming,P52047,simmobo01,Bobby Simmons,2003,0.9,15447,recorded NBA season
+CF96345DB81,incoming,P52047,simmobo01,Bobby Simmons,2004,2.0,14934,recorded NBA season
+CF96345DB81,outgoing,P93945,stackje01,Jerry Stackhouse,2003,6.5,15456,recorded NBA season
+CF96345DB81,outgoing,P93945,stackje01,Jerry Stackhouse,2004,0.2,14945,recorded NBA season
+CF96345DB81,outgoing,P97220,cardibr01,Brian Cardinal,2003,0.0,15132,recorded NBA season
+CF96345DB81,outgoing,P97220,cardibr01,Brian Cardinal,2004,7.2,14564,recorded NBA season
+CF96345DB81,outgoing,P232EA,vardara01,Ratko Varda,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CF96345DB81,outgoing,P232EA,vardara01,Ratko Varda,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C3BC77FE010,incoming,P93945,stackje01,Jerry Stackhouse,2003,6.5,15456,recorded NBA season
+C3BC77FE010,incoming,P93945,stackje01,Jerry Stackhouse,2004,0.2,14945,recorded NBA season
+C3BC77FE010,incoming,P97220,cardibr01,Brian Cardinal,2003,0.0,15132,recorded NBA season
+C3BC77FE010,incoming,P97220,cardibr01,Brian Cardinal,2004,7.2,14564,recorded NBA season
+C3BC77FE010,incoming,P232EA,vardara01,Ratko Varda,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C3BC77FE010,incoming,P232EA,vardara01,Ratko Varda,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C3BC77FE010,outgoing,P1F07D,hamilri01,Richard Hamilton,2003,7.3,15223,recorded NBA season
+C3BC77FE010,outgoing,P1F07D,hamilri01,Richard Hamilton,2004,8.1,14680,recorded NBA season
+C3BC77FE010,outgoing,PF8893,davishu01,Hubert Davis,2003,0.5,15163,recorded NBA season
+C3BC77FE010,outgoing,PF8893,davishu01,Hubert Davis,2004,-0.1,14602,recorded NBA season
+C3BC77FE010,outgoing,P52047,simmobo01,Bobby Simmons,2003,0.9,15447,recorded NBA season
+C3BC77FE010,outgoing,P52047,simmobo01,Bobby Simmons,2004,2.0,14934,recorded NBA season
+CA865069157,incoming,P1F07D,hamilri01,Richard Hamilton,2003,7.3,15223,recorded NBA season
+CA865069157,incoming,P1F07D,hamilri01,Richard Hamilton,2004,8.1,14680,recorded NBA season
+CA865069157,incoming,PF8893,davishu01,Hubert Davis,2003,0.5,15163,recorded NBA season
+CA865069157,incoming,PF8893,davishu01,Hubert Davis,2004,-0.1,14602,recorded NBA season
+CA865069157,incoming,P52047,simmobo01,Bobby Simmons,2003,0.9,15447,recorded NBA season
+CA865069157,incoming,P52047,simmobo01,Bobby Simmons,2004,2.0,14934,recorded NBA season
+CA865069157,outgoing,PBCE3C,willier01,Eric Williams,2003,6.0,15518,recorded NBA season
+CA865069157,outgoing,PBCE3C,willier01,Eric Williams,2004,3.1,15031,recorded NBA season
+CA865069157,outgoing,P97220,cardibr01,Brian Cardinal,2003,0.0,15132,recorded NBA season
+CA865069157,outgoing,P97220,cardibr01,Brian Cardinal,2004,7.2,14564,recorded NBA season
+CA865069157,outgoing,P232EA,vardara01,Ratko Varda,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CA865069157,outgoing,P232EA,vardara01,Ratko Varda,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6F990149D2,incoming,PBCE3C,willier01,Eric Williams,2003,6.0,15518,recorded NBA season
+C6F990149D2,incoming,PBCE3C,willier01,Eric Williams,2004,3.1,15031,recorded NBA season
+C6F990149D2,incoming,P97220,cardibr01,Brian Cardinal,2003,0.0,15132,recorded NBA season
+C6F990149D2,incoming,P97220,cardibr01,Brian Cardinal,2004,7.2,14564,recorded NBA season
+C6F990149D2,incoming,P232EA,vardara01,Ratko Varda,2003,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6F990149D2,incoming,P232EA,vardara01,Ratko Varda,2004,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6F990149D2,outgoing,P1F07D,hamilri01,Richard Hamilton,2003,7.3,15223,recorded NBA season
+C6F990149D2,outgoing,P1F07D,hamilri01,Richard Hamilton,2004,8.1,14680,recorded NBA season
+C6F990149D2,outgoing,PF8893,davishu01,Hubert Davis,2003,0.5,15163,recorded NBA season
+C6F990149D2,outgoing,PF8893,davishu01,Hubert Davis,2004,-0.1,14602,recorded NBA season
+C6F990149D2,outgoing,P52047,simmobo01,Bobby Simmons,2003,0.9,15447,recorded NBA season
+C6F990149D2,outgoing,P52047,simmobo01,Bobby Simmons,2004,2.0,14934,recorded NBA season
+CAE359A29F9,incoming,P6C531,brownkw01,Kwame Brown,2006,3.6,13398,recorded NBA season
+CAE359A29F9,incoming,P6C531,brownkw01,Kwame Brown,2007,1.9,12871,recorded NBA season
+CAE359A29F9,incoming,PFFABE,profila01,Laron Profit,2006,0.3,13732,recorded NBA season
+CAE359A29F9,incoming,PFFABE,profila01,Laron Profit,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CAE359A29F9,outgoing,PCA11B,butleca01,Caron Butler,2006,6.3,13408,recorded NBA season
+CAE359A29F9,outgoing,PCA11B,butleca01,Caron Butler,2007,5.3,12877,recorded NBA season
+CAE359A29F9,outgoing,P60C35,atkinch01,Chucky Atkins,2006,3.6,13346,recorded NBA season
+CAE359A29F9,outgoing,P60C35,atkinch01,Chucky Atkins,2007,4.9,12825,recorded NBA season
+C5D8D977D47,incoming,PCA11B,butleca01,Caron Butler,2006,6.3,13408,recorded NBA season
+C5D8D977D47,incoming,PCA11B,butleca01,Caron Butler,2007,5.3,12877,recorded NBA season
+C5D8D977D47,incoming,P60C35,atkinch01,Chucky Atkins,2006,3.6,13346,recorded NBA season
+C5D8D977D47,incoming,P60C35,atkinch01,Chucky Atkins,2007,4.9,12825,recorded NBA season
+C5D8D977D47,outgoing,P6C531,brownkw01,Kwame Brown,2006,3.6,13398,recorded NBA season
+C5D8D977D47,outgoing,P6C531,brownkw01,Kwame Brown,2007,1.9,12871,recorded NBA season
+C5D8D977D47,outgoing,PFFABE,profila01,Laron Profit,2006,0.3,13732,recorded NBA season
+C5D8D977D47,outgoing,PFFABE,profila01,Laron Profit,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C4E524AB161,incoming,P6C531,brownkw01,Kwame Brown,2006,3.6,13398,recorded NBA season
+C4E524AB161,incoming,P6C531,brownkw01,Kwame Brown,2007,1.9,12871,recorded NBA season
+C4E524AB161,incoming,PFFABE,profila01,Laron Profit,2006,0.3,13732,recorded NBA season
+C4E524AB161,incoming,PFFABE,profila01,Laron Profit,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C4E524AB161,outgoing,P9F22E,harrial01,Al Harrington,2006,3.8,13535,recorded NBA season
+C4E524AB161,outgoing,P9F22E,harrial01,Al Harrington,2007,4.3,12984,recorded NBA season
+C4E524AB161,outgoing,P60C35,atkinch01,Chucky Atkins,2006,3.6,13346,recorded NBA season
+C4E524AB161,outgoing,P60C35,atkinch01,Chucky Atkins,2007,4.9,12825,recorded NBA season
+C19454BDEE7,incoming,P9F22E,harrial01,Al Harrington,2006,3.8,13535,recorded NBA season
+C19454BDEE7,incoming,P9F22E,harrial01,Al Harrington,2007,4.3,12984,recorded NBA season
+C19454BDEE7,incoming,P60C35,atkinch01,Chucky Atkins,2006,3.6,13346,recorded NBA season
+C19454BDEE7,incoming,P60C35,atkinch01,Chucky Atkins,2007,4.9,12825,recorded NBA season
+C19454BDEE7,outgoing,P6C531,brownkw01,Kwame Brown,2006,3.6,13398,recorded NBA season
+C19454BDEE7,outgoing,P6C531,brownkw01,Kwame Brown,2007,1.9,12871,recorded NBA season
+C19454BDEE7,outgoing,PFFABE,profila01,Laron Profit,2006,0.3,13732,recorded NBA season
+C19454BDEE7,outgoing,PFFABE,profila01,Laron Profit,2007,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C64761360DA,incoming,P90206,sampsra01,Ralph Sampson,1990,-0.6,21868,recorded NBA season
+C64761360DA,incoming,P90206,sampsra01,Ralph Sampson,1991,-0.3,21420,recorded NBA season
+C64761360DA,outgoing,PA4AB2,peterji01,Jim Petersen,1990,0.4,21830,recorded NBA season
+C64761360DA,outgoing,PA4AB2,peterji01,Jim Petersen,1991,1.0,21381,recorded NBA season
+C83EC2845DD,incoming,PA4AB2,peterji01,Jim Petersen,1990,0.4,21830,recorded NBA season
+C83EC2845DD,incoming,PA4AB2,peterji01,Jim Petersen,1991,1.0,21381,recorded NBA season
+C83EC2845DD,outgoing,P90206,sampsra01,Ralph Sampson,1990,-0.6,21868,recorded NBA season
+C83EC2845DD,outgoing,P90206,sampsra01,Ralph Sampson,1991,-0.3,21420,recorded NBA season
+C28416FCE57,incoming,PA52C0,nevitch01,Chuck Nevitt,1990,0.0,21810,recorded NBA season
+C28416FCE57,incoming,PA52C0,nevitch01,Chuck Nevitt,1991,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C28416FCE57,outgoing,PA4AB2,peterji01,Jim Petersen,1990,0.4,21830,recorded NBA season
+C28416FCE57,outgoing,PA4AB2,peterji01,Jim Petersen,1991,1.0,21381,recorded NBA season
+C726B4EBDBA,incoming,PA4AB2,peterji01,Jim Petersen,1990,0.4,21830,recorded NBA season
+C726B4EBDBA,incoming,PA4AB2,peterji01,Jim Petersen,1991,1.0,21381,recorded NBA season
+C726B4EBDBA,outgoing,PA52C0,nevitch01,Chuck Nevitt,1990,0.0,21810,recorded NBA season
+C726B4EBDBA,outgoing,PA52C0,nevitch01,Chuck Nevitt,1991,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C38D9548250,incoming,PB6721,hartja01,Jason Hart,2009,-0.3,11852,recorded NBA season
+C38D9548250,incoming,PB6721,hartja01,Jason Hart,2010,0.0,11266,recorded NBA season
+C38D9548250,outgoing,P1F4F9,knighbr01,Brevin Knight,2009,0.7,11931,recorded NBA season
+C38D9548250,outgoing,P1F4F9,knighbr01,Brevin Knight,2010,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C5F2F374B80,incoming,P1F4F9,knighbr01,Brevin Knight,2009,0.7,11931,recorded NBA season
+C5F2F374B80,incoming,P1F4F9,knighbr01,Brevin Knight,2010,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C5F2F374B80,outgoing,PB6721,hartja01,Jason Hart,2009,-0.3,11852,recorded NBA season
+C5F2F374B80,outgoing,PB6721,hartja01,Jason Hart,2010,0.0,11266,recorded NBA season
+CE38887DF62,incoming,PB6721,hartja01,Jason Hart,2009,-0.3,11852,recorded NBA season
+CE38887DF62,incoming,PB6721,hartja01,Jason Hart,2010,0.0,11266,recorded NBA season
+CE38887DF62,outgoing,P6187C,jamesmi01,Mike James,2009,-0.1,11900,recorded NBA season
+CE38887DF62,outgoing,P6187C,jamesmi01,Mike James,2010,-0.1,11334,recorded NBA season
+C04C52E63B9,incoming,P6187C,jamesmi01,Mike James,2009,-0.1,11900,recorded NBA season
+C04C52E63B9,incoming,P6187C,jamesmi01,Mike James,2010,-0.1,11334,recorded NBA season
+C04C52E63B9,outgoing,PB6721,hartja01,Jason Hart,2009,-0.3,11852,recorded NBA season
+C04C52E63B9,outgoing,PB6721,hartja01,Jason Hart,2010,0.0,11266,recorded NBA season
+CBB2DEE9428,incoming,PD6C46,belinma01,Marco Belinelli,2011,3.4,10486,recorded NBA season
+CBB2DEE9428,incoming,PD6C46,belinma01,Marco Belinelli,2012,2.9,9914,recorded NBA season
+CBB2DEE9428,outgoing,P6B0A5,wrighju01,Julian Wright,2011,0.6,11045,recorded NBA season
+CBB2DEE9428,outgoing,P6B0A5,wrighju01,Julian Wright,2012,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C1C45C7F3AF,incoming,P6B0A5,wrighju01,Julian Wright,2011,0.6,11045,recorded NBA season
+C1C45C7F3AF,incoming,P6B0A5,wrighju01,Julian Wright,2012,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C1C45C7F3AF,outgoing,PD6C46,belinma01,Marco Belinelli,2011,3.4,10486,recorded NBA season
+C1C45C7F3AF,outgoing,PD6C46,belinma01,Marco Belinelli,2012,2.9,9914,recorded NBA season
+C274B020266,incoming,P0CFC2,tayloje02,Jermaine Taylor,2011,0.1,10955,recorded NBA season
+C274B020266,incoming,P0CFC2,tayloje02,Jermaine Taylor,2012,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C274B020266,outgoing,P6B0A5,wrighju01,Julian Wright,2011,0.6,11045,recorded NBA season
+C274B020266,outgoing,P6B0A5,wrighju01,Julian Wright,2012,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6D75D5BB4F,incoming,P6B0A5,wrighju01,Julian Wright,2011,0.6,11045,recorded NBA season
+C6D75D5BB4F,incoming,P6B0A5,wrighju01,Julian Wright,2012,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6D75D5BB4F,outgoing,P0CFC2,tayloje02,Jermaine Taylor,2011,0.1,10955,recorded NBA season
+C6D75D5BB4F,outgoing,P0CFC2,tayloje02,Jermaine Taylor,2012,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C6B8E179089,incoming,P7AE14,butleca01,Caron Butler,2014,1.8,8789,recorded NBA season
+C6B8E179089,incoming,P7AE14,butleca01,Caron Butler,2015,2.4,8123,recorded NBA season
+C6B8E179089,outgoing,P6A5DB,smithis01,Ish Smith,2014,1.0,9197,recorded NBA season
+C6B8E179089,outgoing,P6A5DB,smithis01,Ish Smith,2015,-0.1,8577,recorded NBA season
+C6B8E179089,outgoing,P3EADB,kravtvi01,Viacheslav Kravtsov,2014,0.0,9019,recorded NBA season
+C6B8E179089,outgoing,P3EADB,kravtvi01,Viacheslav Kravtsov,2015,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C579C09EA3E,incoming,P6A5DB,smithis01,Ish Smith,2014,1.0,9197,recorded NBA season
+C579C09EA3E,incoming,P6A5DB,smithis01,Ish Smith,2015,-0.1,8577,recorded NBA season
+C579C09EA3E,incoming,P3EADB,kravtvi01,Viacheslav Kravtsov,2014,0.0,9019,recorded NBA season
+C579C09EA3E,incoming,P3EADB,kravtvi01,Viacheslav Kravtsov,2015,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C579C09EA3E,outgoing,P7AE14,butleca01,Caron Butler,2014,1.8,8789,recorded NBA season
+C579C09EA3E,outgoing,P7AE14,butleca01,Caron Butler,2015,2.4,8123,recorded NBA season
+CF25B6E83A9,incoming,P0F781,salmojo01,John Salmons,2014,1.7,9170,recorded NBA season
+CF25B6E83A9,incoming,P0F781,salmojo01,John Salmons,2015,0.1,8552,recorded NBA season
+CF25B6E83A9,outgoing,P6A5DB,smithis01,Ish Smith,2014,1.0,9197,recorded NBA season
+CF25B6E83A9,outgoing,P6A5DB,smithis01,Ish Smith,2015,-0.1,8577,recorded NBA season
+CF25B6E83A9,outgoing,P3EADB,kravtvi01,Viacheslav Kravtsov,2014,0.0,9019,recorded NBA season
+CF25B6E83A9,outgoing,P3EADB,kravtvi01,Viacheslav Kravtsov,2015,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C06C2AA44B6,incoming,P6A5DB,smithis01,Ish Smith,2014,1.0,9197,recorded NBA season
+C06C2AA44B6,incoming,P6A5DB,smithis01,Ish Smith,2015,-0.1,8577,recorded NBA season
+C06C2AA44B6,incoming,P3EADB,kravtvi01,Viacheslav Kravtsov,2014,0.0,9019,recorded NBA season
+C06C2AA44B6,incoming,P3EADB,kravtvi01,Viacheslav Kravtsov,2015,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C06C2AA44B6,outgoing,P0F781,salmojo01,John Salmons,2014,1.7,9170,recorded NBA season
+C06C2AA44B6,outgoing,P0F781,salmojo01,John Salmons,2015,0.1,8552,recorded NBA season
+C2E263B26A6,incoming,P2B2BF,johnsol01,Ollie Johnson,1978,3.6,26314,recorded NBA season
+C2E263B26A6,incoming,P2B2BF,johnsol01,Ollie Johnson,1979,3.1,25956,recorded NBA season
+C2E263B26A6,outgoing,PF2A91,hudsolo01,Lou Hudson,1978,4.2,26297,recorded NBA season
+C2E263B26A6,outgoing,PF2A91,hudsolo01,Lou Hudson,1979,3.3,25942,recorded NBA season
+C1AE86A07E6,incoming,PF2A91,hudsolo01,Lou Hudson,1978,4.2,26297,recorded NBA season
+C1AE86A07E6,incoming,PF2A91,hudsolo01,Lou Hudson,1979,3.3,25942,recorded NBA season
+C1AE86A07E6,outgoing,P2B2BF,johnsol01,Ollie Johnson,1978,3.6,26314,recorded NBA season
+C1AE86A07E6,outgoing,P2B2BF,johnsol01,Ollie Johnson,1979,3.1,25956,recorded NBA season
+C2262E66074,incoming,P98958,adamsdo01,Don Adams,1978,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C2262E66074,incoming,P98958,adamsdo01,Don Adams,1979,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+C2262E66074,outgoing,PF2A91,hudsolo01,Lou Hudson,1978,4.2,26297,recorded NBA season
+C2262E66074,outgoing,PF2A91,hudsolo01,Lou Hudson,1979,3.3,25942,recorded NBA season
+CD04407BF23,incoming,PF2A91,hudsolo01,Lou Hudson,1978,4.2,26297,recorded NBA season
+CD04407BF23,incoming,PF2A91,hudsolo01,Lou Hudson,1979,3.3,25942,recorded NBA season
+CD04407BF23,outgoing,P98958,adamsdo01,Don Adams,1978,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production
+CD04407BF23,outgoing,P98958,adamsdo01,Don Adams,1979,0,,no NBA season in either raw Advanced or Player Season Info; zero recorded NBA production

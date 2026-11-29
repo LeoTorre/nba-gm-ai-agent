@@ -1,0 +1,4 @@
+﻿source,rows,start,end,unit,strength,limitation
+Z-Richardson / Pro Sports Transactions archive,41338,1976-08-05,2020-01-12,"movement note, not a trade",widest downloadable historical movement archive obtained in this search,third-party archival snapshot; split sides; requires independent trade-package review
+svitkin / Pro Sports Transactions archive,39351,1976-11-16,2019-02-21,"movement note, not a trade",CSV and source-page URLs,overlaps historical archive; not additive unique coverage
+Official NBA player movement feed,10151,2015-07-01,2026-11-23,player/transaction movement row,"official source, recent coverage, transaction group identifiers",draft consideration can omit year/round/protection; cash/draft-rights completeness not guaranteed

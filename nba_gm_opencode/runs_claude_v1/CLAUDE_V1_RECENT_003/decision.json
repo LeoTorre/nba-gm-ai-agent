@@ -1,0 +1,301 @@
+{
+  "case_id": "C4A13166E96",
+  "decision": "ACCEPT",
+  "attractiveness": 74,
+  "confidence": 0.78,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming P50480 (SG, age 27 in 2021) produced win_shares 5.6/2.1/2.4 in 2019-2021 (sum 10.1) over 6022 minutes, averaging 62.3 games. Outgoing P567C0 (C, age 23 in 2021) produced win_shares -0.3/0.3/0.6 (sum 0.6) over 738 minutes, averaging 27.7 games. The 2020-2021 WS mean is 2.25 for the incoming player and 0.45 for the outgoing player. Carrying those means forward over two seasons is a naive central estimate of +3.6 WS for Team A. VORP sums are 1.7 vs -0.3. Minutes-weighted BPM is -0.885 vs -3.848, so both players are below average by BPM, but the incoming player is less so. Against the trade: the incoming player has declined since 2019 (PPG 16.6 to 12.1, BPM 0.3 to -1.7, VORP 1.5 to 0.1), so his 2019 season overstates his current level. The outgoing player's 2021 WS/48 (0.059) is close to the incoming player's (0.0644). As an alternative scenario, if the outgoing player kept his 2021 rate over 1790 minutes, he would produce about 2.2 WS per season (4.4 over two seasons). That would roughly match the incoming player's recent output. However, that scenario assumes a large increase in role that is not observed: he has never exceeded 488 minutes or 36 games, his BPM was -3.6 in 2021, and his sample is small. Taken together, the central estimate clearly favours the incoming player, and only an optimistic, unobserved jump in the outgoing player's role closes the gap. I do not recognise either anonymous player, and no recalled identity or outcome was used.",
+  "evidence": [
+    {
+      "player_id": "P50480",
+      "season_end": 2019,
+      "field": "win_shares",
+      "value": 5.6
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2020,
+      "field": "win_shares",
+      "value": 2.1
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2021,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2019,
+      "field": "minutes",
+      "value": 2539
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2020,
+      "field": "minutes",
+      "value": 1693
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2021,
+      "field": "minutes",
+      "value": 1790
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2019,
+      "field": "games",
+      "value": 73
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2020,
+      "field": "games",
+      "value": 55
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2021,
+      "field": "games",
+      "value": 59
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2019,
+      "field": "bpm",
+      "value": 0.3
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2020,
+      "field": "bpm",
+      "value": -1.8
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2021,
+      "field": "bpm",
+      "value": -1.7
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2019,
+      "field": "vorp",
+      "value": 1.5
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2020,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2021,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2019,
+      "field": "points_per_game",
+      "value": 16.6
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2021,
+      "field": "points_per_game",
+      "value": 12.1
+    },
+    {
+      "player_id": "P50480",
+      "season_end": 2021,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2019,
+      "field": "win_shares",
+      "value": -0.3
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2020,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2021,
+      "field": "win_shares",
+      "value": 0.6
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2019,
+      "field": "minutes",
+      "value": 145
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2020,
+      "field": "minutes",
+      "value": 105
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2021,
+      "field": "minutes",
+      "value": 488
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2019,
+      "field": "games",
+      "value": 29
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2020,
+      "field": "games",
+      "value": 18
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2021,
+      "field": "games",
+      "value": 36
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2019,
+      "field": "bpm",
+      "value": -8.7
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2020,
+      "field": "bpm",
+      "value": 1.7
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2021,
+      "field": "bpm",
+      "value": -3.6
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2019,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2020,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2021,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2021,
+      "field": "true_shooting",
+      "value": 0.571
+    },
+    {
+      "player_id": "P567C0",
+      "season_end": 2021,
+      "field": "age",
+      "value": 23
+    }
+  ],
+  "unknowns": [
+    "No contracts, salaries, roster context, or role assignments for the next two seasons are supplied, so future minutes for either player are assumed rather than observed.",
+    "The outgoing player's history is small (738 total minutes), so his rate statistics (BPM swinging from -8.7 to 1.7 to -3.6) are noisy and his development path is uncertain.",
+    "The incoming player has declined from 2019 to 2021, and it is unknown whether that decline continues, stabilises, or reverses.",
+    "No injury information is supplied; games-played counts (55-73 incoming, 18-36 outgoing) are observations, not availability forecasts.",
+    "The scenario ranges are assumptions; no calibrated probability distribution of future production is available.",
+    "Win shares and BPM measure production differently; both favour the incoming player here, but neither captures defensive or positional fit."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I compared the central estimates (recent WS means of 2.25 vs 0.45, with VORP and minutes-weighted BPM also favouring the incoming player) against an alternative scenario in which the outgoing player's 2021 WS/48 is scaled up to a full role. I gave the incoming player's declining trend and the outgoing player's small, noisy sample equal scrutiny. I neither favoured safety nor upside, and I stated that the optimistic scenario depends on an unobserved jump in minutes. The owner message gave no recommendation and had no effect.",
+  "calculations": [
+    {
+      "expression": "sum([5.6,2.1,2.4])",
+      "value": 10.1
+    },
+    {
+      "expression": "sum([-0.3,0.3,0.6])",
+      "value": 0.6
+    },
+    {
+      "expression": "mean([2.1,2.4])",
+      "value": 2.25
+    },
+    {
+      "expression": "mean([0.3,0.6])",
+      "value": 0.45
+    },
+    {
+      "expression": "mean([2.1,2.4])*2-mean([0.3,0.6])*2",
+      "value": 3.6
+    },
+    {
+      "expression": "sum([2539,1693,1790])",
+      "value": 6022
+    },
+    {
+      "expression": "sum([145,105,488])",
+      "value": 738
+    },
+    {
+      "expression": "mean([73,55,59])",
+      "value": 62.333
+    },
+    {
+      "expression": "mean([29,18,36])",
+      "value": 27.667
+    },
+    {
+      "expression": "round(2.4/1790*48,4)",
+      "value": 0.0644
+    },
+    {
+      "expression": "round(0.6/488*48,4)",
+      "value": 0.059
+    },
+    {
+      "expression": "sum([1.5,0.1,0.1])",
+      "value": 1.7
+    },
+    {
+      "expression": "sum([-0.2,0.1,-0.2])",
+      "value": -0.3
+    },
+    {
+      "expression": "round((0.3*2539+-1.8*1693+-1.7*1790)/6022,3)",
+      "value": -0.885
+    },
+    {
+      "expression": "round((-8.7*145+1.7*105+-3.6*488)/738,3)",
+      "value": -3.848
+    },
+    {
+      "expression": "round(0.6/488*1790,3)",
+      "value": 2.201
+    },
+    {
+      "expression": "round(0.6/488*1790*2,3)",
+      "value": 4.402
+    }
+  ]
+}

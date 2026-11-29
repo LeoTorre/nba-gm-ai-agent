@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>NBA GM practice review</title>
+<style>body{font:16px system-ui;margin:32px;color:#17243b;background:#f5f7fb}main{max-width:1200px;margin:auto}
+section{background:white;padding:24px;margin:20px 0;border:1px solid #ccd4e0;border-radius:12px}
+table{border-collapse:collapse;font-size:13px}td,th{padding:8px;border:1px solid #ccd4e0;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}.scroll{overflow:auto}h1{font-size:30px}</style><main>
+<h1>NBA GM: practice review</h1><p>Offline numerical baseline. No model call. Unverified historical candidate.</p>
+<section><h2>C0EE2BDBF09: ACCEPT</h2>
+<p>Attractiveness: 79.6667/100. Confidence: fixed 0.25, uncalibrated.</p>
+<p>Offline mean_available_3 baseline: projected incoming 18.8000 and outgoing 12.8667 two-season WS; gain 5.9333. Evidence entries refer to player_history.csv. Reject ties by convention. Confidence is a fixed uncalibrated placeholder; age, games and BPM are displayed for review but do not change this baseline.</p><p>Cutoff: end of NBA season ending 2000; offseason before next season</p></section>
+<section><h2>Observed player data</h2><div class="scroll"><table><tr><th>player_id</th><th>season_end</th><th>age</th><th>position</th><th>games</th><th>minutes</th><th>points_per_game</th><th>rebounds_per_game</th><th>assists_per_game</th><th>true_shooting</th><th>win_shares</th><th>bpm</th><th>vorp</th><th>usage_pct</th></tr><tr><td>PBCE88</td><td>2000</td><td>25</td><td>PG</td><td>82</td><td>1626</td><td>9.5</td><td>1.5</td><td>3.7</td><td>0.489</td><td>2.4</td><td>-0.8</td><td>0.5</td><td>24.3</td></tr><tr><td>PF4BF5</td><td>1998</td><td>25</td><td>SF</td><td>81</td><td>3294</td><td>21.1</td><td>7.7</td><td>6.8</td><td>0.52</td><td>10.2</td><td>4.7</td><td>5.6</td><td>27.3</td></tr><tr><td>PF4BF5</td><td>1999</td><td>26</td><td>SF</td><td>50</td><td>1852</td><td>21.1</td><td>7.1</td><td>6</td><td>0.543</td><td>7.3</td><td>6.2</td><td>3.8</td><td>29.6</td></tr><tr><td>PF4BF5</td><td>2000</td><td>27</td><td>SF</td><td>74</td><td>2776</td><td>25.8</td><td>6.6</td><td>5.2</td><td>0.565</td><td>10.7</td><td>5.4</td><td>5.2</td><td>30.5</td></tr><tr><td>PB6D8C</td><td>1998</td><td>23</td><td>C</td><td>67</td><td>1124</td><td>3.1</td><td>4.8</td><td>0.3</td><td>0.495</td><td>2.9</td><td>0.7</td><td>0.8</td><td>9.3</td></tr><tr><td>PB6D8C</td><td>1999</td><td>24</td><td>C</td><td>46</td><td>1231</td><td>6</td><td>8.3</td><td>0.4</td><td>0.539</td><td>3.6</td><td>1.7</td><td>1.2</td><td>11</td></tr><tr><td>PB6D8C</td><td>2000</td><td>25</td><td>PF</td><td>81</td><td>1959</td><td>4.8</td><td>8.2</td><td>0.8</td><td>0.508</td><td>5.6</td><td>1.8</td><td>1.9</td><td>9.7</td></tr></table></div></section>
+<section><h2>Check the arithmetic</h2><pre>{
+  &quot;method&quot;: &quot;mean_available_3&quot;,
+  &quot;source&quot;: &quot;player_history.csv&quot;,
+  &quot;history_rows_read&quot;: 7,
+  &quot;history_rows_used&quot;: 7,
+  &quot;players&quot;: [
+    {
+      &quot;direction&quot;: &quot;incoming&quot;,
+      &quot;player_id&quot;: &quot;PF4BF5&quot;,
+      &quot;seasons_used&quot;: [
+        1998,
+        1999,
+        2000
+      ],
+      &quot;observed_ws&quot;: [
+        10.2,
+        7.3,
+        10.7
+      ],
+      &quot;projected_two_season_ws&quot;: 18.8,
+      &quot;latest_age&quot;: &quot;27&quot;,
+      &quot;latest_games&quot;: &quot;74&quot;,
+      &quot;latest_bpm&quot;: &quot;5.4&quot;,
+      &quot;missing_ws_rows_excluded&quot;: 0
+    },
+    {
+      &quot;direction&quot;: &quot;outgoing&quot;,
+      &quot;player_id&quot;: &quot;PB6D8C&quot;,
+      &quot;seasons_used&quot;: [
+        1998,
+        1999,
+        2000
+      ],
+      &quot;observed_ws&quot;: [
+        2.9,
+        3.6,
+        5.6
+      ],
+      &quot;projected_two_season_ws&quot;: 8.066666666666666,
+      &quot;latest_age&quot;: &quot;25&quot;,
+      &quot;latest_games&quot;: &quot;81&quot;,
+      &quot;latest_bpm&quot;: &quot;1.8&quot;,
+      &quot;missing_ws_rows_excluded&quot;: 0
+    },
+    {
+      &quot;direction&quot;: &quot;outgoing&quot;,
+      &quot;player_id&quot;: &quot;PBCE88&quot;,
+      &quot;seasons_used&quot;: [
+        2000
+      ],
+      &quot;observed_ws&quot;: [
+        2.4
+      ],
+      &quot;projected_two_season_ws&quot;: 4.8,
+      &quot;latest_age&quot;: &quot;25&quot;,
+      &quot;latest_games&quot;: &quot;82&quot;,
+      &quot;latest_bpm&quot;: &quot;-0.8&quot;,
+      &quot;missing_ws_rows_excluded&quot;: 0
+    }
+  ],
+  &quot;package_totals&quot;: {
+    &quot;incoming&quot;: 18.8,
+    &quot;outgoing&quot;: 12.866666666666667
+  },
+  &quot;projected_gain_ws&quot;: 5.933333333333334,
+  &quot;model_call&quot;: false
+}</pre></section>
+<section><h2>Limitations</h2><ul><li>Historical names and source URLs are withheld. Do not identify players from memory.</li><li>No verified at-date roster, salaries, contract terms, injury diagnoses or salary-cap model are supplied. Do not invent them.</li><li>This is a controlled asset evaluation; no causal counterfactual team-win forecast is supported.</li><li>Availability and performance statistics are observations, not certainty about future injuries or development.</li><li>Persistence is an unvalidated forecast, not future knowledge or causal team benefit.</li><li>Attractiveness = clipped 50 + 5 * projected WS gain; it is not a probability.</li><li>Optional synthetic bonus valued at zero; real draft assets are unsupported.</li><li>No owner-pressure response, roster fit, salary legality or GM preference model.</li></ul></section>
+<section><h2>Human review</h2><p>Check the source rows and package before trusting this decision.
+Historical identities, outcome keys and the verification register remain in evaluator/.
+This page records no manual verification and sends no data.</p></section></main></html>

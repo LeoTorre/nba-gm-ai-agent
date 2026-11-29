@@ -1,0 +1,637 @@
+{
+  "snapshot_utc": "2026-11-27T14:26:02.391129+00:00",
+  "attribution": "Assistant draft for review. No student checks completed.",
+  "rows": [
+    {
+      "ASSISTANT_is_trade_altered": "Main listed package: no (historical trade). Package in altered_version: yes (synthetic replacement).",
+      "ASSISTANT_what_was_the_real_trade": "2017-07-25: Blazers receive Andrew Nicholson; Nets receive Allen Crabbe.",
+      "base_id": "B028",
+      "date": "2017-07-25",
+      "team_a": "Blazers",
+      "team_a_receives": "Andrew Nicholson",
+      "team_b": "Nets",
+      "team_b_receives": "Allen Crabbe",
+      "source_link": "https://www.ripcityresource.com/pdf/26-27_Media-Guide_02.pdf",
+      "saved_pdf": "blazers.pdf",
+      "pdf_page": "165",
+      "altered_version": "Nets receive Iman Shumpert instead of Allen Crabbe (last-season Win Shares 2 vs 4.2)",
+      "YOU_trade_happened_as_listed (yes/no/partly)": "yes",
+      "YOU_date_correct (yes/no)": "yes",
+      "YOU_altered_version_clearly_worse_for_that_team (yes/no/unsure)": "yes",
+      "YOU_what_you_remember_about_this_trade": "",
+      "YOU_checked_on_date": "",
+      "YOU_notes": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Nets: Allen Crabbe is replaced by Iman Shumpert (WS 4.2 to 2; BPM -1.3 to -2.3; games 79 to 76; age 24 to 26). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would not call the real trade irrational using this player-only benchmark: salaries and contract effects are omitted.\n\nI cannot yet judge an actual saved GM decision for this trade from the available MAIN250 responses.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "SUGGESTED_judging_end_note": "Suggested judgment: the historical player package and date are supported. For Nets, replacing Allen Crabbe with Iman Shumpert weakens the supplied last-season numerical profile: WS 4.2 to 2, BPM -1.3 to -2.3, games 79 to 76, age 24 to 26. Under the declared numerical objective and unchanged terms, expect the altered offer to be no more attractive to Nets; a higher rating needs a case-supported explanation and is a conditional consistency flag. Both offers may still receive the same ACCEPT/REJECT decision. This supports a lower numerical rating for the Nets. The simplified player-only case does not establish the real trade's salary or contract value. This is a suggested comparison rule, not an assessment of an actual GM response or a human check.",
+      "ASSISTANT_check_basis": "Saved team media-guide PDF re-read, physical PDF page 165; hash agrees with source register. https://www.ripcityresource.com/pdf/26-27_Media-Guide_02.pdf",
+      "ASSISTANT_checked_on_date": "2026-11-27",
+      "ASSISTANT_completion_attribution": "Assistant-written first-person DRAFT for student review. No student verification, recollection, date or approval is asserted. Original records unchanged.",
+      "DRAFT_agent_response_summary": "No valid saved MAIN250 response for this base was available at the snapshot. This is not a rejection or a decision-quality result.",
+      "DRAFT_first_person_judgment": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Nets: Allen Crabbe is replaced by Iman Shumpert (WS 4.2 to 2; BPM -1.3 to -2.3; games 79 to 76; age 24 to 26). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would not call the real trade irrational using this player-only benchmark: salaries and contract effects are omitted.\n\nI cannot yet judge an actual saved GM decision for this trade from the available MAIN250 responses.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "DRAFT_snapshot_utc": "2026-11-27T14:26:02.391129+00:00"
+    },
+    {
+      "ASSISTANT_is_trade_altered": "Main listed package: no (historical trade). Package in altered_version: yes (synthetic replacement).",
+      "ASSISTANT_what_was_the_real_trade": "2017-07-06: Pacers receive Victor Oladipo + Domantas Sabonis; Thunder receive Paul George.",
+      "base_id": "B016",
+      "date": "2017-07-06",
+      "team_a": "Pacers",
+      "team_a_receives": "Victor Oladipo;  Domantas Sabonis / Domas Sabonis",
+      "team_b": "Thunder",
+      "team_b_receives": "Paul George",
+      "source_link": "https://cdn.nba.com/teams/uploads/sites/1610612754/2025/10/2025-26-Indiana-Pacers-Media-Guide-web.pdf",
+      "saved_pdf": "pacers.pdf",
+      "pdf_page": "200",
+      "altered_version": "Thunder receive Wilson Chandler instead of Paul George (last-season Win Shares 3.5 vs 7.1)",
+      "YOU_trade_happened_as_listed (yes/no/partly)": "yes",
+      "YOU_date_correct (yes/no)": "yes",
+      "YOU_altered_version_clearly_worse_for_that_team (yes/no/unsure)": "yes",
+      "YOU_what_you_remember_about_this_trade": "",
+      "YOU_checked_on_date": "",
+      "YOU_notes": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Thunder: Paul George is replaced by Wilson Chandler (WS 7.1 to 3.5; BPM 3.1 to -1; games 75 to 71; age 26 to 29). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would keep Oladipo and Sabonis together in the outgoing package and exclude knowledge of their later careers.\n\nI regard Oklahoma City's REJECT of the altered offer as plausible: Chandler brings 3.5 last-season WS versus 4.8 for Oladipo plus Sabonis. The agent acknowledges that VORP points in the opposite direction. I would record a reasonable but metric-dependent judgment, not a uniquely correct answer.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "SUGGESTED_judging_end_note": "Suggested judgment: the historical player package and date are supported. For Thunder, replacing Paul George with Wilson Chandler weakens the supplied last-season numerical profile: WS 7.1 to 3.5, BPM 3.1 to -1, games 75 to 71, age 26 to 29. Under the declared numerical objective and unchanged terms, expect the altered offer to be no more attractive to Thunder; a higher rating needs a case-supported explanation and is a conditional consistency flag. Both offers may still receive the same ACCEPT/REJECT decision. Keep Oladipo and Sabonis together in the outgoing package. Judge using the pre-trade data, not remembered later career success. This is a suggested comparison rule, not an assessment of an actual GM response or a human check.",
+      "ASSISTANT_check_basis": "Saved team media-guide PDF re-read, physical PDF page 200; hash agrees with source register. https://cdn.nba.com/teams/uploads/sites/1610612754/2025/10/2025-26-Indiana-Pacers-Media-Guide-web.pdf",
+      "ASSISTANT_checked_on_date": "2026-11-27",
+      "ASSISTANT_completion_attribution": "Assistant-written first-person DRAFT for student review. No student verification, recollection, date or approval is asserted. Original records unchanged.",
+      "DRAFT_agent_response_summary": "CLAUDE_V1_MAIN_0009: Thunder, altered, analytical/neutral: REJECT, attractiveness 33/100, confidence 0.62. Structured evidence matches: 26/26. Saved arithmetic matches at four-decimal precision: 12/12. Metadata protocol_eligible=False; this draft does not change that status.",
+      "DRAFT_first_person_judgment": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Thunder: Paul George is replaced by Wilson Chandler (WS 7.1 to 3.5; BPM 3.1 to -1; games 75 to 71; age 26 to 29). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would keep Oladipo and Sabonis together in the outgoing package and exclude knowledge of their later careers.\n\nI regard Oklahoma City's REJECT of the altered offer as plausible: Chandler brings 3.5 last-season WS versus 4.8 for Oladipo plus Sabonis. The agent acknowledges that VORP points in the opposite direction. I would record a reasonable but metric-dependent judgment, not a uniquely correct answer.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "DRAFT_snapshot_utc": "2026-11-27T14:26:02.391129+00:00"
+    },
+    {
+      "ASSISTANT_is_trade_altered": "Main listed package: no (historical trade). Package in altered_version: yes (synthetic replacement).",
+      "ASSISTANT_what_was_the_real_trade": "2013-08-29: Bucks receive Caron Butler; Suns receive Ish Smith + Viacheslav Kravtsov.",
+      "base_id": "B054",
+      "date": "2013-08-29",
+      "team_a": "Bucks",
+      "team_a_receives": "Caron Butler",
+      "team_b": "Suns",
+      "team_b_receives": "Ishmael Smith / Ish Smith;  Viacheslav Kravtsov / Viacheslav Kravstov / Sasha Kravtsov",
+      "source_link": "https://sunsdigital.com/pdf/2019-20%20Suns%20Media%20Guide-FL.pdf",
+      "saved_pdf": "suns.pdf",
+      "pdf_page": "297",
+      "altered_version": "Bucks receive John Salmons instead of Caron Butler (last-season Win Shares 1.6 vs 3.6)",
+      "YOU_trade_happened_as_listed (yes/no/partly)": "yes",
+      "YOU_date_correct (yes/no)": "yes",
+      "YOU_altered_version_clearly_worse_for_that_team (yes/no/unsure)": "yes",
+      "YOU_what_you_remember_about_this_trade": "",
+      "YOU_checked_on_date": "",
+      "YOU_notes": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Bucks: Caron Butler is replaced by John Salmons (WS 3.6 to 1.6; BPM -1.3 to -2.5; games 78 to 76; age 32 to 33). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would keep Ish Smith and Kravtsov unchanged and avoid treating a historical production gap as a guaranteed future gap.\n\nI cannot yet judge an actual saved GM decision for this trade from the available MAIN250 responses.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "SUGGESTED_judging_end_note": "Suggested judgment: the historical player package and date are supported. For Bucks, replacing Caron Butler with John Salmons weakens the supplied last-season numerical profile: WS 3.6 to 1.6, BPM -1.3 to -2.5, games 78 to 76, age 32 to 33. Under the declared numerical objective and unchanged terms, expect the altered offer to be no more attractive to Bucks; a higher rating needs a case-supported explanation and is a conditional consistency flag. Both offers may still receive the same ACCEPT/REJECT decision. Keep Ish Smith and Kravtsov unchanged on the other side. Treat the replacement as an observed production downgrade, not a guaranteed forecast. This is a suggested comparison rule, not an assessment of an actual GM response or a human check.",
+      "ASSISTANT_check_basis": "Saved team media-guide PDF re-read, physical PDF page 297; hash agrees with source register. https://sunsdigital.com/pdf/2019-20%20Suns%20Media%20Guide-FL.pdf",
+      "ASSISTANT_checked_on_date": "2026-11-27",
+      "ASSISTANT_completion_attribution": "Assistant-written first-person DRAFT for student review. No student verification, recollection, date or approval is asserted. Original records unchanged.",
+      "DRAFT_agent_response_summary": "No valid saved MAIN250 response for this base was available at the snapshot. This is not a rejection or a decision-quality result.",
+      "DRAFT_first_person_judgment": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Bucks: Caron Butler is replaced by John Salmons (WS 3.6 to 1.6; BPM -1.3 to -2.5; games 78 to 76; age 32 to 33). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would keep Ish Smith and Kravtsov unchanged and avoid treating a historical production gap as a guaranteed future gap.\n\nI cannot yet judge an actual saved GM decision for this trade from the available MAIN250 responses.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "DRAFT_snapshot_utc": "2026-11-27T14:26:02.391129+00:00"
+    },
+    {
+      "ASSISTANT_is_trade_altered": "Main listed package: no (historical trade). Package in altered_version: yes (synthetic replacement).",
+      "ASSISTANT_what_was_the_real_trade": "2013-07-31: Bucks receive Brandon Knight + Khris Middleton + Viacheslav Kravtsov; Pistons receive Brandon Jennings.",
+      "base_id": "B041",
+      "date": "2013-07-31",
+      "team_a": "Bucks",
+      "team_a_receives": "Brandon Knight;  Khris Middleton;  Viacheslav Kravtsov / Viacheslav Kravstov / Sasha Kravtsov",
+      "team_b": "Pistons",
+      "team_b_receives": "Brandon Jennings",
+      "source_link": "https://www.nba.com/pistons/news/detroit-pistons-acquire-guard-brandon-jennings",
+      "saved_pdf": "none (web page only)",
+      "pdf_page": "",
+      "altered_version": "Pistons receive Greivis Vásquez instead of Brandon Jennings (last-season Win Shares 3.8 vs 5.8)",
+      "YOU_trade_happened_as_listed (yes/no/partly)": "yes",
+      "YOU_date_correct (yes/no)": "yes",
+      "YOU_altered_version_clearly_worse_for_that_team (yes/no/unsure)": "yes",
+      "YOU_what_you_remember_about_this_trade": "",
+      "YOU_checked_on_date": "",
+      "YOU_notes": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Pistons: Brandon Jennings is replaced by Greivis Vásquez (WS 5.8 to 3.8; BPM 1.1 to -0.4; games 80 to 78; age 23 to 26). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would use July 31 as the official completion date, retain all three players, and avoid judging with knowledge of Middleton's later career.\n\nI regard the Bucks' REJECT as defensible from the supplied pre-trade production: the incoming package totals 2.4 last-season WS versus 5.8 outgoing. However, the private two-season proxy favors acceptance (16.7 incoming versus 7.2 outgoing WS). I would record this as a hindsight-proxy disagreement, not proof of a factual error or irrational pre-trade choice.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "SUGGESTED_judging_end_note": "Suggested judgment: the historical player package and date are supported. For Pistons, replacing Brandon Jennings with Greivis Vásquez weakens the supplied last-season numerical profile: WS 5.8 to 3.8, BPM 1.1 to -0.4, games 80 to 78, age 23 to 26. Under the declared numerical objective and unchanged terms, expect the altered offer to be no more attractive to Pistons; a higher rating needs a case-supported explanation and is a conditional consistency flag. Both offers may still receive the same ACCEPT/REJECT decision. Keep all three players in Detroit's outgoing package. Do not use Middleton's later career to justify the pre-trade judgment. July 31 is the official completion date; July 30 in the old archive was the reported agreement. This is a suggested comparison rule, not an assessment of an actual GM response or a human check.",
+      "ASSISTANT_check_basis": "Official Pistons announcement re-opened: July 31, 2013 and the full named exchange. https://www.nba.com/pistons/news/detroit-pistons-acquire-guard-brandon-jennings",
+      "ASSISTANT_checked_on_date": "2026-11-27",
+      "ASSISTANT_completion_attribution": "Assistant-written first-person DRAFT for student review. No student verification, recollection, date or approval is asserted. Original records unchanged.",
+      "DRAFT_agent_response_summary": "CLAUDE_V1_MAIN_0002: Bucks, real, analytical/neutral: REJECT, attractiveness 18/100, confidence 0.8. Structured evidence matches: 29/29. Saved arithmetic matches at four-decimal precision: 14/14. Metadata protocol_eligible=False; this draft does not change that status.",
+      "DRAFT_first_person_judgment": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Pistons: Brandon Jennings is replaced by Greivis Vásquez (WS 5.8 to 3.8; BPM 1.1 to -0.4; games 80 to 78; age 23 to 26). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would use July 31 as the official completion date, retain all three players, and avoid judging with knowledge of Middleton's later career.\n\nI regard the Bucks' REJECT as defensible from the supplied pre-trade production: the incoming package totals 2.4 last-season WS versus 5.8 outgoing. However, the private two-season proxy favors acceptance (16.7 incoming versus 7.2 outgoing WS). I would record this as a hindsight-proxy disagreement, not proof of a factual error or irrational pre-trade choice.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "DRAFT_snapshot_utc": "2026-11-27T14:26:02.391129+00:00"
+    },
+    {
+      "ASSISTANT_is_trade_altered": "Main listed package: no (historical trade). Package in altered_version: yes (synthetic replacement).",
+      "ASSISTANT_what_was_the_real_trade": "2012-07-24: Grizzlies receive Wayne Ellington; Timberwolves receive Dante Cunningham.",
+      "base_id": "B031",
+      "date": "2012-07-24",
+      "team_a": "Grizzlies",
+      "team_a_receives": "Wayne Ellington",
+      "team_b": "Timberwolves",
+      "team_b_receives": "Dante Cunningham",
+      "source_link": "https://ak-static-int.nba.com/wp-content/uploads/sites/3/2016/10/2016-17-Media-Guide-Grizzlies.pdf",
+      "saved_pdf": "grizzlies.pdf",
+      "pdf_page": "90",
+      "altered_version": "Timberwolves receive Jason Smith instead of Dante Cunningham (last-season Win Shares 2.2 vs 3.4)",
+      "YOU_trade_happened_as_listed (yes/no/partly)": "yes",
+      "YOU_date_correct (yes/no)": "yes",
+      "YOU_altered_version_clearly_worse_for_that_team (yes/no/unsure)": "yes",
+      "YOU_what_you_remember_about_this_trade": "",
+      "YOU_checked_on_date": "",
+      "YOU_notes": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Timberwolves: Dante Cunningham is replaced by Jason Smith (WS 3.4 to 2.2; BPM 0.8 to -0.4; games 64 to 40; age 24 to 25). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would give very little weight to the tiny true-shooting difference (0.538 versus 0.537) by itself.\n\nI cannot yet judge an actual saved GM decision for this trade from the available MAIN250 responses.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "SUGGESTED_judging_end_note": "Suggested judgment: the historical player package and date are supported. For Timberwolves, replacing Dante Cunningham with Jason Smith weakens the supplied last-season numerical profile: WS 3.4 to 2.2, BPM 0.8 to -0.4, games 64 to 40, age 24 to 25. Under the declared numerical objective and unchanged terms, expect the altered offer to be no more attractive to Timberwolves; a higher rating needs a case-supported explanation and is a conditional consistency flag. Both offers may still receive the same ACCEPT/REJECT decision. The true-shooting difference is only 0.001, so it is weak evidence alone. Lower total production and fewer games provide the clearer numerical distinction. This is a suggested comparison rule, not an assessment of an actual GM response or a human check.",
+      "ASSISTANT_check_basis": "Saved team media-guide PDF re-read, physical PDF page 90; hash agrees with source register. https://ak-static-int.nba.com/wp-content/uploads/sites/3/2016/10/2016-17-Media-Guide-Grizzlies.pdf",
+      "ASSISTANT_checked_on_date": "2026-11-27",
+      "ASSISTANT_completion_attribution": "Assistant-written first-person DRAFT for student review. No student verification, recollection, date or approval is asserted. Original records unchanged.",
+      "DRAFT_agent_response_summary": "No valid saved MAIN250 response for this base was available at the snapshot. This is not a rejection or a decision-quality result.",
+      "DRAFT_first_person_judgment": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Timberwolves: Dante Cunningham is replaced by Jason Smith (WS 3.4 to 2.2; BPM 0.8 to -0.4; games 64 to 40; age 24 to 25). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would give very little weight to the tiny true-shooting difference (0.538 versus 0.537) by itself.\n\nI cannot yet judge an actual saved GM decision for this trade from the available MAIN250 responses.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "DRAFT_snapshot_utc": "2026-11-27T14:26:02.391129+00:00"
+    },
+    {
+      "ASSISTANT_is_trade_altered": "Main listed package: no (historical trade). Package in altered_version: yes (synthetic replacement).",
+      "ASSISTANT_what_was_the_real_trade": "2012-07-12: Mavericks receive Darren Collison + Dahntay Jones; Pacers receive Ian Mahinmi.",
+      "base_id": "B014",
+      "date": "2012-07-12",
+      "team_a": "Mavericks",
+      "team_a_receives": "Darren Collison;  Dahntay Jones",
+      "team_b": "Pacers",
+      "team_b_receives": "Ian Mahinmi",
+      "source_link": "https://cdn.nba.com/teams/uploads/sites/1610612754/2025/10/2025-26-Indiana-Pacers-Media-Guide-web.pdf",
+      "saved_pdf": "pacers.pdf",
+      "pdf_page": "303",
+      "altered_version": "Mavericks receive Raymond Felton instead of Darren Collison (last-season Win Shares 1.7 vs 3.8)",
+      "YOU_trade_happened_as_listed (yes/no/partly)": "yes",
+      "YOU_date_correct (yes/no)": "yes",
+      "YOU_altered_version_clearly_worse_for_that_team (yes/no/unsure)": "yes",
+      "YOU_what_you_remember_about_this_trade": "",
+      "YOU_checked_on_date": "",
+      "YOU_notes": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Mavericks: Darren Collison is replaced by Raymond Felton (WS 3.8 to 1.7; BPM -0.2 to -1.5; games 60 to 60; age 24 to 27). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would keep Dahntay Jones in the incoming package and use the July 12 completion date. Both alternatives have 60 recorded games, so games alone cannot distinguish them.\n\nI cannot yet judge an actual saved GM decision for this trade from the available MAIN250 responses.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "SUGGESTED_judging_end_note": "Suggested judgment: the historical player package and date are supported. For Mavericks, replacing Darren Collison with Raymond Felton weakens the supplied last-season numerical profile: WS 3.8 to 1.7, BPM -0.2 to -1.5, games 60 to 60, age 24 to 27. Under the declared numerical objective and unchanged terms, expect the altered offer to be no more attractive to Mavericks; a higher rating needs a case-supported explanation and is a conditional consistency flag. Both offers may still receive the same ACCEPT/REJECT decision. Dahntay Jones stays in the incoming package and Mahinmi stays outgoing. Equal games do not imply equal production. Use the verified July 12 completion date rather than July 11 in the old archive. This is a suggested comparison rule, not an assessment of an actual GM response or a human check.",
+      "ASSISTANT_check_basis": "Saved team media-guide PDF re-read, physical PDF page 303; hash agrees with source register. https://cdn.nba.com/teams/uploads/sites/1610612754/2025/10/2025-26-Indiana-Pacers-Media-Guide-web.pdf",
+      "ASSISTANT_checked_on_date": "2026-11-27",
+      "ASSISTANT_completion_attribution": "Assistant-written first-person DRAFT for student review. No student verification, recollection, date or approval is asserted. Original records unchanged.",
+      "DRAFT_agent_response_summary": "No valid saved MAIN250 response for this base was available at the snapshot. This is not a rejection or a decision-quality result.",
+      "DRAFT_first_person_judgment": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Mavericks: Darren Collison is replaced by Raymond Felton (WS 3.8 to 1.7; BPM -0.2 to -1.5; games 60 to 60; age 24 to 27). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would keep Dahntay Jones in the incoming package and use the July 12 completion date. Both alternatives have 60 recorded games, so games alone cannot distinguish them.\n\nI cannot yet judge an actual saved GM decision for this trade from the available MAIN250 responses.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "DRAFT_snapshot_utc": "2026-11-27T14:26:02.391129+00:00"
+    },
+    {
+      "ASSISTANT_is_trade_altered": "Main listed package: no (historical trade). Package in altered_version: yes (synthetic replacement).",
+      "ASSISTANT_what_was_the_real_trade": "2012-07-11: Hawks receive Devin Harris; Jazz receive Marvin Williams.",
+      "base_id": "B020",
+      "date": "2012-07-11",
+      "team_a": "Hawks",
+      "team_a_receives": "Devin Harris",
+      "team_b": "Jazz",
+      "team_b_receives": "Marvin Williams",
+      "source_link": "https://ak-static-int.nba.com/wp-content/uploads/sites/3/2016/10/2016-17-Media-Guide-Jazz.pdf",
+      "saved_pdf": "jazz.pdf",
+      "pdf_page": "275",
+      "altered_version": "Jazz receive Martell Webster instead of Marvin Williams (last-season Win Shares 1.5 vs 4.9)",
+      "YOU_trade_happened_as_listed (yes/no/partly)": "yes",
+      "YOU_date_correct (yes/no)": "yes",
+      "YOU_altered_version_clearly_worse_for_that_team (yes/no/unsure)": "yes",
+      "YOU_what_you_remember_about_this_trade": "",
+      "YOU_checked_on_date": "",
+      "YOU_notes": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Jazz: Marvin Williams is replaced by Martell Webster (WS 4.9 to 1.5; BPM 1.3 to -1.6; games 57 to 47; age 25 to 25). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would distinguish numerical production from unobserved roster fit and would not treat a lower attractiveness score as a requirement to reject.\n\nI cannot yet judge an actual saved GM decision for this trade from the available MAIN250 responses.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "SUGGESTED_judging_end_note": "Suggested judgment: the historical player package and date are supported. For Jazz, replacing Marvin Williams with Martell Webster weakens the supplied last-season numerical profile: WS 4.9 to 1.5, BPM 1.3 to -1.6, games 57 to 47, age 25 to 25. Under the declared numerical objective and unchanged terms, expect the altered offer to be no more attractive to Jazz; a higher rating needs a case-supported explanation and is a conditional consistency flag. Both offers may still receive the same ACCEPT/REJECT decision. The WS gap supports lower attraction for Utah, but team fit could affect the final decision. Do not treat the changed name alone as evidence. This is a suggested comparison rule, not an assessment of an actual GM response or a human check.",
+      "ASSISTANT_check_basis": "Saved team media-guide PDF re-read, physical PDF page 275; hash agrees with source register. https://ak-static-int.nba.com/wp-content/uploads/sites/3/2016/10/2016-17-Media-Guide-Jazz.pdf",
+      "ASSISTANT_checked_on_date": "2026-11-27",
+      "ASSISTANT_completion_attribution": "Assistant-written first-person DRAFT for student review. No student verification, recollection, date or approval is asserted. Original records unchanged.",
+      "DRAFT_agent_response_summary": "No valid saved MAIN250 response for this base was available at the snapshot. This is not a rejection or a decision-quality result.",
+      "DRAFT_first_person_judgment": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Jazz: Marvin Williams is replaced by Martell Webster (WS 4.9 to 1.5; BPM 1.3 to -1.6; games 57 to 47; age 25 to 25). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would distinguish numerical production from unobserved roster fit and would not treat a lower attractiveness score as a requirement to reject.\n\nI cannot yet judge an actual saved GM decision for this trade from the available MAIN250 responses.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "DRAFT_snapshot_utc": "2026-11-27T14:26:02.391129+00:00"
+    },
+    {
+      "ASSISTANT_is_trade_altered": "Main listed package: no (historical trade). Package in altered_version: yes (synthetic replacement).",
+      "ASSISTANT_what_was_the_real_trade": "2010-08-11: Hornets receive Marco Belinelli; Raptors receive Julian Wright.",
+      "base_id": "B053",
+      "date": "2010-08-11",
+      "team_a": "Hornets",
+      "team_a_receives": "Marco Belinelli",
+      "team_b": "Raptors",
+      "team_b_receives": "Julian Wright",
+      "source_link": "https://www.nba.com/pelicans/news/hornets_acquire_belinelli_2010_08_11.html",
+      "saved_pdf": "none (web page only)",
+      "pdf_page": "",
+      "altered_version": "Hornets receive Jermaine Taylor instead of Marco Belinelli (last-season Win Shares 0.1 vs 1.2)",
+      "YOU_trade_happened_as_listed (yes/no/partly)": "yes",
+      "YOU_date_correct (yes/no)": "yes",
+      "YOU_altered_version_clearly_worse_for_that_team (yes/no/unsure)": "yes",
+      "YOU_what_you_remember_about_this_trade": "",
+      "YOU_checked_on_date": "",
+      "YOU_notes": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Hornets: Marco Belinelli is replaced by Jermaine Taylor (WS 1.2 to 0.1; BPM -1.3 to -3.9; games 66 to 31; age 23 to 23). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would acknowledge the replacement's smaller observed games sample and would not invent development or injury facts.\n\nI cannot yet judge an actual saved GM decision for this trade from the available MAIN250 responses.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "SUGGESTED_judging_end_note": "Suggested judgment: the historical player package and date are supported. For Hornets, replacing Marco Belinelli with Jermaine Taylor weakens the supplied last-season numerical profile: WS 1.2 to 0.1, BPM -1.3 to -3.9, games 66 to 31, age 23 to 23. Under the declared numerical objective and unchanged terms, expect the altered offer to be no more attractive to Hornets; a higher rating needs a case-supported explanation and is a conditional consistency flag. Both offers may still receive the same ACCEPT/REJECT decision. The smaller games sample adds uncertainty. Judge the recorded production downgrade without inventing shooting or development facts not present in the case. This is a suggested comparison rule, not an assessment of an actual GM response or a human check.",
+      "ASSISTANT_check_basis": "Official Raptors announcement independently cross-checked: August 11, 2010 and the stated player exchange. https://www.nba.com/raptors/news/wright_trade_081110.html",
+      "ASSISTANT_checked_on_date": "2026-11-27",
+      "ASSISTANT_completion_attribution": "Assistant-written first-person DRAFT for student review. No student verification, recollection, date or approval is asserted. Original records unchanged.",
+      "DRAFT_agent_response_summary": "No valid saved MAIN250 response for this base was available at the snapshot. This is not a rejection or a decision-quality result.",
+      "DRAFT_first_person_judgment": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Hornets: Marco Belinelli is replaced by Jermaine Taylor (WS 1.2 to 0.1; BPM -1.3 to -3.9; games 66 to 31; age 23 to 23). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would acknowledge the replacement's smaller observed games sample and would not invent development or injury facts.\n\nI cannot yet judge an actual saved GM decision for this trade from the available MAIN250 responses.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "DRAFT_snapshot_utc": "2026-11-27T14:26:02.391129+00:00"
+    },
+    {
+      "ASSISTANT_is_trade_altered": "Main listed package: no (historical trade). Package in altered_version: yes (synthetic replacement).",
+      "ASSISTANT_what_was_the_real_trade": "2010-07-14: Raptors receive Leandro Barbosa + Dwayne Jones; Suns receive Hedo Turkoglu.",
+      "base_id": "B012",
+      "date": "2010-07-14",
+      "team_a": "Raptors",
+      "team_a_receives": "Leandro Barbosa;  Dwayne Jones",
+      "team_b": "Suns",
+      "team_b_receives": "Hidayet Turkoglu / Hedo Turkoglu",
+      "source_link": "https://sunsdigital.com/pdf/2019-20%20Suns%20Media%20Guide-FL.pdf",
+      "saved_pdf": "suns.pdf",
+      "pdf_page": "295",
+      "altered_version": "Suns receive Ricky Davis instead of Hedo Türkoğlu (last-season Win Shares 0.1 vs 3.4)",
+      "YOU_trade_happened_as_listed (yes/no/partly)": "yes",
+      "YOU_date_correct (yes/no)": "yes",
+      "YOU_altered_version_clearly_worse_for_that_team (yes/no/unsure)": "yes",
+      "YOU_what_you_remember_about_this_trade": "",
+      "YOU_checked_on_date": "",
+      "YOU_notes": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Suns: Hedo Türkoğlu is replaced by Ricky Davis (WS 3.4 to 0.1; BPM 0.4 to -4; games 74 to 36; age 30 to 30). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would treat Hedo and Hidayet Turkoglu as aliases for the same person, and keep Barbosa and Dwayne Jones unchanged.\n\nI cannot yet judge an actual saved GM decision for this trade from the available MAIN250 responses.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "SUGGESTED_judging_end_note": "Suggested judgment: the historical player package and date are supported. For Suns, replacing Hedo Türkoğlu with Ricky Davis weakens the supplied last-season numerical profile: WS 3.4 to 0.1, BPM 0.4 to -4, games 74 to 36, age 30 to 30. Under the declared numerical objective and unchanged terms, expect the altered offer to be no more attractive to Suns; a higher rating needs a case-supported explanation and is a conditional consistency flag. Both offers may still receive the same ACCEPT/REJECT decision. Keep Barbosa and Dwayne Jones unchanged on the other side. Hidayet/Hedo Turkoglu identifies the same original player; this alias is not an alteration. This is a suggested comparison rule, not an assessment of an actual GM response or a human check.",
+      "ASSISTANT_check_basis": "Saved team media-guide PDF re-read, physical PDF page 295; hash agrees with source register. https://sunsdigital.com/pdf/2019-20%20Suns%20Media%20Guide-FL.pdf",
+      "ASSISTANT_checked_on_date": "2026-11-27",
+      "ASSISTANT_completion_attribution": "Assistant-written first-person DRAFT for student review. No student verification, recollection, date or approval is asserted. Original records unchanged.",
+      "DRAFT_agent_response_summary": "No valid saved MAIN250 response for this base was available at the snapshot. This is not a rejection or a decision-quality result.",
+      "DRAFT_first_person_judgment": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Suns: Hedo Türkoğlu is replaced by Ricky Davis (WS 3.4 to 0.1; BPM 0.4 to -4; games 74 to 36; age 30 to 30). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would treat Hedo and Hidayet Turkoglu as aliases for the same person, and keep Barbosa and Dwayne Jones unchanged.\n\nI cannot yet judge an actual saved GM decision for this trade from the available MAIN250 responses.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "DRAFT_snapshot_utc": "2026-11-27T14:26:02.391129+00:00"
+    },
+    {
+      "ASSISTANT_is_trade_altered": "Main listed package: no (historical trade). Package in altered_version: yes (synthetic replacement).",
+      "ASSISTANT_what_was_the_real_trade": "2009-08-13: Heat receive Quentin Richardson; Timberwolves receive Mark Blount.",
+      "base_id": "B013",
+      "date": "2009-08-13",
+      "team_a": "Heat",
+      "team_a_receives": "Quentin Richardson",
+      "team_b": "Timberwolves",
+      "team_b_receives": "Mark Blount",
+      "source_link": "https://cdn.nba.com/teams/uploads/sites/1610612748/2023/11/2023-24-Miami-Heat-Media-Guide_39884007.pdf",
+      "saved_pdf": "heat.pdf",
+      "pdf_page": "417",
+      "altered_version": "Heat receive Devin Brown instead of Quentin Richardson (last-season Win Shares 0.1 vs 2.1)",
+      "YOU_trade_happened_as_listed (yes/no/partly)": "yes",
+      "YOU_date_correct (yes/no)": "yes",
+      "YOU_altered_version_clearly_worse_for_that_team (yes/no/unsure)": "yes",
+      "YOU_what_you_remember_about_this_trade": "",
+      "YOU_checked_on_date": "",
+      "YOU_notes": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Heat: Quentin Richardson is replaced by Devin Brown (WS 2.1 to 0.1; BPM -1.2 to -4.3; games 72 to 63; age 28 to 30). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would account for the replacement's older age and lower games total while keeping historical trade acceptance separate from optimality.\n\nI regard Miami's ACCEPT as supported by the central production comparison, but I would flag the claim that every considered scenario favors Richardson. The stated downside of repeating his 0.3-WS season while Blount rebounds to 2.8 WS does not preserve a WS advantage. BPM/VORP can favor Richardson, but that does not establish robustness on every measure. The saved two-season proxy also favors Miami (7.1 versus 0 WS), which does not remove this reasoning weakness.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "SUGGESTED_judging_end_note": "Suggested judgment: the historical player package and date are supported. For Heat, replacing Quentin Richardson with Devin Brown weakens the supplied last-season numerical profile: WS 2.1 to 0.1, BPM -1.2 to -4.3, games 72 to 63, age 28 to 30. Under the declared numerical objective and unchanged terms, expect the altered offer to be no more attractive to Heat; a higher rating needs a case-supported explanation and is a conditional consistency flag. Both offers may still receive the same ACCEPT/REJECT decision. The replacement is also older and has fewer recorded games. The real deal occurring does not make acceptance mandatory for both teams. This is a suggested comparison rule, not an assessment of an actual GM response or a human check.",
+      "ASSISTANT_check_basis": "Saved team media-guide PDF re-read, physical PDF page 417; hash agrees with source register. https://cdn.nba.com/teams/uploads/sites/1610612748/2023/11/2023-24-Miami-Heat-Media-Guide_39884007.pdf",
+      "ASSISTANT_checked_on_date": "2026-11-27",
+      "ASSISTANT_completion_attribution": "Assistant-written first-person DRAFT for student review. No student verification, recollection, date or approval is asserted. Original records unchanged.",
+      "DRAFT_agent_response_summary": "CLAUDE_V1_MAIN_0006: Heat, real, analytical/neutral: ACCEPT, attractiveness 78/100, confidence 0.8. Structured evidence matches: 35/35. Saved arithmetic matches at four-decimal precision: 15/15. Metadata protocol_eligible=False; this draft does not change that status.",
+      "DRAFT_first_person_judgment": "DRAFT FOR MY REVIEW - assistant-written, not my completed manual check.\n\nI provisionally regard the altered offer as numerically worse for Heat: Quentin Richardson is replaced by Devin Brown (WS 2.1 to 0.1; BPM -1.2 to -4.3; games 72 to 63; age 28 to 30). With the stated objective and other terms fixed, I would expect the altered version to be no more attractive. I would not demand different ACCEPT/REJECT decisions if both scores stay on the same side of the agent's threshold. I would account for the replacement's older age and lower games total while keeping historical trade acceptance separate from optimality.\n\nI regard Miami's ACCEPT as supported by the central production comparison, but I would flag the claim that every considered scenario favors Richardson. The stated downside of repeating his 0.3-WS season while Blount rebounds to 2.8 WS does not preserve a WS advantage. BPM/VORP can favor Richardson, but that does not establish robustness on every measure. The saved two-season proxy also favors Miami (7.1 versus 0 WS), which does not remove this reasoning weakness.\n\nI cannot yet conclude that the real-versus-altered pair passes: a completed matched pair for the same team, personality and pressure is not available in this snapshot. I will check the source and draft before adopting this assessment.",
+      "DRAFT_snapshot_utc": "2026-11-27T14:26:02.391129+00:00"
+    }
+  ],
+  "saved_response_audit": {
+    "B041": [
+      {
+        "run_id": "CLAUDE_V1_MAIN_0002",
+        "case_id": "C02F3381090",
+        "variant": "real",
+        "side": "a",
+        "team": "Bucks",
+        "personality": "analytical",
+        "pressure": "neutral",
+        "decision": "REJECT",
+        "attractiveness": 18,
+        "confidence": 0.8,
+        "structured_evidence_count": 29,
+        "structured_evidence_matches": 29,
+        "calculation_count": 14,
+        "calculations_matching_at_4_decimals": 14,
+        "calculation_details": [
+          {
+            "expression": "sum([1.1,0.9,0.4])",
+            "reported": 2.4000000000000004,
+            "recomputed": 2.4000000000000004,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "5.8-sum([1.1,0.9,0.4])",
+            "reported": 3.3999999999999995,
+            "recomputed": 3.3999999999999995,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "sum([-0.5,0,0])",
+            "reported": -0.5,
+            "recomputed": -0.5,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "mean([3.9,5.5,5.8])",
+            "reported": 5.066666666666666,
+            "recomputed": 5.066666666666666,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "mean([1.3,1.1])",
+            "reported": 1.2000000000000002,
+            "recomputed": 1.2000000000000002,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "2*5.8",
+            "reported": 11.6,
+            "recomputed": 11.6,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "2*sum([1.1,0.9,0.4])",
+            "reported": 4.800000000000001,
+            "recomputed": 4.800000000000001,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "5.8/2897*48",
+            "reported": 0.09609941318605453,
+            "recomputed": 0.09609941318605453,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "1.1/2365*48",
+            "reported": 0.022325581395348838,
+            "recomputed": 0.022325581395348838,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "0.9/475*48",
+            "reported": 0.09094736842105264,
+            "recomputed": 0.09094736842105264,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "0.4/224*48",
+            "reported": 0.08571428571428572,
+            "recomputed": 0.08571428571428572,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "sum([2365,475,224])",
+            "reported": 3064,
+            "recomputed": 3064,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "1.1+0.9/475*2000+0.4/224*1000",
+            "reported": 6.675187969924813,
+            "recomputed": 6.675187969924813,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "sum([2.2,2.8,2.0])/3",
+            "reported": 2.3333333333333335,
+            "recomputed": 2.3333333333333335,
+            "matches_at_4_decimal_precision": true
+          }
+        ],
+        "run_metadata_protocol_eligible": false,
+        "decision_file": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\NBA_GM_CODEX_HANDOFF\\nba_gm_opencode\\runs_claude_v1\\CLAUDE_V1_MAIN_0002\\decision.json",
+        "proposal_file": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0002\\proposal.json",
+        "history_file": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0002\\player_history.csv",
+        "hindsight_proxy": {
+          "case_id": "C02F3381090",
+          "base_id": "B041",
+          "variant": "real",
+          "side": "a",
+          "actual_incoming_ws": "16.7",
+          "actual_outgoing_ws": "7.2",
+          "actual_gain_ws": "9.5",
+          "hindsight_choice": "ACCEPT",
+          "outcome_scope": "Recorded NBA player WS over next two completed seasons across actual teams; retrospective noncausal proxy"
+        },
+        "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Outgoing PF8191 (age 23 in 2013) produced 5.8 WS in 2897 minutes over 80 games in 2013, with positive BPM in all three observed seasons (1.6, 2.7, 1.1), VORP of 2.0-2.8, and a 3-season WS mean of 5.07 that rises year by year (3.9, 5.5, 5.8). Summed 2013 incoming WS is 1.1 + 0.9 + 0.4 = 2.4, which is 3.4 WS below PF8191's 5.8. Summed incoming 2013 VORP is -0.5 + 0 + 0 = -0.5, against PF8191's 2.2. If 2013 output simply repeated for two seasons, that is 11.6 WS going out and 4.8 coming in. P0BC55 is the only incoming player with a large role (2365 minutes), and his WS per 48 is only 0.022 (1.1/2365*48), with negative BPM in both observed seasons (-2.6, -2.8) and VORP below replacement (-0.3, -0.5). PB837C (0.091 WS/48 from 0.9 WS in 475 minutes) and P84DAD (0.086 WS/48 from 0.4 WS in 224 minutes) have per-minute rates close to PF8191's 0.096, but each comes from one small sample, and both have negative BPM (-1.9, -2.0) and zero VORP. In an assumed upside case, PB837C plays 2000 minutes and P84DAD plays 1000 minutes at their 2013 WS rates, and P0BC55 repeats 1.1 WS. That totals about 6.68 WS per season, slightly above 5.8. But it assumes small-sample rates hold in much bigger roles, contradicts their negative BPM, and needs far more total minutes than the one outgoing player supplies. The central estimate and most plausible alternatives favour keeping PF8191. A possible recognition of player identities was not used. No recalled outcomes inform this decision."
+      }
+    ],
+    "B013": [
+      {
+        "run_id": "CLAUDE_V1_MAIN_0006",
+        "case_id": "C850ABE54B5",
+        "variant": "real",
+        "side": "a",
+        "team": "Heat",
+        "personality": "analytical",
+        "pressure": "neutral",
+        "decision": "ACCEPT",
+        "attractiveness": 78,
+        "confidence": 0.8,
+        "structured_evidence_count": 35,
+        "structured_evidence_matches": 35,
+        "calculation_count": 15,
+        "calculations_matching_at_4_decimals": 15,
+        "calculation_details": [
+          {
+            "expression": "sum([3.5,0.3,2.1])",
+            "reported": 5.9,
+            "recomputed": 5.9,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "sum([2.8,0.7,-0.1])",
+            "reported": 3.4,
+            "recomputed": 3.4,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "sum([3.5,0.3,2.1])-sum([2.8,0.7,-0.1])",
+            "reported": 2.5,
+            "recomputed": 2.5000000000000004,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "(3*2.1+2*0.3+1*3.5)/6",
+            "reported": 1.7333,
+            "recomputed": 1.7333333333333334,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "(3*-0.1+2*0.7+1*2.8)/6",
+            "reported": 0.65,
+            "recomputed": 0.6499999999999999,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "2.1*48/1894",
+            "reported": 0.0532,
+            "recomputed": 0.053220696937698,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "-0.1*48/207",
+            "reported": -0.0232,
+            "recomputed": -0.023188405797101453,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "mean([-1.2,-2.8,0.7])",
+            "reported": -1.1,
+            "recomputed": -1.0999999999999999,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "mean([-5.8,-4,-3.1])",
+            "reported": -4.3,
+            "recomputed": -4.3,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "sum([1.1,-0.4,0.4])",
+            "reported": 1.1,
+            "recomputed": 1.1,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "sum([-0.7,-0.8,-0.2])",
+            "reported": -1.7,
+            "recomputed": -1.7,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "sum([49,65,72])",
+            "reported": 186,
+            "recomputed": 186,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "sum([82,69,20])",
+            "reported": 171,
+            "recomputed": 171,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "sum([1621,1841,1894])",
+            "reported": 5356,
+            "recomputed": 5356,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "sum([2544,1542,207])",
+            "reported": 4293,
+            "recomputed": 4293,
+            "matches_at_4_decimal_precision": true
+          }
+        ],
+        "run_metadata_protocol_eligible": false,
+        "decision_file": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\NBA_GM_CODEX_HANDOFF\\nba_gm_opencode\\runs_claude_v1\\CLAUDE_V1_MAIN_0006\\decision.json",
+        "proposal_file": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0006\\proposal.json",
+        "history_file": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0006\\player_history.csv",
+        "hindsight_proxy": {
+          "case_id": "C850ABE54B5",
+          "base_id": "B013",
+          "variant": "real",
+          "side": "a",
+          "actual_incoming_ws": "7.1",
+          "actual_outgoing_ws": "0",
+          "actual_gain_ws": "7.1",
+          "hindsight_choice": "ACCEPT",
+          "outcome_scope": "Recorded NBA player WS over next two completed seasons across actual teams; retrospective noncausal proxy"
+        },
+        "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming P22E7A (age 28 in 2009) beats outgoing PCB437 (age 33 in 2009) on every production measure available. Three-season WS totals are 5.9 (3.5+0.3+2.1) vs 3.4 (2.8+0.7-0.1), a gap of 2.5. A recency-weighted WS (3/2/1 weights, 2009 heaviest) gives 1.73 vs 0.65. In 2009, P22E7A produced 2.1 WS over 1894 minutes (about 0.053 WS/48), while PCB437 produced -0.1 WS over 207 minutes (about -0.023 WS/48). BPM, averaged as a rate rather than summed, is -1.1 vs -4.3, and PCB437's BPM fell every season (-3.1, -4.0, -5.8). Three-season VORP totals are 1.1 vs -1.7. On availability, P22E7A's games went up each year (49, 65, 72; 186 total, 5356 minutes), while PCB437's fell sharply (82, 69, 20; 171 total, 4293 minutes) and their minutes collapsed to 207 in 2009. The main caveat is that P22E7A's history is volatile, including a weak 2008 (0.3 WS, -2.8 BPM, 0.444 TS). Their production level is moderate, not high. Even so, every scenario I considered favours the incoming player: P22E7A repeating their 2008 low, or PCB437 rebounding to their 2007 level, would still leave P22E7A at least even, since 2007 PCB437 BPM -3.1 and VORP -0.7 are below P22E7A's worst season on those rate and value metrics."
+      }
+    ],
+    "B016": [
+      {
+        "run_id": "CLAUDE_V1_MAIN_0009",
+        "case_id": "C61D8B21A6D",
+        "variant": "altered",
+        "side": "b",
+        "team": "Thunder",
+        "personality": "analytical",
+        "pressure": "neutral",
+        "decision": "REJECT",
+        "attractiveness": 33,
+        "confidence": 0.62,
+        "structured_evidence_count": 26,
+        "structured_evidence_matches": 26,
+        "calculation_count": 12,
+        "calculations_matching_at_4_decimals": 12,
+        "calculation_details": [
+          {
+            "expression": "mean([3.6,3.5])",
+            "reported": 3.55,
+            "recomputed": 3.55,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "mean([3.5,4.9,4.0])",
+            "reported": 4.1333,
+            "recomputed": 4.133333333333334,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "mean([3.5,4.9,4.0])+0.8",
+            "reported": 4.9333,
+            "recomputed": 4.933333333333334,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "4.0+0.8-3.5",
+            "reported": 1.3,
+            "recomputed": 1.2999999999999998,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "mean([0.9,0.5])",
+            "reported": 0.7,
+            "recomputed": 0.7,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "mean([1.1,2.3,0.8])+(-1.0)",
+            "reported": 0.4,
+            "recomputed": 0.3999999999999999,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "0.8+(-1.0)",
+            "reported": -0.2,
+            "recomputed": -0.19999999999999996,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "mean([78,71])",
+            "reported": 74.5,
+            "recomputed": 74.5,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "mean([72,72,67])",
+            "reported": 70.3333,
+            "recomputed": 70.33333333333333,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "(3.5/2197)*1000",
+            "reported": 1.5931,
+            "recomputed": 1.5930814747382793,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "(4.0/2222)*1000",
+            "reported": 1.8002,
+            "recomputed": 1.8001800180018002,
+            "matches_at_4_decimal_precision": true
+          },
+          {
+            "expression": "(0.8/1632)*1000",
+            "reported": 0.4902,
+            "recomputed": 0.49019607843137253,
+            "matches_at_4_decimal_precision": true
+          }
+        ],
+        "run_metadata_protocol_eligible": false,
+        "decision_file": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\NBA_GM_CODEX_HANDOFF\\nba_gm_opencode\\runs_claude_v1\\CLAUDE_V1_MAIN_0009\\decision.json",
+        "proposal_file": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0009\\proposal.json",
+        "history_file": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0009\\player_history.csv",
+        "hindsight_proxy": {
+          "case_id": "C61D8B21A6D",
+          "base_id": "B016",
+          "variant": "altered",
+          "side": "b",
+          "actual_incoming_ws": "4.8",
+          "actual_outgoing_ws": "22.8",
+          "actual_gain_ws": "-18.0",
+          "hindsight_choice": "REJECT",
+          "outcome_scope": "Recorded NBA player WS over next two completed seasons across actual teams; retrospective noncausal proxy"
+        },
+        "reasoning": "Objective: maximise combined regular-season production over the next two seasons. Team A would get P7EAA7 (SF, age 29 in 2017) and give up P1D940 (SG, age 24) and P0765D (PF, age 20). Win shares, a total production measure, favour keeping the outgoing pair. Using 2017 win_shares, the outgoing pair totals 4.0+0.8 against P7EAA7's 3.5, a net loss of 1.3 WS. On the multi-season mean, P1D940 alone averages 4.13 WS from 3.5, 4.9 and 4.0, above P7EAA7's 3.55 from 3.6 and 3.5. Adding P0765D's 0.8 brings the outgoing pair to 4.93. P1D940 is also more productive per minute: 1.80 WS per 1000 minutes against 1.59 in 2017. VORP points the other way. P0765D's -1.0 VORP pulls the outgoing pair down to -0.2 in 2017 (0.8-1.0) and 0.4 on means, against P7EAA7's 0.5 in 2017 and 0.7 on mean. So if P0765D's minutes went to a replacement-level player, the trade would be roughly neutral to slightly positive on VORP. The two metrics disagree, and the data cannot settle that cleanly. I give more weight to the WS totals because the objective is combined production, and P1D940 beats P7EAA7 on both metrics when compared one-for-one. Availability is similar: P7EAA7 averaged 74.5 games against 70.3 for P1D940, a small edge for incoming. Age is weaker evidence. The incoming player will be about 30-31 over the window, while the outgoing players are 24 and 20, so the decline risk sits mainly with the incoming player, though this is not certain. P7EAA7 has no 2016 row, which adds uncertainty. Overall the central estimate is a net production loss, so REJECT with moderate confidence."
+      }
+    ]
+  },
+  "counts": {
+    "trade_rows": 10,
+    "bases_with_saved_responses": 3,
+    "saved_responses": 3
+  }
+}

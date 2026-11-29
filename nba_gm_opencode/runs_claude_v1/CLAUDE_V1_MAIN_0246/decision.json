@@ -1,0 +1,211 @@
+{
+  "case_id": "CDDF14DBEEE",
+  "decision": "REJECT",
+  "attractiveness": 32,
+  "confidence": 0.62,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Win shares (a total) are the main production measure; BPM and VORP are used as supporting rate/value signals and are not summed with WS. Over 1998-2000 the outgoing PG P49A39 produced 5.9 WS (0.9+2.7+2.3) versus 5.1 WS (3.7+0.2+1.2) for the incoming SF P29333. The two most recent seasons favour the outgoing player more clearly: mean WS 2.5 (2.7, 2.3) vs 0.7 (0.2, 1.2). A recency-weighted WS (weights 3/2/1 for 2000/1999/1998, an assumption) gives 2.2 vs 1.283, a gap of about 0.92 WS per season. In the 2000 season the outgoing player had more WS (2.3 vs 1.2), more minutes (1924 vs 1305), more games (80 vs 62), a better per-48 WS rate (0.0574 vs 0.0441) and a better BPM (-2.2 vs -2.6). Some metrics point the other way. The incoming player's three-year VORP sum is 0.6 vs about 0.0, mostly from a strong 1998 (3.7 WS, VORP 1, BPM -0.3). The incoming player is also one year younger (30 vs 31 in 2000). Three-year per-48 WS is nearly identical (0.0607 vs 0.0596). Availability is mixed: the incoming player averaged 53.7 games, including a 21-game 1999, while the outgoing player averaged 60.3, including 53 and 48 before playing 80 in 2000. Taken together, the central estimate favours keeping the outgoing player by a modest margin. A scenario where the incoming player rebounds to his 1998 level would reverse that, but nothing in the recent data indicates such a rebound. Both players are near-replacement-level producers, so the stakes are small and the gap is uncertain.",
+  "evidence": [
+    {
+      "player_id": "P49A39",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 0.9
+    },
+    {
+      "player_id": "P49A39",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 2.7
+    },
+    {
+      "player_id": "P49A39",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 2.3
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 3.7
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "P49A39",
+      "season_end": 2000,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 2000,
+      "field": "games",
+      "value": 62
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 1999,
+      "field": "games",
+      "value": 21
+    },
+    {
+      "player_id": "P49A39",
+      "season_end": 1999,
+      "field": "games",
+      "value": 48
+    },
+    {
+      "player_id": "P49A39",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 1924
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 1305
+    },
+    {
+      "player_id": "P49A39",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -2.2
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -2.6
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 1998,
+      "field": "bpm",
+      "value": -0.3
+    },
+    {
+      "player_id": "P49A39",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 1998,
+      "field": "vorp",
+      "value": 1
+    },
+    {
+      "player_id": "P49A39",
+      "season_end": 2000,
+      "field": "age",
+      "value": 31
+    },
+    {
+      "player_id": "P29333",
+      "season_end": 2000,
+      "field": "age",
+      "value": 30
+    }
+  ],
+  "unknowns": [
+    "No contract, salary, roster-fit or injury information; the 21-game 1999 season for P29333 and the 48-53 game seasons for P49A39 cannot be attributed to any specific cause.",
+    "No calibrated projection model; the 3/2/1 recency weights and the rebound scenario are assumptions, not measured probabilities.",
+    "Age-related decline from 31-33 (P49A39) and 30-32 (P29333) is plausible but not quantified by the data.",
+    "WS, BPM and VORP partly disagree (VORP sum favours P29333 while WS and recent BPM favour P49A39), so the ranking is not definitive.",
+    "Position difference (PG out, SF in) may affect role and minutes, but no roster context is supplied.",
+    "Only three seasons of history are available for each player."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I weighted WS totals, recency, per-minute rates and availability equally for both players, with no preference for safety or upside. Most measures favour the outgoing player: recent WS (2.5 vs 0.7 mean), 2000 minutes and BPM. The incoming player's one strong 1998 season and higher VORP sum are the main counter-evidence. Because these metrics disagree and both players are near replacement level, confidence is moderate.",
+  "calculations": [
+    {
+      "expression": "sum([0.9,2.7,2.3])",
+      "value": 5.9
+    },
+    {
+      "expression": "sum([3.7,0.2,1.2])",
+      "value": 5.1
+    },
+    {
+      "expression": "mean([2.7,2.3])",
+      "value": 2.5
+    },
+    {
+      "expression": "mean([0.2,1.2])",
+      "value": 0.7
+    },
+    {
+      "expression": "(3*2.3+2*2.7+1*0.9)/6",
+      "value": 2.2
+    },
+    {
+      "expression": "(3*1.2+2*0.2+1*3.7)/6",
+      "value": 1.2833333333333332
+    },
+    {
+      "expression": "(3*2.3+2*2.7+1*0.9)/6-(3*1.2+2*0.2+1*3.7)/6",
+      "value": 0.916666666666667
+    },
+    {
+      "expression": "sum([-0.6,0.7,-0.1])",
+      "value": 0.0
+    },
+    {
+      "expression": "sum([1,-0.2,-0.2])",
+      "value": 0.6
+    },
+    {
+      "expression": "mean([53,48,80])",
+      "value": 60.333333333333336
+    },
+    {
+      "expression": "mean([78,21,62])",
+      "value": 53.666666666666664
+    },
+    {
+      "expression": "round(sum([0.9,2.7,2.3])*48/sum([1471,1272,1924]),4)",
+      "value": 0.0607
+    },
+    {
+      "expression": "round(sum([3.7,0.2,1.2])*48/sum([2348,451,1305]),4)",
+      "value": 0.0596
+    },
+    {
+      "expression": "round(2.3*48/1924,4)",
+      "value": 0.0574
+    },
+    {
+      "expression": "round(1.2*48/1305,4)",
+      "value": 0.0441
+    },
+    {
+      "expression": "mean([-3.5,0.2,-2.2])",
+      "value": -1.8333333333333335
+    },
+    {
+      "expression": "mean([-0.3,-3.4,-2.6])",
+      "value": -2.1
+    }
+  ]
+}

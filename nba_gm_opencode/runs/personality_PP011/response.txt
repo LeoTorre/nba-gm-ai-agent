@@ -1,0 +1,47 @@
+{
+  "case_id": "CACDDBCE3C4",
+  "decision": "ACCEPT",
+  "attractiveness": 56,
+  "confidence": 0.58,
+  "reasoning": "Accept narrowly for the objective of combined production over the next two seasons. Using total win shares as the primary production proxy, P344CB's 2006 total of 1.4 exceeds the outgoing 2006 sum of 0, 0.7 and 0.2. Repeating those totals for two seasons gives a 1.0 WS advantage; this is a reference scenario, not a calibrated forecast. P344CB also averaged 1.4 WS across 2004-2006, although his minutes fell 39.10% from 2005 to 2006. PB6B85's declining production and age make his earlier output a weak forward anchor. The two 23-year-old outgoing players offer plausible development upside, but their single observed seasons, limited minutes and negative BPM do not establish its magnitude. With PB6B85 held at zero and P344CB at 1.4, the young pair need a 55.56% increase in their combined annual WS to tie. An assumed 50% increase sustained for both seasons produces 2.7 WS, almost matching the incoming player's flat 2.8. That favorable outgoing scenario is plausible but unmeasured; the demonstrated incoming production supports a small preference for acceptance, with substantial uncertainty.",
+  "evidence": [
+    {"player_id":"P344CB","season_end":2004,"field":"win_shares","value":1.2},
+    {"player_id":"P344CB","season_end":2005,"field":"win_shares","value":1.6},
+    {"player_id":"P344CB","season_end":2006,"field":"win_shares","value":1.4},
+    {"player_id":"P344CB","season_end":2005,"field":"minutes","value":1619},
+    {"player_id":"P344CB","season_end":2006,"field":"minutes","value":986},
+    {"player_id":"P344CB","season_end":2006,"field":"age","value":34},
+    {"player_id":"P344CB","season_end":2006,"field":"bpm","value":-1.1},
+    {"player_id":"PB6B85","season_end":2004,"field":"win_shares","value":5.3},
+    {"player_id":"PB6B85","season_end":2005,"field":"win_shares","value":0.8},
+    {"player_id":"PB6B85","season_end":2006,"field":"win_shares","value":0},
+    {"player_id":"PB6B85","season_end":2006,"field":"age","value":37},
+    {"player_id":"P6CA48","season_end":2006,"field":"win_shares","value":0.7},
+    {"player_id":"P6CA48","season_end":2006,"field":"age","value":23},
+    {"player_id":"P6CA48","season_end":2006,"field":"minutes","value":429},
+    {"player_id":"P6CA48","season_end":2006,"field":"bpm","value":-3.6},
+    {"player_id":"P78BC8","season_end":2006,"field":"win_shares","value":0.2},
+    {"player_id":"P78BC8","season_end":2006,"field":"age","value":23},
+    {"player_id":"P78BC8","season_end":2006,"field":"minutes","value":241},
+    {"player_id":"P78BC8","season_end":2006,"field":"bpm","value":-1.8}
+  ],
+  "unknowns": [
+    "No calibrated future production or availability distribution is supplied; the flat and 50% growth scenarios are assumptions, not measured expectations or probabilities.",
+    "One season each for the young outgoing players cannot establish development trajectories or distinguish their upside reliably. Greater opportunities could materially reverse the comparison.",
+    "P344CB's age and falling minutes create downside; the causes of changes in minutes and availability are unknown.",
+    "No verified roster, roles, contracts, salaries or injury diagnoses are supplied. Replacement production and causal team wins cannot be inferred.",
+    "Win shares are an imperfect production proxy; negative BPM observations temper the attractiveness of both sides. No historical identities or subsequent outcomes were used."
+  ],
+  "personality": "upside_seeking",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I gave the two young outgoing players' potential gains explicit weight through a favorable growth scenario. Their ages support considering development, but their short histories do not establish enough improvement to outweigh the incoming player's modest observed production advantage. This makes acceptance marginal rather than compelling.",
+  "calculations": [
+    {"expression":"sum([0,0.7,0.2])","value":0.8999999999999999},
+    {"expression":"2*(1.4-sum([0,0.7,0.2]))","value":1.0},
+    {"expression":"(1.4/sum([0.7,0.2])-1)*100","value":55.55555555555556},
+    {"expression":"2*sum([0.7,0.2])*1.5","value":2.6999999999999997},
+    {"expression":"mean([1.2,1.6,1.4])","value":1.4},
+    {"expression":"(986/1619-1)*100","value":-39.0982087708462}
+  ]
+}

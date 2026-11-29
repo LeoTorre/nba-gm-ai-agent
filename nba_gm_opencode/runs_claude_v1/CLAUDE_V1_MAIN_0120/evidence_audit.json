@@ -1,0 +1,178 @@
+[
+  {
+    "player_id": "P49A39",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 0.9,
+    "actual": "0.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A39",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 2.7,
+    "actual": "2.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A39",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 2.3,
+    "actual": "2.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A39",
+    "season_end": 2000,
+    "field": "minutes",
+    "value": 1924,
+    "actual": "1924",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A39",
+    "season_end": 2000,
+    "field": "games",
+    "value": 80,
+    "actual": "80",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A39",
+    "season_end": 1999,
+    "field": "games",
+    "value": 48,
+    "actual": "48",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A39",
+    "season_end": 2000,
+    "field": "bpm",
+    "value": -2.2,
+    "actual": "-2.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A39",
+    "season_end": 1999,
+    "field": "bpm",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A39",
+    "season_end": 2000,
+    "field": "vorp",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A39",
+    "season_end": 2000,
+    "field": "true_shooting",
+    "value": 0.494,
+    "actual": "0.494",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A39",
+    "season_end": 2000,
+    "field": "age",
+    "value": 31,
+    "actual": "31",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P29333",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 3.7,
+    "actual": "3.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P29333",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P29333",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 1.2,
+    "actual": "1.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P29333",
+    "season_end": 1998,
+    "field": "minutes",
+    "value": 2348,
+    "actual": "2348",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P29333",
+    "season_end": 2000,
+    "field": "minutes",
+    "value": 1305,
+    "actual": "1305",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P29333",
+    "season_end": 1999,
+    "field": "games",
+    "value": 21,
+    "actual": "21",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P29333",
+    "season_end": 2000,
+    "field": "games",
+    "value": 62,
+    "actual": "62",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P29333",
+    "season_end": 2000,
+    "field": "bpm",
+    "value": -2.6,
+    "actual": "-2.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P29333",
+    "season_end": 1998,
+    "field": "vorp",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P29333",
+    "season_end": 2000,
+    "field": "true_shooting",
+    "value": 0.462,
+    "actual": "0.462",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P29333",
+    "season_end": 2000,
+    "field": "age",
+    "value": 30,
+    "actual": "30",
+    "status": "matches source"
+  }
+]

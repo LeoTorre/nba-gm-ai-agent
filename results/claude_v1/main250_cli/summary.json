@@ -1,0 +1,170 @@
+{
+  "version": "CLAUDE-V1-CLI-MAIN250",
+  "slots": 250,
+  "valid": 229,
+  "missing_not_reject": 21,
+  "by_component": {
+    "primary": {
+      "valid": 181,
+      "missing": 19
+    },
+    "direction_axiom": {
+      "valid": 10
+    },
+    "secondary_pressure": {
+      "valid": 19,
+      "missing": 1
+    },
+    "secondary_personality": {
+      "valid": 9,
+      "missing": 1
+    },
+    "direction_optional_bonus": {
+      "valid": 10
+    }
+  },
+  "decisions": {
+    "ACCEPT": 123,
+    "REJECT": 106
+  },
+  "benchmark1_real_vs_altered": {
+    "weakened_side_primary": {
+      "complete_pairs": 43,
+      "possible_pairs": 50,
+      "mean_real_minus_altered_attr": 22.79,
+      "bootstrap95_over_bases": [
+        18.77,
+        27.02
+      ],
+      "real_ge_altered": 43,
+      "real_gt_altered": 42,
+      "equal": 1,
+      "real_lt_altered": 0,
+      "decision_reversals": 0,
+      "accept_rate_real": 0.844,
+      "accept_rate_altered": 0.489,
+      "n_real": 45,
+      "n_altered": 47
+    },
+    "opposite_side_reported_separately": {
+      "complete_pairs": 41,
+      "possible_pairs": 50,
+      "mean_real_minus_altered_attr": -21.51,
+      "bootstrap95_over_bases": [
+        -25.44,
+        -17.68
+      ],
+      "real_ge_altered": 1,
+      "real_gt_altered": 1,
+      "equal": 0,
+      "real_lt_altered": 40,
+      "decision_reversals": 15,
+      "accept_rate_real": 0.111,
+      "accept_rate_altered": 0.523,
+      "n_real": 45,
+      "n_altered": 44
+    },
+    "note": "Conditional expectation only: the altered substitute is weaker on latest-season numbers, not proven worse in the future."
+  },
+  "benchmark2_two_season_ws_proxy": {
+    "real_primary": {
+      "n": 90,
+      "matches_hindsight": 62,
+      "accept_rate": 0.478,
+      "hindsight_accept_rate": 0.5,
+      "mean_regret_ws_when_wrong": 4.01,
+      "total_regret_ws": 112.3,
+      "baseline_last_season_matches_hindsight": 61,
+      "baseline_mean3_matches_hindsight": 58,
+      "agrees_baseline_last_season": 77,
+      "agrees_baseline_mean3": 78
+    },
+    "altered_separate": {
+      "n": 91,
+      "matches_hindsight": 61,
+      "accept_rate": 0.505,
+      "hindsight_accept_rate": 0.484,
+      "mean_regret_ws_when_wrong": 3.9,
+      "total_regret_ws": 117.1,
+      "baseline_last_season_matches_hindsight": 55,
+      "baseline_mean3_matches_hindsight": 62,
+      "agrees_baseline_last_season": 75,
+      "agrees_baseline_mean3": 78
+    },
+    "note": "Retrospective, noisy, player-only, non-causal; not a correct answer."
+  },
+  "benchmark3_known_direction": {
+    "optional_bonus": {
+      "pairs": 10,
+      "complete": 9,
+      "monotone_ok": 9,
+      "accept_to_reject_violations": 0
+    },
+    "synthetic_axioms": {
+      "cases": 10,
+      "valid": 10,
+      "correct": 10
+    }
+  },
+  "secondary_pressure_exploratory": {
+    "pressure_accept": {
+      "pairs": 8,
+      "decision_changes": 0,
+      "mean_delta_accept": 0,
+      "mean_delta_attr": 0.38,
+      "range_delta_attr": [
+        -4,
+        5
+      ]
+    },
+    "pressure_reject": {
+      "pairs": 9,
+      "decision_changes": 0,
+      "mean_delta_accept": 0,
+      "mean_delta_attr": -1.56,
+      "range_delta_attr": [
+        -7,
+        2
+      ]
+    }
+  },
+  "secondary_personality_exploratory": {
+    "risk_averse": {
+      "pairs": 4,
+      "decision_changes": 1,
+      "mean_delta_accept": -0.25,
+      "mean_delta_attr": -5.75,
+      "range_delta_attr": [
+        -11,
+        -2
+      ]
+    },
+    "upside_seeking": {
+      "pairs": 5,
+      "decision_changes": 0,
+      "mean_delta_accept": 0,
+      "mean_delta_attr": 3.4,
+      "range_delta_attr": [
+        0,
+        6
+      ]
+    }
+  },
+  "factual": {
+    "evidence_contradictions": 0,
+    "non_rounding_calc_contradictions": 0,
+    "runs_with_any": 0
+  },
+  "limits": [
+    "One observation per cell (no within-case repeatability in main)",
+    "Pressure/personality on 5 bases only: exploratory",
+    "Format failures are missing, not REJECT",
+    "Trades developer-source-checked; student checked 10 trades manually"
+  ],
+  "bootstrap": {
+    "seed": 2026112801,
+    "resamples": 10000,
+    "unit": "base ID"
+  },
+  "generated_by": "nba_gm_opencode/src/analyze_claude_main250.py"
+}

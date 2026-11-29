@@ -1,0 +1,275 @@
+{
+  "case_id": "CF80839FAD9",
+  "decision": "REJECT",
+  "attractiveness": 40,
+  "confidence": 0.55,
+  "reasoning": "Objective: expected combined regular-season production over the next two seasons (2010-2011). Outgoing P88461 has the higher multi-season production record: summed WS 2007-2009 = 12.9 (11.5+0.5+0.9) vs 5.9 (3.5+0.3+2.1) for incoming PB49AE. A recency-weighted WS (3/2/1 on 2009/2008/2007) also favors P88461, 2.53 vs 1.73 per season. Its 3-season WS/48 (12.9 WS over 4271 min) is 0.145 vs 0.053 (5.9 over 5356 min). Against that, P88461's two most recent seasons are much weaker: 8 and 29 games, WS 0.5 and 0.9, BPM -0.3 and -1.9, TS 0.523 and 0.484, VORP 0.1 and 0. Its 2009 WS/48 (0.9/920*48 = 0.047) is slightly below PB49AE's 2009 rate (2.1/1894*48 = 0.053). PB49AE was more available (186 vs 117 games over three seasons; 72 games in 2009) but has been only a modest producer: BPM 0.7, -2.8 and -1.2, with a 3-season peak of 3.5 WS. Assumed scenarios at about 1900 minutes per season give these values. If P88461 stays at its 2009 rate it produces about 1.86 WS per season vs about 2.11 for PB49AE at its 2009 rate, a small edge to incoming. If P88461 returns to its 3-season rate it produces about 5.74 WS, a large edge to outgoing. If P88461's availability stays near 2009 (about 900 minutes at the 2009 rate) it produces about 0.88 WS, an edge to incoming. The downside scenarios cost roughly 0.25-1.2 WS per season. The recovery scenario gains roughly 3.6 WS per season, and the recency-weighted central estimate still favors P88461. So the trade looks mildly unfavorable for Team A: it would give up P88461's higher retained production potential for a steadier but low-ceiling return. Confidence is limited because the whole edge depends on the 2007 season and on availability, which the data cannot resolve.",
+  "evidence": [
+    {
+      "player_id": "P88461",
+      "season_end": 2007,
+      "field": "win_shares",
+      "value": 11.5
+    },
+    {
+      "player_id": "P88461",
+      "season_end": 2008,
+      "field": "win_shares",
+      "value": 0.5
+    },
+    {
+      "player_id": "P88461",
+      "season_end": 2009,
+      "field": "win_shares",
+      "value": 0.9
+    },
+    {
+      "player_id": "P88461",
+      "season_end": 2007,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "P88461",
+      "season_end": 2008,
+      "field": "games",
+      "value": 8
+    },
+    {
+      "player_id": "P88461",
+      "season_end": 2009,
+      "field": "games",
+      "value": 29
+    },
+    {
+      "player_id": "P88461",
+      "season_end": 2007,
+      "field": "minutes",
+      "value": 3077
+    },
+    {
+      "player_id": "P88461",
+      "season_end": 2008,
+      "field": "minutes",
+      "value": 274
+    },
+    {
+      "player_id": "P88461",
+      "season_end": 2009,
+      "field": "minutes",
+      "value": 920
+    },
+    {
+      "player_id": "P88461",
+      "season_end": 2007,
+      "field": "bpm",
+      "value": 4.2
+    },
+    {
+      "player_id": "P88461",
+      "season_end": 2008,
+      "field": "bpm",
+      "value": -0.3
+    },
+    {
+      "player_id": "P88461",
+      "season_end": 2009,
+      "field": "bpm",
+      "value": -1.9
+    },
+    {
+      "player_id": "P88461",
+      "season_end": 2009,
+      "field": "true_shooting",
+      "value": 0.484
+    },
+    {
+      "player_id": "P88461",
+      "season_end": 2009,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P88461",
+      "season_end": 2009,
+      "field": "age",
+      "value": 29
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2007,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2008,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2009,
+      "field": "win_shares",
+      "value": 2.1
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2007,
+      "field": "games",
+      "value": 49
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2008,
+      "field": "games",
+      "value": 65
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2009,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2007,
+      "field": "minutes",
+      "value": 1621
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2008,
+      "field": "minutes",
+      "value": 1841
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2009,
+      "field": "minutes",
+      "value": 1894
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2007,
+      "field": "bpm",
+      "value": 0.7
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2008,
+      "field": "bpm",
+      "value": -2.8
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2009,
+      "field": "bpm",
+      "value": -1.2
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2009,
+      "field": "true_shooting",
+      "value": 0.51
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2009,
+      "field": "vorp",
+      "value": 0.4
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2009,
+      "field": "age",
+      "value": 28
+    }
+  ],
+  "unknowns": [
+    "The cause of P88461's low 2008-2009 games (8 and 29) is unknown. No injury data is supplied, so future availability is the dominant uncertainty.",
+    "Whether P88461's 2009 rate decline (BPM -1.9, TS 0.484) is persistent or tied to limited or interrupted playing time cannot be determined from the data.",
+    "The scenario minutes (about 1900 and 900 per season) and the 3/2/1 recency weights are assumptions, not measured probabilities or calibrated projections.",
+    "Role and minutes for either player in 2010-2011 are unknown. No roster, contract or salary information exists.",
+    "PB49AE's position code changed from SF to SG in 2009. The effect of role changes on production is unknown.",
+    "The BPM means are unweighted averages of season rates and are only indicative."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighed the central estimate (recency-weighted WS of 2.53 vs 1.73, favoring outgoing) against alternative scenarios on both sides. In the 2009-rate and low-availability scenarios incoming is slightly better (about 2.11 vs 0.88-1.86 WS), while in the recovery scenario outgoing is much better (about 5.74). I gave equal attention to the incoming and outgoing histories. The data cannot clearly rank the two because P88461's advantage rests on one season two years old and on availability that is unexplained. That is why the REJECT is only moderately confident and the attractiveness is near the midpoint.",
+  "calculations": [
+    {
+      "expression": "sum([11.5,0.5,0.9])",
+      "value": 12.9
+    },
+    {
+      "expression": "sum([3.5,0.3,2.1])",
+      "value": 5.9
+    },
+    {
+      "expression": "mean([0.5,0.9])",
+      "value": 0.7
+    },
+    {
+      "expression": "mean([0.3,2.1])",
+      "value": 1.2
+    },
+    {
+      "expression": "(3*0.9+2*0.5+1*11.5)/6",
+      "value": 2.533333333333333
+    },
+    {
+      "expression": "(3*2.1+2*0.3+1*3.5)/6",
+      "value": 1.7333333333333334
+    },
+    {
+      "expression": "sum([11.5,0.5,0.9])/sum([3077,274,920])*48",
+      "value": 0.14497775696558182
+    },
+    {
+      "expression": "sum([3.5,0.3,2.1])/sum([1621,1841,1894])*48",
+      "value": 0.05287528005974609
+    },
+    {
+      "expression": "0.9/920*48",
+      "value": 0.04695652173913044
+    },
+    {
+      "expression": "2.1/1894*48",
+      "value": 0.053220696937698
+    },
+    {
+      "expression": "sum([80,8,29])",
+      "value": 117
+    },
+    {
+      "expression": "sum([49,65,72])",
+      "value": 186
+    },
+    {
+      "expression": "mean([4.2,-0.3,-1.9])",
+      "value": 0.6666666666666667
+    },
+    {
+      "expression": "mean([0.7,-2.8,-1.2])",
+      "value": -1.0999999999999999
+    },
+    {
+      "expression": "0.9/920*1900",
+      "value": 1.858695652173913
+    },
+    {
+      "expression": "2.1/1894*1900",
+      "value": 2.1066525871172126
+    },
+    {
+      "expression": "sum([11.5,0.5,0.9])/sum([3077,274,920])*1900",
+      "value": 5.738702879887614
+    },
+    {
+      "expression": "0.9/920*900",
+      "value": 0.8804347826086957
+    }
+  ]
+}

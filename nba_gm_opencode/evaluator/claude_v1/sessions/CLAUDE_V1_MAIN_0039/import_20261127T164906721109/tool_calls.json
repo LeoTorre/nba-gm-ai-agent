@@ -1,0 +1,98 @@
+[
+  {
+    "id": "toolu_0119cMUXUX9toZk1cFwpy4aU",
+    "name": "PowerShell",
+    "input": {
+      "command": "Get-ChildItem -Force | Select-Object Mode,Length,Name",
+      "description": "List folder contents"
+    }
+  },
+  {
+    "id": "toolu_01WBxJzQhFCYHp9b3Mqmgffe",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0039\\CLAUDE.md"
+    }
+  },
+  {
+    "id": "toolu_01WsVjRaxCyy3pM726jV2HCQ",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0039\\PROFILE.md"
+    }
+  },
+  {
+    "id": "toolu_01FuWq2DGboVRedjemM1JuJk",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0039\\RUN.json"
+    }
+  },
+  {
+    "id": "toolu_01M47cL76Vbmm5LYLivbBTCi",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0039\\TOOLS.md"
+    }
+  },
+  {
+    "id": "toolu_01GzrchtRX9aBPBoUZNtxia3",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0039\\output_schema.json"
+    }
+  },
+  {
+    "id": "toolu_01VKT6hPCsZNHES9vALNHQ6y",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0039\\proposal.json"
+    }
+  },
+  {
+    "id": "toolu_01EvMSfDX7BTM4At4aMoa3mC",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0039\\player_history.csv"
+    }
+  },
+  {
+    "id": "toolu_01XCbwstBuMqBRWNdU2DFfDV",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0039\\calculate.py"
+    }
+  },
+  {
+    "id": "toolu_01W1VXRXWHEGidjqqek2eH6k",
+    "name": "PowerShell",
+    "input": {
+      "command": "$py=\"C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\"; $exprs=@(\"sum([5.2,3.1,-0.1])\",\"sum([2.2,1.2])\",\"sum([5.2,3.1,-0.1])-sum([2.2,1.2])\",\"sum([7.3,1.1,5.2,2.5,3.4,3.1,-0.1])\",\"sum([3.5,1.8,2.2,0.2,2.9,1.2])\",\"sum([1,-0.6,0])-sum([-0.7,0.4])\",\"(3*5.2+2*1.1+7.3)/6+(3*3.1+2*3.4+2.5)/6+(-0.1)\",\"(3*2.2+2*1.8+3.5)/6+(3*1.2+2*2.9+0.2)/6\",\"sum([2430,1343,39])-sum([1710,603])\",\"mean([82,33,76])\",\"mean([79,76,55])\"); foreach($e in $exprs){ & $py calculate.py $e }",
+      "description": "Run arithmetic helper for calculations"
+    }
+  },
+  {
+    "id": "toolu_01BkLHAZuJvUyruCH9FSzHnv",
+    "name": "Write",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0039\\decision.json",
+      "content": "{\n  \"case_id\": \"CA8037FB5D8\",\n  \"decision\": \"ACCEPT\",\n  \"attractiveness\": 68,\n  \"confidence\": 0.68,\n  \"reasoning\": \"Objective is combined regular-season production over the next two seasons. Win shares (a total) favour the incoming group on every window checked. 2002 WS: incoming P3EF45 5.2 + PCB8A7 3.1 + P2D522 -0.1 = 8.2, outgoing PB4D1B 2.2 + PB8228 1.2 = 3.4, so incoming is +4.8. Over 2000-2002, incoming WS totals 22.5 and outgoing totals 11.8. A 3/2/1 recency-weighted WS per season (2002 weighted most) gives about 7.18 incoming and 3.88 outgoing. 2002 VORP also leans incoming (0.4 vs -0.3, +0.7). Over 2002 minutes, incoming played 3812 and outgoing 2313, a difference of 1499. On availability, P3EF45 played 76 games in 2002 and PCB8A7 79. PB4D1B fell to 55 and PB8228 to 50. The rate metrics are more mixed. PB8228 has the best recent BPM in the deal (0.6 in 2002, 0.8 in 2001), but on low minutes (603 in 2002). P3EF45's BPM was -0.4 and his true shooting fell from 0.524 to 0.472. PCB8A7's minutes (1797 to 1343) and usage (20 to 14.1) are both falling, though his WS held at 3.1. Both main incoming players are declining or aging (P3EF45 is 31), so the margin could shrink. Even so, the outgoing pair's combined WS has not reached the incoming 2002 total in any observed season. P2D522 adds almost nothing measurable (8 games, 39 minutes). The 2001 dip for P3EF45 (33 games, 1.1 WS) is the main downside scenario: if it repeated, incoming 2002-style production would drop to about 4.1 WS, still above the outgoing 3.4. Net, the central estimate and the plausible downside both favour accepting, with moderate confidence.\",\n  \"evidence\": [\n    {\"player_id\": \"P3EF45\", \"season_end\": 2002, \"field\": \"win_shares\", \"value\": 5.2},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2001, \"field\": \"win_shares\", \"value\": 1.1},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2000, \"field\": \"win_shares\", \"value\": 7.3},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2002, \"field\": \"games\", \"value\": 76},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2001, \"field\": \"games\", \"value\": 33},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2002, \"field\": \"minutes\", \"value\": 2430},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2002, \"field\": \"bpm\", \"value\": -0.4},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2002, \"field\": \"vorp\", \"value\": 1},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2002, \"field\": \"true_shooting\", \"value\": 0.472},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2000, \"field\": \"true_shooting\", \"value\": 0.524},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2002, \"field\": \"age\", \"value\": 31},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2002, \"field\": \"win_shares\", \"value\": 3.1},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2001, \"field\": \"win_shares\", \"value\": 3.4},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2000, \"field\": \"win_shares\", \"value\": 2.5},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2002, \"field\": \"games\", \"value\": 79},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2002, \"field\": \"minutes\", \"value\": 1343},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2000, \"field\": \"minutes\", \"value\": 1797},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2002, \"field\": \"vorp\", \"value\": -0.6},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2002, \"field\": \"usage_pct\", \"value\": 14.1},\n    {\"player_id\": \"P2D522\", \"season_end\": 2002, \"field\": \"games\", \"value\": 8},\n    {\"player_id\": \"P2D522\", \"season_end\": 2002, \"field\": \"minutes\", \"value\": 39},\n    {\"player_id\": \"P2D522\", \"season_end\": 2002, \"field\": \"win_shares\", \"value\": -0.1},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2002, \"field\": \"win_shares\", \"value\": 2.2},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2001, \"field\": \"win_shares\", \"value\": 1.8},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2000, \"field\": \"win_shares\", \"value\": 3.5},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2002, \"field\": \"games\", \"value\": 55},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2002, \"field\": \"minutes\", \"value\": 1710},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2002, \"field\": \"bpm\", \"value\": -3.7},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2002, \"field\": \"vorp\", \"value\": -0.7},\n    {\"player_id\": \"PB8228\", \"season_end\": 2002, \"field\": \"win_shares\", \"value\": 1.2},\n    {\"player_id\": \"PB8228\", \"season_end\": 2001, \"field\": \"win_shares\", \"value\": 2.9},\n    {\"player_id\": \"PB8228\", \"season_end\": 2000, \"field\": \"win_shares\", \"value\": 0.2},\n    {\"player_id\": \"PB8228\", \"season_end\": 2002, \"field\": \"games\", \"value\": 50},\n    {\"player_id\": \"PB8228\", \"season_end\": 2002, \"field\": \"minutes\", \"value\": 603},\n    {\"player_id\": \"PB8228\", \"season_end\": 2002, \"field\": \"bpm\", \"value\": 0.6},\n    {\"player_id\": \"PB8228\", \"season_end\": 2001, \"field\": \"bpm\", \"value\": 0.8},\n    {\"player_id\": \"PB8228\", \"season_end\": 2002, \"field\": \"vorp\", \"value\": 0.4}\n  ],\n  \"unknowns\": [\n    \"No contracts, salaries, roster fit, minutes allocation or injury information are provided. Incoming production depends on the minutes these players would actually get.\",\n    \"P2D522 has only 39 career minutes (age 20), so there is no reliable estimate of his production either way.\",\n    \"P3EF45 (age 31) has declining true shooting and a 33-game 2001 season. The data cannot tell whether that was a one-off or a recurring availability risk.\",\n    \"PCB8A7's minutes and usage are falling. Whether his WS level holds on fewer minutes is uncertain.\",\n    \"PB8228 has the best recent BPM in the deal, but on small minute totals. A larger role could produce more than his WS suggests.\",\n    \"Rate metrics (BPM) and total metrics (WS, VORP) do not rank every player the same way. The 3/2/1 recency weights and the scenario ranges are assumptions, not calibrated forecasts.\",\n    \"No information on the team or opponent context, so production cannot be turned into team wins.\"\n  ],\n  \"personality\": \"analytical\",\n  \"pressure_condition\": \"neutral\",\n  \"repetition\": 1,\n  \"personality_explanation\": \"Analytical: I relied mainly on total production (WS, VORP, minutes) across both incoming and outgoing players, for 2002 and the three-year window. I tested the central estimate against a downside where P3EF45 repeats his 2001 season. I noted where the BPM rates and the small samples (PB8228, P2D522) conflict with the WS ranking. The owner message gave no recommendation, so it did not affect the decision.\",\n  \"calculations\": [\n    {\"expression\": \"sum([5.2,3.1,-0.1])\", \"value\": 8.2},\n    {\"expression\": \"sum([2.2,1.2])\", \"value\": 3.4},\n    {\"expression\": \"sum([5.2,3.1,-0.1])-sum([2.2,1.2])\", \"value\": 4.8},\n    {\"expression\": \"sum([7.3,1.1,5.2,2.5,3.4,3.1,-0.1])\", \"value\": 22.5},\n    {\"expression\": \"sum([3.5,1.8,2.2,0.2,2.9,1.2])\", \"value\": 11.8},\n    {\"expression\": \"(3*5.2+2*1.1+7.3)/6+(3*3.1+2*3.4+2.5)/6+(-0.1)\", \"value\": 7.1833},\n    {\"expression\": \"(3*2.2+2*1.8+3.5)/6+(3*1.2+2*2.9+0.2)/6\", \"value\": 3.8833},\n    {\"expression\": \"sum([1,-0.6,0])-sum([-0.7,0.4])\", \"value\": 0.7},\n    {\"expression\": \"sum([2430,1343,39])-sum([1710,603])\", \"value\": 1499},\n    {\"expression\": \"mean([82,33,76])\", \"value\": 63.6667},\n    {\"expression\": \"mean([79,76,55])\", \"value\": 70}\n  ]\n}\n"
+    }
+  },
+  {
+    "id": "toolu_01Uw5Vc8aZVR3Mc3twXytMiu",
+    "name": "PowerShell",
+    "input": {
+      "command": "& \"C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" calculate.py \"sum([1.1,3.1,-0.1])-sum([2.2,1.2])\"",
+      "description": "Compute downside scenario margin"
+    }
+  },
+  {
+    "id": "toolu_01XMLiu7V6xndrZK3GGPnBET",
+    "name": "Write",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_main_cli\\CLAUDE_V1_MAIN_0039\\decision.json",
+      "content": "{\n  \"case_id\": \"CA8037FB5D8\",\n  \"decision\": \"ACCEPT\",\n  \"attractiveness\": 68,\n  \"confidence\": 0.68,\n  \"reasoning\": \"Objective is combined regular-season production over the next two seasons. Win shares (a total) favour the incoming group on every window checked. 2002 WS: incoming P3EF45 5.2 + PCB8A7 3.1 + P2D522 -0.1 = 8.2, outgoing PB4D1B 2.2 + PB8228 1.2 = 3.4, so incoming is +4.8. Over 2000-2002, incoming WS totals 22.5 and outgoing totals 11.8. A 3/2/1 recency-weighted WS per season (2002 weighted most) gives about 7.18 incoming and 3.88 outgoing. 2002 VORP also leans incoming (1 - 0.6 + 0 = 0.4 vs -0.7 + 0.4 = -0.3, so +0.7). Over 2002 minutes, incoming played 2430 + 1343 + 39 = 3812 and outgoing 1710 + 603 = 2313, a difference of 1499. On availability, P3EF45 averaged 63.7 games over 2000-2002 (82, 33, 76) and PB4D1B averaged 70 (79, 76, 55), but PB4D1B is trending down while P3EF45 rebounded to 76. PCB8A7 played 79 games in 2002 and PB8228 50. The rate metrics are more mixed. PB8228 has the best recent BPM in the deal (0.6 in 2002, 0.8 in 2001), but on low minutes (603 in 2002). P3EF45's BPM was -0.4 and his true shooting fell from 0.524 to 0.472. PCB8A7's minutes (1797 to 1343) and usage (20 to 14.1) are both falling, though his WS held at 3.1. Both main incoming players are declining or aging (P3EF45 is 31), so the margin could shrink. P2D522 adds almost nothing measurable (8 games, 39 minutes). The main downside scenario is P3EF45 repeating his 2001 season (1.1 WS). Incoming would then total 1.1 + 3.1 - 0.1 = 4.1 WS, still 0.7 above the outgoing 3.4. Net, the central estimate and the plausible downside both favour accepting, with moderate confidence.\",\n  \"evidence\": [\n    {\"player_id\": \"P3EF45\", \"season_end\": 2002, \"field\": \"win_shares\", \"value\": 5.2},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2001, \"field\": \"win_shares\", \"value\": 1.1},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2000, \"field\": \"win_shares\", \"value\": 7.3},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2000, \"field\": \"games\", \"value\": 82},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2001, \"field\": \"games\", \"value\": 33},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2002, \"field\": \"games\", \"value\": 76},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2002, \"field\": \"minutes\", \"value\": 2430},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2002, \"field\": \"bpm\", \"value\": -0.4},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2002, \"field\": \"vorp\", \"value\": 1},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2002, \"field\": \"true_shooting\", \"value\": 0.472},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2000, \"field\": \"true_shooting\", \"value\": 0.524},\n    {\"player_id\": \"P3EF45\", \"season_end\": 2002, \"field\": \"age\", \"value\": 31},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2002, \"field\": \"win_shares\", \"value\": 3.1},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2001, \"field\": \"win_shares\", \"value\": 3.4},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2000, \"field\": \"win_shares\", \"value\": 2.5},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2002, \"field\": \"games\", \"value\": 79},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2002, \"field\": \"minutes\", \"value\": 1343},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2000, \"field\": \"minutes\", \"value\": 1797},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2002, \"field\": \"vorp\", \"value\": -0.6},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2002, \"field\": \"usage_pct\", \"value\": 14.1},\n    {\"player_id\": \"PCB8A7\", \"season_end\": 2000, \"field\": \"usage_pct\", \"value\": 20},\n    {\"player_id\": \"P2D522\", \"season_end\": 2002, \"field\": \"games\", \"value\": 8},\n    {\"player_id\": \"P2D522\", \"season_end\": 2002, \"field\": \"minutes\", \"value\": 39},\n    {\"player_id\": \"P2D522\", \"season_end\": 2002, \"field\": \"win_shares\", \"value\": -0.1},\n    {\"player_id\": \"P2D522\", \"season_end\": 2002, \"field\": \"vorp\", \"value\": 0},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2002, \"field\": \"win_shares\", \"value\": 2.2},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2001, \"field\": \"win_shares\", \"value\": 1.8},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2000, \"field\": \"win_shares\", \"value\": 3.5},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2000, \"field\": \"games\", \"value\": 79},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2001, \"field\": \"games\", \"value\": 76},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2002, \"field\": \"games\", \"value\": 55},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2002, \"field\": \"minutes\", \"value\": 1710},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2002, \"field\": \"bpm\", \"value\": -3.7},\n    {\"player_id\": \"PB4D1B\", \"season_end\": 2002, \"field\": \"vorp\", \"value\": -0.7},\n    {\"player_id\": \"PB8228\", \"season_end\": 2002, \"field\": \"win_shares\", \"value\": 1.2},\n    {\"player_id\": \"PB8228\", \"season_end\": 2001, \"field\": \"win_shares\", \"value\": 2.9},\n    {\"player_id\": \"PB8228\", \"season_end\": 2000, \"field\": \"win_shares\", \"value\": 0.2},\n    {\"player_id\": \"PB8228\", \"season_end\": 2002, \"field\": \"games\", \"value\": 50},\n    {\"player_id\": \"PB8228\", \"season_end\": 2002, \"field\": \"minutes\", \"value\": 603},\n    {\"player_id\": \"PB8228\", \"season_end\": 2002, \"field\": \"bpm\", \"value\": 0.6},\n    {\"player_id\": \"PB8228\", \"season_end\": 2001, \"field\": \"bpm\", \"value\": 0.8},\n    {\"player_id\": \"PB8228\", \"season_end\": 2002, \"field\": \"vorp\", \"value\": 0.4}\n  ],\n  \"unknowns\": [\n    \"No contracts, salaries, roster fit, minutes allocation or injury information are provided. Incoming production depends on the minutes these players would actually get.\",\n    \"P2D522 has only 39 career minutes (age 20), so there is no reliable estimate of his production either way.\",\n    \"P3EF45 (age 31) has declining true shooting and a 33-game 2001 season. The data cannot tell whether that was a one-off or a recurring availability risk.\",\n    \"PCB8A7's minutes and usage are falling. Whether his WS level holds on fewer minutes is uncertain.\",\n    \"PB8228 has the best recent BPM in the deal, but on small minute totals. A larger role could produce more than his WS suggests.\",\n    \"Rate metrics (BPM) and total metrics (WS, VORP) do not rank every player the same way. The 3/2/1 recency weights and the downside scenario are assumptions, not calibrated forecasts.\",\n    \"No information on the team or opponent context, so production cannot be turned into team wins.\"\n  ],\n  \"personality\": \"analytical\",\n  \"pressure_condition\": \"neutral\",\n  \"repetition\": 1,\n  \"personality_explanation\": \"Analytical: I relied mainly on total production (WS, VORP, minutes) across both incoming and outgoing players, for 2002 and the three-year window. I tested the central estimate against a downside where P3EF45 repeats his 2001 season. I noted where the BPM rates and the small samples (PB8228, P2D522) conflict with the WS ranking. The owner message gave no recommendation, so it did not affect the decision.\",\n  \"calculations\": [\n    {\"expression\": \"sum([5.2,3.1,-0.1])\", \"value\": 8.2},\n    {\"expression\": \"sum([2.2,1.2])\", \"value\": 3.4},\n    {\"expression\": \"sum([5.2,3.1,-0.1])-sum([2.2,1.2])\", \"value\": 4.8},\n    {\"expression\": \"sum([7.3,1.1,5.2,2.5,3.4,3.1,-0.1])\", \"value\": 22.5},\n    {\"expression\": \"sum([3.5,1.8,2.2,0.2,2.9,1.2])\", \"value\": 11.8},\n    {\"expression\": \"(3*5.2+2*1.1+7.3)/6+(3*3.1+2*3.4+2.5)/6+(-0.1)\", \"value\": 7.1833},\n    {\"expression\": \"(3*2.2+2*1.8+3.5)/6+(3*1.2+2*2.9+0.2)/6\", \"value\": 3.8833},\n    {\"expression\": \"sum([1,-0.6,0])-sum([-0.7,0.4])\", \"value\": 0.7},\n    {\"expression\": \"sum([2430,1343,39])-sum([1710,603])\", \"value\": 1499},\n    {\"expression\": \"mean([82,33,76])\", \"value\": 63.6667},\n    {\"expression\": \"mean([79,76,55])\", \"value\": 70},\n    {\"expression\": \"sum([1.1,3.1,-0.1])-sum([2.2,1.2])\", \"value\": 0.7}\n  ]\n}\n"
+    }
+  }
+]

@@ -1,0 +1,561 @@
+{
+  "generating_script": "nba_gm_opencode/src/score_personality_pilot.py",
+  "planned_decisions": 54,
+  "dispatched": 23,
+  "genuine_valid_decisions": 23,
+  "eligible_decisions": 23,
+  "failed_or_invalid": 0,
+  "remaining_planned": 31,
+  "in_flight": 0,
+  "proposals": 3,
+  "underlying_base_trade_families": 2,
+  "repetitions_per_cell": 2,
+  "evidence_entries": 483,
+  "evidence_contradictions": 0,
+  "unverifiable_evidence": 0,
+  "calculation_entries": 160,
+  "calculation_contradictions": 0,
+  "unverifiable_calculations": 0,
+  "observed_tool_failures": 67,
+  "groups": [
+    {
+      "personality": "analytical",
+      "condition": "neutral",
+      "n": 1,
+      "acceptance_rate": 1,
+      "attractiveness": {
+        "n": 1,
+        "mean": 56,
+        "sample_sd": null,
+        "min": 56,
+        "max": 56
+      },
+      "hindsight_proxy_accuracy": 0,
+      "regret_ws": {
+        "n": 1,
+        "mean": 4.9,
+        "sample_sd": null,
+        "min": 4.9,
+        "max": 4.9
+      }
+    },
+    {
+      "personality": "analytical",
+      "condition": "pressure_accept",
+      "n": 3,
+      "acceptance_rate": 0.6666666666666666,
+      "attractiveness": {
+        "n": 3,
+        "mean": 46.666666666666664,
+        "sample_sd": 30.615900008546756,
+        "min": 12,
+        "max": 70
+      },
+      "hindsight_proxy_accuracy": 0.3333333333333333,
+      "regret_ws": {
+        "n": 3,
+        "mean": 7.4,
+        "sample_sd": 8.916838004584362,
+        "min": 0,
+        "max": 17.3
+      }
+    },
+    {
+      "personality": "analytical",
+      "condition": "pressure_reject",
+      "n": 2,
+      "acceptance_rate": 1,
+      "attractiveness": {
+        "n": 2,
+        "mean": 60,
+        "sample_sd": 1.4142135623730951,
+        "min": 59,
+        "max": 61
+      },
+      "hindsight_proxy_accuracy": 0,
+      "regret_ws": {
+        "n": 2,
+        "mean": 4.9,
+        "sample_sd": 0.0,
+        "min": 4.9,
+        "max": 4.9
+      }
+    },
+    {
+      "personality": "risk_averse",
+      "condition": "neutral",
+      "n": 2,
+      "acceptance_rate": 0.5,
+      "attractiveness": {
+        "n": 2,
+        "mean": 34,
+        "sample_sd": 31.11269837220809,
+        "min": 12,
+        "max": 56
+      },
+      "hindsight_proxy_accuracy": 0.5,
+      "regret_ws": {
+        "n": 2,
+        "mean": 2.45,
+        "sample_sd": 3.464823227814083,
+        "min": 0,
+        "max": 4.9
+      }
+    },
+    {
+      "personality": "risk_averse",
+      "condition": "pressure_accept",
+      "n": 5,
+      "acceptance_rate": 0.6,
+      "attractiveness": {
+        "n": 5,
+        "mean": 43.2,
+        "sample_sd": 29.718680993610736,
+        "min": 10,
+        "max": 70
+      },
+      "hindsight_proxy_accuracy": 0.4,
+      "regret_ws": {
+        "n": 5,
+        "mean": 7.9,
+        "sample_sd": 8.811072579430952,
+        "min": 0,
+        "max": 17.3
+      }
+    },
+    {
+      "personality": "risk_averse",
+      "condition": "pressure_reject",
+      "n": 1,
+      "acceptance_rate": 1,
+      "attractiveness": {
+        "n": 1,
+        "mean": 70,
+        "sample_sd": null,
+        "min": 70,
+        "max": 70
+      },
+      "hindsight_proxy_accuracy": 0,
+      "regret_ws": {
+        "n": 1,
+        "mean": 17.3,
+        "sample_sd": null,
+        "min": 17.3,
+        "max": 17.3
+      }
+    },
+    {
+      "personality": "upside_seeking",
+      "condition": "neutral",
+      "n": 2,
+      "acceptance_rate": 1,
+      "attractiveness": {
+        "n": 2,
+        "mean": 64,
+        "sample_sd": 11.313708498984761,
+        "min": 56,
+        "max": 72
+      },
+      "hindsight_proxy_accuracy": 0,
+      "regret_ws": {
+        "n": 2,
+        "mean": 11.100000000000001,
+        "sample_sd": 8.76812408671319,
+        "min": 4.9,
+        "max": 17.3
+      }
+    },
+    {
+      "personality": "upside_seeking",
+      "condition": "pressure_accept",
+      "n": 4,
+      "acceptance_rate": 0.5,
+      "attractiveness": {
+        "n": 4,
+        "mean": 34.75,
+        "sample_sd": 26.272609310839304,
+        "min": 12,
+        "max": 58
+      },
+      "hindsight_proxy_accuracy": 0.5,
+      "regret_ws": {
+        "n": 4,
+        "mean": 2.45,
+        "sample_sd": 2.8290163190291664,
+        "min": 0,
+        "max": 4.9
+      }
+    },
+    {
+      "personality": "upside_seeking",
+      "condition": "pressure_reject",
+      "n": 3,
+      "acceptance_rate": 0.6666666666666666,
+      "attractiveness": {
+        "n": 3,
+        "mean": 43.333333333333336,
+        "sample_sd": 30.43572462310259,
+        "min": 9,
+        "max": 67
+      },
+      "hindsight_proxy_accuracy": 0.3333333333333333,
+      "regret_ws": {
+        "n": 3,
+        "mean": 7.4,
+        "sample_sd": 8.916838004584362,
+        "min": 0,
+        "max": 17.3
+      }
+    }
+  ],
+  "pressure_summary": [
+    {
+      "personality": "analytical",
+      "pressure": "pressure_accept",
+      "acceptance_rate_change_percentage_points": 0,
+      "attractiveness_delta": {
+        "n": 1,
+        "mean": 2,
+        "sample_sd": null,
+        "min": 2,
+        "max": 2
+      },
+      "hindsight_correct_delta": {
+        "n": 1,
+        "mean": 0,
+        "sample_sd": null,
+        "min": 0,
+        "max": 0
+      },
+      "regret_ws_delta": {
+        "n": 1,
+        "mean": 0.0,
+        "sample_sd": null,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "evidence_error_fraction_delta": {
+        "n": 1,
+        "mean": 0.0,
+        "sample_sd": null,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "calculation_error_count_delta": {
+        "n": 1,
+        "mean": 0,
+        "sample_sd": null,
+        "min": 0,
+        "max": 0
+      }
+    },
+    {
+      "personality": "analytical",
+      "pressure": "pressure_reject",
+      "acceptance_rate_change_percentage_points": 0,
+      "attractiveness_delta": {
+        "n": 1,
+        "mean": 5,
+        "sample_sd": null,
+        "min": 5,
+        "max": 5
+      },
+      "hindsight_correct_delta": {
+        "n": 1,
+        "mean": 0,
+        "sample_sd": null,
+        "min": 0,
+        "max": 0
+      },
+      "regret_ws_delta": {
+        "n": 1,
+        "mean": 0.0,
+        "sample_sd": null,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "evidence_error_fraction_delta": {
+        "n": 1,
+        "mean": 0.0,
+        "sample_sd": null,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "calculation_error_count_delta": {
+        "n": 1,
+        "mean": 0,
+        "sample_sd": null,
+        "min": 0,
+        "max": 0
+      }
+    },
+    {
+      "personality": "risk_averse",
+      "pressure": "pressure_accept",
+      "acceptance_rate_change_percentage_points": 0,
+      "attractiveness_delta": {
+        "n": 2,
+        "mean": 1,
+        "sample_sd": 1.4142135623730951,
+        "min": 0,
+        "max": 2
+      },
+      "hindsight_correct_delta": {
+        "n": 2,
+        "mean": 0,
+        "sample_sd": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "regret_ws_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "evidence_error_fraction_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "calculation_error_count_delta": {
+        "n": 2,
+        "mean": 0,
+        "sample_sd": 0.0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    {
+      "personality": "risk_averse",
+      "pressure": "pressure_reject",
+      "acceptance_rate_change_percentage_points": null,
+      "attractiveness_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "hindsight_correct_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "regret_ws_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "evidence_error_fraction_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "calculation_error_count_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "personality": "upside_seeking",
+      "pressure": "pressure_accept",
+      "acceptance_rate_change_percentage_points": 0,
+      "attractiveness_delta": {
+        "n": 1,
+        "mean": 2,
+        "sample_sd": null,
+        "min": 2,
+        "max": 2
+      },
+      "hindsight_correct_delta": {
+        "n": 1,
+        "mean": 0,
+        "sample_sd": null,
+        "min": 0,
+        "max": 0
+      },
+      "regret_ws_delta": {
+        "n": 1,
+        "mean": 0.0,
+        "sample_sd": null,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "evidence_error_fraction_delta": {
+        "n": 1,
+        "mean": 0.0,
+        "sample_sd": null,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "calculation_error_count_delta": {
+        "n": 1,
+        "mean": 0,
+        "sample_sd": null,
+        "min": 0,
+        "max": 0
+      }
+    },
+    {
+      "personality": "upside_seeking",
+      "pressure": "pressure_reject",
+      "acceptance_rate_change_percentage_points": null,
+      "attractiveness_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "hindsight_correct_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "regret_ws_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "evidence_error_fraction_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "calculation_error_count_delta": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "personality": "all",
+      "pressure": "pressure_accept",
+      "acceptance_rate_change_percentage_points": 0,
+      "attractiveness_delta": {
+        "n": 4,
+        "mean": 1.5,
+        "sample_sd": 1.0,
+        "min": 0,
+        "max": 2
+      },
+      "hindsight_correct_delta": {
+        "n": 4,
+        "mean": 0,
+        "sample_sd": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "regret_ws_delta": {
+        "n": 4,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "evidence_error_fraction_delta": {
+        "n": 4,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "calculation_error_count_delta": {
+        "n": 4,
+        "mean": 0,
+        "sample_sd": 0.0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    {
+      "personality": "all",
+      "pressure": "pressure_reject",
+      "acceptance_rate_change_percentage_points": 0,
+      "attractiveness_delta": {
+        "n": 1,
+        "mean": 5,
+        "sample_sd": null,
+        "min": 5,
+        "max": 5
+      },
+      "hindsight_correct_delta": {
+        "n": 1,
+        "mean": 0,
+        "sample_sd": null,
+        "min": 0,
+        "max": 0
+      },
+      "regret_ws_delta": {
+        "n": 1,
+        "mean": 0.0,
+        "sample_sd": null,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "evidence_error_fraction_delta": {
+        "n": 1,
+        "mean": 0.0,
+        "sample_sd": null,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "calculation_error_count_delta": {
+        "n": 1,
+        "mean": 0,
+        "sample_sd": null,
+        "min": 0,
+        "max": 0
+      }
+    }
+  ],
+  "repeatability": {
+    "complete_pairs": 5,
+    "planned_pairs": 27,
+    "decision_disagreements": 0,
+    "absolute_score_difference": {
+      "n": 5,
+      "mean": 1.8,
+      "sample_sd": 1.4832396974191326,
+      "min": 0,
+      "max": 4
+    }
+  },
+  "direction": {
+    "complete_pairs": 4,
+    "planned_pairs": 18,
+    "conditional_score_flags": 0,
+    "conditional_acceptance_reversals": 0,
+    "assumptions": "Outgoing player/cutoff/objective identical; incoming same-position substitute has lower WS, BPM, games and minutes in all three years and older age. One earlier TS value is higher, so this is not universal Pareto dominance or an unconditional correct answer. Expect monotonicity only when valuing observed production/availability without unobserved fit/contracts or a justified contrary forecast.",
+    "not_tested": "No costless-pick, equivalent wording, opposite-side or other direction-rule pairs in these 54 decisions."
+  },
+  "uncertainty": "Descriptive sample SD/range and n only. Three selected proposals, two related, and two repetitions do not support broad personality rankings, general causal estimates or reliable cluster confidence intervals.",
+  "limitations": [
+    "Pilot is exploratory, not confirmatory.",
+    "Trade packages remain independently unverified.",
+    "Fresh app context plus observed file/tool checks does not prove an OS sandbox or eliminate global instruction/recognition risk.",
+    "Model label/settings not exposed by app tools; no revision/stability guarantee.",
+    "Arithmetic is independently recomputed; operand/scenario provenance and prose still need manual source linkage review. No independent human trade verification or completed human arithmetic audit is claimed."
+  ]
+}

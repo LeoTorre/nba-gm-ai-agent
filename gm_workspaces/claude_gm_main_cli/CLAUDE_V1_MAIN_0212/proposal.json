@@ -1,0 +1,25 @@
+{
+  "case_id": "C274B020266",
+  "information_cutoff": "end of NBA season ending 2010; offseason before next season",
+  "team": "Team A",
+  "counterparty": "Team B",
+  "team_objective": "maximise expected combined regular-season player production over the next two full NBA seasons",
+  "incoming_assets": [
+    {
+      "asset_type": "player",
+      "player_id": "P0CFC2"
+    }
+  ],
+  "outgoing_assets": [
+    {
+      "asset_type": "player",
+      "player_id": "P6B0A5"
+    }
+  ],
+  "known_limitations": [
+    "Historical names and source URLs are withheld. Do not identify players from memory.",
+    "No verified at-date roster, salaries, contract terms, injury diagnoses or salary-cap model are supplied. Do not invent them.",
+    "This is a controlled asset evaluation; no causal counterfactual team-win forecast is supported.",
+    "Availability and performance statistics are observations, not certainty about future injuries or development."
+  ]
+}

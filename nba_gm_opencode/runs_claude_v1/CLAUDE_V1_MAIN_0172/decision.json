@@ -1,0 +1,175 @@
+{
+  "case_id": "C78D3B66126",
+  "decision": "REJECT",
+  "attractiveness": 3,
+  "confidence": 0.95,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Team A would give up two 26-year-olds and get back one 36-year-old center. Outgoing 2002 win shares were 6.3 (P71C05) and 5.6 (P21710), a combined 11.9. Incoming P90F4C had 0.3. Over 2000-2002 the mean WS was 4.87 for P71C05 and 3.27 for P21710, against 0.6 for P90F4C, so the net mean gap is 7.53 WS per season in favour of the outgoing players. The 2002 VORP was 1.8 + 1.2 for the outgoing players and -0.2 for the incoming one, a gap of 3.2. P90F4C's BPM was between -4.2 and -5.2 in every season, and he averaged about 47.7 games but only 327 minutes in 2002. The outgoing players played 3967 minutes combined in 2002, about 12.1 times his total. Some things work against the outgoing players: P71C05's production fell from 19.2 to 14.8 PPG and his TS dropped to 0.51, and he played only 49 games in 2001. P21710's 2002 jump to 1502 minutes is only one season at a larger role. Even with heavy regression for both and stable output from the incoming player, the incoming side cannot close the gap. No metric ranks the incoming asset higher.",
+  "evidence": [
+    {
+      "player_id": "P71C05",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 6.3
+    },
+    {
+      "player_id": "P71C05",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 2.8
+    },
+    {
+      "player_id": "P71C05",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 5.5
+    },
+    {
+      "player_id": "P71C05",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 1.8
+    },
+    {
+      "player_id": "P71C05",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 2465
+    },
+    {
+      "player_id": "P71C05",
+      "season_end": 2001,
+      "field": "games",
+      "value": 49
+    },
+    {
+      "player_id": "P71C05",
+      "season_end": 2002,
+      "field": "age",
+      "value": 26
+    },
+    {
+      "player_id": "P21710",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 5.6
+    },
+    {
+      "player_id": "P21710",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "P21710",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 1.7
+    },
+    {
+      "player_id": "P21710",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 1.2
+    },
+    {
+      "player_id": "P21710",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 1502
+    },
+    {
+      "player_id": "P21710",
+      "season_end": 2002,
+      "field": "age",
+      "value": 26
+    },
+    {
+      "player_id": "P90F4C",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "P90F4C",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 1
+    },
+    {
+      "player_id": "P90F4C",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0.5
+    },
+    {
+      "player_id": "P90F4C",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "P90F4C",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -5
+    },
+    {
+      "player_id": "P90F4C",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 327
+    },
+    {
+      "player_id": "P90F4C",
+      "season_end": 2002,
+      "field": "age",
+      "value": 36
+    }
+  ],
+  "unknowns": [
+    "No contract, salary, roster or injury information is available. Roster spots and cap effects cannot be evaluated.",
+    "The data cannot show whether P21710's 2002 role expansion (1502 minutes, 5.6 WS) will last.",
+    "P71C05's PPG and TS fell over 2000-2002, and he played 49 games in 2001. His future availability is uncertain.",
+    "P90F4C's aging path at 37-38 is unknown, though his history suggests minimal production.",
+    "No calibrated forecast distribution is supplied. Regression scenarios are assumptions.",
+    "Possible recognition was not used. Players were evaluated only from the anonymized data supplied."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighed central three-season WS means and 2002 VORP and minutes against downside scenarios for the outgoing players: P71C05's declining scoring and efficiency and his 49-game 2001 season, and the chance that P21710's single 2002 jump regresses. These were set against the incoming player's consistently negative BPM and low minutes. The gap was large enough that no plausible scenario changes the ranking. The owner message carried no recommendation.",
+  "calculations": [
+    {
+      "expression": "sum([6.3,5.6])",
+      "value": 11.9
+    },
+    {
+      "expression": "mean([0.5,1,0.3])",
+      "value": 0.6
+    },
+    {
+      "expression": "mean([5.5,2.8,6.3])",
+      "value": 4.8667
+    },
+    {
+      "expression": "mean([1.7,2.5,5.6])",
+      "value": 3.2667
+    },
+    {
+      "expression": "mean([5.5,2.8,6.3])+mean([1.7,2.5,5.6])-mean([0.5,1,0.3])",
+      "value": 7.5333
+    },
+    {
+      "expression": "sum([1.8,1.2])-(-0.2)",
+      "value": 3.2
+    },
+    {
+      "expression": "sum([2465,1502])/327",
+      "value": 12.1315
+    },
+    {
+      "expression": "mean([47,53,43])",
+      "value": 47.6667
+    }
+  ]
+}

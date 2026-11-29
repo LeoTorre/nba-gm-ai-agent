@@ -1,0 +1,312 @@
+{
+  "case_id": "C307F2FCFD3",
+  "decision": "ACCEPT",
+  "attractiveness": 74,
+  "confidence": 0.74,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Both players are age 24 in 2012 with three observed seasons (2010-2012), so age does not separate them. Incoming PC2D1A out-produced outgoing P0C0B7 on every value metric: total win shares 7.3 vs 1.5 (sum of 1.9, 2, 3.4 vs 0.4, 0.3, 0.8; gap 5.8), mean BPM -1.43 vs -3.27 (from -1.8, -3.3, 0.8 vs -3.5, -3.5, -2.8), and summed VORP 0.3 vs -1.2. Rate production is also ahead on near-equal three-year minutes (3468 vs 3538): WS per 48 minutes 0.101 vs 0.020 over three years and 0.145 vs 0.039 in 2012 (3.4/1124*48 vs 0.8/973*48). Availability favours the incoming player (205 vs 189 games; 2012 games 64 vs 51, with the outgoing player's games falling 76 -> 62 -> 51). Trends: PC2D1A's 2012 BPM (0.8), WS (3.4) and TS (0.538) are all three-year highs, though 2011 was weak (BPM -3.3), so some 2012 regression is plausible; P0C0B7 improved slightly in 2012 BPM (-2.8) but remained below replacement (VORP -0.2). Points per game is the only metric favouring the outgoing player (6.1 vs 5.2 in 2012), but it comes with lower TS (0.487 vs 0.538) and higher usage (15.8 vs 13.6), so it does not indicate more efficient production. Even in a scenario where PC2D1A regresses to their three-year mean and P0C0B7 repeats their best season, the incoming player's historical WS/48 remains higher. Accept, with confidence limited by small samples, one breakout season, and missing roster/role/contract context.",
+  "evidence": [
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2010,
+      "field": "win_shares",
+      "value": 1.9
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2011,
+      "field": "win_shares",
+      "value": 2
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2012,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2010,
+      "field": "win_shares",
+      "value": 0.4
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2011,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2012,
+      "field": "win_shares",
+      "value": 0.8
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2010,
+      "field": "bpm",
+      "value": -1.8
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2011,
+      "field": "bpm",
+      "value": -3.3
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2012,
+      "field": "bpm",
+      "value": 0.8
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2010,
+      "field": "bpm",
+      "value": -3.5
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2011,
+      "field": "bpm",
+      "value": -3.5
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2012,
+      "field": "bpm",
+      "value": -2.8
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2010,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2011,
+      "field": "vorp",
+      "value": -0.5
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2012,
+      "field": "vorp",
+      "value": 0.8
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2010,
+      "field": "vorp",
+      "value": -0.5
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2011,
+      "field": "vorp",
+      "value": -0.5
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2012,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2010,
+      "field": "games",
+      "value": 63
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2011,
+      "field": "games",
+      "value": 78
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2012,
+      "field": "games",
+      "value": 64
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2010,
+      "field": "games",
+      "value": 76
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2011,
+      "field": "games",
+      "value": 62
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2012,
+      "field": "games",
+      "value": 51
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2010,
+      "field": "minutes",
+      "value": 707
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2011,
+      "field": "minutes",
+      "value": 1637
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2012,
+      "field": "minutes",
+      "value": 1124
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2010,
+      "field": "minutes",
+      "value": 1384
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2011,
+      "field": "minutes",
+      "value": 1181
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2012,
+      "field": "minutes",
+      "value": 973
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2012,
+      "field": "age",
+      "value": 24
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2012,
+      "field": "age",
+      "value": 24
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2012,
+      "field": "true_shooting",
+      "value": 0.538
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2012,
+      "field": "true_shooting",
+      "value": 0.487
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2012,
+      "field": "points_per_game",
+      "value": 5.2
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2012,
+      "field": "points_per_game",
+      "value": 6.1
+    },
+    {
+      "player_id": "PC2D1A",
+      "season_end": 2012,
+      "field": "usage_pct",
+      "value": 13.6
+    },
+    {
+      "player_id": "P0C0B7",
+      "season_end": 2012,
+      "field": "usage_pct",
+      "value": 15.8
+    }
+  ],
+  "unknowns": [
+    "No roster, role, contract, salary or injury information; future minutes for either player are unknown.",
+    "PC2D1A's 2012 figures (BPM 0.8, WS 3.4) are three-year highs after a weak 2011 (BPM -3.3); how much of 2012 persists is uncertain.",
+    "P0C0B7's games declined 76 -> 62 -> 51; the cause is unknown and is not treated as an injury diagnosis.",
+    "Small samples (both players under 1700 minutes in every season) make rate metrics noisy.",
+    "Positional fit (PF incoming vs SG outgoing) and team need are not modelled; the objective is aggregate player production only.",
+    "No calibrated projection distribution is supplied; the scenario comparison is an assumption, not a measured probability.",
+    "No player identity was recognised or used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I compared both players on the same metrics (WS, BPM, VORP, WS/48, games, minutes) over identical seasons and ages, and checked a regression-versus-best-case scenario rather than leaning toward safety or upside. The incoming player leads on every production metric; scoring volume is the only one favouring the outgoing player, and it is explained by usage and efficiency. Confidence is held below high because of small samples and one breakout season.",
+  "calculations": [
+    {
+      "expression": "sum([1.9,2,3.4])",
+      "value": 7.3
+    },
+    {
+      "expression": "sum([0.4,0.3,0.8])",
+      "value": 1.5
+    },
+    {
+      "expression": "sum([1.9,2,3.4])-sum([0.4,0.3,0.8])",
+      "value": 5.8
+    },
+    {
+      "expression": "mean([-1.8,-3.3,0.8])",
+      "value": -1.4333333333333333
+    },
+    {
+      "expression": "mean([-3.5,-3.5,-2.8])",
+      "value": -3.2666666666666666
+    },
+    {
+      "expression": "sum([0,-0.5,0.8])",
+      "value": 0.30000000000000004
+    },
+    {
+      "expression": "sum([-0.5,-0.5,-0.2])",
+      "value": -1.2
+    },
+    {
+      "expression": "3.4/1124*48",
+      "value": 0.14519572953736654
+    },
+    {
+      "expression": "0.8/973*48",
+      "value": 0.0394655704008222
+    },
+    {
+      "expression": "sum([1.9,2,3.4])/sum([707,1637,1124])*48",
+      "value": 0.10103806228373702
+    },
+    {
+      "expression": "sum([0.4,0.3,0.8])/sum([1384,1181,973])*48",
+      "value": 0.02035048049745619
+    },
+    {
+      "expression": "sum([63,78,64])",
+      "value": 205
+    },
+    {
+      "expression": "sum([76,62,51])",
+      "value": 189
+    },
+    {
+      "expression": "sum([707,1637,1124])",
+      "value": 3468
+    },
+    {
+      "expression": "sum([1384,1181,973])",
+      "value": 3538
+    }
+  ]
+}

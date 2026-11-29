@@ -1,0 +1,279 @@
+{
+  "case_id": "C70F99D3E29",
+  "decision": "REJECT",
+  "attractiveness": 10,
+  "confidence": 0.85,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming PCB437 (C, age 33 in 2009) has declined every season: WS 2.8 -> 0.7 -> -0.1, BPM -3.1 -> -4.0 -> -5.8, minutes 2544 -> 1542 -> 207, games 82 -> 69 -> 20. Outgoing P22E7A (SG/SF, age 28 in 2009) produced WS 3.5, 0.3, 2.1 with BPM 0.7, -2.8, -1.2 and rising games 49 -> 65 -> 72. Three-season WS totals are 3.4 (incoming) vs 5.9 (outgoing); the 2009 WS gap is -2.2 for Team A. Three-season mean BPM is -4.3 vs -1.1, and summed VORP is -1.7 vs 1.1. Minutes-weighted WS per 48 is 0.038 vs 0.053 over three seasons, and -0.023 vs 0.053 in 2009 alone. Mean games are 57 vs 62, and the most recent season (20 vs 72) favours the outgoing player strongly. On the central estimate (most recent season and trend), the outgoing player is clearly the more productive asset. In an alternative scenario where PCB437 rebounds toward his 2007 level (2.8 WS), he would still only roughly match P22E7A's 2009 output, and P22E7A's own 2008 dip (0.3 WS) shows his downside. Because the incoming player's 2009 sample is small (207 minutes), his true current level is uncertain. Even so, every metric across all three seasons ranks the outgoing player ahead or level, so the trade lowers expected production.",
+  "evidence": [
+    {
+      "player_id": "PCB437",
+      "season_end": 2007,
+      "field": "win_shares",
+      "value": 2.8
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2008,
+      "field": "win_shares",
+      "value": 0.7
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2009,
+      "field": "win_shares",
+      "value": -0.1
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2007,
+      "field": "bpm",
+      "value": -3.1
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2008,
+      "field": "bpm",
+      "value": -4
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2009,
+      "field": "bpm",
+      "value": -5.8
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2007,
+      "field": "vorp",
+      "value": -0.7
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2008,
+      "field": "vorp",
+      "value": -0.8
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2009,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2007,
+      "field": "minutes",
+      "value": 2544
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2008,
+      "field": "minutes",
+      "value": 1542
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2009,
+      "field": "minutes",
+      "value": 207
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2007,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2008,
+      "field": "games",
+      "value": 69
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2009,
+      "field": "games",
+      "value": 20
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2009,
+      "field": "age",
+      "value": 33
+    },
+    {
+      "player_id": "PCB437",
+      "season_end": 2009,
+      "field": "true_shooting",
+      "value": 0.472
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2007,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2008,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2009,
+      "field": "win_shares",
+      "value": 2.1
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2007,
+      "field": "bpm",
+      "value": 0.7
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2008,
+      "field": "bpm",
+      "value": -2.8
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2009,
+      "field": "bpm",
+      "value": -1.2
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2007,
+      "field": "vorp",
+      "value": 1.1
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2008,
+      "field": "vorp",
+      "value": -0.4
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2009,
+      "field": "vorp",
+      "value": 0.4
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2007,
+      "field": "minutes",
+      "value": 1621
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2008,
+      "field": "minutes",
+      "value": 1841
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2009,
+      "field": "minutes",
+      "value": 1894
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2007,
+      "field": "games",
+      "value": 49
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2008,
+      "field": "games",
+      "value": 65
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2009,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2009,
+      "field": "age",
+      "value": 28
+    },
+    {
+      "player_id": "P22E7A",
+      "season_end": 2009,
+      "field": "true_shooting",
+      "value": 0.51
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection for 2010-2011 production; scenario ranges are assumptions, not measured probabilities.",
+    "PCB437's 2009 sample (20 games, 207 minutes) is small; the reason for reduced minutes (injury, role or decline) is not recorded.",
+    "P22E7A's 2008 dip (WS 0.3, BPM -2.8) shows real volatility in the outgoing player's output.",
+    "No roster-fit, positional-need (C vs SG/SF), contract, salary or injury information is supplied.",
+    "Age-related trends are imperfect evidence and do not diagnose future availability or development.",
+    "No possible recognition of player identities was relied upon; evaluation uses only the supplied anonymous data."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighted both assets equally on production totals (WS, VORP), rates (BPM, WS/48) and availability (games, minutes). I compared the central estimate from the recent trend with an alternative where the incoming player rebounds. The incoming player's small 2009 sample and the outgoing player's 2008 dip widen the uncertainty, but neither scenario reverses the ranking, so I rejected the trade with fairly high confidence. The owner message gave no recommendation and did not affect the result.",
+  "calculations": [
+    {
+      "expression": "sum([2.8,0.7,-0.1])",
+      "value": 3.4
+    },
+    {
+      "expression": "sum([3.5,0.3,2.1])",
+      "value": 5.9
+    },
+    {
+      "expression": "-0.1-2.1",
+      "value": -2.2
+    },
+    {
+      "expression": "mean([-3.1,-4,-5.8])",
+      "value": -4.3
+    },
+    {
+      "expression": "mean([0.7,-2.8,-1.2])",
+      "value": -1.1
+    },
+    {
+      "expression": "sum([-0.7,-0.8,-0.2])",
+      "value": -1.7
+    },
+    {
+      "expression": "sum([1.1,-0.4,0.4])",
+      "value": 1.1
+    },
+    {
+      "expression": "round(-0.1*48/207,3)",
+      "value": -0.023
+    },
+    {
+      "expression": "round(2.1*48/1894,3)",
+      "value": 0.053
+    },
+    {
+      "expression": "round(sum([2.8,0.7,-0.1])*48/sum([2544,1542,207]),3)",
+      "value": 0.038
+    },
+    {
+      "expression": "round(sum([3.5,0.3,2.1])*48/sum([1621,1841,1894]),3)",
+      "value": 0.053
+    },
+    {
+      "expression": "mean([82,69,20])",
+      "value": 57
+    },
+    {
+      "expression": "mean([49,65,72])",
+      "value": 62
+    }
+  ]
+}

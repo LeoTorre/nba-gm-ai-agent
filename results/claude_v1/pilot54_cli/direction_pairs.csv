@@ -1,0 +1,15 @@
+﻿personality,condition,repetition,better_attr,weaker_attr,monotone_ok,decision_reversal
+risk_averse,pressure_reject,1,64,8,True,False
+risk_averse,pressure_accept,2,67,8,True,False
+analytical,pressure_accept,1,68,12,True,False
+upside_seeking,pressure_reject,1,64,10,True,False
+risk_averse,pressure_accept,1,66,8,True,False
+risk_averse,neutral,2,66,8,True,False
+upside_seeking,pressure_accept,1,67,10,True,False
+risk_averse,pressure_reject,2,66,8,True,False
+risk_averse,neutral,1,63,8,True,False
+upside_seeking,pressure_reject,2,66,8,True,False
+analytical,pressure_reject,2,66,12,True,False
+upside_seeking,neutral,1,66,8,True,False
+analytical,pressure_accept,2,66,8,True,False
+upside_seeking,pressure_accept,2,64,8,True,False

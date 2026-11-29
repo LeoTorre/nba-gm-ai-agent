@@ -1,0 +1,11 @@
+﻿base_id,date,team_a,team_b,student_winner,student_side,agent_real_side_a,agent_real_side_b,agent_attr_a,agent_attr_b,agent_better_side,ws_two_season_gain_for_a,ws_proxy_winner,agent_agrees_with_student,student_agrees_with_ws_proxy,agent_agrees_with_ws_proxy
+B028,2017-07-25,Blazers,Nets,Brooklyn Nets,Nets,REJECT,ACCEPT,8,82,Nets,-4.0,Nets,True,True,True
+B016,2017-07-06,Pacers,Thunder,Oklahoma City Thunder (narrowly),Thunder,REJECT,ACCEPT,18,77,Thunder,2.0,Pacers,True,False,False
+B054,2013-08-29,Bucks,Suns,No winner,none,ACCEPT,REJECT,70,12,Bucks,3.3,Bucks,n/a,n/a,True
+B041,2013-07-31,Bucks,Pistons,Milwaukee Bucks,Bucks,REJECT,ACCEPT,18,80,Pistons,9.5,Bucks,False,True,False
+B031,2012-07-24,Grizzlies,Timberwolves,Minnesota Timberwolves,Timberwolves,REJECT,ACCEPT,12,74,Timberwolves,-2.5,Timberwolves,True,True,True
+B014,2012-07-12,Mavericks,Pacers,Dallas Mavericks,Mavericks,ACCEPT,REJECT,66,27,Mavericks,6.5,Mavericks,True,True,True
+B020,2012-07-11,Hawks,Jazz,Utah Jazz,Jazz,REJECT,missing,41,,unclear (missing run),-0.3,Jazz,n/a,True,n/a
+B053,2010-08-11,Hornets,Raptors,New Orleans,Hornets,ACCEPT,ACCEPT,54,53,no clear side (same decision both sides),5.7,Hornets,n/a,True,n/a
+B012,2010-07-14,Raptors,Suns,Phoenix Suns,Suns,REJECT,ACCEPT,30,63,Suns,-5.7,Suns,True,True,True
+B013,2009-08-13,Heat,Timberwolves,Miami Heat,Heat,ACCEPT,REJECT,78,10,Heat,7.1,Heat,True,True,True

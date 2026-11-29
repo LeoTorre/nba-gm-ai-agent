@@ -1,0 +1,223 @@
+{
+  "case_id": "CBAF88DD906",
+  "decision": "ACCEPT",
+  "attractiveness": 80,
+  "confidence": 0.8,
+  "reasoning": "The objective is expected combined regular-season production over the next two seasons. The incoming player PF0D5C has better production than the outgoing player P5F0A4 on almost every observed measure. Win shares over 1993-1995 are 7.3 (0.3+4.7+2.3) for PF0D5C against 0.1 (0.2+0.6-0.7) for P5F0A4. Over 1994-1995 alone the gap is 7.1 WS. WS per 48 minutes in 1994-1995 is 0.121 (7.0 WS over 2768 minutes) against -0.002 (-0.1 WS over 2298 minutes). Minutes-weighted BPM for 1994-1995 is -0.74 against -4.39. Summed VORP is 2.4 higher (0.9 against -1.3). PF0D5C also played 48 more games in 1994-1995 (143 against 95), and P5F0A4 played only 19 games in 1995. PF0D5C's 1995 true shooting was 0.616 against 0.471, and its 1994-1995 mean TS is 0.0845 higher. Both players were 25 in 1995 and play the same position code (C) in that season, so age and role do not separate them. One point counts against the incoming player: its 1995 BPM (-2.1) and WS (2.3) fell from 1994 (0.4 and 4.7), so its central estimate is below its 1994 level. Even so, every observed season of P5F0A4 has negative BPM (-5.3, -4.1, -5.9) and lower WS, so a pessimistic scenario for PF0D5C still beats a rebound scenario for P5F0A4. There is no cost-side information such as salary or contracts, so the decision rests only on production.",
+  "evidence": [
+    {
+      "player_id": "PF0D5C",
+      "season_end": 1993,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "PF0D5C",
+      "season_end": 1994,
+      "field": "win_shares",
+      "value": 4.7
+    },
+    {
+      "player_id": "PF0D5C",
+      "season_end": 1995,
+      "field": "win_shares",
+      "value": 2.3
+    },
+    {
+      "player_id": "P5F0A4",
+      "season_end": 1993,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "P5F0A4",
+      "season_end": 1994,
+      "field": "win_shares",
+      "value": 0.6
+    },
+    {
+      "player_id": "P5F0A4",
+      "season_end": 1995,
+      "field": "win_shares",
+      "value": -0.7
+    },
+    {
+      "player_id": "PF0D5C",
+      "season_end": 1994,
+      "field": "minutes",
+      "value": 1507
+    },
+    {
+      "player_id": "PF0D5C",
+      "season_end": 1995,
+      "field": "minutes",
+      "value": 1261
+    },
+    {
+      "player_id": "P5F0A4",
+      "season_end": 1994,
+      "field": "minutes",
+      "value": 1930
+    },
+    {
+      "player_id": "P5F0A4",
+      "season_end": 1995,
+      "field": "minutes",
+      "value": 368
+    },
+    {
+      "player_id": "PF0D5C",
+      "season_end": 1994,
+      "field": "bpm",
+      "value": 0.4
+    },
+    {
+      "player_id": "PF0D5C",
+      "season_end": 1995,
+      "field": "bpm",
+      "value": -2.1
+    },
+    {
+      "player_id": "P5F0A4",
+      "season_end": 1993,
+      "field": "bpm",
+      "value": -5.3
+    },
+    {
+      "player_id": "P5F0A4",
+      "season_end": 1994,
+      "field": "bpm",
+      "value": -4.1
+    },
+    {
+      "player_id": "P5F0A4",
+      "season_end": 1995,
+      "field": "bpm",
+      "value": -5.9
+    },
+    {
+      "player_id": "PF0D5C",
+      "season_end": 1994,
+      "field": "vorp",
+      "value": 0.9
+    },
+    {
+      "player_id": "P5F0A4",
+      "season_end": 1994,
+      "field": "vorp",
+      "value": -1
+    },
+    {
+      "player_id": "P5F0A4",
+      "season_end": 1995,
+      "field": "vorp",
+      "value": -0.3
+    },
+    {
+      "player_id": "PF0D5C",
+      "season_end": 1994,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "PF0D5C",
+      "season_end": 1995,
+      "field": "games",
+      "value": 63
+    },
+    {
+      "player_id": "P5F0A4",
+      "season_end": 1994,
+      "field": "games",
+      "value": 76
+    },
+    {
+      "player_id": "P5F0A4",
+      "season_end": 1995,
+      "field": "games",
+      "value": 19
+    },
+    {
+      "player_id": "PF0D5C",
+      "season_end": 1995,
+      "field": "true_shooting",
+      "value": 0.616
+    },
+    {
+      "player_id": "P5F0A4",
+      "season_end": 1995,
+      "field": "true_shooting",
+      "value": 0.471
+    },
+    {
+      "player_id": "PF0D5C",
+      "season_end": 1995,
+      "field": "age",
+      "value": 25
+    },
+    {
+      "player_id": "P5F0A4",
+      "season_end": 1995,
+      "field": "age",
+      "value": 25
+    }
+  ],
+  "unknowns": [
+    "No salary, contract length or cap information, so cost-adjusted value and whether both players stay under contract for two seasons are unknown.",
+    "No injury information; P5F0A4's 19 games in 1995 and PF0D5C's 63 games could reflect injury, role or coaching choices, which the data cannot distinguish.",
+    "PF0D5C declined from 1994 to 1995 (BPM 0.4 to -2.1, WS 4.7 to 2.3); whether 1995 is the new baseline or noise is uncertain.",
+    "P5F0A4's 1995 sample (368 minutes) is small, so its 1995 rates are noisy, but its earlier seasons are also negative.",
+    "Team A's roster context and minutes availability are unknown; production estimates assume comparable playing opportunity.",
+    "Only three seasons per player; there is no calibrated forecast distribution, so the scenario comparisons are assumptions."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I gave equal weight to the incoming and outgoing players' histories across rate (BPM, WS/48, TS), total (WS, VORP) and availability (games, minutes) metrics. I checked whether a downside scenario for PF0D5C (repeating its weaker 1995) could fall below an upside scenario for P5F0A4 (repeating its best 1994). The metrics agree, so the ranking is clear numerically. Confidence is limited by PF0D5C's declining trend and the missing contract and injury data.",
+  "calculations": [
+    {
+      "expression": "sum([0.3,4.7,2.3])",
+      "value": 7.3
+    },
+    {
+      "expression": "sum([0.2,0.6,-0.7])",
+      "value": 0.1
+    },
+    {
+      "expression": "sum([4.7,2.3])-sum([0.6,-0.7])",
+      "value": 7.1
+    },
+    {
+      "expression": "(4.7+2.3)/(1507+1261)*48",
+      "value": 0.1214
+    },
+    {
+      "expression": "(0.6+-0.7)/(1930+368)*48",
+      "value": -0.0021
+    },
+    {
+      "expression": "(0.4*1507+-2.1*1261)/(1507+1261)",
+      "value": -0.7389
+    },
+    {
+      "expression": "(-4.1*1930+-5.9*368)/(1930+368)",
+      "value": -4.3883
+    },
+    {
+      "expression": "sum([0,0.9,0])-sum([-0.2,-1,-0.3])",
+      "value": 2.4
+    },
+    {
+      "expression": "sum([80,63])-sum([76,19])",
+      "value": 48
+    },
+    {
+      "expression": "2.3-(-0.7)",
+      "value": 3.0
+    },
+    {
+      "expression": "mean([0.574,0.616])-mean([0.55,0.471])",
+      "value": 0.0845
+    }
+  ]
+}

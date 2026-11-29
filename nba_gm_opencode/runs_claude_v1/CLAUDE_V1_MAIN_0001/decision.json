@@ -1,0 +1,241 @@
+{
+  "case_id": "C8397F01AF3",
+  "decision": "ACCEPT",
+  "attractiveness": 82,
+  "confidence": 0.8,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming P04F4A beats outgoing P9EFB9 on every production measure observed. Mean win shares are 6.83 (from 6, 7.6 and 6.9 in 1980-82) against 3.35 (from 3.1 and 3.6 in 1980 and 1982). In 1982, P04F4A's WS lead was 3.3 (6.9 vs 3.6). On a per-minute basis it was 0.121 vs 0.083 WS/48 (6.9/2745 vs 3.6/2086 minutes), so the lead is not only a matter of minutes played. The rate metrics agree. Mean VORP is higher by 0.73 (0.2, 1, 1 vs -0.1, 0.1) and mean BPM is higher by 1.05 (-1.7, -0.7, -0.6 vs -2.3, -1.8). P04F4A also averaged about 1033 more minutes and 3.3 more games per season. If both players simply repeat their 1982 WS, the two-season gain is 6.6 WS. In a deliberately unfavourable assumed scenario, P04F4A falls to 75% of his 1982 WS and P9EFB9 rises 10%, and the gain is still 2.43 WS. These scenarios are assumptions, not measured probabilities. The incoming player is about two years younger (30 vs 32 in 1982) and his recent trend is flat to rising. The outgoing player's history is shorter and has a gap. Confidence is not higher because both are 30+ at the cutoff, P04F4A's games fell to 74 in 1982, there is no 1981 row for P9EFB9, and no contract or roster context is available. Possible recognition: I make no identification and use no recalled outcomes.",
+  "evidence": [
+    {
+      "player_id": "P04F4A",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 6
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1981,
+      "field": "win_shares",
+      "value": 7.6
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1982,
+      "field": "win_shares",
+      "value": 6.9
+    },
+    {
+      "player_id": "P9EFB9",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 3.1
+    },
+    {
+      "player_id": "P9EFB9",
+      "season_end": 1982,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1982,
+      "field": "minutes",
+      "value": 2745
+    },
+    {
+      "player_id": "P9EFB9",
+      "season_end": 1982,
+      "field": "minutes",
+      "value": 2086
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1980,
+      "field": "minutes",
+      "value": 2710
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1981,
+      "field": "minutes",
+      "value": 3088
+    },
+    {
+      "player_id": "P9EFB9",
+      "season_end": 1980,
+      "field": "minutes",
+      "value": 1544
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1980,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1981,
+      "field": "vorp",
+      "value": 1
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1982,
+      "field": "vorp",
+      "value": 1
+    },
+    {
+      "player_id": "P9EFB9",
+      "season_end": 1980,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "P9EFB9",
+      "season_end": 1982,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1980,
+      "field": "bpm",
+      "value": -1.7
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1981,
+      "field": "bpm",
+      "value": -0.7
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1982,
+      "field": "bpm",
+      "value": -0.6
+    },
+    {
+      "player_id": "P9EFB9",
+      "season_end": 1980,
+      "field": "bpm",
+      "value": -2.3
+    },
+    {
+      "player_id": "P9EFB9",
+      "season_end": 1982,
+      "field": "bpm",
+      "value": -1.8
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1980,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1981,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1982,
+      "field": "games",
+      "value": 74
+    },
+    {
+      "player_id": "P9EFB9",
+      "season_end": 1980,
+      "field": "games",
+      "value": 76
+    },
+    {
+      "player_id": "P9EFB9",
+      "season_end": 1982,
+      "field": "games",
+      "value": 76
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1982,
+      "field": "age",
+      "value": 30
+    },
+    {
+      "player_id": "P9EFB9",
+      "season_end": 1982,
+      "field": "age",
+      "value": 32
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1982,
+      "field": "true_shooting",
+      "value": 0.548
+    },
+    {
+      "player_id": "P9EFB9",
+      "season_end": 1982,
+      "field": "true_shooting",
+      "value": 0.535
+    }
+  ],
+  "unknowns": [
+    "No 1981 row for P9EFB9. That season is missing, not zero, so his trend and availability rest on only two observed seasons.",
+    "Both players are 30+ at the cutoff (30 and 32). Age-related decline over the next two seasons is possible but not quantified by any supplied distribution.",
+    "P04F4A played 74 games in 1982 after 82 in each of the two prior seasons. The cause is unknown and is not evidence of injury.",
+    "No contract, salary, roster-fit, role or injury information is available, so minutes allocation on the new team is assumed similar to history.",
+    "The scenario multipliers (0.75 and 1.1) are illustrative assumptions, not calibrated probabilities.",
+    "Possible recognition was not used. No identities or recalled outcomes informed this evaluation."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I compared both assets on the same metrics, covering totals (WS), rates (WS/48, BPM, VORP), availability (games, minutes) and trend. I also checked the central estimate against an unfavourable assumed scenario. Every metric points the same way, so no metric conflict prevents a ranking. Confidence is tempered by P9EFB9's missing 1981 season, both players being over 30, and the absence of contract or role data. The owner message gave no recommendation and did not influence the decision.",
+  "calculations": [
+    {
+      "expression": "mean([6, 7.6, 6.9])",
+      "value": 6.833333333333333
+    },
+    {
+      "expression": "mean([3.1, 3.6])",
+      "value": 3.35
+    },
+    {
+      "expression": "6.9 - 3.6",
+      "value": 3.3000000000000003
+    },
+    {
+      "expression": "6.9 / 2745 * 48",
+      "value": 0.12065573770491803
+    },
+    {
+      "expression": "3.6 / 2086 * 48",
+      "value": 0.0828379674017258
+    },
+    {
+      "expression": "mean([0.2, 1, 1]) - mean([-0.1, 0.1])",
+      "value": 0.7333333333333334
+    },
+    {
+      "expression": "mean([-1.7, -0.7, -0.6]) - mean([-2.3, -1.8])",
+      "value": 1.0499999999999998
+    },
+    {
+      "expression": "mean([2710, 3088, 2745]) - mean([1544, 2086])",
+      "value": 1032.6666666666665
+    },
+    {
+      "expression": "mean([82, 82, 74]) - mean([76, 76])",
+      "value": 3.3333333333333286
+    },
+    {
+      "expression": "2 * 6.9 - 2 * 3.6",
+      "value": 6.6000000000000005
+    },
+    {
+      "expression": "2 * 6.9 * 0.75 - 2 * 3.6 * 1.1",
+      "value": 2.4300000000000006
+    }
+  ]
+}

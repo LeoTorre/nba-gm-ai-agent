@@ -1,0 +1,9 @@
+{
+  "paused": true,
+  "date": "2026-11-26",
+  "reason": "User paused all new simulation chats pending resource and design choice.",
+  "new_dispatch_authorized": false,
+  "main_authorized": false,
+  "gemini_troubleshooting": "paused",
+  "frozen_design_changed": false
+}

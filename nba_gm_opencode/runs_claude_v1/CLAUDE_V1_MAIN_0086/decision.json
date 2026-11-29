@@ -1,0 +1,185 @@
+{
+  "case_id": "CF71DADE669",
+  "decision": "ACCEPT",
+  "attractiveness": 57,
+  "confidence": 0.55,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Both players are low-production assets, so the trade is marginal. In 1988 incoming P1FF25 recorded 0.9 WS in 566 minutes, which is 0.0763 WS/48. Outgoing PEAF98 recorded -0.3 WS in 1122 minutes, which is -0.0128 WS/48. The 1988 differences all favour the incoming player: WS +1.2 (0.9 vs -0.3), VORP +0.7 (0.1 vs -0.6) and BPM +2.6 (-1.6 vs -4.2). P1FF25 also shot better (TS 0.515 vs 0.487). The incoming player has a three-season history with mean WS of 1.03 (2.1, 0.1, 0.9). In 1986 he produced 0.0787 WS/48, close to his 1988 rate, but he had a weak 1987 (BPM -6.1, WS 0.1). The counterweight is availability. PEAF98 played 75 games and 1122 minutes in 1988, while P1FF25 averaged 40.7 games across 1986-1988 and played only 24 and 37 games in the last two seasons. Even so, PEAF98's season total was negative, so his larger minutes did not add positive production by WS or VORP. Under the central estimate, swapping a below-replacement player for a slightly positive one is a small gain. The risks are that P1FF25 stays limited in games or repeats his 1987 level, and that PEAF98 (age 23, only one observed season) improves. Those risks keep confidence moderate.",
+  "evidence": [
+    {
+      "player_id": "P1FF25",
+      "season_end": 1988,
+      "field": "win_shares",
+      "value": 0.9
+    },
+    {
+      "player_id": "P1FF25",
+      "season_end": 1988,
+      "field": "minutes",
+      "value": 566
+    },
+    {
+      "player_id": "P1FF25",
+      "season_end": 1988,
+      "field": "games",
+      "value": 37
+    },
+    {
+      "player_id": "P1FF25",
+      "season_end": 1988,
+      "field": "bpm",
+      "value": -1.6
+    },
+    {
+      "player_id": "P1FF25",
+      "season_end": 1988,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P1FF25",
+      "season_end": 1988,
+      "field": "true_shooting",
+      "value": 0.515
+    },
+    {
+      "player_id": "P1FF25",
+      "season_end": 1988,
+      "field": "age",
+      "value": 25
+    },
+    {
+      "player_id": "P1FF25",
+      "season_end": 1987,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "P1FF25",
+      "season_end": 1987,
+      "field": "games",
+      "value": 24
+    },
+    {
+      "player_id": "P1FF25",
+      "season_end": 1987,
+      "field": "bpm",
+      "value": -6.1
+    },
+    {
+      "player_id": "P1FF25",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 2.1
+    },
+    {
+      "player_id": "P1FF25",
+      "season_end": 1986,
+      "field": "minutes",
+      "value": 1281
+    },
+    {
+      "player_id": "P1FF25",
+      "season_end": 1986,
+      "field": "games",
+      "value": 61
+    },
+    {
+      "player_id": "P1FF25",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -1.9
+    },
+    {
+      "player_id": "PEAF98",
+      "season_end": 1988,
+      "field": "win_shares",
+      "value": -0.3
+    },
+    {
+      "player_id": "PEAF98",
+      "season_end": 1988,
+      "field": "minutes",
+      "value": 1122
+    },
+    {
+      "player_id": "PEAF98",
+      "season_end": 1988,
+      "field": "games",
+      "value": 75
+    },
+    {
+      "player_id": "PEAF98",
+      "season_end": 1988,
+      "field": "bpm",
+      "value": -4.2
+    },
+    {
+      "player_id": "PEAF98",
+      "season_end": 1988,
+      "field": "vorp",
+      "value": -0.6
+    },
+    {
+      "player_id": "PEAF98",
+      "season_end": 1988,
+      "field": "true_shooting",
+      "value": 0.487
+    },
+    {
+      "player_id": "PEAF98",
+      "season_end": 1988,
+      "field": "age",
+      "value": 23
+    }
+  ],
+  "unknowns": [
+    "PEAF98 has only one observed season (1988), so his trend and development path cannot be measured.",
+    "The reasons for P1FF25's low game counts in 1987 (24) and 1988 (37) are unknown. They could be injury, role or roster choices, and no diagnosis is supplied.",
+    "No contract, salary, roster-fit or minutes-allocation information is available, so future playing time for either player is an assumption.",
+    "Scenario ranges (for example P1FF25 repeating 1987 or PEAF98 improving at age 23) are assumptions, not calibrated probabilities.",
+    "The two players play different positions (SF vs PF), and the effect on team production through lineup substitution is not modelled.",
+    "No recognition of either anonymous player is claimed or used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighted rate and total production equally for both sides (WS, WS/48, BPM, VORP) and set them against availability (games and minutes). The incoming player is ahead on every 1988 production metric. The outgoing player is ahead on availability, but his totals were negative, so his extra minutes do not offset the gap. Short and incomplete histories (one season for PEAF98, an erratic 1987 for P1FF25) keep this from being a clear-cut ranking, which is why confidence is moderate. The owner message was neutral and did not affect the assessment.",
+  "calculations": [
+    {
+      "expression": "0.9/566*48",
+      "value": 0.07632508833922262
+    },
+    {
+      "expression": "-0.3/1122*48",
+      "value": -0.012834224598930482
+    },
+    {
+      "expression": "2.1/1281*48",
+      "value": 0.07868852459016393
+    },
+    {
+      "expression": "mean([2.1,0.1,0.9])",
+      "value": 1.0333333333333334
+    },
+    {
+      "expression": "0.9-(-0.3)",
+      "value": 1.2
+    },
+    {
+      "expression": "0.1-(-0.6)",
+      "value": 0.7
+    },
+    {
+      "expression": "-1.6-(-4.2)",
+      "value": 2.6
+    },
+    {
+      "expression": "mean([61,24,37])",
+      "value": 40.666666666666664
+    },
+    {
+      "expression": "mean([-1.9,-6.1,-1.6])",
+      "value": -3.1999999999999997
+    }
+  ]
+}

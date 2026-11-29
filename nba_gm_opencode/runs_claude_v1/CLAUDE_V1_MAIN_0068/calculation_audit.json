@@ -1,0 +1,87 @@
+[
+  {
+    "expression": "sum([6.4,6.9,1.1,-0.1,0.6])",
+    "value": 14.9,
+    "recomputed": 14.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([10.1,8.9,1.1,0.5])",
+    "value": 20.6,
+    "recomputed": 20.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([6.4,6.9,1.1,-0.1,0.6])-sum([10.1,8.9,1.1,0.5])",
+    "value": -5.7,
+    "recomputed": -5.700000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.8,1.4,-0.4,0,-0.1])",
+    "value": 2.7,
+    "recomputed": 2.6999999999999997,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.9,2.2,0.2,-0.2])",
+    "value": 7.1,
+    "recomputed": 7.1000000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.1,1.8,6.4,7.5,5.1,6.9,2.5,3.7,1.1,-0.1,0.6])",
+    "value": 39.6,
+    "recomputed": 39.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([10.1,6,10.1,9.3,8.9,0.2,1.1,6,2.4,0.5])",
+    "value": 54.6,
+    "recomputed": 54.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2828,2302,777,23,386])",
+    "value": 6316,
+    "recomputed": 6316,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2807,3133,570,564])",
+    "value": 7074,
+    "recomputed": 7074,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([10.1,6,10.1])",
+    "value": 8.7333,
+    "recomputed": 8.733333333333333,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "mean([4.1,1.8,6.4])+mean([7.5,5.1,6.9])",
+    "value": 10.6,
+    "recomputed": 10.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "10.1*0.8+8.9*0.75+1.1+0",
+    "value": 15.855,
+    "recomputed": 15.855,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "6.4*1.1+6.9*1.0+1.1*0.5+0.6+0",
+    "value": 15.09,
+    "recomputed": 15.090000000000002,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4.9-0.5",
+    "value": 4.4,
+    "recomputed": 4.4,
+    "status": "matches arithmetic"
+  }
+]

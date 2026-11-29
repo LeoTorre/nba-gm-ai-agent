@@ -1,0 +1,202 @@
+[
+  {
+    "player_id": "PBB984",
+    "season_end": 2002,
+    "field": "win_shares",
+    "value": 4.4,
+    "actual": "4.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PBB984",
+    "season_end": 2003,
+    "field": "win_shares",
+    "value": 4,
+    "actual": "4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PBB984",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 1.2,
+    "actual": "1.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PBB984",
+    "season_end": 2002,
+    "field": "bpm",
+    "value": 1.7,
+    "actual": "1.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PBB984",
+    "season_end": 2003,
+    "field": "bpm",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PBB984",
+    "season_end": 2004,
+    "field": "bpm",
+    "value": -1.4,
+    "actual": "-1.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PBB984",
+    "season_end": 2004,
+    "field": "vorp",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PBB984",
+    "season_end": 2004,
+    "field": "minutes",
+    "value": 1255,
+    "actual": "1255",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PBB984",
+    "season_end": 2002,
+    "field": "games",
+    "value": 72,
+    "actual": "72",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PBB984",
+    "season_end": 2004,
+    "field": "games",
+    "value": 39,
+    "actual": "39",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PBB984",
+    "season_end": 2004,
+    "field": "age",
+    "value": 32,
+    "actual": "32",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P440BA",
+    "season_end": 2002,
+    "field": "win_shares",
+    "value": 0.4,
+    "actual": "0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P440BA",
+    "season_end": 2003,
+    "field": "win_shares",
+    "value": 1.1,
+    "actual": "1.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P440BA",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 1.1,
+    "actual": "1.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P440BA",
+    "season_end": 2004,
+    "field": "bpm",
+    "value": -2.5,
+    "actual": "-2.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P440BA",
+    "season_end": 2004,
+    "field": "vorp",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P440BA",
+    "season_end": 2004,
+    "field": "minutes",
+    "value": 527,
+    "actual": "527",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P440BA",
+    "season_end": 2003,
+    "field": "minutes",
+    "value": 872,
+    "actual": "872",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P440BA",
+    "season_end": 2004,
+    "field": "age",
+    "value": 35,
+    "actual": "35",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P259FE",
+    "season_end": 2003,
+    "field": "win_shares",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P259FE",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P259FE",
+    "season_end": 2004,
+    "field": "bpm",
+    "value": -3.4,
+    "actual": "-3.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P259FE",
+    "season_end": 2004,
+    "field": "vorp",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P259FE",
+    "season_end": 2004,
+    "field": "minutes",
+    "value": 294,
+    "actual": "294",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P259FE",
+    "season_end": 2004,
+    "field": "age",
+    "value": 25,
+    "actual": "25",
+    "status": "matches source"
+  }
+]

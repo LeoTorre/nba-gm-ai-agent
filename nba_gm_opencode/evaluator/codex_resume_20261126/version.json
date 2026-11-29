@@ -1,0 +1,20 @@
+{
+  "version": "codex_resume_20261126",
+  "created_utc": "2026-11-26T17:38:49.175817+00:00",
+  "runtime": "Codex app allowance; no API",
+  "planned_pilot": 54,
+  "separate_new_practice_runs": [
+    "CP20261126_001",
+    "CP20261126_002",
+    "CP20261126_003"
+  ],
+  "inherited_valid_pilot_decisions": 23,
+  "new_pilot_slots": 31,
+  "frozen_seed": 2026112401,
+  "source_spec_sha256": "6c90a0cebf6e5d4e0dd9102ad102f4089c86745b3e60b34f63a93f94eb66f760",
+  "source_schedule_sha256": "036e548c5a635d37d8821d6466ad5c748e5a2735231aefc3cbd3f0306bf486c5",
+  "model_policy": "Configured app default, no override. Record exposed labels; exact model/settings unknown when unavailable. Never infer them from a model self-report.",
+  "cohort_policy": "Preserved protocol-matching old runs remain labeled by original/resumed cohort. Newly generated runs labeled20261126. No guaranteed backend equivalence; report cohort sensitivity and cross-cohort matched pairs.",
+  "gemini": "Troubleshooting paused at user request; files/failures preserved; no API calls.",
+  "main_execution_authorized": false
+}

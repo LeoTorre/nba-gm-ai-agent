@@ -1,0 +1,252 @@
+{
+  "case_id": "C630A931FED",
+  "decision": "ACCEPT",
+  "attractiveness": 70,
+  "confidence": 0.66,
+  "reasoning": "Objective: maximise combined regular-season production over the next two seasons. Incoming PF5FFF (PG, age 28 in 2002) is the most productive and most durable asset in the deal: win_shares 6.1/6.7/6.6 over 2000-2002 with 78/82/75 games and 2372-2796 minutes. Outgoing PB4C73 (SF, age 20) is a durable, improving young starter (3.0 -> 3.4 WS, BPM -0.5 -> 0.6, VORP 0.8 -> 1.5, 81/82 games). Incoming P8309B (SG, age 31) fell from 4.8 WS in 2001 to 0.7 WS in 2002 (50 games, 665 minutes, BPM -2.1, TS 0.493). Outgoing P28438 is a marginal reserve (0.5 WS, 176 minutes in 2002; 2001 missing, not zero). Using 2002 WS totals (6.6+0.7 vs 3.4+0.5), incoming leads 7.3 to 3.9 (+3.4). Using per-player multi-season mean WS (PF5FFF 2000-02, P8309B 2000-02; PB4C73 2001-02, P28438 2000 and 2002), incoming leads 8.83 to 3.45 (+5.38). The minutes gap in 2002 (3461 vs 2403, +1058) shows part of the WS edge comes from playing time. PF5FFF also produced more WS per 1000 minutes than PB4C73 in 2002 (2.361 vs 1.527). Assumed adverse scenario (not a measured probability): PF5FFF declines 15%, P8309B repeats 0.7, and PB4C73 improves 15%; the two-season incoming edge is still +3.8 WS. Competing metrics temper this: 2002 VORP is nearly even (1.7+0 vs 1.5+0, +0.2) and PB4C73's 2002 BPM (0.6) is slightly above PF5FFF's (0.5), so rate-based box metrics do not show a clear ranking, while total-based WS and minutes favour incoming. Over a two-season horizon, PF5FFF's durable volume is the main driver, so on balance the deal favours acceptance. The value of PB4C73's youth beyond that window is outside the declared objective.",
+  "evidence": [
+    {
+      "player_id": "PF5FFF",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 6.1
+    },
+    {
+      "player_id": "PF5FFF",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 6.7
+    },
+    {
+      "player_id": "PF5FFF",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 6.6
+    },
+    {
+      "player_id": "PF5FFF",
+      "season_end": 2002,
+      "field": "games",
+      "value": 75
+    },
+    {
+      "player_id": "PF5FFF",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 2796
+    },
+    {
+      "player_id": "PF5FFF",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 1.7
+    },
+    {
+      "player_id": "PF5FFF",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": 0.5
+    },
+    {
+      "player_id": "PF5FFF",
+      "season_end": 2002,
+      "field": "age",
+      "value": 28
+    },
+    {
+      "player_id": "P8309B",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P8309B",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 4.8
+    },
+    {
+      "player_id": "P8309B",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 0.7
+    },
+    {
+      "player_id": "P8309B",
+      "season_end": 2002,
+      "field": "games",
+      "value": 50
+    },
+    {
+      "player_id": "P8309B",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 665
+    },
+    {
+      "player_id": "P8309B",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -2.1
+    },
+    {
+      "player_id": "P8309B",
+      "season_end": 2002,
+      "field": "true_shooting",
+      "value": 0.493
+    },
+    {
+      "player_id": "P8309B",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P8309B",
+      "season_end": 2002,
+      "field": "age",
+      "value": 31
+    },
+    {
+      "player_id": "PB4C73",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 3
+    },
+    {
+      "player_id": "PB4C73",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "PB4C73",
+      "season_end": 2002,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "PB4C73",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 2227
+    },
+    {
+      "player_id": "PB4C73",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": -0.5
+    },
+    {
+      "player_id": "PB4C73",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": 0.6
+    },
+    {
+      "player_id": "PB4C73",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": 0.8
+    },
+    {
+      "player_id": "PB4C73",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 1.5
+    },
+    {
+      "player_id": "PB4C73",
+      "season_end": 2002,
+      "field": "age",
+      "value": 20
+    },
+    {
+      "player_id": "P28438",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0
+    },
+    {
+      "player_id": "P28438",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 0.5
+    },
+    {
+      "player_id": "P28438",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 176
+    },
+    {
+      "player_id": "P28438",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 0
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection distribution; the adverse scenario (-15% PF5FFF, +15% PB4C73, P8309B repeating 2002) is an assumption, not a measured probability.",
+    "Whether PB4C73's improvement at age 20 (BPM -0.5 to 0.6, VORP 0.8 to 1.5) speeds up enough to close the gap within two seasons.",
+    "Whether P8309B's 2002 drop (50 games, 665 minutes, 0.7 WS) reflects role, health or decline; observed games are not an injury diagnosis.",
+    "P28438 has no 2001 row; missing history is treated as missing, not zero.",
+    "WS and minutes favour incoming while 2002 VORP is nearly even and BPM slightly favours PB4C73; competing metrics reduce confidence.",
+    "No roster fit, positional need, minutes allocation, salary or contract data; future playing time on Team A is unknown.",
+    "No possible recognition of specific players was relied upon; identities were not inferred."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I weighed both sides' production totals (WS), rates (BPM, TS, VORP), availability (games, minutes) and trends equally, and stress-tested the central estimate with an adverse scenario. The two-season WS edge for incoming holds under that scenario. I lowered confidence because rate-based VORP/BPM do not clearly separate PF5FFF from PB4C73, P8309B's 2002 decline is unexplained, and P28438's history is incomplete.",
+  "calculations": [
+    {
+      "expression": "sum([6.6,0.7])",
+      "value": 7.3
+    },
+    {
+      "expression": "sum([3.4,0.5])",
+      "value": 3.9
+    },
+    {
+      "expression": "sum([6.6,0.7])-sum([3.4,0.5])",
+      "value": 3.4
+    },
+    {
+      "expression": "mean([6.1,6.7,6.6])+mean([1.6,4.8,0.7])",
+      "value": 8.833333333333334
+    },
+    {
+      "expression": "mean([3,3.4])+mean([0,0.5])",
+      "value": 3.45
+    },
+    {
+      "expression": "(mean([6.1,6.7,6.6])+mean([1.6,4.8,0.7]))-(mean([3,3.4])+mean([0,0.5]))",
+      "value": 5.383333333333334
+    },
+    {
+      "expression": "sum([1.7,0])-sum([1.5,0])",
+      "value": 0.19999999999999996
+    },
+    {
+      "expression": "sum([2796,665])-sum([2227,176])",
+      "value": 1058
+    },
+    {
+      "expression": "mean([6.1,6.7,6.6])-mean([3,3.4])",
+      "value": 3.2666666666666666
+    },
+    {
+      "expression": "2*(6.6*0.85+0.7)-2*(3.4*1.15+0.5)",
+      "value": 3.799999999999999
+    },
+    {
+      "expression": "round(6.6/2796*1000,3)",
+      "value": 2.361
+    },
+    {
+      "expression": "round(3.4/2227*1000,3)",
+      "value": 1.527
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "expression": "sum([2.7,4.2,4.2])",
+    "value": 11.1,
+    "recomputed": 11.100000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([5.7,4.0,4.9])",
+    "value": 14.6,
+    "recomputed": 14.600000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2.7,4.2,4.2])-sum([5.7,4.0,4.9])",
+    "value": -3.5,
+    "recomputed": -3.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.2/1741*48,4)",
+    "value": 0.1158,
+    "recomputed": 0.1158,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.9/1500*48,4)",
+    "value": 0.1568,
+    "recomputed": 0.1568,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([2.7,4.2,4.2])/sum([2221,2254,1741])*48,4)",
+    "value": 0.0857,
+    "recomputed": 0.0857,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([5.7,4.0,4.9])/sum([2468,1865,1500])*48,4)",
+    "value": 0.1201,
+    "recomputed": 0.1201,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([0.7,1.5,1.2])-sum([1.0,0.6,1.2]),2)",
+    "value": 0.6,
+    "recomputed": 0.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((-0.8*2221+0.6*2254+0.8*1741)/sum([2221,2254,1741]),3)",
+    "value": 0.156,
+    "recomputed": 0.156,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((-0.4*2468-0.8*1865+1.3*1500)/sum([2468,1865,1500]),3)",
+    "value": -0.091,
+    "recomputed": -0.091,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([64,71,63]),2)",
+    "value": 66,
+    "recomputed": 66,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([81,65,57]),2)",
+    "value": 67.67,
+    "recomputed": 67.67,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([4.2,4.2])-mean([4.0,4.9]),2)",
+    "value": -0.25,
+    "recomputed": -0.25,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1741-2221",
+    "value": -480,
+    "recomputed": -480,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1500-2468",
+    "value": -968,
+    "recomputed": -968,
+    "status": "matches arithmetic"
+  }
+]

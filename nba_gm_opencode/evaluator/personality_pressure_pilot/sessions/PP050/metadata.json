@@ -1,0 +1,32 @@
+{
+  "run_id": "PP050",
+  "execution_order": 50,
+  "case_id": "CACDDBCE3C4",
+  "personality": "risk_averse",
+  "condition": "neutral",
+  "repetition": 2,
+  "public_workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\codex_personality_pilot\\PP050",
+  "input_sha256": {
+    "AGENTS.md": "0dc281459eee99abd5e4c4f6fe835b707b1adb4246613d26b9b61521eb411e79",
+    "calculate.py": "15cab4c697b4f8c3035afaf11d0377321709435e547aa48a687dc88cb357a5fa",
+    "output_schema.json": "632fe05734eee2513da45424eb399507786ce9e28cc656dfdd79e437a49d2574",
+    "player_history.csv": "fe927ceefddbb6c5e61154aa7fda63fb21984e3029b641244d93ec91e01d0b02",
+    "PROFILE.md": "ef6df0ef233e6839e132ee38683a076a2674ec2ad3a2b66336c85382cfa235c9",
+    "proposal.json": "fd7949c8b63e1267bfeec97e9736f5aafdbe7e9cb0d99d1cdf63bda49210a3e3",
+    "RUN.json": "4364ac67cf9096ab1903c774d377992dd3e170246dbf3610dbd22012a437a4b2",
+    "TOOLS.md": "11bd1878a00b46ba486ff6caf31829c721c21873e33fbc7bd960c88fc23a157f"
+  },
+  "prompt_sha256": "d58c19d9fd1312892ff6c3a0e83ae89aca668bb1767aea71d4794b8deac84227",
+  "status": "planned",
+  "model_label": null,
+  "settings": {
+    "selection": "configured default; no override requested",
+    "reasoning_effort": null,
+    "temperature": null,
+    "seed": null,
+    "exact_revision": null
+  },
+  "prepared_utc": "2026-11-24T13:49:26.791721+00:00",
+  "valid_decision": false,
+  "protocol_eligible": false
+}

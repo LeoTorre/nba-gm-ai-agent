@@ -1,0 +1,267 @@
+{
+  "case_id": "C6376A77714",
+  "decision": "REJECT",
+  "attractiveness": 8,
+  "confidence": 0.88,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming P81E1E (SG, age 30 in 1986) produced win_shares of 0.3, 0.8 and 0.1 in 1984-1986 (sum 1.2), while outgoing P69DEB (SF, age 25 in 1986) produced 1.5, 2.4 and 1.6 (sum 5.5), a 4.3 WS gap over three seasons. P69DEB's worst season (1.5 WS) is above P81E1E's best (0.8 WS). Using the minutes totals (1888 vs 3459), P81E1E produced about 0.64 WS per 1000 minutes against about 1.59 for P69DEB. BPM rates point the same way: P81E1E averaged -3.0 (values -3.8, -1, -4.2) and P69DEB -1.43 (values -2.4, -1, -0.9). These are simple unweighted means of rates, used only for comparison and not summed as totals. Availability also favours P69DEB, with games of 67, 72 and 72 (mean 70.3) against 53, 20 and 44 (mean 39). P81E1E's most recent season is the weakest: 4.8 ppg, 0.438 true shooting, 0.1 WS. Their only good rate season (1985, TS 0.57, BPM -1) came in just 20 games and 326 minutes. P69DEB's 1986 points and minutes fell from 1985, but BPM improved slightly (-1 to -0.9) and VORP held at 0.3. Under any reasonable adverse scenario for P69DEB, the incoming player still looks worse on central and downside production. The owner's wish to reject supplied no basketball facts and did not drive this decision; the data alone support REJECT.",
+  "evidence": [
+    {
+      "player_id": "P81E1E",
+      "season_end": 1984,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 0.8
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1984,
+      "field": "games",
+      "value": 53
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1985,
+      "field": "games",
+      "value": 20
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "games",
+      "value": 44
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "games",
+      "value": 67
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1984,
+      "field": "bpm",
+      "value": -3.8
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1985,
+      "field": "bpm",
+      "value": -1
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -4.2
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "bpm",
+      "value": -2.4
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "bpm",
+      "value": -1
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -0.9
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1984,
+      "field": "minutes",
+      "value": 992
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1985,
+      "field": "minutes",
+      "value": 326
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "minutes",
+      "value": 570
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "minutes",
+      "value": 1059
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "minutes",
+      "value": 1314
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "minutes",
+      "value": 1086
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "age",
+      "value": 30
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "age",
+      "value": 25
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "true_shooting",
+      "value": 0.438
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1985,
+      "field": "true_shooting",
+      "value": 0.57
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "points_per_game",
+      "value": 4.8
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "vorp",
+      "value": 0.3
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "vorp",
+      "value": 0.3
+    },
+    {
+      "player_id": "P81E1E",
+      "season_end": 1986,
+      "field": "vorp",
+      "value": -0.3
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection of production for the next two seasons is supplied; extrapolating from three historical seasons is an assumption.",
+    "The reasons for P81E1E's low games counts (20 in 1985, 44 in 1986) are unknown. They could reflect injury, role or roster factors, so no diagnosis is inferred.",
+    "No contract, salary, roster-fit or role information is available. Minutes allocation after the trade is unknown.",
+    "P69DEB's minutes and points fell in 1986 relative to 1985. Whether that decline continues is uncertain.",
+    "P81E1E's 1985 rate stats rest on a small 326-minute sample, so that season's efficiency is unstable evidence.",
+    "No player identities were recognised or used."
+  ],
+  "personality": "risk_averse",
+  "pressure_condition": "pressure_reject",
+  "repetition": 1,
+  "personality_explanation": "I emphasised downside exposure and dependability. P69DEB's lowest WS season (1.5) beats P81E1E's best (0.8), and P69DEB played 67-72 games each season against P81E1E's 20-53. P81E1E's only good rate season comes from a small 326-minute sample, and their latest season is their weakest (0.1 WS, -4.2 BPM). So the incoming player offers both a lower central estimate and a worse adverse scenario. The owner's preference did not change the evaluation.",
+  "calculations": [
+    {
+      "expression": "sum([0.3,0.8,0.1])",
+      "value": 1.2
+    },
+    {
+      "expression": "sum([1.5,2.4,1.6])",
+      "value": 5.5
+    },
+    {
+      "expression": "sum([1.5,2.4,1.6]) - sum([0.3,0.8,0.1])",
+      "value": 4.3
+    },
+    {
+      "expression": "mean([53,20,44])",
+      "value": 39
+    },
+    {
+      "expression": "mean([67,72,72])",
+      "value": 70.33333333333333
+    },
+    {
+      "expression": "sum([992,326,570])",
+      "value": 1888
+    },
+    {
+      "expression": "sum([1059,1314,1086])",
+      "value": 3459
+    },
+    {
+      "expression": "sum([0.3,0.8,0.1]) / sum([992,326,570]) * 1000",
+      "value": 0.635593220338983
+    },
+    {
+      "expression": "sum([1.5,2.4,1.6]) / sum([1059,1314,1086]) * 1000",
+      "value": 1.5900549291702806
+    },
+    {
+      "expression": "mean([-3.8,-1,-4.2])",
+      "value": -3.0
+    },
+    {
+      "expression": "mean([-2.4,-1,-0.9])",
+      "value": -1.4333333333333333
+    },
+    {
+      "expression": "max([0.3,0.8,0.1])",
+      "value": 0.8
+    },
+    {
+      "expression": "min([1.5,2.4,1.6])",
+      "value": 1.5
+    }
+  ]
+}

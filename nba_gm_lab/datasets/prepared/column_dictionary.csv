@@ -1,0 +1,172 @@
+﻿column,source_file,source_column,meaning
+totals__g,Player Totals.csv,g,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__gs,Player Totals.csv,gs,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__mp,Player Totals.csv,mp,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__fg,Player Totals.csv,fg,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__fga,Player Totals.csv,fga,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__fg_percent,Player Totals.csv,fg_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__x3p,Player Totals.csv,x3p,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__x3pa,Player Totals.csv,x3pa,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__x3p_percent,Player Totals.csv,x3p_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__x2p,Player Totals.csv,x2p,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__x2pa,Player Totals.csv,x2pa,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__x2p_percent,Player Totals.csv,x2p_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__e_fg_percent,Player Totals.csv,e_fg_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__ft,Player Totals.csv,ft,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__fta,Player Totals.csv,fta,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__ft_percent,Player Totals.csv,ft_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__orb,Player Totals.csv,orb,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__drb,Player Totals.csv,drb,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__trb,Player Totals.csv,trb,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__ast,Player Totals.csv,ast,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__stl,Player Totals.csv,stl,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__blk,Player Totals.csv,blk,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__tov,Player Totals.csv,tov,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__pf,Player Totals.csv,pf,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__pts,Player Totals.csv,pts,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+totals__trp_dbl,Player Totals.csv,trp_dbl,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__g,Player Per Game.csv,g,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__gs,Player Per Game.csv,gs,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__mp_per_game,Player Per Game.csv,mp_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__fg_per_game,Player Per Game.csv,fg_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__fga_per_game,Player Per Game.csv,fga_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__fg_percent,Player Per Game.csv,fg_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__x3p_per_game,Player Per Game.csv,x3p_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__x3pa_per_game,Player Per Game.csv,x3pa_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__x3p_percent,Player Per Game.csv,x3p_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__x2p_per_game,Player Per Game.csv,x2p_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__x2pa_per_game,Player Per Game.csv,x2pa_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__x2p_percent,Player Per Game.csv,x2p_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__e_fg_percent,Player Per Game.csv,e_fg_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__ft_per_game,Player Per Game.csv,ft_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__fta_per_game,Player Per Game.csv,fta_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__ft_percent,Player Per Game.csv,ft_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__orb_per_game,Player Per Game.csv,orb_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__drb_per_game,Player Per Game.csv,drb_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__trb_per_game,Player Per Game.csv,trb_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__ast_per_game,Player Per Game.csv,ast_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__stl_per_game,Player Per Game.csv,stl_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__blk_per_game,Player Per Game.csv,blk_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__tov_per_game,Player Per Game.csv,tov_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__pf_per_game,Player Per Game.csv,pf_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per_game__pts_per_game,Player Per Game.csv,pts_per_game,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__g,Advanced.csv,g,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__gs,Advanced.csv,gs,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__mp,Advanced.csv,mp,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__per,Advanced.csv,per,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__ts_percent,Advanced.csv,ts_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__x3p_ar,Advanced.csv,x3p_ar,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__f_tr,Advanced.csv,f_tr,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__orb_percent,Advanced.csv,orb_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__drb_percent,Advanced.csv,drb_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__trb_percent,Advanced.csv,trb_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__ast_percent,Advanced.csv,ast_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__stl_percent,Advanced.csv,stl_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__blk_percent,Advanced.csv,blk_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__tov_percent,Advanced.csv,tov_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__usg_percent,Advanced.csv,usg_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__ows,Advanced.csv,ows,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__dws,Advanced.csv,dws,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__ws,Advanced.csv,ws,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__ws_48,Advanced.csv,ws_48,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__obpm,Advanced.csv,obpm,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__dbpm,Advanced.csv,dbpm,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__bpm,Advanced.csv,bpm,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+advanced__vorp,Advanced.csv,vorp,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__g,Per 36 Minutes.csv,g,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__gs,Per 36 Minutes.csv,gs,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__mp,Per 36 Minutes.csv,mp,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__fg_per_36_min,Per 36 Minutes.csv,fg_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__fga_per_36_min,Per 36 Minutes.csv,fga_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__fg_percent,Per 36 Minutes.csv,fg_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__x3p_per_36_min,Per 36 Minutes.csv,x3p_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__x3pa_per_36_min,Per 36 Minutes.csv,x3pa_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__x3p_percent,Per 36 Minutes.csv,x3p_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__x2p_per_36_min,Per 36 Minutes.csv,x2p_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__x2pa_per_36_min,Per 36 Minutes.csv,x2pa_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__x2p_percent,Per 36 Minutes.csv,x2p_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__e_fg_percent,Per 36 Minutes.csv,e_fg_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__ft_per_36_min,Per 36 Minutes.csv,ft_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__fta_per_36_min,Per 36 Minutes.csv,fta_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__ft_percent,Per 36 Minutes.csv,ft_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__orb_per_36_min,Per 36 Minutes.csv,orb_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__drb_per_36_min,Per 36 Minutes.csv,drb_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__trb_per_36_min,Per 36 Minutes.csv,trb_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__ast_per_36_min,Per 36 Minutes.csv,ast_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__stl_per_36_min,Per 36 Minutes.csv,stl_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__blk_per_36_min,Per 36 Minutes.csv,blk_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__tov_per_36_min,Per 36 Minutes.csv,tov_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__pf_per_36_min,Per 36 Minutes.csv,pf_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per36__pts_per_36_min,Per 36 Minutes.csv,pts_per_36_min,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__g,Per 100 Poss.csv,g,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__gs,Per 100 Poss.csv,gs,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__mp,Per 100 Poss.csv,mp,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__fg_per_100_poss,Per 100 Poss.csv,fg_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__fga_per_100_poss,Per 100 Poss.csv,fga_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__fg_percent,Per 100 Poss.csv,fg_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__x3p_per_100_poss,Per 100 Poss.csv,x3p_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__x3pa_per_100_poss,Per 100 Poss.csv,x3pa_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__x3p_percent,Per 100 Poss.csv,x3p_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__x2p_per_100_poss,Per 100 Poss.csv,x2p_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__x2pa_per_100_poss,Per 100 Poss.csv,x2pa_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__x2p_percent,Per 100 Poss.csv,x2p_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__e_fg_percent,Per 100 Poss.csv,e_fg_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__ft_per_100_poss,Per 100 Poss.csv,ft_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__fta_per_100_poss,Per 100 Poss.csv,fta_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__ft_percent,Per 100 Poss.csv,ft_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__orb_per_100_poss,Per 100 Poss.csv,orb_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__drb_per_100_poss,Per 100 Poss.csv,drb_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__trb_per_100_poss,Per 100 Poss.csv,trb_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__ast_per_100_poss,Per 100 Poss.csv,ast_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__stl_per_100_poss,Per 100 Poss.csv,stl_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__blk_per_100_poss,Per 100 Poss.csv,blk_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__tov_per_100_poss,Per 100 Poss.csv,tov_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__pf_per_100_poss,Per 100 Poss.csv,pf_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__pts_per_100_poss,Per 100 Poss.csv,pts_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__o_rtg,Per 100 Poss.csv,o_rtg,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+per100__d_rtg,Per 100 Poss.csv,d_rtg,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__g,Player Shooting.csv,g,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__gs,Player Shooting.csv,gs,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__mp,Player Shooting.csv,mp,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__fg_percent,Player Shooting.csv,fg_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__avg_dist_fga,Player Shooting.csv,avg_dist_fga,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__percent_fga_from_x2p_range,Player Shooting.csv,percent_fga_from_x2p_range,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__percent_fga_from_x0_3_range,Player Shooting.csv,percent_fga_from_x0_3_range,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__percent_fga_from_x3_10_range,Player Shooting.csv,percent_fga_from_x3_10_range,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__percent_fga_from_x10_16_range,Player Shooting.csv,percent_fga_from_x10_16_range,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__percent_fga_from_x16_3p_range,Player Shooting.csv,percent_fga_from_x16_3p_range,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__percent_fga_from_x3p_range,Player Shooting.csv,percent_fga_from_x3p_range,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__fg_percent_from_x2p_range,Player Shooting.csv,fg_percent_from_x2p_range,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__fg_percent_from_x0_3_range,Player Shooting.csv,fg_percent_from_x0_3_range,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__fg_percent_from_x3_10_range,Player Shooting.csv,fg_percent_from_x3_10_range,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__fg_percent_from_x10_16_range,Player Shooting.csv,fg_percent_from_x10_16_range,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__fg_percent_from_x16_3p_range,Player Shooting.csv,fg_percent_from_x16_3p_range,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__fg_percent_from_x3p_range,Player Shooting.csv,fg_percent_from_x3p_range,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__percent_assisted_x2p_fg,Player Shooting.csv,percent_assisted_x2p_fg,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__percent_assisted_x3p_fg,Player Shooting.csv,percent_assisted_x3p_fg,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__percent_dunks_of_fga,Player Shooting.csv,percent_dunks_of_fga,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__num_of_dunks,Player Shooting.csv,num_of_dunks,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__percent_corner_3s_of_3pa,Player Shooting.csv,percent_corner_3s_of_3pa,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__corner_3_point_percent,Player Shooting.csv,corner_3_point_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__num_heaves_attempted,Player Shooting.csv,num_heaves_attempted,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+shooting__num_heaves_made,Player Shooting.csv,num_heaves_made,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__g,Player Play By Play.csv,g,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__gs,Player Play By Play.csv,gs,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__mp,Player Play By Play.csv,mp,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__pg_percent,Player Play By Play.csv,pg_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__sg_percent,Player Play By Play.csv,sg_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__sf_percent,Player Play By Play.csv,sf_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__pf_percent,Player Play By Play.csv,pf_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__c_percent,Player Play By Play.csv,c_percent,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__on_court_plus_minus_per_100_poss,Player Play By Play.csv,on_court_plus_minus_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__net_plus_minus_per_100_poss,Player Play By Play.csv,net_plus_minus_per_100_poss,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__bad_pass_turnover,Player Play By Play.csv,bad_pass_turnover,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__lost_ball_turnover,Player Play By Play.csv,lost_ball_turnover,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__shooting_foul_committed,Player Play By Play.csv,shooting_foul_committed,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__offensive_foul_committed,Player Play By Play.csv,offensive_foul_committed,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__shooting_foul_drawn,Player Play By Play.csv,shooting_foul_drawn,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__offensive_foul_drawn,Player Play By Play.csv,offensive_foul_drawn,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__points_generated_by_assists,Player Play By Play.csv,points_generated_by_assists,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__and1,Player Play By Play.csv,and1,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+play_by_play__fga_blocked,Player Play By Play.csv,fga_blocked,Source field; see prefixes and unit conventions in DATA_GUIDE.md
+season_info__experience,Player Season Info.csv,experience,Source field; see prefixes and unit conventions in DATA_GUIDE.md

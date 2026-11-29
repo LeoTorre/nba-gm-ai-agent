@@ -1,0 +1,44 @@
+[
+  {
+    "expression": "round(sum([0,0.7,0.2]),4)",
+    "value": 0.9,
+    "recomputed": 0.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(1.4-sum([0,0.7,0.2]))",
+    "value": 1.0,
+    "recomputed": 1.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(0.2-sum([-0.3,-0.2,0]))",
+    "value": 1.4,
+    "recomputed": 1.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2*(mean([1.6,1.4])-(mean([0.8,0])+0.7+0.2)),4)",
+    "value": 0.4,
+    "recomputed": 0.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(986/1619-1,4)",
+    "value": -0.391,
+    "recomputed": -0.391,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([0,0.7,0.2])/1.4,4)",
+    "value": 0.6429,
+    "recomputed": 0.6429,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.4-sum([0,0.7,0.2])",
+    "value": 0.5,
+    "recomputed": 0.5,
+    "status": "matches arithmetic"
+  }
+]

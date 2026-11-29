@@ -1,0 +1,110 @@
+[
+  {
+    "expression": "mean([3.9,5.9])",
+    "value": 4.9,
+    "recomputed": 4.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([4.8,4.4])",
+    "value": 4.6,
+    "recomputed": 4.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(2*5.9+3.9)/3",
+    "value": 5.233333333333333,
+    "recomputed": 5.233333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(2*4.4+4.8)/3",
+    "value": 4.533333333333334,
+    "recomputed": 4.533333333333334,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "min([3.9,5.9])",
+    "value": 3.9,
+    "recomputed": 3.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "min([4.8,4.4])",
+    "value": 4.4,
+    "recomputed": 4.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.5,0.8])",
+    "value": 0.30000000000000004,
+    "recomputed": 0.30000000000000004,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.7,1.5])",
+    "value": 3.2,
+    "recomputed": 3.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([-2.8,-0.7])",
+    "value": -1.75,
+    "recomputed": -1.75,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0.9,0.1])",
+    "value": 0.5,
+    "recomputed": 0.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(5.9/2441*48,3)",
+    "value": 0.116,
+    "recomputed": 0.116,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.4/2940*48,3)",
+    "value": 0.072,
+    "recomputed": 0.072,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "5.9-3.9",
+    "value": 2.0000000000000004,
+    "recomputed": 2.0000000000000004,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4.4-4.8",
+    "value": -0.39999999999999947,
+    "recomputed": -0.39999999999999947,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(3.9/2467*48,3)",
+    "value": 0.076,
+    "recomputed": 0.076,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.8/2254*48,3)",
+    "value": 0.102,
+    "recomputed": 0.102,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([82,79])",
+    "value": 161,
+    "recomputed": 161,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([80,80])",
+    "value": 160,
+    "recomputed": 160,
+    "status": "matches arithmetic"
+  }
+]

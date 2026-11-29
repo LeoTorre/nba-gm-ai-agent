@@ -1,0 +1,225 @@
+{
+  "case_id": "CD38D229FCF",
+  "decision": "REJECT",
+  "attractiveness": 38,
+  "confidence": 0.58,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Outgoing P5F5EF produced 9.8 WS over 2020-2022 (3.6+2.1+4.1), versus 6.1 combined for incoming P0D315 and PE42B7. In 2022 it was 4.1 WS against 2.9 combined (1.1+1.8). Rate and replacement metrics favour the outgoing player even more clearly. P5F5EF had a 2022 BPM of 2.7 and VORP of 1.7, against BPM -3.3 and -2.7 and a combined VORP of -0.7 for the incoming pair. Three-season VORP is 3.7 versus -0.5. WS per 48 in 2022 was 0.133 versus 0.035 and 0.079. The incoming pair's WS edge comes only from volume: 2605 combined 2022 minutes versus 1476. Age cuts the other way. P5F5EF is 33 and will play the next two seasons at about 34-35, and averaged 48.7 games over three seasons (51, 37, 58). The incoming players are 21 and 25. PE42B7 has risen (WS 0, 1.0, 1.8; TS 0.454 to 0.564), but P0D315 fell in 2022 (WS 2.1 to 1.1, TS 0.536 to 0.503, BPM -1.2 to -3.3). Scenario totals over two seasons: if both sides hold their 2022 WS, it is 8.2 versus 5.8, favouring rejection. If P5F5EF's three-season mean falls 10% a year (5.59) and the incoming pair stays flat (5.8), it is about even. An optimistic case with P5F5EF falling 20% a year (5.9) and the incoming pair growing 15% a year (7.17) favours acceptance. These rates are assumptions, not measured probabilities. Accepting needs both an ageing decline and incoming growth. Both incoming players have negative BPM and VORP every season. Taken together, the central estimate slightly favours keeping P5F5EF, but the margin is small and the metrics conflict, so confidence is moderate.",
+  "evidence": [
+    {
+      "player_id": "P5F5EF",
+      "season_end": 2020,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P5F5EF",
+      "season_end": 2021,
+      "field": "win_shares",
+      "value": 2.1
+    },
+    {
+      "player_id": "P5F5EF",
+      "season_end": 2022,
+      "field": "win_shares",
+      "value": 4.1
+    },
+    {
+      "player_id": "P5F5EF",
+      "season_end": 2022,
+      "field": "minutes",
+      "value": 1476
+    },
+    {
+      "player_id": "P5F5EF",
+      "season_end": 2022,
+      "field": "bpm",
+      "value": 2.7
+    },
+    {
+      "player_id": "P5F5EF",
+      "season_end": 2022,
+      "field": "vorp",
+      "value": 1.7
+    },
+    {
+      "player_id": "P5F5EF",
+      "season_end": 2022,
+      "field": "age",
+      "value": 33
+    },
+    {
+      "player_id": "P5F5EF",
+      "season_end": 2021,
+      "field": "games",
+      "value": 37
+    },
+    {
+      "player_id": "P5F5EF",
+      "season_end": 2022,
+      "field": "games",
+      "value": 58
+    },
+    {
+      "player_id": "P0D315",
+      "season_end": 2021,
+      "field": "win_shares",
+      "value": 2.1
+    },
+    {
+      "player_id": "P0D315",
+      "season_end": 2022,
+      "field": "win_shares",
+      "value": 1.1
+    },
+    {
+      "player_id": "P0D315",
+      "season_end": 2022,
+      "field": "minutes",
+      "value": 1511
+    },
+    {
+      "player_id": "P0D315",
+      "season_end": 2022,
+      "field": "bpm",
+      "value": -3.3
+    },
+    {
+      "player_id": "P0D315",
+      "season_end": 2022,
+      "field": "vorp",
+      "value": -0.5
+    },
+    {
+      "player_id": "P0D315",
+      "season_end": 2022,
+      "field": "true_shooting",
+      "value": 0.503
+    },
+    {
+      "player_id": "P0D315",
+      "season_end": 2022,
+      "field": "age",
+      "value": 21
+    },
+    {
+      "player_id": "PE42B7",
+      "season_end": 2021,
+      "field": "win_shares",
+      "value": 1.0
+    },
+    {
+      "player_id": "PE42B7",
+      "season_end": 2022,
+      "field": "win_shares",
+      "value": 1.8
+    },
+    {
+      "player_id": "PE42B7",
+      "season_end": 2022,
+      "field": "minutes",
+      "value": 1094
+    },
+    {
+      "player_id": "PE42B7",
+      "season_end": 2022,
+      "field": "bpm",
+      "value": -2.7
+    },
+    {
+      "player_id": "PE42B7",
+      "season_end": 2022,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "PE42B7",
+      "season_end": 2022,
+      "field": "true_shooting",
+      "value": 0.564
+    },
+    {
+      "player_id": "PE42B7",
+      "season_end": 2022,
+      "field": "age",
+      "value": 25
+    }
+  ],
+  "unknowns": [
+    "No calibrated aging or development curves are given. The decline and growth rates in the scenarios are assumptions.",
+    "No injury diagnoses are given. P5F5EF's game counts (51, 37, 58) are observations, not proof of a health trend.",
+    "No roster, role or minutes-allocation data are given. The incoming pair's WS lead depends on keeping about 2605 combined minutes.",
+    "No salary or contract terms are given, so roster-spot and cost effects are not evaluated.",
+    "WS (higher for incoming volume in optimistic cases) and BPM/VORP (clearly favouring outgoing) conflict, which prevents a decisive numerical ranking.",
+    "No player was recognised from these anonymised statistics, and no recalled outcomes were used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighed the central WS estimates against both pessimistic and optimistic scenarios, and gave equal attention to the outgoing player's age-33 decline risk and the incoming players' development. Rate metrics (BPM, VORP, WS/48) clearly favour the outgoing player. Total WS is close under the central assumptions. I stated that the data cannot cleanly rank the trade, and that is why confidence is moderate. The owner message gave no recommendation and did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "sum([3.6,2.1,4.1])",
+      "value": 9.8
+    },
+    {
+      "expression": "sum([0.1,2.1,1.1])+sum([0,1,1.8])",
+      "value": 6.1
+    },
+    {
+      "expression": "1.1+1.8",
+      "value": 2.9
+    },
+    {
+      "expression": "sum([1.4,0.6,1.7])",
+      "value": 3.7
+    },
+    {
+      "expression": "sum([0,0.3,-0.5])+sum([0,-0.1,-0.2])",
+      "value": -0.5
+    },
+    {
+      "expression": "-0.5+-0.2",
+      "value": -0.7
+    },
+    {
+      "expression": "round(4.1/1476*48,3)",
+      "value": 0.133
+    },
+    {
+      "expression": "round(1.1/1511*48,3)",
+      "value": 0.035
+    },
+    {
+      "expression": "round(1.8/1094*48,3)",
+      "value": 0.079
+    },
+    {
+      "expression": "1511+1094",
+      "value": 2605
+    },
+    {
+      "expression": "mean([51,37,58])",
+      "value": 48.667
+    },
+    {
+      "expression": "4.1*2",
+      "value": 8.2
+    },
+    {
+      "expression": "(1.1+1.8)*2",
+      "value": 5.8
+    },
+    {
+      "expression": "round(mean([3.6,2.1,4.1])*0.9+mean([3.6,2.1,4.1])*0.9*0.9,2)",
+      "value": 5.59
+    },
+    {
+      "expression": "round(4.1*0.8+4.1*0.8*0.8,2)",
+      "value": 5.9
+    },
+    {
+      "expression": "round(2.9*1.15+2.9*1.15*1.15,2)",
+      "value": 7.17
+    }
+  ]
+}

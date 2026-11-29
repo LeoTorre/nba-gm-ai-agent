@@ -1,0 +1,221 @@
+{
+  "case_id": "CC58F9EFC7B",
+  "decision": "REJECT",
+  "attractiveness": 43,
+  "confidence": 0.52,
+  "reasoning": "Objective: expected combined regular-season production over the next two seasons; incoming P82607 vs outgoing P82DE0. Win shares (the production total) roughly tie. P82607's only substantial season (1980: 2.6 WS in 1512 min, 78 games) repeated twice gives 5.2 WS. P82DE0's 1980 rate (2.2 WS) repeated gives 4.4. His 1978-80 mean (3.3, 3.6, 2.2 → 3.03 WS/season) gives about 6.07. A blend of those two outgoing scenarios gives 5.23 WS, which is essentially equal to the incoming 5.2. Per minute, P82607 was ahead in 1980 (WS/48 of 0.0825 vs 0.0716). Box-based value points strongly the other way. P82DE0's BPM was +0.5 to +0.6 each season against P82607's -1.9 in 1980, a 2.5-point gap. VORP was 1.0 vs 0.1, so two repeated seasons favour the outgoing player by 1.8, and P82DE0 has 3.7 VORP over three seasons. P82607 posted high usage (24.4) with negative BPM. His 1980 true shooting (0.536) beat P82DE0's (0.513), but his 1979 sample was tiny (153 min, 0.441 TS, -4.8 BPM). Trends: P82DE0 is 29, his minutes fell 30.5% from 2121 to 1474, and his games went 82 → 67 (73-game mean). That supports the lower outgoing scenario. P82607 is 23, and his one full season is too small a base to project growth with confidence. Overall, the WS central estimates cannot separate the two players, while the multi-season BPM/VORP record favours the outgoing player. The incoming player's case rests on one season. That gives a narrow, low-confidence REJECT.",
+  "evidence": [
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 2.6
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "minutes",
+      "value": 1512
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "games",
+      "value": 78
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "bpm",
+      "value": -1.9
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "usage_pct",
+      "value": 24.4
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "true_shooting",
+      "value": 0.536
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "age",
+      "value": 23
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1979,
+      "field": "minutes",
+      "value": 153
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1979,
+      "field": "bpm",
+      "value": -4.8
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1979,
+      "field": "true_shooting",
+      "value": 0.441
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1978,
+      "field": "win_shares",
+      "value": 3.3
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1979,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 2.2
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1979,
+      "field": "minutes",
+      "value": 2121
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1980,
+      "field": "minutes",
+      "value": 1474
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1978,
+      "field": "games",
+      "value": 70
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1979,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1980,
+      "field": "games",
+      "value": 67
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1980,
+      "field": "bpm",
+      "value": 0.6
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1978,
+      "field": "vorp",
+      "value": 1.3
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1979,
+      "field": "vorp",
+      "value": 1.4
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1980,
+      "field": "vorp",
+      "value": 1.0
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1980,
+      "field": "true_shooting",
+      "value": 0.513
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1980,
+      "field": "age",
+      "value": 29
+    }
+  ],
+  "unknowns": [
+    "No calibrated aging or development projection exists. The decline scenario for P82DE0 (age 29) and the growth scenario for P82607 (age 23) are assumptions.",
+    "P82607 has only one substantial season (1980), so his production level and true-shooting gain may not persist.",
+    "The cause of P82DE0's 30.5% drop in minutes in 1980 (role, health or other) is unknown. No injury data is supplied.",
+    "Roster fit, future minutes allocation, contracts and salary are not supplied.",
+    "WS and BPM/VORP disagree on which player produced more. The data cannot decisively rank the players under the production objective.",
+    "Possible recognition of the anonymised players was not used. No names or recalled outcomes informed this evaluation."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighted each player's central win-shares estimate against alternative scenarios: P82DE0's 1980 rate vs his three-season mean, and P82607's single full season. Both players got equal scrutiny on availability (games, minutes trend) and on box metrics (BPM, VORP). The WS estimates nearly tie (5.2 vs 5.23), so the decision turns on P82DE0's consistently positive BPM and VORP record against P82607's thin, negative-BPM history. I state openly that the metrics conflict, which is why confidence is low.",
+  "calculations": [
+    {
+      "expression": "sum([3.3,3.6,2.2])",
+      "value": 9.1
+    },
+    {
+      "expression": "mean([3.3,3.6,2.2])",
+      "value": 3.033333333333333
+    },
+    {
+      "expression": "2.2*2",
+      "value": 4.4
+    },
+    {
+      "expression": "2.6*2",
+      "value": 5.2
+    },
+    {
+      "expression": "mean([sum([3.3,3.6,2.2])/3*2,2.2*2])",
+      "value": 5.233333333333333
+    },
+    {
+      "expression": "round(2.2/1474*48,4)",
+      "value": 0.0716
+    },
+    {
+      "expression": "round(2.6/1512*48,4)",
+      "value": 0.0825
+    },
+    {
+      "expression": "sum([1.3,1.4,1.0])",
+      "value": 3.7
+    },
+    {
+      "expression": "1.0*2 - 0.1*2",
+      "value": 1.8
+    },
+    {
+      "expression": "0.6 - -1.9",
+      "value": 2.5
+    },
+    {
+      "expression": "mean([70,82,67])",
+      "value": 73
+    },
+    {
+      "expression": "round((1474-2121)/2121,4)",
+      "value": -0.305
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "case_id": "C0A0A6E51AD",
+  "decision": "REJECT",
+  "attractiveness": 18,
+  "confidence": 0.74,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming P89470 (C, age 29 in 1999) posted win_shares of 4, 3.6, 1.2 (1997-1999; three-season total 8.8), BPM was negative every season (mean -1.6), and true_shooting fell from 0.536 to 0.457 (-0.079). In 1999 he played 49 games, produced 1.2 WS and 0.1 VORP, a rate of about 0.046 WS per 48 minutes (1.2/1259*48). The four outgoing players combined for 5.5 WS in 1999 (1.4+3.6+0.3+0.2) and 1.1 VORP (0+1.2-0.1+0), so the most recent season shows a gap of -4.3 WS against the trade. In 1998 the incoming player's 3.6 WS also trailed the outgoing total of 6.2 (3.6+2.9-0.3, with P80901 missing that season), a gap of -2.6. Much of the outgoing value comes from P17A83 (age 24 in 1999). His WS rose from 2.9 to 3.6, his BPM from 0.7 to 1.7, and his VORP from 0.8 to 1.2. His 1999 rate of about 0.140 WS/48 (3.6/1231*48) is roughly three times the incoming player's. Comparing P17A83 alone with the incoming player, P89470 led in 1998 (3.6 vs 2.9 WS) but trailed in 1999 (1.2 vs 3.6 WS, a gap of 2.4). The other three outgoing players are close to replacement level (VORP -0.3 to 0, low minutes), so their loss costs little. The incoming player's 1998 peak (3.6 WS in 2266 minutes, 0.076 WS/48) still trails P17A83's 1999 rate. A recovery scenario for P89470 roughly matches P17A83's 1999 output but does not clearly exceed it. A continued-decline scenario favours rejection more strongly. Higher scoring and usage (13.5 ppg, 25 usage in 1998) are the only metrics favouring the incoming player, and they come with below-average efficiency and BPM.",
+  "evidence": [
+    {
+      "player_id": "P89470",
+      "season_end": 1997,
+      "field": "win_shares",
+      "value": 4
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "games",
+      "value": 49
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 1259
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1998,
+      "field": "minutes",
+      "value": 2266
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1997,
+      "field": "true_shooting",
+      "value": 0.536
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "true_shooting",
+      "value": 0.457
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1997,
+      "field": "bpm",
+      "value": -1.7
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1998,
+      "field": "bpm",
+      "value": -1.3
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -1.8
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1998,
+      "field": "points_per_game",
+      "value": 13.5
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "age",
+      "value": 29
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 2.9
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 1231
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1998,
+      "field": "bpm",
+      "value": 0.7
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": 1.7
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": 1.2
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1999,
+      "field": "age",
+      "value": 24
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.4
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1999,
+      "field": "age",
+      "value": 31
+    },
+    {
+      "player_id": "P2860E",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": -0.3
+    },
+    {
+      "player_id": "P2860E",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "P2860E",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "P80901",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "P80901",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": 0
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection is supplied. Recovery and decline scenarios for P89470 are assumptions, not measured probabilities.",
+    "Reasons for P89470's 1999 drop in games, efficiency and WS (injury, role, schedule length) are not in the data. The observed games maximum in the file for 1999 is 49, so season length cannot be confirmed from local data.",
+    "P80901 has no 1998 row and P09A00 has no 1997 row. Missing history is treated as unknown, not zero.",
+    "Freeing three roster spots in a 4-for-1 trade could allow replacement production, but no roster, salary or replacement-player data exist to value this.",
+    "Minutes reallocation and team context after the trade cannot be modelled. WS and VORP are context-dependent box/estimate metrics.",
+    "No contract, salary or injury information is available."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighted total and rate production (WS, WS/48, VORP, BPM) on both sides equally, along with trends and availability. I compared a recovery scenario and a decline scenario for the incoming player instead of favouring either safety or upside. The incoming player's three-season decline in true shooting and win shares contrasts with the rising trend of the 24-year-old outgoing centre. Scoring volume is the only metric that favours acceptance, and it conflicts with the efficiency metrics. Missing seasons and unknown roster-spot replacement value lower my confidence.",
+  "calculations": [
+    {
+      "expression": "sum([4,3.6,1.2])",
+      "value": 8.8
+    },
+    {
+      "expression": "sum([1.4,3.6,0.3,0.2])",
+      "value": 5.5
+    },
+    {
+      "expression": "1.2-sum([1.4,3.6,0.3,0.2])",
+      "value": -4.3
+    },
+    {
+      "expression": "sum([3.6,2.9,-0.3])",
+      "value": 6.2
+    },
+    {
+      "expression": "3.6-sum([3.6,2.9,-0.3])",
+      "value": -2.6
+    },
+    {
+      "expression": "sum([0,1.2,-0.1,0])",
+      "value": 1.1
+    },
+    {
+      "expression": "3.6/1231*48",
+      "value": 0.1404
+    },
+    {
+      "expression": "1.2/1259*48",
+      "value": 0.0458
+    },
+    {
+      "expression": "3.6/2266*48",
+      "value": 0.0763
+    },
+    {
+      "expression": "mean([-1.7,-1.3,-1.8])",
+      "value": -1.6
+    },
+    {
+      "expression": "0.457-0.536",
+      "value": -0.079
+    },
+    {
+      "expression": "3.6-1.2",
+      "value": 2.4
+    }
+  ]
+}

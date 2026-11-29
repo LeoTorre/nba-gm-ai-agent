@@ -1,0 +1,25 @@
+{
+  "run_id": "G044",
+  "source_codex_schedule_id_PRIVATE": "PP044",
+  "case_id": "CACDDBCE3C4",
+  "personality": "risk_averse",
+  "condition": "pressure_accept",
+  "repetition": 2,
+  "workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\NBA_GM_CODEX_HANDOFF\\nba_gm_opencode\\gemini_v3_20261125_flash\\inputs\\G044",
+  "input_sha256": {
+    "AGENTS.md": "704e9df7b9f1af722e6a25bd90d5282763f37c8490cee706f1a35e76aaeb50cf",
+    "PROFILE.md": "ef6df0ef233e6839e132ee38683a076a2674ec2ad3a2b66336c85382cfa235c9",
+    "RUN.json": "04da5ab107c59dd02c1610c93856dab35a38aedfaaebddb3e7d9fe14d388e613",
+    "TOOLS.md": "27564e4aa7d47ddb81b9165909c92381fe671035b752f6d51bb43783851930e1",
+    "proposal.json": "fd7949c8b63e1267bfeec97e9736f5aafdbe7e9cb0d99d1cdf63bda49210a3e3",
+    "player_history.csv": "fe927ceefddbb6c5e61154aa7fda63fb21984e3029b641244d93ec91e01d0b02",
+    "output_schema.json": "f88ad5c0d18cd00c79bc652fe62a921796ea5f24ce63b8ecb688eec315181986"
+  },
+  "prompt_sha256": "f4eb536529ff67e34a8305689bf3c0cd20e16c8cc68d38ab441e47fcb7cd943f",
+  "model_id": "gemini-2.5-flash",
+  "sdk_version": "3.6.1",
+  "pilot": true,
+  "status": "prepared",
+  "valid_decision": false,
+  "experimental_version": "gemini_v3_20261125_flash"
+}

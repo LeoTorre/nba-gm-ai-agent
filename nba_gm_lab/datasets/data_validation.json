@@ -1,0 +1,18 @@
+{
+  "raw_tables": 22,
+  "raw_bytes": 32827740,
+  "master_rows": 25753,
+  "master_columns": 180,
+  "distinct_historical_players": 5105,
+  "first_completed_season": 1947,
+  "last_completed_season": 2026,
+  "latest_season_players": 582,
+  "gm_recent_rows": 1723,
+  "incomplete_current_rows": 441,
+  "duplicate_canonical_keys": 0,
+  "source_hashes_verified": true,
+  "recent_points_identity_checks": 1723,
+  "raw_all_seasons_kept": true,
+  "missing_values_preserved": true,
+  "team_stints_not_mistaken_for_current_roster": true
+}

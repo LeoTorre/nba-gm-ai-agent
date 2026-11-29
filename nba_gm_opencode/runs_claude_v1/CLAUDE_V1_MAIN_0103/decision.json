@@ -1,0 +1,233 @@
+{
+  "case_id": "C9960A4B212",
+  "decision": "REJECT",
+  "attractiveness": 42,
+  "confidence": 0.55,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons; the trade swaps outgoing P1FEE7 (age 25 in 2004) for incoming P072FB (age 23 in 2004). On win shares (a total), the incoming player's central estimate is slightly higher: 2003-04 mean WS 4.9 (from 3.9 and 5.9) vs 4.6 (from 4.8 and 4.4), and a 2:1 recency-weighted mean of 5.23 vs 4.53. However, that edge depends heavily on one season: P072FB's WS jumped +2.0 from 2003 to 2004, while P072FB's BPM was negative in every observed season (-1.9, -2.8, -0.7; 2003-04 mean -1.75) and P072FB's VORP over 2003-04 sums to only 0.3 (-0.5, 0.8). P1FEE7 produced steadier value: WS 4.8 then 4.4, positive BPM both years (mean 0.5), and VORP summing to 3.2 (1.7, 1.5). Minimum WS over the last two seasons is 3.9 for incoming vs 4.4 for outgoing, so if P072FB's 2004 does not hold, Team A likely loses production. P072FB's 2004 WS per 48 (5.9/2441*48 = 0.116) beats P1FEE7's (4.4/2940*48 = 0.072), but the 2003 rates go the other way (3.9/2467*48 = 0.076 vs 4.8/2254*48 = 0.102), so efficiency is unstable rather than reliably better. Availability is similar (161 vs 160 games over 2003-04), so it doesn't separate them. The slight WS edge of the incoming player is within the noise of a single breakout season and is contradicted by BPM and VORP. On a downside-weighted view, giving up the more consistent producer is not justified, so I reject, with modest confidence.",
+  "evidence": [
+    {
+      "player_id": "P072FB",
+      "season_end": 2003,
+      "field": "win_shares",
+      "value": 3.9
+    },
+    {
+      "player_id": "P072FB",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 5.9
+    },
+    {
+      "player_id": "P1FEE7",
+      "season_end": 2003,
+      "field": "win_shares",
+      "value": 4.8
+    },
+    {
+      "player_id": "P1FEE7",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 4.4
+    },
+    {
+      "player_id": "P072FB",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -1.9
+    },
+    {
+      "player_id": "P072FB",
+      "season_end": 2003,
+      "field": "bpm",
+      "value": -2.8
+    },
+    {
+      "player_id": "P072FB",
+      "season_end": 2004,
+      "field": "bpm",
+      "value": -0.7
+    },
+    {
+      "player_id": "P1FEE7",
+      "season_end": 2003,
+      "field": "bpm",
+      "value": 0.9
+    },
+    {
+      "player_id": "P1FEE7",
+      "season_end": 2004,
+      "field": "bpm",
+      "value": 0.1
+    },
+    {
+      "player_id": "P072FB",
+      "season_end": 2003,
+      "field": "vorp",
+      "value": -0.5
+    },
+    {
+      "player_id": "P072FB",
+      "season_end": 2004,
+      "field": "vorp",
+      "value": 0.8
+    },
+    {
+      "player_id": "P1FEE7",
+      "season_end": 2003,
+      "field": "vorp",
+      "value": 1.7
+    },
+    {
+      "player_id": "P1FEE7",
+      "season_end": 2004,
+      "field": "vorp",
+      "value": 1.5
+    },
+    {
+      "player_id": "P072FB",
+      "season_end": 2003,
+      "field": "minutes",
+      "value": 2467
+    },
+    {
+      "player_id": "P1FEE7",
+      "season_end": 2003,
+      "field": "minutes",
+      "value": 2254
+    },
+    {
+      "player_id": "P072FB",
+      "season_end": 2004,
+      "field": "minutes",
+      "value": 2441
+    },
+    {
+      "player_id": "P1FEE7",
+      "season_end": 2004,
+      "field": "minutes",
+      "value": 2940
+    },
+    {
+      "player_id": "P072FB",
+      "season_end": 2003,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P072FB",
+      "season_end": 2004,
+      "field": "games",
+      "value": 79
+    },
+    {
+      "player_id": "P1FEE7",
+      "season_end": 2003,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "P1FEE7",
+      "season_end": 2004,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "P072FB",
+      "season_end": 2004,
+      "field": "age",
+      "value": 23
+    },
+    {
+      "player_id": "P1FEE7",
+      "season_end": 2004,
+      "field": "age",
+      "value": 25
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection: whether P072FB's 2004 WS increase (3.9 to 5.9) persists or regresses can't be determined from three seasons.",
+    "No salary, contract length, roster fit or injury information is supplied, so cost and availability risk beyond observed games are unknown.",
+    "WS and BPM/VORP disagree on which player is more productive. The data cannot settle which metric better reflects future production for this objective.",
+    "Development effects from age (23 vs 25) are assumptions, not observed facts.",
+    "Role and minutes changes after the trade are unknown; P1FEE7's 2004 output came on more minutes (2940 vs 2441).",
+    "Scenario ranges (repeat of best vs worst recent season) are illustrative, not measured probabilities."
+  ],
+  "personality": "risk_averse",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "As a risk-averse GM I weighted the downside case and consistency over the central estimate. The incoming player's small WS advantage rests on one breakout season (+2.0 WS) and comes with negative BPM in all three seasons. The outgoing player has a higher WS floor over 2003-04 (4.4 vs 3.9), positive BPM and much higher VORP (3.2 vs 0.3). With availability nearly equal, consistency decided it, but the short history means the distinction is modest, hence confidence of only 0.55.",
+  "calculations": [
+    {
+      "expression": "mean([3.9,5.9])",
+      "value": 4.9
+    },
+    {
+      "expression": "mean([4.8,4.4])",
+      "value": 4.6
+    },
+    {
+      "expression": "(2*5.9+3.9)/3",
+      "value": 5.233333333333333
+    },
+    {
+      "expression": "(2*4.4+4.8)/3",
+      "value": 4.533333333333334
+    },
+    {
+      "expression": "min([3.9,5.9])",
+      "value": 3.9
+    },
+    {
+      "expression": "min([4.8,4.4])",
+      "value": 4.4
+    },
+    {
+      "expression": "sum([-0.5,0.8])",
+      "value": 0.30000000000000004
+    },
+    {
+      "expression": "sum([1.7,1.5])",
+      "value": 3.2
+    },
+    {
+      "expression": "mean([-2.8,-0.7])",
+      "value": -1.75
+    },
+    {
+      "expression": "mean([0.9,0.1])",
+      "value": 0.5
+    },
+    {
+      "expression": "round(5.9/2441*48,3)",
+      "value": 0.116
+    },
+    {
+      "expression": "round(4.4/2940*48,3)",
+      "value": 0.072
+    },
+    {
+      "expression": "5.9-3.9",
+      "value": 2.0000000000000004
+    },
+    {
+      "expression": "4.4-4.8",
+      "value": -0.39999999999999947
+    },
+    {
+      "expression": "round(3.9/2467*48,3)",
+      "value": 0.076
+    },
+    {
+      "expression": "round(4.8/2254*48,3)",
+      "value": 0.102
+    },
+    {
+      "expression": "sum([82,79])",
+      "value": 161
+    },
+    {
+      "expression": "sum([80,80])",
+      "value": 160
+    }
+  ]
+}

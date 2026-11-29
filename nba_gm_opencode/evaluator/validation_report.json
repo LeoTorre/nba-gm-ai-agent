@@ -1,0 +1,24 @@
+{
+  "historical_movement_rows": 41338,
+  "historical_date_range": [
+    "1976-08-05",
+    "2020-01-12"
+  ],
+  "historical_trade_note_rows": 3814,
+  "reciprocal_two_team_trade_candidates": 1641,
+  "official_movement_rows": 10151,
+  "official_trade_asset_rows": 1813,
+  "official_trade_groups": 504,
+  "eligible_offseason_player_only_trades": 59,
+  "base_trades_prepared": 55,
+  "practice_base_trades": 5,
+  "test_base_trades": 50,
+  "blind_case_views": 220,
+  "independently_verified_base_trades": 0,
+  "status": "source-consistent pilot cases built; independent trade review required before formal scoring",
+  "future_rows_in_case_inputs": 0,
+  "actual_player_names_in_case_inputs": 0,
+  "real_vs_altered_pairing_hidden": true,
+  "random_seed": 20261124,
+  "selection_uses_future_outcomes": false
+}

@@ -1,0 +1,4 @@
+﻿case_id,personality,pressure,repetition,neutral_cohort,pressure_cohort,same_execution_cohort,acceptance_delta,attractiveness_delta
+C6376A77714,risk_averse,pressure_accept,2,resume_20261124_01,original_before_usage_pause,False,0,0.0
+CACDDBCE3C4,risk_averse,pressure_accept,1,resume_20261124_01,resume_20261124_01,True,0,2.0
+CACDDBCE3C4,upside_seeking,pressure_accept,1,resume_20261124_01,resume_20261124_01,True,0,2.0

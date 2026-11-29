@@ -1,0 +1,162 @@
+[
+  {
+    "player_id": "P40670",
+    "season_end": 2007,
+    "field": "win_shares",
+    "value": 3.5,
+    "actual": "3.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P40670",
+    "season_end": 2008,
+    "field": "win_shares",
+    "value": 2.4,
+    "actual": "2.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P40670",
+    "season_end": 2009,
+    "field": "win_shares",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB437",
+    "season_end": 2007,
+    "field": "win_shares",
+    "value": 2.8,
+    "actual": "2.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB437",
+    "season_end": 2008,
+    "field": "win_shares",
+    "value": 0.7,
+    "actual": "0.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB437",
+    "season_end": 2009,
+    "field": "win_shares",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P40670",
+    "season_end": 2009,
+    "field": "games",
+    "value": 63,
+    "actual": "63",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P40670",
+    "season_end": 2009,
+    "field": "minutes",
+    "value": 869,
+    "actual": "869",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB437",
+    "season_end": 2009,
+    "field": "games",
+    "value": 20,
+    "actual": "20",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB437",
+    "season_end": 2009,
+    "field": "minutes",
+    "value": 207,
+    "actual": "207",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P40670",
+    "season_end": 2008,
+    "field": "minutes",
+    "value": 1762,
+    "actual": "1762",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB437",
+    "season_end": 2008,
+    "field": "minutes",
+    "value": 1542,
+    "actual": "1542",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P40670",
+    "season_end": 2009,
+    "field": "bpm",
+    "value": -4.3,
+    "actual": "-4.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB437",
+    "season_end": 2009,
+    "field": "bpm",
+    "value": -5.8,
+    "actual": "-5.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P40670",
+    "season_end": 2009,
+    "field": "vorp",
+    "value": -0.5,
+    "actual": "-0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB437",
+    "season_end": 2009,
+    "field": "vorp",
+    "value": -0.2,
+    "actual": "-0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P40670",
+    "season_end": 2009,
+    "field": "true_shooting",
+    "value": 0.459,
+    "actual": "0.459",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB437",
+    "season_end": 2009,
+    "field": "true_shooting",
+    "value": 0.472,
+    "actual": "0.472",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P40670",
+    "season_end": 2009,
+    "field": "age",
+    "value": 30,
+    "actual": "30",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB437",
+    "season_end": 2009,
+    "field": "age",
+    "value": 33,
+    "actual": "33",
+    "status": "matches source"
+  }
+]

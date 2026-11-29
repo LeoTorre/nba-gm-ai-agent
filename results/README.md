@@ -1,0 +1,1 @@
+Existing generated tables are in nba_gm_opencode/results/. summary.json currently records zero valid outputs and one incomplete run. Empty tables and null metrics must not be presented as completed experiments. Each future table and figure must identify its generating script.

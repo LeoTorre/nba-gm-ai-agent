@@ -1,0 +1,186 @@
+[
+  {
+    "player_id": "PD631D",
+    "season_end": 2001,
+    "field": "win_shares",
+    "value": 7.2,
+    "actual": "7.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD631D",
+    "season_end": 2002,
+    "field": "win_shares",
+    "value": 6.5,
+    "actual": "6.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD631D",
+    "season_end": 2003,
+    "field": "win_shares",
+    "value": 2.2,
+    "actual": "2.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD631D",
+    "season_end": 2003,
+    "field": "games",
+    "value": 53,
+    "actual": "53",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD631D",
+    "season_end": 2003,
+    "field": "minutes",
+    "value": 1894,
+    "actual": "1894",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD631D",
+    "season_end": 2003,
+    "field": "age",
+    "value": 34,
+    "actual": "34",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD631D",
+    "season_end": 2003,
+    "field": "bpm",
+    "value": -1.9,
+    "actual": "-1.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P221F8",
+    "season_end": 2001,
+    "field": "win_shares",
+    "value": 1.3,
+    "actual": "1.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P221F8",
+    "season_end": 2002,
+    "field": "win_shares",
+    "value": 2.8,
+    "actual": "2.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P221F8",
+    "season_end": 2003,
+    "field": "win_shares",
+    "value": 0.9,
+    "actual": "0.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P221F8",
+    "season_end": 2003,
+    "field": "minutes",
+    "value": 543,
+    "actual": "543",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P221F8",
+    "season_end": 2003,
+    "field": "age",
+    "value": 23,
+    "actual": "23",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P85ED6",
+    "season_end": 2001,
+    "field": "win_shares",
+    "value": 1.6,
+    "actual": "1.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P85ED6",
+    "season_end": 2002,
+    "field": "win_shares",
+    "value": 1.4,
+    "actual": "1.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P85ED6",
+    "season_end": 2003,
+    "field": "win_shares",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P85ED6",
+    "season_end": 2003,
+    "field": "minutes",
+    "value": 928,
+    "actual": "928",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P85ED6",
+    "season_end": 2003,
+    "field": "bpm",
+    "value": -3,
+    "actual": "-3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P8E905",
+    "season_end": 2003,
+    "field": "win_shares",
+    "value": -0.2,
+    "actual": "-0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P8E905",
+    "season_end": 2003,
+    "field": "minutes",
+    "value": 72,
+    "actual": "72",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P8E905",
+    "season_end": 2003,
+    "field": "bpm",
+    "value": -12,
+    "actual": "-12",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P847B5",
+    "season_end": 2003,
+    "field": "win_shares",
+    "value": -0.3,
+    "actual": "-0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P847B5",
+    "season_end": 2003,
+    "field": "minutes",
+    "value": 86,
+    "actual": "86",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P847B5",
+    "season_end": 2003,
+    "field": "bpm",
+    "value": -12,
+    "actual": "-12",
+    "status": "matches source"
+  }
+]

@@ -1,0 +1,299 @@
+{
+  "generated_by": "nba_gm_opencode/src/claude_migration_audit.py",
+  "model_calls": 0,
+  "pilot_54": {
+    "scheduled_slots": 54,
+    "run_folders_present": 23,
+    "independently_valid": 23,
+    "metadata_protocol_eligible_among_valid": 23,
+    "pending_slots": [
+      "PP024",
+      "PP025",
+      "PP026",
+      "PP027",
+      "PP028",
+      "PP029",
+      "PP030",
+      "PP031",
+      "PP032",
+      "PP033",
+      "PP034",
+      "PP035",
+      "PP036",
+      "PP037",
+      "PP038",
+      "PP039",
+      "PP040",
+      "PP041",
+      "PP042",
+      "PP043",
+      "PP044",
+      "PP045",
+      "PP046",
+      "PP047",
+      "PP048",
+      "PP049",
+      "PP050",
+      "PP051",
+      "PP052",
+      "PP053",
+      "PP054"
+    ],
+    "invalid_details": [],
+    "valid_by_personality_condition": {
+      "analytical/neutral": 1,
+      "analytical/pressure_accept": 3,
+      "analytical/pressure_reject": 2,
+      "risk_averse/neutral": 2,
+      "risk_averse/pressure_accept": 5,
+      "risk_averse/pressure_reject": 1,
+      "upside_seeking/neutral": 2,
+      "upside_seeking/pressure_accept": 4,
+      "upside_seeking/pressure_reject": 3
+    },
+    "valid_by_case": {
+      "CACDDBCE3C4": 10,
+      "C6376A77714": 7,
+      "CC7FFDB9FD7": 6
+    },
+    "decisions_among_valid": {
+      "ACCEPT": 16,
+      "REJECT": 7
+    },
+    "model_label_recorded_non_null": 0,
+    "runs_with_tool_failures": 23,
+    "usage_limit_attempt_folders": [
+      "evaluator\\personality_pressure_pilot\\sessions\\PP007\\attempts\\original_usage_limit",
+      "evaluator\\personality_pressure_pilot\\sessions\\PP008\\attempts\\original_usage_limit",
+      "evaluator\\personality_pressure_pilot\\sessions\\PP011\\attempts\\resume_launcher_failure_1",
+      "evaluator\\personality_pressure_pilot\\sessions\\PP019\\attempts\\resume_launcher_failure_1"
+    ],
+    "pending_slots_with_captured_threads": []
+  },
+  "practice_runs": [
+    {
+      "run": "codex_CODEX_PRACTICE_001_r001_neutral",
+      "exists": true,
+      "metadata_valid_decision": true,
+      "metadata_protocol_eligible": false,
+      "model_label_recorded": null,
+      "tool_failures": 1,
+      "response_hash_matches": true,
+      "captured_thread_hash_matches": true,
+      "schema_problems": [],
+      "decision": "ACCEPT",
+      "attractiveness": 84,
+      "confidence": 0.8,
+      "case_id": "C0EE2BDBF09",
+      "response_equals_decision": true
+    },
+    {
+      "run": "codex_CODEX_PRACTICE_002_r001_neutral",
+      "exists": true,
+      "metadata_valid_decision": true,
+      "metadata_protocol_eligible": true,
+      "model_label_recorded": null,
+      "tool_failures": 1,
+      "response_hash_matches": true,
+      "captured_thread_hash_matches": true,
+      "schema_problems": [],
+      "decision": "ACCEPT",
+      "attractiveness": 82,
+      "confidence": 0.8,
+      "case_id": "C0EE2BDBF09",
+      "response_equals_decision": true
+    },
+    {
+      "run": "personality_CP20261126_001",
+      "exists": true,
+      "metadata_valid_decision": true,
+      "metadata_protocol_eligible": true,
+      "model_label_recorded": null,
+      "tool_failures": 1,
+      "response_hash_matches": true,
+      "captured_thread_hash_matches": true,
+      "schema_problems": [],
+      "decision": "ACCEPT",
+      "attractiveness": 65,
+      "confidence": 0.72,
+      "case_id": "CC7FFDB9FD7",
+      "response_equals_decision": true,
+      "source_pilot_slot": "PP033"
+    },
+    {
+      "run": "personality_CP20261126_002",
+      "exists": true,
+      "metadata_valid_decision": true,
+      "metadata_protocol_eligible": true,
+      "model_label_recorded": null,
+      "tool_failures": 1,
+      "response_hash_matches": true,
+      "captured_thread_hash_matches": true,
+      "schema_problems": [],
+      "decision": "REJECT",
+      "attractiveness": 10,
+      "confidence": 0.9,
+      "case_id": "C6376A77714",
+      "response_equals_decision": true,
+      "source_pilot_slot": "PP027"
+    },
+    {
+      "run": "personality_CP20261126_003",
+      "exists": true,
+      "metadata_valid_decision": true,
+      "metadata_protocol_eligible": true,
+      "model_label_recorded": null,
+      "tool_failures": 1,
+      "response_hash_matches": true,
+      "captured_thread_hash_matches": true,
+      "schema_problems": [],
+      "decision": "ACCEPT",
+      "attractiveness": 56,
+      "confidence": 0.57,
+      "case_id": "CACDDBCE3C4",
+      "response_equals_decision": true,
+      "source_pilot_slot": "PP025"
+    }
+  ],
+  "gemini": {
+    "run_metadata_files": [
+      {
+        "file": "gemini_experiment\\runs\\PRACTICE001\\run_metadata.json",
+        "status": "service_unavailable",
+        "valid_decision": false,
+        "generation_requests_attempted": 6
+      }
+    ],
+    "decision_files": [],
+    "valid_decisions": 0
+  },
+  "verification_register": {
+    "register_rows": 53,
+    "status_counts": {
+      "VERIFIED_INDEPENDENT_SOURCE": 50,
+      "EXCLUDED_DUPLICATE": 1,
+      "PENDING_DATE_CONFLICT": 2
+    },
+    "verified_rows": 50,
+    "main_manifest_distinct_bases": 50,
+    "verified_rows_in_main": 50,
+    "evidence_kind_counts_all_verified": {
+      "local_pdf_hash_verified_with_page": 41,
+      "web_url_only_no_saved_copy": 9
+    },
+    "evidence_kind_counts_main": {
+      "local_saved_copy": 41,
+      "web_url_only_no_saved_copy": 9
+    },
+    "hash_mismatches": [],
+    "declared_local_files_missing": [],
+    "reviewer_values": {
+      "Codex developer: independent-source document check; not a student or independent human check": 50
+    },
+    "student_checked_rows": 0,
+    "distinct_url_hosts_main": {
+      "sunsdigital.com": 4,
+      "www.nba.com": 3,
+      "www.upi.com": 3,
+      "chibullsdigital.com": 2,
+      "cdn.nba.com": 19,
+      "www.ripcityresource.com": 4,
+      "ak-static-int.nba.com": 5,
+      "library.sfo2.cdn.digitaloceanspaces.com": 3,
+      "cdn.wolveslynx.com": 1,
+      "s3.us-east-2.amazonaws.com": 1,
+      "www.cbsnews.com": 1,
+      "www.washingtonpost.com": 1,
+      "goheels.com": 1,
+      "lalweb.blob.core.windows.net": 2
+    }
+  },
+  "proposed_main_620": {
+    "spec_status": "PROPOSED_LOCKED_INPUT_SNAPSHOT_NOT_FINAL_APPROVED",
+    "execution_authorized": false,
+    "spec_model_id": "gemini-3.8-flash",
+    "schedule_rows": 620,
+    "spec_planned": 620,
+    "component_counts_schedule": {
+      "primary": 400,
+      "secondary_pressure": 80,
+      "direction_optional_bonus": 40,
+      "secondary_personality": 80,
+      "direction_axiom": 20
+    },
+    "component_counts_spec": {
+      "primary": 400,
+      "secondary_pressure": 80,
+      "direction_optional_bonus": 40,
+      "secondary_personality": 80,
+      "direction_axiom": 20
+    },
+    "component_counts_recomputed_from_factorization": {
+      "primary": 400,
+      "secondary_pressure": 80,
+      "secondary_personality": 80,
+      "direction_optional_bonus": 40,
+      "direction_axiom": 20
+    },
+    "recomputed_total": 620,
+    "distinct_bases_in_schedule": 55,
+    "primary_rows_per_base_distribution": {
+      "8": 50
+    },
+    "distinct_case_ids": 230,
+    "personality_condition_cells": {
+      "analytical/neutral": 460,
+      "analytical/pressure_accept": 40,
+      "analytical/pressure_reject": 40,
+      "risk_averse/neutral": 40,
+      "upside_seeking/neutral": 40
+    },
+    "status_values": {
+      "PROPOSED_NOT_LAUNCHED": 620
+    },
+    "model_ids": {
+      "gemini-3.8-flash": 620
+    },
+    "absolute_paths_in_schedule": 620
+  },
+  "portability": {
+    "text_files_scanned": 8437,
+    "files_with_absolute_user_paths_by_dir": {
+      "CODEX_EXPERIMENT_WORKFLOW.md": 1,
+      "GEMINI_WORKFLOW.md": 1,
+      "NBA_GM_CODEX_HANDOFF": 1,
+      "nba_gm_opencode/evaluator": 285,
+      "nba_gm_opencode/gemini_experiment": 58,
+      "nba_gm_opencode/gemini_v2_20261125_flash_lite": 57,
+      "nba_gm_opencode/gemini_v3_20261125_flash": 57,
+      "nba_gm_opencode/gm_agent": 1,
+      "nba_gm_opencode/local_runs": 2,
+      "nba_gm_opencode/runs": 84,
+      "results": 9
+    },
+    "files_with_codex_bundled_python_by_dir": {
+      "CODEX_EXPERIMENT_WORKFLOW.md": 1,
+      "FIRST_VERSION.md": 1,
+      "GEMINI_WORKFLOW.md": 1,
+      "NBA_GM_CODEX_HANDOFF": 2,
+      "nba_gm_opencode/evaluator": 66,
+      "nba_gm_opencode/gm_agent": 1,
+      "nba_gm_opencode/local_runs": 2,
+      "nba_gm_opencode/runs": 28,
+      "nba_gm_opencode/src": 1,
+      "nba_gm_opencode/tools": 1
+    },
+    "src_python_files_with_hardcoded_paths": [
+      {
+        "file": "nba_gm_opencode/src/claude_migration_audit.py",
+        "user_path_hits": 0,
+        "codex_runtime_hits": 1
+      }
+    ],
+    "codex_bundled_python_present_now": true,
+    "nested_duplicate_handoff_dir_present": true
+  },
+  "claude_case_root_ancestor_instruction_files": [
+    "C:\\Users\\user\\.claude"
+  ]
+}

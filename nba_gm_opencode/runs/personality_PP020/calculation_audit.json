@@ -1,0 +1,38 @@
+[
+  {
+    "expression": "2*(mean([4.4,4.2,2.5])-mean([1.5,2.4,1.6]))",
+    "value": 3.733333333333334,
+    "recomputed": 3.733333333333334,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(2.5-1.6)",
+    "value": 1.7999999999999998,
+    "recomputed": 1.7999999999999998,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "48*(2.5/1749-1.6/1086)",
+    "value": -0.0021075973958284075,
+    "recomputed": -0.0021075973958284075,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "100*(1749/2545-1)",
+    "value": -31.277013752455794,
+    "recomputed": -31.277013752455794,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.6*1749/2.5",
+    "value": 1119.3600000000001,
+    "recomputed": 1119.3600000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([81,80,78])-mean([67,72,72])",
+    "value": 9.333333333333343,
+    "recomputed": 9.333333333333343,
+    "status": "matches arithmetic"
+  }
+]

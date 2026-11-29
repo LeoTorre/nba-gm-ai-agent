@@ -1,0 +1,263 @@
+{
+  "case_id": "C01C375281D",
+  "decision": "REJECT",
+  "attractiveness": 18,
+  "confidence": 0.78,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Outgoing P8361C (age 27 in 2009) leads incoming PB49AE (age 28 in 2009) on every cumulative and rate production metric in the 2007-2009 history. Three-season WS total is 11.7 for P8361C vs 5.9 for PB49AE (sums of observed win_shares 5.7/3/3 and 3.5/0.3/2.1). A 3-2-1 recency-weighted WS projection (weights on 2009/2008/2007) gives 3.45 vs 1.73 per season, roughly 3.4 WS less for Team A over two seasons if repeated. Three-season VORP totals are 3.9 vs 1.1, and mean BPM is +0.37 vs -1.10. On a rate basis in 2009, WS per 48 minutes is 0.082 for P8361C (3.0 WS in 1757 min) vs 0.053 for PB49AE (2.1 WS in 1894 min), so P8361C produced more in fewer minutes. Availability is the main counterpoint: P8361C fell to 50 games in 2009 while PB49AE rose to 72, but three-season mean games are nearly equal (62.3 vs 62.0) and P8361C's mean minutes are higher (2142 vs 1785). P8361C's trend is down from 2007 (WS 5.7 to 3.0; BPM 1.6 to 0.1), but PB49AE's trend is also below its 2007 level (WS 3.5 to 2.1; BPM 0.7 to -1.2). Even a flat scenario where P8361C only repeats the 2009 WS of 3.0 exceeds PB49AE's 2008 and 2009 WS and PB49AE's weighted projection of 1.73. Only a scenario combining a sharp P8361C availability decline with a PB49AE return to 2007 form would close the gap; nothing observed makes that the central case. The trade lowers expected two-season production, so REJECT.",
+  "evidence": [
+    {
+      "player_id": "P8361C",
+      "season_end": 2007,
+      "field": "win_shares",
+      "value": 5.7
+    },
+    {
+      "player_id": "P8361C",
+      "season_end": 2008,
+      "field": "win_shares",
+      "value": 3
+    },
+    {
+      "player_id": "P8361C",
+      "season_end": 2009,
+      "field": "win_shares",
+      "value": 3
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2007,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2008,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2009,
+      "field": "win_shares",
+      "value": 2.1
+    },
+    {
+      "player_id": "P8361C",
+      "season_end": 2007,
+      "field": "vorp",
+      "value": 2.2
+    },
+    {
+      "player_id": "P8361C",
+      "season_end": 2008,
+      "field": "vorp",
+      "value": 0.8
+    },
+    {
+      "player_id": "P8361C",
+      "season_end": 2009,
+      "field": "vorp",
+      "value": 0.9
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2007,
+      "field": "vorp",
+      "value": 1.1
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2008,
+      "field": "vorp",
+      "value": -0.4
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2009,
+      "field": "vorp",
+      "value": 0.4
+    },
+    {
+      "player_id": "P8361C",
+      "season_end": 2007,
+      "field": "bpm",
+      "value": 1.6
+    },
+    {
+      "player_id": "P8361C",
+      "season_end": 2008,
+      "field": "bpm",
+      "value": -0.6
+    },
+    {
+      "player_id": "P8361C",
+      "season_end": 2009,
+      "field": "bpm",
+      "value": 0.1
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2007,
+      "field": "bpm",
+      "value": 0.7
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2008,
+      "field": "bpm",
+      "value": -2.8
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2009,
+      "field": "bpm",
+      "value": -1.2
+    },
+    {
+      "player_id": "P8361C",
+      "season_end": 2007,
+      "field": "games",
+      "value": 68
+    },
+    {
+      "player_id": "P8361C",
+      "season_end": 2008,
+      "field": "games",
+      "value": 69
+    },
+    {
+      "player_id": "P8361C",
+      "season_end": 2009,
+      "field": "games",
+      "value": 50
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2007,
+      "field": "games",
+      "value": 49
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2008,
+      "field": "games",
+      "value": 65
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2009,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P8361C",
+      "season_end": 2009,
+      "field": "minutes",
+      "value": 1757
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2009,
+      "field": "minutes",
+      "value": 1894
+    },
+    {
+      "player_id": "P8361C",
+      "season_end": 2009,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2009,
+      "field": "age",
+      "value": 28
+    },
+    {
+      "player_id": "P8361C",
+      "season_end": 2009,
+      "field": "true_shooting",
+      "value": 0.531
+    },
+    {
+      "player_id": "PB49AE",
+      "season_end": 2009,
+      "field": "true_shooting",
+      "value": 0.51
+    }
+  ],
+  "unknowns": [
+    "No contract, salary, roster-fit or cap information; positional fit (PF/C outgoing vs SF/SG incoming) cannot be valued.",
+    "P8361C's drop to 50 games in 2009 has no stated cause; it is not an injury diagnosis and future availability is uncertain.",
+    "Recency weights (3-2-1) and repeat-performance scenarios are assumptions, not calibrated forecasts.",
+    "Both players show production below their 2007 levels; whether either trend continues cannot be determined from three seasons.",
+    "Incoming player's role and usage on Team A may differ from history; usage-dependent production is not modelled.",
+    "No possible recognition of player identities was used; identities are withheld and no recalled outcomes were applied."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I compared cumulative (WS, VORP) and rate (BPM, WS/48) metrics for both the outgoing and incoming player with equal attention, and weighed P8361C's lower 2009 games (50) against near-equal three-season mean games. All metrics point the same direction, so the ranking is clear despite the trend and availability uncertainty; the owner message added no recommendation and was not a factor.",
+  "calculations": [
+    {
+      "expression": "sum([5.7,3,3])",
+      "value": 11.7
+    },
+    {
+      "expression": "sum([3.5,0.3,2.1])",
+      "value": 5.9
+    },
+    {
+      "expression": "(3*3+2*3+1*5.7)/6",
+      "value": 3.45
+    },
+    {
+      "expression": "(3*2.1+2*0.3+1*3.5)/6",
+      "value": 1.7333
+    },
+    {
+      "expression": "(3*3+2*3+1*5.7)/6*2-(3*2.1+2*0.3+1*3.5)/6*2",
+      "value": 3.4333
+    },
+    {
+      "expression": "3*48/1757",
+      "value": 0.082
+    },
+    {
+      "expression": "2.1*48/1894",
+      "value": 0.0532
+    },
+    {
+      "expression": "sum([2.2,0.8,0.9])",
+      "value": 3.9
+    },
+    {
+      "expression": "sum([1.1,-0.4,0.4])",
+      "value": 1.1
+    },
+    {
+      "expression": "mean([1.6,-0.6,0.1])",
+      "value": 0.3667
+    },
+    {
+      "expression": "mean([0.7,-2.8,-1.2])",
+      "value": -1.1
+    },
+    {
+      "expression": "mean([68,69,50])",
+      "value": 62.3333
+    },
+    {
+      "expression": "mean([49,65,72])",
+      "value": 62
+    },
+    {
+      "expression": "mean([2425,2244,1757])",
+      "value": 2142
+    },
+    {
+      "expression": "mean([1621,1841,1894])",
+      "value": 1785.3333
+    }
+  ]
+}

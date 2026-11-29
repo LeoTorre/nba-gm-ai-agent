@@ -1,0 +1,26 @@
+[
+  {
+    "expression": "round(2*(2.5-1.6),4)",
+    "value": 1.8,
+    "recomputed": 1.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2*(mean([4.4,4.2,2.5])-mean([1.5,2.4,1.6])),4)",
+    "value": 3.7333,
+    "recomputed": 3.7333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1749-2545",
+    "value": -796,
+    "recomputed": -796,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2.5-4.2,4)",
+    "value": -1.7,
+    "recomputed": -1.7,
+    "status": "matches arithmetic"
+  }
+]

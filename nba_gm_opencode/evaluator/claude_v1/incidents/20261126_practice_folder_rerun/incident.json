@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-26T19:20:51.441027+00:00",
+  "what": "Researcher intended pilot run CLAUDE_V1_PP001 but opened a new session on claude_gm_practice/CLAUDE_V1_PRACTICE_001.",
+  "claude_session_id": "1fc107b8-6cc4-49d2-bf07-d272c15048d6",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "permission_mode": "auto",
+  "window_utc": [
+    "2026-11-26T19:18:05Z",
+    "2026-11-26T19:19:10Z"
+  ],
+  "contamination": "GM read the existing decision.json (prior practice decision) before writing; overwrote decision.json in the practice folder.",
+  "status": "CONTAMINATED - not a pilot run, not a practice repetition, never pooled or scored as a decision",
+  "counts_as_reject": false,
+  "practice_record_integrity": "Imported CLAUDE_V1_PRACTICE_001 record (runs_claude_v1 + import snapshot) unchanged; case input files unchanged; only the live folder decision.json was overwritten (copy kept here).",
+  "transcript_sha256": "c40830090f4922d2eb43df8331bc64a5af6bb0b133b38bd4471148b0d1c9e88f",
+  "overwritten_decision_sha256": "c4da1394e19729f85052277615e1fc49ad1c9684de537bf022cd00a6d3bf081f",
+  "pilot_effect": "CLAUDE_V1_PP001 not run; still pending."
+}

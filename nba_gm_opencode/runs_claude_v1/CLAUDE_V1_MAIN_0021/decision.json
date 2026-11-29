@@ -1,0 +1,287 @@
+{
+  "case_id": "C8653E937A9",
+  "decision": "REJECT",
+  "attractiveness": 22,
+  "confidence": 0.74,
+  "reasoning": "The objective is expected combined regular-season production over the next two seasons. Outgoing P641B8 produced more total win shares across 2010-2012: 2.7+4.2+4.2 = 11.1, against 7.7 (4.4+1.8+1.5) for incoming P73611. Mean VORP totals were 3.4 vs 1.3. The two most recent seasons matter most here. P641B8 averaged 4.2 WS in 2011-2012, while P73611 averaged 1.65. In 2012 alone, WS was 4.2 vs 1.5 (a gap of -2.7) and WS per 48 minutes was 0.116 vs 0.063. BPM points the same way: P641B8's 3-season mean was 0.2 and rising (-0.8, 0.6, 0.8), while P73611's was -0.97 and falling (0, -1.3, -1.6). P641B8 also played more: a mean of 66 games vs 58.3. P73611 played only 46 and 47 games after an 82-game 2010. One metric does not separate them. Pooled 3-season WS/48 is nearly identical (0.087 vs 0.086), because P73611's strong 2010 (82 games, 4.4 WS) balances the weaker later years. So the case for the incoming player depends on a rebound scenario. If P73611 returns to his 2010 level, his output is roughly comparable to P641B8's recent ~4.2 WS, but even that would not clearly beat it. Ages point both ways: the incoming player is 25 and the outgoing player is 28. That favours P73611 on development, but this is weak, imperfect evidence. In the central scenario, built on recent rates, trends and availability, the outgoing player delivers clearly more two-season production, so the trade is rejected.",
+  "evidence": [
+    {
+      "player_id": "P73611",
+      "season_end": 2010,
+      "field": "win_shares",
+      "value": 4.4
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2011,
+      "field": "win_shares",
+      "value": 1.8
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2012,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2010,
+      "field": "win_shares",
+      "value": 2.7
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2011,
+      "field": "win_shares",
+      "value": 4.2
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "win_shares",
+      "value": 4.2
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2010,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2011,
+      "field": "games",
+      "value": 46
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2012,
+      "field": "games",
+      "value": 47
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2010,
+      "field": "games",
+      "value": 64
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2011,
+      "field": "games",
+      "value": 71
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "games",
+      "value": 63
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2010,
+      "field": "minutes",
+      "value": 2005
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2011,
+      "field": "minutes",
+      "value": 1094
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2012,
+      "field": "minutes",
+      "value": 1140
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2010,
+      "field": "minutes",
+      "value": 2221
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2011,
+      "field": "minutes",
+      "value": 2254
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "minutes",
+      "value": 1741
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2010,
+      "field": "bpm",
+      "value": 0
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2011,
+      "field": "bpm",
+      "value": -1.3
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2012,
+      "field": "bpm",
+      "value": -1.6
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2010,
+      "field": "bpm",
+      "value": -0.8
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2011,
+      "field": "bpm",
+      "value": 0.6
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "bpm",
+      "value": 0.8
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2010,
+      "field": "vorp",
+      "value": 1
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2011,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2012,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2010,
+      "field": "vorp",
+      "value": 0.7
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2011,
+      "field": "vorp",
+      "value": 1.5
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "vorp",
+      "value": 1.2
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2012,
+      "field": "age",
+      "value": 25
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "age",
+      "value": 28
+    },
+    {
+      "player_id": "P73611",
+      "season_end": 2012,
+      "field": "usage_pct",
+      "value": 13.6
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "usage_pct",
+      "value": 19.5
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection: the scenario ranges are assumptions. The data cannot measure whether P73611 will return to his 2010 level (82 games, 4.4 WS).",
+    "The reason for P73611's drop to 46-47 games in 2011-2012 is unknown. No injury, role or roster information is supplied, and lower games are not an injury diagnosis.",
+    "P641B8 is 28. Ageing effects over the next two seasons are uncertain, and the 2012 drops in minutes (1741) and usage (19.5) may reflect a changed role rather than ability.",
+    "Pooled 3-season WS/48 (0.087 vs 0.086) does not separate the players. Which reading is right depends on how heavily the older 2010 season is weighted against recent seasons.",
+    "No contract, salary, roster-fit or positional-need data (PG outgoing, SF incoming), and no causal team-win model.",
+    "The anonymised statistics could resemble real historical players. No identity was recalled or used, and no recalled outcomes informed this evaluation."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "As an analytical evaluator, I compared both players equally on totals (WS, VORP), rates (WS/48, BPM), availability (games, minutes) and trends. I also noted where the metrics disagree: pooled WS/48 is nearly tied. Recent-season WS, WS/48, BPM trend and games all favour the outgoing player, so the central estimate favours keeping him. The incoming player's rebound scenario was considered but given no extra weight. The owner message contained no recommendation and did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "sum([4.4,1.8,1.5])",
+      "value": 7.7
+    },
+    {
+      "expression": "sum([2.7,4.2,4.2])",
+      "value": 11.1
+    },
+    {
+      "expression": "mean([1.8,1.5])",
+      "value": 1.65
+    },
+    {
+      "expression": "mean([4.2,4.2])",
+      "value": 4.2
+    },
+    {
+      "expression": "round((1.5+1.8+4.4)/(1140+1094+2005)*48,3)",
+      "value": 0.087
+    },
+    {
+      "expression": "round((4.2+4.2+2.7)/(1741+2254+2221)*48,3)",
+      "value": 0.086
+    },
+    {
+      "expression": "round(1.5/1140*48,3)",
+      "value": 0.063
+    },
+    {
+      "expression": "round(4.2/1741*48,3)",
+      "value": 0.116
+    },
+    {
+      "expression": "1.5-4.2",
+      "value": -2.7
+    },
+    {
+      "expression": "sum([1,0.2,0.1])",
+      "value": 1.3
+    },
+    {
+      "expression": "sum([0.7,1.5,1.2])",
+      "value": 3.4
+    },
+    {
+      "expression": "mean([82,46,47])",
+      "value": 58.333333333333336
+    },
+    {
+      "expression": "mean([64,71,63])",
+      "value": 66
+    },
+    {
+      "expression": "mean([0,-1.3,-1.6])",
+      "value": -0.9666666666666667
+    },
+    {
+      "expression": "mean([-0.8,0.6,0.8])",
+      "value": 0.19999999999999998
+    }
+  ]
+}

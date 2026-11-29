@@ -1,0 +1,130 @@
+[
+  {
+    "player_id": "P04F4A",
+    "season_end": 1980,
+    "field": "win_shares",
+    "value": 6,
+    "actual": "6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1981,
+    "field": "win_shares",
+    "value": 7.6,
+    "actual": "7.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1982,
+    "field": "win_shares",
+    "value": 6.9,
+    "actual": "6.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1982,
+    "field": "minutes",
+    "value": 2745,
+    "actual": "2745",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1982,
+    "field": "games",
+    "value": 74,
+    "actual": "74",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1982,
+    "field": "bpm",
+    "value": -0.6,
+    "actual": "-0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1981,
+    "field": "vorp",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1982,
+    "field": "vorp",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1982,
+    "field": "age",
+    "value": 30,
+    "actual": "30",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1980,
+    "field": "win_shares",
+    "value": 3.1,
+    "actual": "3.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1982,
+    "field": "win_shares",
+    "value": 3.6,
+    "actual": "3.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1982,
+    "field": "minutes",
+    "value": 2086,
+    "actual": "2086",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1982,
+    "field": "games",
+    "value": 76,
+    "actual": "76",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1982,
+    "field": "bpm",
+    "value": -1.8,
+    "actual": "-1.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1982,
+    "field": "vorp",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1982,
+    "field": "age",
+    "value": 32,
+    "actual": "32",
+    "status": "matches source"
+  }
+]

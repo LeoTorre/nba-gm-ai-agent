@@ -1,0 +1,27 @@
+{
+  "model_id": "gemini-2.5-flash",
+  "project_id": "gen-lang-client-0321510118",
+  "project_name": "Default Gemini Project",
+  "billing_tier": "Free",
+  "paid_billing_configured": false,
+  "standard_input_price_usd_per_million": 0,
+  "standard_output_price_usd_per_million": 0,
+  "source": "user_ai_studio_billing_screenshots",
+  "verified_utc": "2026-11-24T18:04:55.996634+00:00",
+  "pricing_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash#pricing",
+  "evidence_files": [
+    {
+      "file": "C:\\Users\\user\\Pictures\\Screenshots\\Screenshot 2026-11-24 185750.png",
+      "sha256": "2ecbcd51a9c5b4a91cfd9fca0bf4ceadd36b6a40745828fd9f49bb95cf35fdde"
+    },
+    {
+      "file": "C:\\Users\\user\\Pictures\\Screenshots\\Screenshot 2026-11-24 185807.png",
+      "sha256": "aa643b190e45b62d985cbaa8ee5253e3bdecf17075ca843400757ce8551dce32"
+    }
+  ],
+  "key_project_binding": "Screenshots supplied by the user in response to the key-associated project question; screenshot shows one key. No key value or fingerprint recorded.",
+  "quota_note": "The cropped quota image does not identify the standard text model. Remaining generation quota is unknown; any quota failure stops/defer, with no paid fallback.",
+  "pricing_checked_utc": "2026-11-25T16:55:53.826710+00:00",
+  "account_evidence_copied_from": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\NBA_GM_CODEX_HANDOFF\\nba_gm_opencode\\gemini_experiment\\billing_evidence.json",
+  "note": "Account verification timestamp preserved from actual user screenshots, not refreshed by copying. Model pricing separately verified; list membership is not proof of quota."
+}

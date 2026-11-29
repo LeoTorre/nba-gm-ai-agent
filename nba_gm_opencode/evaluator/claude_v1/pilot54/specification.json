@@ -1,0 +1,28 @@
+{
+  "experimental_version": "CLAUDE-V1-PILOT54",
+  "created_utc": "2026-11-26T19:15:42.402556+00:00",
+  "planned_decisions": 54,
+  "design": "Frozen Codex pilot cells (3 proposals x 3 personalities x 3 pressures x 2 repetitions), same public bytes",
+  "order": "Frozen execution_order (seed 2026112401), one session at a time",
+  "transport": "Researcher opens each folder as a new Claude Code desktop session and pastes START_PROMPT",
+  "expected_settings": {
+    "model_id": "claude-opus-5-5",
+    "effort": "high",
+    "permission_mode": "auto"
+  },
+  "start_prompt": "Evaluate this one local proposal. Follow CLAUDE.md, PROFILE.md, RUN.json, TOOLS.md and output_schema.json. Use only local proposal.json and player_history.csv. Apply only the personality and owner_message in RUN.json, without changing the team objective or facts. Use the supplied numerical helper. Save decision.json and return exactly its JSON, including observed evidence, calculations, uncertainties and a brief personality explanation. Do not inspect outside this folder or use other chats/web.",
+  "eligibility": "valid decision + zero isolation flags + settings match + recorded tool-record review",
+  "missing": "Failed/missing/ineligible runs are kept and never coded REJECT; no outcome-based exclusion",
+  "not_pooled_with": "Codex pilot (runs/), Claude practice and transport tests",
+  "protocol_deviations_from_frozen_pilot": [
+    "Provider/harness: Anthropic model in Claude Code desktop instead of OpenAI model in Codex app.",
+    "Transport: researcher opens the prepared folder as a new Claude Code session (manual route) instead of the Codex bootstrap-copy prompt.",
+    "Start prompt: frozen manual-fallback wording from PERSONALITY_PILOT.md with AGENTS.md replaced by CLAUDE.md.",
+    "Instruction file renamed AGENTS.md -> CLAUDE.md with identical bytes; Claude Code loads it into context automatically.",
+    "TOOLS.md: Codex bundled Python path replaced by the local Python used to prepare the folder; all other bytes identical.",
+    "Added .claude/settings.json permission denials (web, subagents, skills, browser/computer/connector tools).",
+    "Harness system prompt and tool set are Claude Code's own; desktop app may add account/app context (e.g. user e-mail, UI tools).",
+    "Model ID, Claude Code version, effort, permission mode and token usage are read from the local transcript; temperature/seed not exposed."
+  ],
+  "source_code_sha256": "951dd24aa604a5c720669040d0d8c4d537c854832e2953eb93c65fcbb1ce5323"
+}

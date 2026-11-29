@@ -1,0 +1,72 @@
+[
+  {
+    "expression": "sum([0.3,4.7,2.3])",
+    "value": 7.3,
+    "recomputed": 7.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.2,0.6,-0.7])",
+    "value": 0.1,
+    "recomputed": 0.10000000000000003,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.7,2.3])-sum([0.6,-0.7])",
+    "value": 7.1,
+    "recomputed": 7.1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(4.7+2.3)/(1507+1261)*48",
+    "value": 0.1214,
+    "recomputed": 0.12138728323699421,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(0.6+-0.7)/(1930+368)*48",
+    "value": -0.0021,
+    "recomputed": -0.002088772845953002,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(0.4*1507+-2.1*1261)/(1507+1261)",
+    "value": -0.7389,
+    "recomputed": -0.7389089595375722,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(-4.1*1930+-5.9*368)/(1930+368)",
+    "value": -4.3883,
+    "recomputed": -4.3882506527415135,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([0,0.9,0])-sum([-0.2,-1,-0.3])",
+    "value": 2.4,
+    "recomputed": 2.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([80,63])-sum([76,19])",
+    "value": 48,
+    "recomputed": 48,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2.3-(-0.7)",
+    "value": 3.0,
+    "recomputed": 3.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0.574,0.616])-mean([0.55,0.471])",
+    "value": 0.0845,
+    "recomputed": 0.08450000000000002,
+    "status": "matches arithmetic"
+  }
+]

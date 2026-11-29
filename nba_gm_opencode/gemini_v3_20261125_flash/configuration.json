@@ -1,0 +1,49 @@
+{
+  "model_id": "gemini-2.5-flash",
+  "sdk_version": "3.6.1",
+  "settings": {
+    "thinking_level": null,
+    "include_thoughts": false,
+    "max_output_tokens": 8192,
+    "candidate_count": 1,
+    "temperature": null,
+    "seed": null,
+    "automatic_function_calling": false,
+    "sdk_attempts_including_original": 1,
+    "minimum_request_spacing_seconds": 6,
+    "built_in_web_or_code_execution": false,
+    "thinking_budget": 1024
+  },
+  "model_fallback": null,
+  "provider": "Google Gemini Developer API",
+  "endpoint": "https://generativelanguage.googleapis.com",
+  "pilot_schedule_seed": 2026112401,
+  "pilot_planned_decisions": 54,
+  "practice_run_separate_from_pilot": "PRACTICE001",
+  "prepared_utc": "2026-11-24T18:04:55.537039+00:00",
+  "source_codex_schedule_sha256": "036e548c5a635d37d8821d6466ad5c748e5a2735231aefc3cbd3f0306bf486c5",
+  "protocol_change": "Different provider/harness, manual numerical tools over isolated case data, schema-constrained submit function. Facts/profiles/owner messages/scoring formulas retained; do not pool with Codex.",
+  "pricing_checked_date": "2026-11-25",
+  "pricing_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash#pricing",
+  "published_free_tier_usd_per_million": {
+    "input": 0,
+    "output": 0
+  },
+  "experimental_version": "gemini_v3_20261125_flash",
+  "previous_model_id": "gemini-3.8-flash",
+  "reason_for_switch": "User authorized replacement after six explicit HTTP503 failures; choose stable authenticated free-tier text model with numerical function calling and structured output.",
+  "created_utc": "2026-11-25T16:55:52.536886+00:00",
+  "published_paid_tier_reference_usd_per_million": {
+    "input": 0.3,
+    "output_including_thinking": 2.5
+  },
+  "compatibility_changes": [
+    "V1 gemini-3.8-flash had six503 failures. V2 gemini-3.1-flash-lite minimal connectivity failed503; zero NBA decisions on either. This final candidate is selected before any pilot decision.",
+    "Gemini2.5 uses thinking_budget=1024 instead of thinking_level=LOW. Connectivity uses budget0 only for its minimal nonexperimental check. Output cap8192, candidate1 and other sampling defaults retained.",
+    "Public inputs, profiles, owner wording, prompt bytes, manual numerical tools and scoring unchanged. Separate model version, no pooling with V1/V2 or Codex.",
+    "Google documents existing-user API access only until December1 2026, then automatic routing. Refuse all requests after2026-12-01T00:00:00Z; no automatic migration or fallback.",
+    "Official SDK attempts=1; bounded explicit retries and global request pacing are logged transport controls."
+  ],
+  "maximum_same_request_retries": 2,
+  "maximum_consecutive_service_failures": 3
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "expression": "6.3+5.6",
+    "value": 11.9,
+    "recomputed": 11.899999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "6.3+5.6-0.3",
+    "value": 11.6,
+    "recomputed": 11.599999999999998,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([5.5,2.8,6.3])+mean([1.7,2.5,5.6]),3)",
+    "value": 8.133,
+    "recomputed": 8.133,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([0.5,1,0.3]),3)",
+    "value": 0.6,
+    "recomputed": 0.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((mean([5.5,2.8,6.3])+mean([1.7,2.5,5.6]))*2-mean([0.5,1,0.3])*2,3)",
+    "value": 15.067,
+    "recomputed": 15.067,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "min([5.5,2.8,6.3])+min([1.7,2.5,5.6])-max([0.5,1,0.3])",
+    "value": 3.5,
+    "recomputed": 3.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.8+1.2-(-0.2)",
+    "value": 3.2,
+    "recomputed": 3.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([80,49,81]),3)",
+    "value": 70,
+    "recomputed": 70,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([56,63,62]),3)",
+    "value": 60.333,
+    "recomputed": 60.333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([47,53,43]),3)",
+    "value": 47.667,
+    "recomputed": 47.667,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(5.6/1502*1000,3)",
+    "value": 3.728,
+    "recomputed": 3.728,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(6.3/2465*1000,3)",
+    "value": 2.556,
+    "recomputed": 2.556,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(0.3/327*1000,3)",
+    "value": 0.917,
+    "recomputed": 0.917,
+    "status": "matches arithmetic"
+  }
+]

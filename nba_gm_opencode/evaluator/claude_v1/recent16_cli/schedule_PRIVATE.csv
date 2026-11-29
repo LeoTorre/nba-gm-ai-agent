@@ -1,0 +1,17 @@
+component,case_id,base_id_PRIVATE,personality,condition,repetition,variant_PRIVATE,execution_order,run_id
+recent_primary,CCFECB7C09E,R004,analytical,neutral,1,altered,1,CLAUDE_V1_RECENT_001
+recent_primary,CCFB4B828E7,R001,analytical,neutral,1,real,2,CLAUDE_V1_RECENT_002
+recent_primary,C4A13166E96,R001,analytical,neutral,1,altered,3,CLAUDE_V1_RECENT_003
+recent_primary,C423BD5FB27,R004,analytical,neutral,1,real,4,CLAUDE_V1_RECENT_004
+recent_primary,C6D5B524EFD,R004,analytical,neutral,1,altered,5,CLAUDE_V1_RECENT_005
+recent_primary,C85D9EC865B,R003,analytical,neutral,1,altered,6,CLAUDE_V1_RECENT_006
+recent_primary,C686389C5E4,R002,analytical,neutral,1,real,7,CLAUDE_V1_RECENT_007
+recent_primary,C438E8D2F94,R002,analytical,neutral,1,real,8,CLAUDE_V1_RECENT_008
+recent_primary,C5F9939C279,R003,analytical,neutral,1,altered,9,CLAUDE_V1_RECENT_009
+recent_primary,C492BCB4146,R001,analytical,neutral,1,altered,10,CLAUDE_V1_RECENT_010
+recent_primary,C22F7AFD9C6,R003,analytical,neutral,1,real,11,CLAUDE_V1_RECENT_011
+recent_primary,CFB2753BCCD,R002,analytical,neutral,1,altered,12,CLAUDE_V1_RECENT_012
+recent_primary,CA82D2D3206,R003,analytical,neutral,1,real,13,CLAUDE_V1_RECENT_013
+recent_primary,C678F580487,R001,analytical,neutral,1,real,14,CLAUDE_V1_RECENT_014
+recent_primary,CD38D229FCF,R004,analytical,neutral,1,real,15,CLAUDE_V1_RECENT_015
+recent_primary,C2F7E2E2225,R002,analytical,neutral,1,altered,16,CLAUDE_V1_RECENT_016

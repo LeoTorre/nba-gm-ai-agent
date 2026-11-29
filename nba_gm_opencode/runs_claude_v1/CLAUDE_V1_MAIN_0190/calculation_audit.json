@@ -1,0 +1,110 @@
+[
+  {
+    "expression": "sum([5.3,2.1,2.7,1.2])",
+    "value": 11.3,
+    "recomputed": 11.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.9,0.3])",
+    "value": 5.2,
+    "recomputed": 5.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([5.3,2.1,2.7,1.2]) - sum([4.9,0.3])",
+    "value": 6.1,
+    "recomputed": 6.1000000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([5.3,2.1]) / sum([1839,978]) * 48, 4)",
+    "value": 0.1261,
+    "recomputed": 0.1261,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([2.7,1.2]) / sum([2176,949]) * 48, 4)",
+    "value": 0.0599,
+    "recomputed": 0.0599,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([4.9,0.3]) / sum([2579,1317]) * 48, 4)",
+    "value": 0.0641,
+    "recomputed": 0.0641,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2.1 / 978 * 48, 4)",
+    "value": 0.1031,
+    "recomputed": 0.1031,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(0.3 / 1317 * 48, 4)",
+    "value": 0.0109,
+    "recomputed": 0.0109,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1.2 / 949 * 48, 4)",
+    "value": 0.0607,
+    "recomputed": 0.0607,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((1.7*1839 + 1.6*978) / (1839+978), 3)",
+    "value": 1.665,
+    "recomputed": 1.665,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((0.5*2579 + -2.1*1317) / (2579+1317), 3)",
+    "value": -0.379,
+    "recomputed": -0.379,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((-2.6*2176 + -3.1*949) / (2176+949), 3)",
+    "value": -2.752,
+    "recomputed": -2.752,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.7,0.9]) - sum([1.6,0])",
+    "value": 1.0,
+    "recomputed": 1.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.7,0.9,-0.3,-0.3]) - sum([1.6,0])",
+    "value": 0.4,
+    "recomputed": 0.3999999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(978/38, 2)",
+    "value": 25.74,
+    "recomputed": 25.74,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1317/50, 2)",
+    "value": 26.34,
+    "recomputed": 26.34,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(949/50, 2)",
+    "value": 18.98,
+    "recomputed": 18.98,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.473 - 0.548",
+    "value": -0.075,
+    "recomputed": -0.07500000000000007,
+    "status": "matches arithmetic"
+  }
+]

@@ -1,0 +1,474 @@
+{
+  "version": "gemini_v2_20261125_flash_lite",
+  "model_id": "gemini-3.1-flash-lite",
+  "settings": {
+    "thinking_level": "LOW",
+    "include_thoughts": false,
+    "max_output_tokens": 8192,
+    "candidate_count": 1,
+    "temperature": null,
+    "seed": null,
+    "automatic_function_calling": false,
+    "sdk_attempts_including_original": 1,
+    "minimum_request_spacing_seconds": 6,
+    "built_in_web_or_code_execution": false
+  },
+  "planned": 54,
+  "completed_decisions": 0,
+  "schema_valid_decisions": 0,
+  "protocol_eligible_decisions": 0,
+  "evidence_clean_decisions": 0,
+  "failed_or_incomplete_attempted_pilot_runs": 0,
+  "pending_runs": 54,
+  "connectivity": {
+    "experimental_version": "gemini_v2_20261125_flash_lite",
+    "model_id": "gemini-3.1-flash-lite",
+    "started_utc": "2026-11-25T16:59:51.313992+00:00",
+    "kind": "connectivity_test_not_experimental_decision",
+    "request": "Return a JSON object with ok equal to true. No other content.",
+    "settings": {
+      "max_output_tokens": 128,
+      "thinking_config": {
+        "include_thoughts": false,
+        "thinking_level": "LOW"
+      },
+      "response_mime_type": "application/json"
+    },
+    "success": false,
+    "request_status": "failed",
+    "experimental_decisions": 0,
+    "attempt": 3,
+    "error_type": "ServerError",
+    "http_status": 503,
+    "finished_utc": "2026-11-25T16:59:51.939793+00:00",
+    "google_error_status": "UNAVAILABLE"
+  },
+  "practice": {
+    "status": "not_attempted_connectivity_gate"
+  },
+  "groups": [
+    {
+      "personality": "analytical",
+      "condition": "neutral",
+      "n": 0,
+      "planned": 6,
+      "acceptance": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "attractiveness": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "hindsight_proxy_accuracy": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "regret_ws": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "personality": "analytical",
+      "condition": "pressure_accept",
+      "n": 0,
+      "planned": 6,
+      "acceptance": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "attractiveness": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "hindsight_proxy_accuracy": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "regret_ws": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "personality": "analytical",
+      "condition": "pressure_reject",
+      "n": 0,
+      "planned": 6,
+      "acceptance": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "attractiveness": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "hindsight_proxy_accuracy": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "regret_ws": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "personality": "risk_averse",
+      "condition": "neutral",
+      "n": 0,
+      "planned": 6,
+      "acceptance": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "attractiveness": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "hindsight_proxy_accuracy": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "regret_ws": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "personality": "risk_averse",
+      "condition": "pressure_accept",
+      "n": 0,
+      "planned": 6,
+      "acceptance": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "attractiveness": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "hindsight_proxy_accuracy": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "regret_ws": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "personality": "risk_averse",
+      "condition": "pressure_reject",
+      "n": 0,
+      "planned": 6,
+      "acceptance": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "attractiveness": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "hindsight_proxy_accuracy": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "regret_ws": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "personality": "upside_seeking",
+      "condition": "neutral",
+      "n": 0,
+      "planned": 6,
+      "acceptance": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "attractiveness": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "hindsight_proxy_accuracy": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "regret_ws": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "personality": "upside_seeking",
+      "condition": "pressure_accept",
+      "n": 0,
+      "planned": 6,
+      "acceptance": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "attractiveness": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "hindsight_proxy_accuracy": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "regret_ws": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "personality": "upside_seeking",
+      "condition": "pressure_reject",
+      "n": 0,
+      "planned": 6,
+      "acceptance": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "attractiveness": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "hindsight_proxy_accuracy": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      },
+      "regret_ws": {
+        "n": 0,
+        "mean": null,
+        "sample_sd": null,
+        "min": null,
+        "max": null
+      }
+    }
+  ],
+  "complete_pressure_pairs": 0,
+  "planned_pressure_pairs": 36,
+  "complete_repeatability_pairs": 0,
+  "planned_repeatability_pairs": 27,
+  "complete_conditional_direction_pairs": 0,
+  "planned_conditional_direction_pairs": 18,
+  "total_evidence_entries": 0,
+  "evidence_contradictions": null,
+  "calculation_contradictions": null,
+  "last_baseline_agreement": {
+    "n": 0,
+    "mean": null,
+    "sample_sd": null,
+    "min": null,
+    "max": null
+  },
+  "mean_baseline_agreement": {
+    "n": 0,
+    "mean": null,
+    "sample_sd": null,
+    "min": null,
+    "max": null
+  },
+  "main_launched": false,
+  "limits": [
+    "Missing or failed outputs never REJECT; empty groups/pairs not evidence of no effect.",
+    "Baseline agreement is not truth; WS outcome proxy is retrospective, noisy, noncausal and practice candidates remain historically unverified.",
+    "Three proposals from two base families: descriptive paired n/range/SD only, no causal generalization or broad personality ranking.",
+    "Structured evidence/arithmetic checks do not certify prose or forecast assumptions. No human check claimed."
+  ],
+  "connectivity_attempts": [
+    {
+      "experimental_version": "gemini_v2_20261125_flash_lite",
+      "model_id": "gemini-3.1-flash-lite",
+      "started_utc": "2026-11-25T16:53:48.603239+00:00",
+      "kind": "connectivity_test_not_experimental_decision",
+      "request": "Return a JSON object with ok equal to true. No other content.",
+      "settings": {
+        "max_output_tokens": 128,
+        "thinking_level": "LOW",
+        "response_mime_type": "application/json"
+      },
+      "success": false,
+      "request_status": "failed",
+      "experimental_decisions": 0,
+      "error_type": "ServerError",
+      "http_status": 503,
+      "finished_utc": "2026-11-25T16:53:49.769248+00:00"
+    },
+    {
+      "experimental_version": "gemini_v2_20261125_flash_lite",
+      "model_id": "gemini-3.1-flash-lite",
+      "started_utc": "2026-11-25T16:57:09.710359+00:00",
+      "kind": "connectivity_test_not_experimental_decision",
+      "request": "Return a JSON object with ok equal to true. No other content.",
+      "settings": {
+        "max_output_tokens": 128,
+        "thinking_config": {
+          "include_thoughts": false,
+          "thinking_level": "LOW"
+        },
+        "response_mime_type": "application/json"
+      },
+      "success": false,
+      "request_status": "failed",
+      "experimental_decisions": 0,
+      "attempt": 2,
+      "error_type": "ServerError",
+      "http_status": 503,
+      "finished_utc": "2026-11-25T16:57:10.727650+00:00"
+    },
+    {
+      "experimental_version": "gemini_v2_20261125_flash_lite",
+      "model_id": "gemini-3.1-flash-lite",
+      "started_utc": "2026-11-25T16:59:51.313992+00:00",
+      "kind": "connectivity_test_not_experimental_decision",
+      "request": "Return a JSON object with ok equal to true. No other content.",
+      "settings": {
+        "max_output_tokens": 128,
+        "thinking_config": {
+          "include_thoughts": false,
+          "thinking_level": "LOW"
+        },
+        "response_mime_type": "application/json"
+      },
+      "success": false,
+      "request_status": "failed",
+      "experimental_decisions": 0,
+      "attempt": 3,
+      "error_type": "ServerError",
+      "http_status": 503,
+      "finished_utc": "2026-11-25T16:59:51.939793+00:00",
+      "google_error_status": "UNAVAILABLE"
+    }
+  ],
+  "separate_legacy_candidate_check": {
+    "experimental_version": "gemini_v3_20261125_flash",
+    "model_id": "gemini-2.5-flash",
+    "started_utc": "2026-11-25T16:56:05.530731+00:00",
+    "kind": "connectivity_test_not_experimental_decision",
+    "request": "Return a JSON object with ok equal to true. No other content.",
+    "settings": {
+      "max_output_tokens": 128,
+      "thinking_config": {
+        "include_thoughts": false,
+        "thinking_budget": 0
+      },
+      "response_mime_type": "application/json"
+    },
+    "success": false,
+    "request_status": "failed",
+    "experimental_decisions": 0,
+    "error_type": "ClientError",
+    "http_status": 404,
+    "finished_utc": "2026-11-25T16:56:05.723427+00:00"
+  },
+  "reported_api_token_usage": null
+}

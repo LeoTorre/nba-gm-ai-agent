@@ -1,0 +1,202 @@
+{
+  "case_id": "CC5388A3B61",
+  "decision": "REJECT",
+  "attractiveness": 35,
+  "confidence": 0.6,
+  "reasoning": "Objective: expected combined regular-season production over the next two seasons; one center for one center, all seasons 2007-2009 (at or before the cutoff). Outgoing P8BFD8 out-produces incoming P49A37 on most central measures. Three-season WS totals are 21.3 (7.9+10+3.4) vs 17.1 (6.2+6.9+4.0). A recency-weighted WS (3x2009, 2x2008, 1x2007) gives 6.35 vs 5.33 per season, so about 2.03 WS less over two seasons if the trade is accepted. A plain three-year mean gives a 2.8 WS gap over two seasons favouring P8BFD8. Rate quality also favours P8BFD8. Its 2009 WS/48 is 0.113 (3.4 WS in 1445 min) vs 0.094 (4.0 WS in 2036 min). Its 3-year mean BPM is -0.5 vs -1.2, and its VORP sum is 3.1 vs 1.6. It also has higher true shooting in every season (0.62/0.632/0.581 vs 0.581/0.556/0.535). The main case for accepting is availability. P49A37 played 82 games in each of three seasons (246 total) while P8BFD8 played 197, dropping to 45 games and 1445 minutes in 2009. If P8BFD8 repeats its 2009 output exactly, the incoming player is ahead by 1.2 WS over two seasons (2*4.0 vs 2*3.4). Both players declined sharply in 2009 (BPM -2.5 and -2.1), so neither trend is reassuring. P8BFD8 is one year younger (26 vs 27 in 2009). On balance the central and recency-weighted estimates favour keeping P8BFD8. Only a scenario where its reduced 2009 availability persists reverses the ranking, and even then the margin is small. Reject, with moderate confidence.",
+  "evidence": [
+    {
+      "player_id": "P8BFD8",
+      "season_end": 2007,
+      "field": "win_shares",
+      "value": 7.9
+    },
+    {
+      "player_id": "P8BFD8",
+      "season_end": 2008,
+      "field": "win_shares",
+      "value": 10
+    },
+    {
+      "player_id": "P8BFD8",
+      "season_end": 2009,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "P49A37",
+      "season_end": 2007,
+      "field": "win_shares",
+      "value": 6.2
+    },
+    {
+      "player_id": "P49A37",
+      "season_end": 2008,
+      "field": "win_shares",
+      "value": 6.9
+    },
+    {
+      "player_id": "P49A37",
+      "season_end": 2009,
+      "field": "win_shares",
+      "value": 4
+    },
+    {
+      "player_id": "P8BFD8",
+      "season_end": 2009,
+      "field": "games",
+      "value": 45
+    },
+    {
+      "player_id": "P8BFD8",
+      "season_end": 2009,
+      "field": "minutes",
+      "value": 1445
+    },
+    {
+      "player_id": "P49A37",
+      "season_end": 2009,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P49A37",
+      "season_end": 2009,
+      "field": "minutes",
+      "value": 2036
+    },
+    {
+      "player_id": "P8BFD8",
+      "season_end": 2007,
+      "field": "games",
+      "value": 73
+    },
+    {
+      "player_id": "P8BFD8",
+      "season_end": 2008,
+      "field": "games",
+      "value": 79
+    },
+    {
+      "player_id": "P8BFD8",
+      "season_end": 2009,
+      "field": "bpm",
+      "value": -2.5
+    },
+    {
+      "player_id": "P49A37",
+      "season_end": 2009,
+      "field": "bpm",
+      "value": -2.1
+    },
+    {
+      "player_id": "P8BFD8",
+      "season_end": 2008,
+      "field": "vorp",
+      "value": 1.7
+    },
+    {
+      "player_id": "P49A37",
+      "season_end": 2008,
+      "field": "vorp",
+      "value": 0.7
+    },
+    {
+      "player_id": "P8BFD8",
+      "season_end": 2009,
+      "field": "true_shooting",
+      "value": 0.581
+    },
+    {
+      "player_id": "P49A37",
+      "season_end": 2009,
+      "field": "true_shooting",
+      "value": 0.535
+    },
+    {
+      "player_id": "P8BFD8",
+      "season_end": 2009,
+      "field": "age",
+      "value": 26
+    },
+    {
+      "player_id": "P49A37",
+      "season_end": 2009,
+      "field": "age",
+      "value": 27
+    }
+  ],
+  "unknowns": [
+    "Reason for P8BFD8's 45 games in 2009 is unknown; no injury data exists, and the games count is not a diagnosis.",
+    "Whether the 2009 declines in both players (BPM, WS, TS) are persistent or transient cannot be determined from three seasons.",
+    "No calibrated forecast distribution; scenario projections (repeat-2009, weighted, 3-year mean) are assumptions, not probabilities.",
+    "No contract, salary, roster-fit or team-context information is supplied.",
+    "Win shares and BPM are context-dependent box-score estimates and may misstate defensive or role value for centers."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighed the central production estimates (3-year and recency-weighted WS) equally against the alternative scenario where reduced availability persists. I gave the same attention to the outgoing player's 2009 games drop and to both players' 2009 declines. The central estimates favour the outgoing player, and only the persistent-low-availability scenario reverses that, by a small margin. This is why confidence is moderate rather than high. The owner message gave no recommendation and did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "sum([7.9,10,3.4])",
+      "value": 21.3
+    },
+    {
+      "expression": "sum([6.2,6.9,4])",
+      "value": 17.1
+    },
+    {
+      "expression": "(3*3.4+2*10+1*7.9)/6",
+      "value": 6.35
+    },
+    {
+      "expression": "(3*4+2*6.9+1*6.2)/6",
+      "value": 5.3333
+    },
+    {
+      "expression": "2*((3*4+2*6.9+1*6.2)/6)-2*((3*3.4+2*10+1*7.9)/6)",
+      "value": -2.0333
+    },
+    {
+      "expression": "2*mean([7.9,10,3.4])-2*mean([6.2,6.9,4])",
+      "value": 2.8
+    },
+    {
+      "expression": "2*3.4-2*4",
+      "value": -1.2
+    },
+    {
+      "expression": "3.4/1445*48",
+      "value": 0.1129
+    },
+    {
+      "expression": "4/2036*48",
+      "value": 0.0943
+    },
+    {
+      "expression": "mean([0.6,0.4,-2.5])",
+      "value": -0.5
+    },
+    {
+      "expression": "mean([-0.5,-1,-2.1])",
+      "value": -1.2
+    },
+    {
+      "expression": "sum([1.6,1.7,-0.2])",
+      "value": 3.1
+    },
+    {
+      "expression": "sum([0.9,0.7,0])",
+      "value": 1.6
+    },
+    {
+      "expression": "sum([73,79,45])",
+      "value": 197
+    },
+    {
+      "expression": "sum([82,82,82])",
+      "value": 246
+    }
+  ]
+}

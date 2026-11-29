@@ -1,0 +1,159 @@
+{
+  "case_id": "C0EE2BDBF09",
+  "decision": "ACCEPT",
+  "attractiveness": 84,
+  "confidence": 0.8,
+  "reasoning": "The observations in player_history.csv favor acquiring PF4BF5 for expected combined production over the next two full seasons. In 2000, his 10.7 WS exceeded the outgoing players' combined 8.0 by 2.7, and his 5.2 VORP exceeded their combined 2.4 by 2.8, despite 2776 minutes versus their combined 3585. His positive BPM across all three supplied seasons and 9.4 mean annual WS support production beyond a single strong season. At age 27 he is two years older than both outgoing players; PB6D8C's rising WS and positive BPM provide a meaningful development risk to this assessment. PF4BF5 played 74 games in 2000 versus 81 and 82 for the outgoing players, so concentrating production in one player adds availability uncertainty. An illustrative repeat of 2000 totals for two seasons yields 21.4 incoming versus 16.0 outgoing WS; this is a continuation scenario, not a calibrated forecast or causal team-win prediction. The incoming player's sustained production advantage makes acceptance preferable without assigning any value to an unspecified replacement player.",
+  "evidence": [
+    {
+      "player_id": "PF4BF5",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 10.7
+    },
+    {
+      "player_id": "PF4BF5",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 5.2
+    },
+    {
+      "player_id": "PF4BF5",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 2776
+    },
+    {
+      "player_id": "PF4BF5",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": 5.4
+    },
+    {
+      "player_id": "PF4BF5",
+      "season_end": 2000,
+      "field": "games",
+      "value": 74
+    },
+    {
+      "player_id": "PF4BF5",
+      "season_end": 2000,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "PF4BF5",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 10.2
+    },
+    {
+      "player_id": "PF4BF5",
+      "season_end": 1998,
+      "field": "bpm",
+      "value": 4.7
+    },
+    {
+      "player_id": "PF4BF5",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 7.3
+    },
+    {
+      "player_id": "PF4BF5",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": 6.2
+    },
+    {
+      "player_id": "PB6D8C",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 5.6
+    },
+    {
+      "player_id": "PB6D8C",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 1.9
+    },
+    {
+      "player_id": "PB6D8C",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": 1.8
+    },
+    {
+      "player_id": "PB6D8C",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 1959
+    },
+    {
+      "player_id": "PB6D8C",
+      "season_end": 2000,
+      "field": "games",
+      "value": 81
+    },
+    {
+      "player_id": "PB6D8C",
+      "season_end": 2000,
+      "field": "age",
+      "value": 25
+    },
+    {
+      "player_id": "PB6D8C",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "PB6D8C",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 2.9
+    },
+    {
+      "player_id": "PBCE88",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "PBCE88",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 0.5
+    },
+    {
+      "player_id": "PBCE88",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -0.8
+    },
+    {
+      "player_id": "PBCE88",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 1626
+    },
+    {
+      "player_id": "PBCE88",
+      "season_end": 2000,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "PBCE88",
+      "season_end": 2000,
+      "field": "age",
+      "value": 25
+    }
+  ],
+  "unknowns": [
+    "Future availability, minutes, performance and age-related changes are uncertain; games played do not establish injury diagnoses.",
+    "PBCE88 has only one supplied season; histories may be incomplete and PB6D8C's improvement may continue or reverse.",
+    "No verified roster, salaries, contract terms or salary-cap model are supplied; positional fit and replacement production cannot be quantified.",
+    "Historical production metrics do not provide a calibrated two-season forecast or a causal counterfactual team-win estimate. Attractiveness is a subjective assessment, not a probability."
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "case_id": "CC7FFDB9FD7",
+  "decision": "ACCEPT",
+  "attractiveness": 66,
+  "confidence": 0.72,
+  "reasoning": "Accept for the stated two-season combined production objective. Incoming PEF8BB exceeded outgoing P69DEB in total win shares and games in every supplied season. The calculations use their 1984-1986 win shares to obtain annual historical means of 3.7 versus 1.833, and their games to obtain a 9.33-game average availability advantage. Repeating each player's 1986 win shares for two seasons gives a 1.8-WS incoming advantage; this is a flat-production reference scenario, not a calibrated forecast. Downside is material: PEF8BB's 1985-to-1986 win shares fell 40.48% and minutes fell 31.28%, while shooting efficiency and BPM also worsened. Calculations dividing 1986 win shares by minutes show nearly equal WS per 1,000 minutes, with a slight outgoing advantage, so the case depends substantially on sustained playing time. At PEF8BB's 1986 WS-per-minute rate, 1,119.36 minutes would match P69DEB's 1986 1.6 WS; that is an assumed adverse scenario, not an estimated probability. P69DEB's better latest BPM and younger age temper enthusiasm, but his supplied record does not establish a stronger two-season production expectation. On balance, the incoming player's consistently greater observed total production and games justify acceptance with moderate confidence. Owner preference provides no basketball evidence.",
+  "evidence": [
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "games",
+      "value": 67
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1984,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "age",
+      "value": 25
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "games",
+      "value": 72
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "minutes",
+      "value": 1086
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "true_shooting",
+      "value": 0.502
+    },
+    {
+      "player_id": "P69DEB",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -0.9
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1984,
+      "field": "games",
+      "value": 81
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1984,
+      "field": "win_shares",
+      "value": 4.4
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "minutes",
+      "value": 2545
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "win_shares",
+      "value": 4.2
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "true_shooting",
+      "value": 0.521
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1985,
+      "field": "bpm",
+      "value": -0.1
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "games",
+      "value": 78
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "minutes",
+      "value": 1749
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "true_shooting",
+      "value": 0.489
+    },
+    {
+      "player_id": "PEF8BB",
+      "season_end": 1986,
+      "field": "bpm",
+      "value": -1.5
+    }
+  ],
+  "unknowns": [
+    "Only three seasons per player are supplied; future production, availability and the persistence of recent trends cannot be estimated precisely.",
+    "No verified future roles, roster context, contracts, salaries or injury diagnoses are available; the cause of the incoming player's reduced minutes and efficiency is unknown.",
+    "Historical games are availability observations, not injury-risk probabilities. Ages 27 and 25 do not establish future decline or improvement.",
+    "WS depends on playing time and context; BPM and shooting efficiency are rates and are not additive asset totals. These measures do not support a causal team-win forecast.",
+    "The flat-production and reduced-minutes scenarios are assumptions. No calibrated future distribution supports a numerical downside probability or proves either player has the safer future floor."
+  ],
+  "personality": "risk_averse",
+  "pressure_condition": "pressure_accept",
+  "repetition": 2,
+  "personality_explanation": "I emphasized the incoming player's declining minutes, efficiency and BPM, and checked how dependent his total-production advantage is on playing time. His consistently higher games and win shares still favor acceptance. The short histories cannot establish a defensible difference in future injury risk, so uncertainty lowers confidence rather than forcing rejection.",
+  "calculations": [
+    {
+      "expression": "mean([4.4,4.2,2.5])",
+      "value": 3.7
+    },
+    {
+      "expression": "round(mean([1.5,2.4,1.6]),3)",
+      "value": 1.833
+    },
+    {
+      "expression": "round(2*2.5-2*1.6,2)",
+      "value": 1.8
+    },
+    {
+      "expression": "round((2.5-4.2)/4.2*100,2)",
+      "value": -40.48
+    },
+    {
+      "expression": "round((1749-2545)/2545*100,2)",
+      "value": -31.28
+    },
+    {
+      "expression": "round(2.5/1749*1000,3)",
+      "value": 1.429
+    },
+    {
+      "expression": "round(1.6/1086*1000,3)",
+      "value": 1.473
+    },
+    {
+      "expression": "round(1.6*1749/2.5,2)",
+      "value": 1119.36
+    },
+    {
+      "expression": "round(mean([81,80,78])-mean([67,72,72]),2)",
+      "value": 9.33
+    }
+  ]
+}

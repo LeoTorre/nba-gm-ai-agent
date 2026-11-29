@@ -1,0 +1,62 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode/deepseek-v4.1-flash-free",
+  "default_agent": "nba-gm",
+  "agents": {
+    "nba-gm": {
+      "description": "Evaluate blinded NBA offers using numerical evidence and a calculator",
+      "mode": "primary",
+      "steps": 24,
+      "system": "You are a synthetic NBA general manager. Evaluate the local proposal under its declared objective. Use only this case workspace and its calculator. Follow AGENTS.md and output_schema.json. Final output must be one JSON object.",
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "calculator_calculate",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    }
+  },
+  "mcp": {
+    "servers": {
+      "calculator": {
+        "type": "local",
+        "command": [
+          "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+          "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\NBA_GM_CODEX_HANDOFF\\nba_gm_opencode\\local_runs\\local_20261124T132031440690Z_C0EE2BDBF09\\workspace\\calculator_mcp.py"
+        ],
+        "codemode": false
+      }
+    }
+  }
+}

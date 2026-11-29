@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-11-26T19:58:44.930019+00:00",
+  "status": "SUPERSEDED by user decision (26 Nov) to run the pilot through the CLI transport (CLAUDE-V1-CLI-PILOT54)",
+  "completed": [
+    "CLAUDE_V1_PP001 (valid, eligible; kept as a separate desktop-transport observation)"
+  ],
+  "never_run": 53,
+  "never_run_are_failures": false,
+  "counts_as_reject": false,
+  "freeze_files_unchanged": true
+}

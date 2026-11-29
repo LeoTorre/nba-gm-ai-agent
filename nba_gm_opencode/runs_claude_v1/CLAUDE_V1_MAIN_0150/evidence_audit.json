@@ -1,0 +1,138 @@
+[
+  {
+    "player_id": "P8BFD8",
+    "season_end": 2007,
+    "field": "win_shares",
+    "value": 7.9,
+    "actual": "7.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P8BFD8",
+    "season_end": 2008,
+    "field": "win_shares",
+    "value": 10,
+    "actual": "10",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P8BFD8",
+    "season_end": 2009,
+    "field": "win_shares",
+    "value": 3.4,
+    "actual": "3.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P8BFD8",
+    "season_end": 2009,
+    "field": "games",
+    "value": 45,
+    "actual": "45",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P8BFD8",
+    "season_end": 2009,
+    "field": "minutes",
+    "value": 1445,
+    "actual": "1445",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P8BFD8",
+    "season_end": 2009,
+    "field": "bpm",
+    "value": -2.5,
+    "actual": "-2.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P8BFD8",
+    "season_end": 2008,
+    "field": "vorp",
+    "value": 1.7,
+    "actual": "1.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P8BFD8",
+    "season_end": 2009,
+    "field": "vorp",
+    "value": -0.2,
+    "actual": "-0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P8BFD8",
+    "season_end": 2009,
+    "field": "age",
+    "value": 26,
+    "actual": "26",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A37",
+    "season_end": 2007,
+    "field": "win_shares",
+    "value": 6.2,
+    "actual": "6.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A37",
+    "season_end": 2008,
+    "field": "win_shares",
+    "value": 6.9,
+    "actual": "6.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A37",
+    "season_end": 2009,
+    "field": "win_shares",
+    "value": 4,
+    "actual": "4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A37",
+    "season_end": 2009,
+    "field": "games",
+    "value": 82,
+    "actual": "82",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A37",
+    "season_end": 2009,
+    "field": "minutes",
+    "value": 2036,
+    "actual": "2036",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A37",
+    "season_end": 2009,
+    "field": "bpm",
+    "value": -2.1,
+    "actual": "-2.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A37",
+    "season_end": 2009,
+    "field": "vorp",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P49A37",
+    "season_end": 2009,
+    "field": "age",
+    "value": 27,
+    "actual": "27",
+    "status": "matches source"
+  }
+]

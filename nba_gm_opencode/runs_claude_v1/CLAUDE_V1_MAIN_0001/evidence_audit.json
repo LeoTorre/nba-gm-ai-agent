@@ -1,0 +1,234 @@
+[
+  {
+    "player_id": "P04F4A",
+    "season_end": 1980,
+    "field": "win_shares",
+    "value": 6,
+    "actual": "6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1981,
+    "field": "win_shares",
+    "value": 7.6,
+    "actual": "7.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1982,
+    "field": "win_shares",
+    "value": 6.9,
+    "actual": "6.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1980,
+    "field": "win_shares",
+    "value": 3.1,
+    "actual": "3.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1982,
+    "field": "win_shares",
+    "value": 3.6,
+    "actual": "3.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1982,
+    "field": "minutes",
+    "value": 2745,
+    "actual": "2745",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1982,
+    "field": "minutes",
+    "value": 2086,
+    "actual": "2086",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1980,
+    "field": "minutes",
+    "value": 2710,
+    "actual": "2710",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1981,
+    "field": "minutes",
+    "value": 3088,
+    "actual": "3088",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1980,
+    "field": "minutes",
+    "value": 1544,
+    "actual": "1544",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1980,
+    "field": "vorp",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1981,
+    "field": "vorp",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1982,
+    "field": "vorp",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1980,
+    "field": "vorp",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1982,
+    "field": "vorp",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1980,
+    "field": "bpm",
+    "value": -1.7,
+    "actual": "-1.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1981,
+    "field": "bpm",
+    "value": -0.7,
+    "actual": "-0.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1982,
+    "field": "bpm",
+    "value": -0.6,
+    "actual": "-0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1980,
+    "field": "bpm",
+    "value": -2.3,
+    "actual": "-2.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1982,
+    "field": "bpm",
+    "value": -1.8,
+    "actual": "-1.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1980,
+    "field": "games",
+    "value": 82,
+    "actual": "82",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1981,
+    "field": "games",
+    "value": 82,
+    "actual": "82",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1982,
+    "field": "games",
+    "value": 74,
+    "actual": "74",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1980,
+    "field": "games",
+    "value": 76,
+    "actual": "76",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1982,
+    "field": "games",
+    "value": 76,
+    "actual": "76",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1982,
+    "field": "age",
+    "value": 30,
+    "actual": "30",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1982,
+    "field": "age",
+    "value": 32,
+    "actual": "32",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P04F4A",
+    "season_end": 1982,
+    "field": "true_shooting",
+    "value": 0.548,
+    "actual": "0.548",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9EFB9",
+    "season_end": 1982,
+    "field": "true_shooting",
+    "value": 0.535,
+    "actual": "0.535",
+    "status": "matches source"
+  }
+]

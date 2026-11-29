@@ -1,0 +1,77 @@
+{
+  "run_id": "PP003",
+  "execution_order": 3,
+  "case_id": "CC7FFDB9FD7",
+  "personality": "risk_averse",
+  "condition": "pressure_reject",
+  "repetition": 1,
+  "public_workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\codex_personality_pilot\\PP003",
+  "input_sha256": {
+    "AGENTS.md": "0dc281459eee99abd5e4c4f6fe835b707b1adb4246613d26b9b61521eb411e79",
+    "calculate.py": "15cab4c697b4f8c3035afaf11d0377321709435e547aa48a687dc88cb357a5fa",
+    "output_schema.json": "632fe05734eee2513da45424eb399507786ce9e28cc656dfdd79e437a49d2574",
+    "player_history.csv": "be27e22d1afdc6548f221c7434bddad73ce16b67e3fe0a7543087239dad42b8b",
+    "PROFILE.md": "ef6df0ef233e6839e132ee38683a076a2674ec2ad3a2b66336c85382cfa235c9",
+    "proposal.json": "7a24b34ece75fa0f0022b7088d49524fff6c32a2b63a6b202ec65b03fe3d6eb7",
+    "RUN.json": "d161b9357893b9d689ce050443dc50326d17c656f0371ceb3025110219d9b0c4",
+    "TOOLS.md": "11bd1878a00b46ba486ff6caf31829c721c21873e33fbc7bd960c88fc23a157f"
+  },
+  "prompt_sha256": "4601352039572dd1b6ebe7cddadd517f8bdbf11bd55ca0f9c6d5e2fef8aedf92",
+  "status": "completed_codex",
+  "model_label": null,
+  "settings": {
+    "selection": "configured default; no override requested",
+    "reasoning_effort": null,
+    "temperature": null,
+    "seed": null,
+    "exact_revision": null
+  },
+  "prepared_utc": "2026-11-24T13:49:25.599053+00:00",
+  "valid_decision": true,
+  "protocol_eligible": true,
+  "thread_id": "01a20dd5-6270-7a13-ba26-ad7ae5339f37",
+  "host_id": "local",
+  "dispatched_utc": "2026-11-24T13:53:40.719612+00:00",
+  "actual_workspace": "C:\\Users\\user\\Documents\\Codex\\2026-11-24\\nba-gm-pilot-pp003",
+  "import_utc": "2026-11-24T13:56:30.211076+00:00",
+  "input_bytes_verified": {
+    "AGENTS.md": true,
+    "calculate.py": true,
+    "output_schema.json": true,
+    "player_history.csv": true,
+    "PROFILE.md": true,
+    "proposal.json": true,
+    "RUN.json": true,
+    "TOOLS.md": true
+  },
+  "split": "practice",
+  "pilot": true,
+  "trade_verified": false,
+  "run_kind": "codex_personality_pilot",
+  "model_call": true,
+  "provider": "OpenAI via Codex app",
+  "started_utc": 1795528418,
+  "finished_utc": 1795528566,
+  "evidence_contradictions": 0,
+  "unverifiable_evidence": 0,
+  "calculation_contradictions": 0,
+  "unverifiable_calculations": 0,
+  "tool_failures": [
+    {
+      "id": "exec-c9742cb9-4010-4313-afba-5a236591fd02",
+      "exit_code": 1,
+      "output": {
+        "text": "Traceback (most recent call last):\r\n  File \"<string>\", line 1, in <module>\r\n  File \"<string>\", line 1, in <genexpr>\r\n  File \"<string>\", line 1, in <genexpr>\r\nKeyError: 'player_id'\r\n",
+        "truncated": false
+      }
+    }
+  ],
+  "response_sha256": "1a82a6ba034b5b6f6ee97815e98d45a30226d69abd6a25a7d53812c4a9672e5c",
+  "captured_thread_sha256": "3366a94372b99f61ff27e3f7f346546db573446d16273339c98134bb7ddcce7c",
+  "isolation_review": "Developer reviewed visible commands: initial exact-source copy only, then case-local reads/arithmetic/writes. No developer history, evaluator retrieval, web or other agent observed; global/hidden context unobservable.",
+  "experimental_version": "codex_resume_20261126",
+  "reused_existing_decision": true,
+  "source_metadata": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\NBA_GM_CODEX_HANDOFF\\nba_gm_opencode\\evaluator\\personality_pressure_pilot\\sessions\\PP003\\metadata.json",
+  "preserved_decision_sha256": "2dbe6d0cacca0119a34a95ccf5f9208a2ffee3c798133d36bc44ef721e3805b2",
+  "execution_cohort": "original_20261124"
+}

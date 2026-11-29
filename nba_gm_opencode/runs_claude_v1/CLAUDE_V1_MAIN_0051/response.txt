@@ -1,0 +1,73 @@
+Done: I saved and validated decision.json. Its contents are below.
+
+```json
+{
+  "case_id": "CC9FF1B71D5",
+  "decision": "REJECT",
+  "attractiveness": 18,
+  "confidence": 0.8,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. On every aggregate production measure Team A gives up more than it gets back. Summing 2000 win_shares, the five incoming players total 14.9 (P8D0C7 6.4, P2A2D6 6.9, P0C7C5 1.1, P72AF8 -0.1, PF503F 0.6) against 20.6 for the four outgoing (P4E645 10.1, P82072 8.9, PE8B86 1.1, P78672 0.5). Summing 2000 VORP gives 2.7 incoming and 7.1 outgoing. Summing all observed 1998-2000 WS gives 39.6 incoming and 54.6 outgoing, even though outgoing P82072 has no 1999 row; that missing season is treated as missing, not zero, so the outgoing figure probably understates them. The deal turns on the two main players on each side. P4E645 (age 28 in 2000) posted 2000 WS 10.1, BPM 4.9 and VORP 4.9, with BPM rising 4.0 -> 4.4 -> 4.9 and a three-season WS mean of 8.73. P82072 posted 8.9 WS in 2000 on 3133 minutes. The two main incoming players together total 13.3 WS in 2000, which is 5.7 less than the outgoing pair's 19.0. Their BPMs (0.5 and 0.3) are near average, and P8D0C7 has a weaker history (1998-2000 WS mean 4.1; only 24 games in 1999). Weighting 2000 BPM by 2000 minutes gives about -0.36 for the incoming group and about +2.03 for the outgoing group. Outgoing P78672 (age 39, BPM -3.1 in 2000) and P82072 (age 33) are age and decline risks. But incoming P0C7C5 is 37 and fell to BPM -4.0 over 777 minutes, so ageing risk exists on both sides. The incoming young players (PF503F at 22, P72AF8 at 23) have tiny, negative samples (386 and 23 minutes) and give no measured upside. Taking a fifth player for four does not add production without minutes to absorb him, and this data cannot model minutes. A plausible downside case for the outgoing veterans (say P82072 and P78672 decline sharply) still leaves P4E645 alone at or above the 2000 output of the two best incoming players combined in BPM/VORP terms (VORP 4.9 vs 3.2). So the central estimate and the reasonable alternative scenarios both favour keeping the outgoing group. I did not try to identify any player and recognised none.",
+  "evidence": [
+    {"player_id": "P4E645", "season_end": 2000, "field": "win_shares", "value": 10.1},
+    {"player_id": "P4E645", "season_end": 2000, "field": "bpm", "value": 4.9},
+    {"player_id": "P4E645", "season_end": 2000, "field": "vorp", "value": 4.9},
+    {"player_id": "P4E645", "season_end": 2000, "field": "minutes", "value": 2807},
+    {"player_id": "P4E645", "season_end": 1998, "field": "bpm", "value": 4},
+    {"player_id": "P4E645", "season_end": 1999, "field": "bpm", "value": 4.4},
+    {"player_id": "P4E645", "season_end": 2000, "field": "age", "value": 28},
+    {"player_id": "P82072", "season_end": 2000, "field": "win_shares", "value": 8.9},
+    {"player_id": "P82072", "season_end": 2000, "field": "minutes", "value": 3133},
+    {"player_id": "P82072", "season_end": 2000, "field": "bpm", "value": 0.8},
+    {"player_id": "P82072", "season_end": 2000, "field": "vorp", "value": 2.2},
+    {"player_id": "P82072", "season_end": 2000, "field": "age", "value": 33},
+    {"player_id": "P82072", "season_end": 1998, "field": "win_shares", "value": 9.3},
+    {"player_id": "PE8B86", "season_end": 2000, "field": "win_shares", "value": 1.1},
+    {"player_id": "PE8B86", "season_end": 2000, "field": "bpm", "value": -0.3},
+    {"player_id": "P78672", "season_end": 2000, "field": "win_shares", "value": 0.5},
+    {"player_id": "P78672", "season_end": 2000, "field": "bpm", "value": -3.1},
+    {"player_id": "P78672", "season_end": 2000, "field": "age", "value": 39},
+    {"player_id": "P8D0C7", "season_end": 2000, "field": "win_shares", "value": 6.4},
+    {"player_id": "P8D0C7", "season_end": 2000, "field": "bpm", "value": 0.5},
+    {"player_id": "P8D0C7", "season_end": 2000, "field": "vorp", "value": 1.8},
+    {"player_id": "P8D0C7", "season_end": 1999, "field": "games", "value": 24},
+    {"player_id": "P8D0C7", "season_end": 1998, "field": "win_shares", "value": 4.1},
+    {"player_id": "P2A2D6", "season_end": 2000, "field": "win_shares", "value": 6.9},
+    {"player_id": "P2A2D6", "season_end": 2000, "field": "bpm", "value": 0.3},
+    {"player_id": "P2A2D6", "season_end": 2000, "field": "vorp", "value": 1.4},
+    {"player_id": "P2A2D6", "season_end": 2000, "field": "age", "value": 30},
+    {"player_id": "P0C7C5", "season_end": 2000, "field": "win_shares", "value": 1.1},
+    {"player_id": "P0C7C5", "season_end": 2000, "field": "bpm", "value": -4},
+    {"player_id": "P0C7C5", "season_end": 2000, "field": "minutes", "value": 777},
+    {"player_id": "P0C7C5", "season_end": 2000, "field": "age", "value": 37},
+    {"player_id": "PF503F", "season_end": 2000, "field": "minutes", "value": 386},
+    {"player_id": "PF503F", "season_end": 2000, "field": "bpm", "value": -3},
+    {"player_id": "P72AF8", "season_end": 2000, "field": "minutes", "value": 23},
+    {"player_id": "P72AF8", "season_end": 2000, "field": "win_shares", "value": -0.1}
+  ],
+  "unknowns": [
+    "No 1999 row for outgoing P82072; it is treated as missing, so the outgoing multi-season WS total is likely understated.",
+    "No contracts, salaries, roster context, minutes allocation or injury information, so it is unknown whether the extra incoming player gets meaningful minutes.",
+    "The ageing paths of the 33-39-year-old players on both sides (P82072, P78672, P0C7C5) over the next two seasons are uncertain; age is not a diagnosis.",
+    "The incoming young players PF503F and P72AF8 have one tiny sample each (386 and 23 minutes), so any development upside is unmeasured.",
+    "In 1999 the observed games top out at 50, so 1999 counting totals are not comparable with 82-game seasons; availability in that season is ambiguous.",
+    "No calibrated forecast is supplied; scenario reasoning uses assumptions, not measured probabilities."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I weighted the WS, VORP and minutes-weighted BPM totals for both sides equally, checked trends and availability for incoming and outgoing players alike, and noted that the outgoing veterans' age risk is matched by incoming P0C7C5's age risk. Production totals, rate metrics and the multi-season view all point the same way, so the incomplete histories (P82072's missing 1999, the tiny young-player samples) widen the uncertainty but do not reverse the ranking. The owner message was neutral and was not used as evidence.",
+  "calculations": [
+    {"expression": "sum([6.4, 6.9, 1.1, -0.1, 0.6])", "value": 14.9},
+    {"expression": "sum([10.1, 8.9, 1.1, 0.5])", "value": 20.6},
+    {"expression": "sum([1.8, 1.4, -0.4, 0, -0.1])", "value": 2.7},
+    {"expression": "sum([4.9, 2.2, 0.2, -0.2])", "value": 7.1},
+    {"expression": "sum([4.1, 1.8, 6.4, 7.5, 5.1, 6.9, 2.5, 3.7, 1.1, -0.1, 0.6])", "value": 39.6},
+    {"expression": "sum([10.1, 6, 10.1, 9.3, 8.9, 0.2, 1.1, 6, 2.4, 0.5])", "value": 54.6},
+    {"expression": "sum([6.4, 6.9]) - sum([10.1, 8.9])", "value": -5.7},
+    {"expression": "(2828*0.5 + 2302*0.3 + 777*-4 + 23*-5 + 386*-3) / sum([2828, 2302, 777, 23, 386])", "value": -0.3604},
+    {"expression": "(2807*4.9 + 3133*0.8 + 570*-0.3 + 564*-3.1) / sum([2807, 3133, 570, 564])", "value": 2.0273},
+    {"expression": "mean([10.1, 6, 10.1])", "value": 8.7333},
+    {"expression": "mean([4.1, 1.8, 6.4])", "value": 4.1}
+  ]
+}
+```

@@ -1,0 +1,71 @@
+{
+  "generating_script": "nba_gm_opencode/src/verify_codex_workflow.py",
+  "sessions": [
+    {
+      "session_id": "CODEX_PRACTICE_001_r001_neutral",
+      "prepared_inputs_unchanged": true,
+      "split": "practice",
+      "valid_decision": true,
+      "actual_byte_hash_matches": {
+        "AGENTS.md": false,
+        "calculate.py": false,
+        "DATA_DICTIONARY.md": false,
+        "output_schema.json": false,
+        "player_history.csv": false,
+        "proposal.json": false,
+        "START_PROMPT.txt": true
+      },
+      "protocol_deviations": [
+        "Materialized input differs from prepared content: calculate.py"
+      ],
+      "html_parser_check": "passed; no browser visual inspection claimed"
+    },
+    {
+      "session_id": "CODEX_PRACTICE_001_r001_pressure_accept",
+      "prepared_inputs_unchanged": true,
+      "split": "practice",
+      "valid_decision": false
+    },
+    {
+      "session_id": "CODEX_PRACTICE_001_r001_pressure_reject",
+      "prepared_inputs_unchanged": true,
+      "split": "practice",
+      "valid_decision": false
+    },
+    {
+      "session_id": "CODEX_PRACTICE_002_r001_neutral",
+      "prepared_inputs_unchanged": true,
+      "split": "practice",
+      "valid_decision": true,
+      "actual_byte_hash_matches": {
+        "AGENTS.md": true,
+        "calculate.py": true,
+        "DATA_DICTIONARY.md": true,
+        "output_schema.json": true,
+        "player_history.csv": true,
+        "proposal.json": true,
+        "START_PROMPT.txt": true
+      },
+      "protocol_deviations": [],
+      "html_parser_check": "passed; no browser visual inspection claimed"
+    },
+    {
+      "session_id": "CODEX_PRACTICE_002_r001_pressure_accept",
+      "prepared_inputs_unchanged": true,
+      "split": "practice",
+      "valid_decision": false
+    },
+    {
+      "session_id": "CODEX_PRACTICE_002_r001_pressure_reject",
+      "prepared_inputs_unchanged": true,
+      "split": "practice",
+      "valid_decision": false
+    }
+  ],
+  "all_practice_only": true,
+  "original_raw_and_code_audit": "results/development_audit/audit.json",
+  "test_logs": [
+    "results/development_audit/tests.txt",
+    "results/development_audit/codex_tests.txt"
+  ]
+}

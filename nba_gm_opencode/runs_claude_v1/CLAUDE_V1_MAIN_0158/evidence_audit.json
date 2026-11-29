@@ -1,0 +1,250 @@
+[
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 3.8,
+    "actual": "3.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2005,
+    "field": "win_shares",
+    "value": 7.7,
+    "actual": "7.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2006,
+    "field": "win_shares",
+    "value": 1.8,
+    "actual": "1.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2004,
+    "field": "vorp",
+    "value": 1.5,
+    "actual": "1.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2005,
+    "field": "vorp",
+    "value": 3.7,
+    "actual": "3.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2006,
+    "field": "vorp",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2005,
+    "field": "bpm",
+    "value": 4.3,
+    "actual": "4.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2006,
+    "field": "bpm",
+    "value": -1.3,
+    "actual": "-1.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2004,
+    "field": "games",
+    "value": 61,
+    "actual": "61",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2005,
+    "field": "games",
+    "value": 61,
+    "actual": "61",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2006,
+    "field": "games",
+    "value": 36,
+    "actual": "36",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2004,
+    "field": "minutes",
+    "value": 2061,
+    "actual": "2061",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2005,
+    "field": "minutes",
+    "value": 2358,
+    "actual": "2358",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2006,
+    "field": "minutes",
+    "value": 1281,
+    "actual": "1281",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2006,
+    "field": "age",
+    "value": 27,
+    "actual": "27",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P5B5C9",
+    "season_end": 2006,
+    "field": "true_shooting",
+    "value": 0.504,
+    "actual": "0.504",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6FC74",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 3.4,
+    "actual": "3.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6FC74",
+    "season_end": 2005,
+    "field": "win_shares",
+    "value": 4.1,
+    "actual": "4.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6FC74",
+    "season_end": 2006,
+    "field": "win_shares",
+    "value": 4.1,
+    "actual": "4.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6FC74",
+    "season_end": 2004,
+    "field": "vorp",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6FC74",
+    "season_end": 2005,
+    "field": "vorp",
+    "value": 0.6,
+    "actual": "0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6FC74",
+    "season_end": 2006,
+    "field": "vorp",
+    "value": 1.2,
+    "actual": "1.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6FC74",
+    "season_end": 2006,
+    "field": "bpm",
+    "value": 2.1,
+    "actual": "2.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6FC74",
+    "season_end": 2004,
+    "field": "games",
+    "value": 77,
+    "actual": "77",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6FC74",
+    "season_end": 2005,
+    "field": "games",
+    "value": 73,
+    "actual": "73",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6FC74",
+    "season_end": 2006,
+    "field": "games",
+    "value": 50,
+    "actual": "50",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6FC74",
+    "season_end": 2004,
+    "field": "minutes",
+    "value": 1051,
+    "actual": "1051",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6FC74",
+    "season_end": 2005,
+    "field": "minutes",
+    "value": 1827,
+    "actual": "1827",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6FC74",
+    "season_end": 2006,
+    "field": "minutes",
+    "value": 1148,
+    "actual": "1148",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6FC74",
+    "season_end": 2006,
+    "field": "age",
+    "value": 30,
+    "actual": "30",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6FC74",
+    "season_end": 2006,
+    "field": "true_shooting",
+    "value": 0.618,
+    "actual": "0.618",
+    "status": "matches source"
+  }
+]

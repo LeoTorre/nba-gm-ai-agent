@@ -1,0 +1,9 @@
+{
+  "run_id": "PP019",
+  "thread_id": "01a20ea2-c402-7540-8b96-336c33ecb6ca",
+  "recorded_utc": "2026-11-24T17:38:43.362192+00:00",
+  "kind": "local_launcher_failed_without_decision",
+  "raw_final_messages": [
+    "{\n  \"status\": \"context_failure\",\n  \"decision\": null,\n  \"reason\": \"Execution tools failed with CreateProcessWithLogonW error 32. I could not verify that the working folder was empty, copy the permitted files, or validate their hashes. I stopped before reading case data or making a decision.\"\n}"
+  ]
+}

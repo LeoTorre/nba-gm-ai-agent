@@ -1,0 +1,8 @@
+﻿new_decisions,codex_input_tokens_extrapolated,codex_cached_input_tokens_extrapolated,codex_output_tokens_extrapolated,codex_sequential_minutes_observed_duration_assumption,api_compact_input_assumption,api_compact_output_including_thinking_assumption,api_reference_usd_compact,api_reference_usd_same_token_volume_no_cache_discount
+0,0,0,0,0.0,0,0,0.0,0.0
+7,1199604,1000832,34538,14.4,56000,14000,0.035,0.3517
+10,1713720,1429760,49340,20.5,80000,20000,0.05,0.5024
+31,5312532,4432256,152954,63.6,248000,62000,0.155,1.5576
+220,37701840,31454720,1085480,451.2,1760000,440000,1.1,11.0537
+250,42843000,35744000,1233500,512.7,2000000,500000,1.25,12.561
+620,106250640,88645120,3059080,1271.4,4960000,1240000,3.1,31.1513

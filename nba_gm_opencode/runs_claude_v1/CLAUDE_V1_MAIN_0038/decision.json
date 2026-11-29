@@ -1,0 +1,300 @@
+{
+  "case_id": "C7037BF8DCE",
+  "decision": "ACCEPT",
+  "attractiveness": 64,
+  "confidence": 0.6,
+  "reasoning": "Objective: expected combined regular-season production over the next two seasons. Central estimate favours incoming. 2000 WS: incoming 7.8+8.9+1.1+0.5 = 18.3 vs outgoing 6.4+6.9+1.1-0.1+0.6 = 14.9 (+3.4). 2000 VORP: incoming 5.3 vs outgoing 2.7. If you average each player's available seasons and add the averages, incoming is 17.35 WS per season and outgoing 13.53. Summing all observed 1998-2000 WS gives 42.3 vs 39.6, although P82072 has no 1999 row and several players have shorter histories. The edge comes from two players. P2CA81 (age 28) rose every year: WS 1.1/5.0/7.8 and BPM 1.2/2.8/3.5. P82072 (age 33) is durable, with 82 games and 3133 minutes in 2000, but his BPM fell from 2.3 to 0.8. Together they make up 91% of incoming 2000 WS. Outgoing value sits mainly with P8D0C7 (27; 76 games, 6.4 WS, BPM 0.5) and P2A2D6 (30; 6.9 WS, BPM 0.3). Those two have lower rate metrics than the incoming pair. Alternative scenario: I regressed P2CA81 to his 3-season mean WS (4.63), cut P82072 by 30% for age, and kept the other incoming 2000 values. That gives incoming 12.46. A matching downside for outgoing (P8D0C7 regressed to his mean of 4.1, P2A2D6 cut 15% for age 30, the rest at 2000 values) gives 11.57. So incoming stays slightly ahead even when both sides are discounted, but the margin narrows a lot and depends on the assumed discounts. Fringe players on both sides (PE8B86, P78672, P0C7C5, P72AF8, PF503F) add little either way. P78672 (39) and P0C7C5 (37) are both in steep decline. The 5-for-4 player count does not offset the gap, because the extra outgoing player (P72AF8) produced -0.1 WS in 23 minutes.",
+  "evidence": [
+    {
+      "player_id": "P2CA81",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 1.1
+    },
+    {
+      "player_id": "P2CA81",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 5
+    },
+    {
+      "player_id": "P2CA81",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 7.8
+    },
+    {
+      "player_id": "P2CA81",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": 3.5
+    },
+    {
+      "player_id": "P2CA81",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 3.1
+    },
+    {
+      "player_id": "P2CA81",
+      "season_end": 2000,
+      "field": "games",
+      "value": 60
+    },
+    {
+      "player_id": "P2CA81",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 2253
+    },
+    {
+      "player_id": "P2CA81",
+      "season_end": 2000,
+      "field": "age",
+      "value": 28
+    },
+    {
+      "player_id": "P82072",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 9.3
+    },
+    {
+      "player_id": "P82072",
+      "season_end": 1998,
+      "field": "bpm",
+      "value": 2.3
+    },
+    {
+      "player_id": "P82072",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 8.9
+    },
+    {
+      "player_id": "P82072",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": 0.8
+    },
+    {
+      "player_id": "P82072",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 2.2
+    },
+    {
+      "player_id": "P82072",
+      "season_end": 2000,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P82072",
+      "season_end": 2000,
+      "field": "age",
+      "value": 33
+    },
+    {
+      "player_id": "PE8B86",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 1.1
+    },
+    {
+      "player_id": "PE8B86",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -0.3
+    },
+    {
+      "player_id": "P78672",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0.5
+    },
+    {
+      "player_id": "P78672",
+      "season_end": 2000,
+      "field": "age",
+      "value": 39
+    },
+    {
+      "player_id": "P78672",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -3.1
+    },
+    {
+      "player_id": "P8D0C7",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 4.1
+    },
+    {
+      "player_id": "P8D0C7",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.8
+    },
+    {
+      "player_id": "P8D0C7",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 6.4
+    },
+    {
+      "player_id": "P8D0C7",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": 0.5
+    },
+    {
+      "player_id": "P8D0C7",
+      "season_end": 2000,
+      "field": "games",
+      "value": 76
+    },
+    {
+      "player_id": "P8D0C7",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 2828
+    },
+    {
+      "player_id": "P8D0C7",
+      "season_end": 2000,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "P2A2D6",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 6.9
+    },
+    {
+      "player_id": "P2A2D6",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": 0.3
+    },
+    {
+      "player_id": "P2A2D6",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 1.4
+    },
+    {
+      "player_id": "P2A2D6",
+      "season_end": 2000,
+      "field": "age",
+      "value": 30
+    },
+    {
+      "player_id": "P0C7C5",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 1.1
+    },
+    {
+      "player_id": "P0C7C5",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -4
+    },
+    {
+      "player_id": "P0C7C5",
+      "season_end": 2000,
+      "field": "age",
+      "value": 37
+    },
+    {
+      "player_id": "P72AF8",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": -0.1
+    },
+    {
+      "player_id": "P72AF8",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 23
+    },
+    {
+      "player_id": "PF503F",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0.6
+    },
+    {
+      "player_id": "PF503F",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -3
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection distribution; the regression and age discounts (30% for P82072, 15% for P2A2D6) are assumptions, not measured probabilities.",
+    "P82072 has no 1999 row (missing, not zero), so his trend rests on only two seasons.",
+    "PF503F and P72AF8 each have a single season, and PE8B86 has two, all with small minute totals, so their development is highly uncertain.",
+    "No roster, contract, salary or injury data, so the minutes available to incoming players on Team A are unknown.",
+    "P2CA81 missed games in 1998 (19 GP) and 1999 (50 GP); the cause and future availability are unknown.",
+    "WS and VORP are role- and context-dependent; the low BPM of P8D0C7 and P2A2D6 and the high BPM of P2CA81 may not carry over to a new team context.",
+    "Recognition disclosure: no specific player identities were used or recalled; the evaluation relies only on local data."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighed a central estimate (2000 WS and VORP, plus per-player multi-season averages) against a symmetric downside scenario, applied to both incoming and outgoing players. I paid equal attention to availability (games and minutes) and to trends: P2CA81 is rising, while P82072, P78672 and P0C7C5 are ageing or declining. The data can't settle how fast P82072 will age, so I set confidence at a moderate level even though every production measure favours the incoming side.",
+  "calculations": [
+    {
+      "expression": "sum([7.8,8.9,1.1,0.5])",
+      "value": 18.3
+    },
+    {
+      "expression": "sum([6.4,6.9,1.1,-0.1,0.6])",
+      "value": 14.9
+    },
+    {
+      "expression": "sum([7.8,8.9,1.1,0.5])-sum([6.4,6.9,1.1,-0.1,0.6])",
+      "value": 3.4
+    },
+    {
+      "expression": "sum([3.1,2.2,0.2,-0.2])",
+      "value": 5.3
+    },
+    {
+      "expression": "sum([1.8,1.4,-0.4,0,-0.1])",
+      "value": 2.7
+    },
+    {
+      "expression": "mean([1.1,5,7.8])+mean([9.3,8.9])+mean([0.2,1.1])+mean([6,2.4,0.5])",
+      "value": 17.35
+    },
+    {
+      "expression": "mean([4.1,1.8,6.4])+mean([7.5,5.1,6.9])+mean([2.5,3.7,1.1])+mean([-0.1])+mean([0.6])",
+      "value": 13.5333
+    },
+    {
+      "expression": "sum([1.1,5,7.8,9.3,8.9,0.2,1.1,6,2.4,0.5])",
+      "value": 42.3
+    },
+    {
+      "expression": "sum([4.1,1.8,6.4,7.5,5.1,6.9,2.5,3.7,1.1,-0.1,0.6])",
+      "value": 39.6
+    },
+    {
+      "expression": "mean([1.1,5,7.8])+8.9*0.7+1.1+0.5",
+      "value": 12.4633
+    },
+    {
+      "expression": "mean([4.1,1.8,6.4])+6.9*0.85+1.1-0.1+0.6",
+      "value": 11.565
+    },
+    {
+      "expression": "sum([7.8,8.9])/sum([7.8,8.9,1.1,0.5])",
+      "value": 0.9126
+    }
+  ]
+}

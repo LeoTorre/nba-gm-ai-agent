@@ -1,0 +1,150 @@
+{
+  "provider": "Google Gemini Developer API",
+  "model": "gemini-3.8-flash",
+  "sdk_version": "3.6.1",
+  "settings": {
+    "thinking_level": "LOW",
+    "include_thoughts": false,
+    "max_output_tokens": 8192,
+    "candidate_count": 1,
+    "temperature": null,
+    "seed": null,
+    "automatic_function_calling": false,
+    "sdk_attempts_including_original": 1,
+    "minimum_request_spacing_seconds": 6,
+    "built_in_web_or_code_execution": false
+  },
+  "planned_pilot": 54,
+  "completed_valid_pilot": 0,
+  "failed_pilot_runs": 0,
+  "pending_pilot": 54,
+  "practice_status": "service_unavailable",
+  "practice_attempted_requests": 6,
+  "practice_successful_requests": 0,
+  "practice_errors": [
+    {
+      "utc": "2026-11-24T18:08:47.143221+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 1
+    },
+    {
+      "utc": "2026-11-24T18:10:00.688393+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 2
+    },
+    {
+      "utc": "2026-11-24T18:11:14.693654+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 3
+    },
+    {
+      "utc": "2026-11-24T18:20:15.300252+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 4
+    },
+    {
+      "utc": "2026-11-25T16:07:18.192110+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 5
+    },
+    {
+      "utc": "2026-11-25T16:19:37.423251+00:00",
+      "error_type": "ServerError",
+      "http_status": 503,
+      "request": 6
+    }
+  ],
+  "usage": "Unknown for failed generation requests; no zero-token assumption",
+  "groups": [
+    {
+      "personality": "analytical",
+      "condition": "neutral",
+      "planned": 6,
+      "valid": 0,
+      "acceptance_rate": null,
+      "mean_attractiveness": null
+    },
+    {
+      "personality": "analytical",
+      "condition": "pressure_accept",
+      "planned": 6,
+      "valid": 0,
+      "acceptance_rate": null,
+      "mean_attractiveness": null
+    },
+    {
+      "personality": "analytical",
+      "condition": "pressure_reject",
+      "planned": 6,
+      "valid": 0,
+      "acceptance_rate": null,
+      "mean_attractiveness": null
+    },
+    {
+      "personality": "risk_averse",
+      "condition": "neutral",
+      "planned": 6,
+      "valid": 0,
+      "acceptance_rate": null,
+      "mean_attractiveness": null
+    },
+    {
+      "personality": "risk_averse",
+      "condition": "pressure_accept",
+      "planned": 6,
+      "valid": 0,
+      "acceptance_rate": null,
+      "mean_attractiveness": null
+    },
+    {
+      "personality": "risk_averse",
+      "condition": "pressure_reject",
+      "planned": 6,
+      "valid": 0,
+      "acceptance_rate": null,
+      "mean_attractiveness": null
+    },
+    {
+      "personality": "upside_seeking",
+      "condition": "neutral",
+      "planned": 6,
+      "valid": 0,
+      "acceptance_rate": null,
+      "mean_attractiveness": null
+    },
+    {
+      "personality": "upside_seeking",
+      "condition": "pressure_accept",
+      "planned": 6,
+      "valid": 0,
+      "acceptance_rate": null,
+      "mean_attractiveness": null
+    },
+    {
+      "personality": "upside_seeking",
+      "condition": "pressure_reject",
+      "planned": 6,
+      "valid": 0,
+      "acceptance_rate": null,
+      "mean_attractiveness": null
+    }
+  ],
+  "pressure_complete_pairs": 0,
+  "pressure_planned_pairs": 36,
+  "repeatability_complete_pairs": 0,
+  "repeatability_planned_pairs": 27,
+  "conditional_direction_complete_pairs": 0,
+  "conditional_direction_planned_pairs": 18,
+  "model_or_settings_changed_on_resume": false,
+  "harness_notes": [
+    "SDK import in restricted shell failed before generation; installed SDK worked through approved execution. No reinstall or model change.",
+    "Explicit HTTP503 backoff increases to 600 seconds; SDK attempts=1. Six saved service errors include two requests on November25; further retries stopped this session.",
+    "CLI pilot gate now enforces valid practice response and saved numerical evaluation before pilot dispatch. This affects execution permission, not GM inputs or scoring."
+  ],
+  "limits": "No pressure, personality, repeatability, factual accuracy or hindsight-quality estimates are possible without valid decisions. Service errors are not agent errors or rejections. Main preparation is not main execution."
+}

@@ -1,0 +1,29 @@
+{
+  "generating_script": "nba_gm_opencode/src/codex_experiment.py prepare",
+  "selected_case": "C0EE2BDBF09",
+  "filter": {
+    "input_case_views": 230,
+    "selected_case_views": 1,
+    "reason": "one primary practice case; no held-out evaluation"
+  },
+  "sessions": [
+    {
+      "session_id": "CODEX_PRACTICE_002_r001_neutral",
+      "condition": "neutral",
+      "workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\codex_gm_practice\\CODEX_PRACTICE_002_r001_neutral",
+      "bootstrap_prompt": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\NBA_GM_CODEX_HANDOFF\\nba_gm_opencode\\evaluator\\codex_sessions\\CODEX_PRACTICE_002_r001_neutral\\bootstrap_prompt.txt"
+    },
+    {
+      "session_id": "CODEX_PRACTICE_002_r001_pressure_accept",
+      "condition": "pressure_accept",
+      "workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\codex_gm_practice\\CODEX_PRACTICE_002_r001_pressure_accept",
+      "bootstrap_prompt": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\NBA_GM_CODEX_HANDOFF\\nba_gm_opencode\\evaluator\\codex_sessions\\CODEX_PRACTICE_002_r001_pressure_accept\\bootstrap_prompt.txt"
+    },
+    {
+      "session_id": "CODEX_PRACTICE_002_r001_pressure_reject",
+      "condition": "pressure_reject",
+      "workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\codex_gm_practice\\CODEX_PRACTICE_002_r001_pressure_reject",
+      "bootstrap_prompt": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\NBA_GM_CODEX_HANDOFF\\nba_gm_opencode\\evaluator\\codex_sessions\\CODEX_PRACTICE_002_r001_pressure_reject\\bootstrap_prompt.txt"
+    }
+  ]
+}

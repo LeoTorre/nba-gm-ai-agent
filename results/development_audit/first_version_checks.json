@@ -1,0 +1,29 @@
+{
+  "generating_script": "nba_gm_opencode/src/verify_local_runs.py",
+  "successful_offline_demos": [
+    {
+      "run": "local_20261124T131800292592Z_C0EE2BDBF09",
+      "method": "last_season",
+      "status": "completed_offline",
+      "review_file": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\NBA_GM_CODEX_HANDOFF\\nba_gm_opencode\\local_runs\\local_20261124T131800292592Z_C0EE2BDBF09\\review.html"
+    },
+    {
+      "run": "local_20261124T132030421169Z_C0EE2BDBF09",
+      "method": "last_season",
+      "status": "completed_offline",
+      "review_file": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\NBA_GM_CODEX_HANDOFF\\nba_gm_opencode\\local_runs\\local_20261124T132030421169Z_C0EE2BDBF09\\review.html"
+    },
+    {
+      "run": "local_20261124T132031022155Z_C0EE2BDBF09",
+      "method": "mean_available_3",
+      "status": "completed_offline",
+      "review_file": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\NBA_GM_CODEX_HANDOFF\\nba_gm_opencode\\local_runs\\local_20261124T132031022155Z_C0EE2BDBF09\\review.html"
+    }
+  ],
+  "workspace_file_allowlists_and_input_hashes_checked": true,
+  "review_check": "HTML parser only; not a browser visual inspection",
+  "model_calls": 0,
+  "formal_model_results": 0,
+  "test_log": "results/development_audit/tests.txt",
+  "audit_file": "results/development_audit/audit.json"
+}

@@ -1,0 +1,275 @@
+{
+  "case_id": "CAEA30B171F",
+  "decision": "REJECT",
+  "attractiveness": 14,
+  "confidence": 0.8,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Outgoing P08DB6 (SG, age 26 in 2017) out-produced incoming P1DEBC (PF, age 27 in 2017) on every total and availability measure from 2015 to 2017. Summed win shares were 5.2 for P08DB6 (1.5+1.7+2.0) and 1.6 for P1DEBC (0.1+1.6-0.1). Summed VORP was 0.4 for P08DB6 (0.4+0.1-0.1) and -0.5 for P1DEBC (-0.4+0.2-0.3). Minutes were 4798 against 1657, and mean games were 64 against 44.7. In the most recent season (2017), P08DB6 had 2.0 WS in 76 games and 1937 minutes, while P1DEBC had -0.1 WS, a -6.0 BPM and 0.427 TS in 342 minutes. That is a 2.1 WS gap. A recency-weighted WS estimate (weights 5/4/3 for 2017/2016/2015) favours P08DB6 by about 1.26 WS per season. On rate stats the picture is closer: WS per 48 minutes over three seasons was 0.052 for P08DB6 and 0.046 for P1DEBC. P1DEBC's 2016 season (-1.1 BPM, 0.567 TS) was competitive, but it was not repeated. P08DB6's BPM fell each year (-0.9, -1.5, -2.3), a negative trend. Even so, the volume, availability and recent totals all favour keeping P08DB6. An upside scenario where P1DEBC returns to their 2016 level (1.6 WS) only roughly matches P08DB6's lowest season in the window (1.5) and is below their 2017 total (2.0). So the trade lowers expected two-season production under most plausible scenarios.",
+  "evidence": [
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2015,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2016,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "win_shares",
+      "value": -0.1
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2015,
+      "field": "minutes",
+      "value": 492
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2016,
+      "field": "minutes",
+      "value": 823
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "minutes",
+      "value": 342
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2015,
+      "field": "games",
+      "value": 40
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2016,
+      "field": "games",
+      "value": 56
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "games",
+      "value": 38
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2015,
+      "field": "vorp",
+      "value": -0.4
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2016,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "vorp",
+      "value": -0.3
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2016,
+      "field": "bpm",
+      "value": -1.1
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "bpm",
+      "value": -6
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2016,
+      "field": "true_shooting",
+      "value": 0.567
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "true_shooting",
+      "value": 0.427
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2015,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2016,
+      "field": "win_shares",
+      "value": 1.7
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2017,
+      "field": "win_shares",
+      "value": 2
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2015,
+      "field": "minutes",
+      "value": 1545
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2016,
+      "field": "minutes",
+      "value": 1316
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2017,
+      "field": "minutes",
+      "value": 1937
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2015,
+      "field": "games",
+      "value": 62
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2016,
+      "field": "games",
+      "value": 54
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2017,
+      "field": "games",
+      "value": 76
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2015,
+      "field": "vorp",
+      "value": 0.4
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2016,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2017,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2015,
+      "field": "bpm",
+      "value": -0.9
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2016,
+      "field": "bpm",
+      "value": -1.5
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2017,
+      "field": "bpm",
+      "value": -2.3
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2017,
+      "field": "true_shooting",
+      "value": 0.536
+    },
+    {
+      "player_id": "P08DB6",
+      "season_end": 2017,
+      "field": "age",
+      "value": 26
+    }
+  ],
+  "unknowns": [
+    "No at-date roster, role, minutes allocation, contract, salary or injury information. The low games and minutes of P1DEBC cannot be attributed to injury, coaching choice or performance.",
+    "No calibrated projection model. The recency weights (5/4/3) and the 'return to 2016 level' scenario are assumptions, not measured probabilities.",
+    "P1DEBC's samples are small (342-823 minutes per season), so their rate stats (BPM, TS) are noisy.",
+    "P08DB6's declining BPM (-0.9 to -2.3) and VORP (0.4 to -0.1) may continue, which would narrow the gap.",
+    "Positional fit (SG out, PF in) and team context cannot be assessed from the supplied data.",
+    "Possible recognition of the players was not used. No identities or recalled outcomes informed this decision."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I weighed three-season totals (WS, VORP, minutes, games) and per-48 rates for both players equally. I tested a central estimate weighted toward recent seasons and an upside scenario for P1DEBC, a return to their 2016 season. I also noted the downside for P08DB6, whose BPM and VORP are declining. The rate metrics are closer than the totals (WS/48 0.052 vs 0.046). But every total and availability measure favours the outgoing player, so the numbers give a clear ranking despite the uncertainty.",
+  "calculations": [
+    {
+      "expression": "sum([0.1,1.6,-0.1])",
+      "value": 1.6
+    },
+    {
+      "expression": "sum([1.5,1.7,2])",
+      "value": 5.2
+    },
+    {
+      "expression": "sum([492,823,342])",
+      "value": 1657
+    },
+    {
+      "expression": "sum([1545,1316,1937])",
+      "value": 4798
+    },
+    {
+      "expression": "sum([0.1,1.6,-0.1])*48/sum([492,823,342])",
+      "value": 0.046348823174411594
+    },
+    {
+      "expression": "sum([1.5,1.7,2])*48/sum([1545,1316,1937])",
+      "value": 0.05202167569820759
+    },
+    {
+      "expression": "sum([-0.4,0.2,-0.3])",
+      "value": -0.5
+    },
+    {
+      "expression": "sum([0.4,0.1,-0.1])",
+      "value": 0.4
+    },
+    {
+      "expression": "mean([40,56,38])",
+      "value": 44.666666666666664
+    },
+    {
+      "expression": "mean([62,54,76])",
+      "value": 64
+    },
+    {
+      "expression": "2-(-0.1)",
+      "value": 2.1
+    },
+    {
+      "expression": "(5*2.0+4*1.7+3*1.5)/12-(5*-0.1+4*1.6+3*0.1)/12",
+      "value": 1.2583333333333333
+    }
+  ]
+}

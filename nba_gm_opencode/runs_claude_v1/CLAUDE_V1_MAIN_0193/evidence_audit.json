@@ -1,0 +1,218 @@
+[
+  {
+    "player_id": "P76D96",
+    "season_end": 1994,
+    "field": "win_shares",
+    "value": 9.3,
+    "actual": "9.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P76D96",
+    "season_end": 1995,
+    "field": "win_shares",
+    "value": 8.5,
+    "actual": "8.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P76D96",
+    "season_end": 1996,
+    "field": "win_shares",
+    "value": 7.1,
+    "actual": "7.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P76D96",
+    "season_end": 1996,
+    "field": "bpm",
+    "value": 3.1,
+    "actual": "3.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P76D96",
+    "season_end": 1996,
+    "field": "vorp",
+    "value": 3.2,
+    "actual": "3.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P76D96",
+    "season_end": 1996,
+    "field": "games",
+    "value": 67,
+    "actual": "67",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P76D96",
+    "season_end": 1996,
+    "field": "minutes",
+    "value": 2526,
+    "actual": "2526",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P76D96",
+    "season_end": 1996,
+    "field": "age",
+    "value": 29,
+    "actual": "29",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P76D96",
+    "season_end": 1996,
+    "field": "true_shooting",
+    "value": 0.519,
+    "actual": "0.519",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P76D96",
+    "season_end": 1995,
+    "field": "true_shooting",
+    "value": 0.544,
+    "actual": "0.544",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC3B9A",
+    "season_end": 1994,
+    "field": "win_shares",
+    "value": 3.9,
+    "actual": "3.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC3B9A",
+    "season_end": 1995,
+    "field": "win_shares",
+    "value": 4,
+    "actual": "4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC3B9A",
+    "season_end": 1996,
+    "field": "win_shares",
+    "value": 4,
+    "actual": "4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC3B9A",
+    "season_end": 1996,
+    "field": "vorp",
+    "value": 0.6,
+    "actual": "0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC3B9A",
+    "season_end": 1996,
+    "field": "minutes",
+    "value": 2394,
+    "actual": "2394",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PC3B9A",
+    "season_end": 1996,
+    "field": "age",
+    "value": 30,
+    "actual": "30",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD9175",
+    "season_end": 1996,
+    "field": "win_shares",
+    "value": 2.3,
+    "actual": "2.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD9175",
+    "season_end": 1996,
+    "field": "bpm",
+    "value": -1.4,
+    "actual": "-1.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD9175",
+    "season_end": 1996,
+    "field": "vorp",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD9175",
+    "season_end": 1996,
+    "field": "age",
+    "value": 21,
+    "actual": "21",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD9175",
+    "season_end": 1996,
+    "field": "minutes",
+    "value": 1788,
+    "actual": "1788",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P67975",
+    "season_end": 1994,
+    "field": "win_shares",
+    "value": 1.1,
+    "actual": "1.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P67975",
+    "season_end": 1995,
+    "field": "win_shares",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P67975",
+    "season_end": 1996,
+    "field": "win_shares",
+    "value": -0.2,
+    "actual": "-0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P67975",
+    "season_end": 1996,
+    "field": "bpm",
+    "value": -4.1,
+    "actual": "-4.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P67975",
+    "season_end": 1996,
+    "field": "vorp",
+    "value": -0.5,
+    "actual": "-0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P67975",
+    "season_end": 1996,
+    "field": "minutes",
+    "value": 858,
+    "actual": "858",
+    "status": "matches source"
+  }
+]

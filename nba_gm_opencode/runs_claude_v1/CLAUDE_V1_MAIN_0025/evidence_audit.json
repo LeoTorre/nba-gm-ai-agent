@@ -1,0 +1,274 @@
+[
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2006,
+    "field": "win_shares",
+    "value": 4.9,
+    "actual": "4.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2007,
+    "field": "win_shares",
+    "value": 1.8,
+    "actual": "1.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2008,
+    "field": "win_shares",
+    "value": 2.1,
+    "actual": "2.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6721",
+    "season_end": 2006,
+    "field": "win_shares",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6721",
+    "season_end": 2007,
+    "field": "win_shares",
+    "value": 1.5,
+    "actual": "1.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6721",
+    "season_end": 2008,
+    "field": "win_shares",
+    "value": 0.4,
+    "actual": "0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2006,
+    "field": "minutes",
+    "value": 2351,
+    "actual": "2351",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2007,
+    "field": "minutes",
+    "value": 1273,
+    "actual": "1273",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2008,
+    "field": "minutes",
+    "value": 1674,
+    "actual": "1674",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6721",
+    "season_end": 2006,
+    "field": "minutes",
+    "value": 818,
+    "actual": "818",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6721",
+    "season_end": 2007,
+    "field": "minutes",
+    "value": 846,
+    "actual": "846",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6721",
+    "season_end": 2008,
+    "field": "minutes",
+    "value": 606,
+    "actual": "606",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2006,
+    "field": "games",
+    "value": 69,
+    "actual": "69",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2007,
+    "field": "games",
+    "value": 45,
+    "actual": "45",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2008,
+    "field": "games",
+    "value": 74,
+    "actual": "74",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6721",
+    "season_end": 2006,
+    "field": "games",
+    "value": 66,
+    "actual": "66",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6721",
+    "season_end": 2007,
+    "field": "games",
+    "value": 36,
+    "actual": "36",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6721",
+    "season_end": 2008,
+    "field": "games",
+    "value": 57,
+    "actual": "57",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2006,
+    "field": "vorp",
+    "value": 2,
+    "actual": "2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2007,
+    "field": "vorp",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2008,
+    "field": "vorp",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6721",
+    "season_end": 2006,
+    "field": "vorp",
+    "value": -0.6,
+    "actual": "-0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6721",
+    "season_end": 2007,
+    "field": "vorp",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6721",
+    "season_end": 2008,
+    "field": "vorp",
+    "value": -0.2,
+    "actual": "-0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2006,
+    "field": "bpm",
+    "value": 1.4,
+    "actual": "1.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2008,
+    "field": "bpm",
+    "value": -1.7,
+    "actual": "-1.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6721",
+    "season_end": 2008,
+    "field": "bpm",
+    "value": -3.3,
+    "actual": "-3.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2006,
+    "field": "points_per_game",
+    "value": 12.6,
+    "actual": "12.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2008,
+    "field": "points_per_game",
+    "value": 4.6,
+    "actual": "4.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2008,
+    "field": "usage_pct",
+    "value": 12.2,
+    "actual": "12.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2008,
+    "field": "age",
+    "value": 32,
+    "actual": "32",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6721",
+    "season_end": 2008,
+    "field": "age",
+    "value": 29,
+    "actual": "29",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1F4F9",
+    "season_end": 2008,
+    "field": "true_shooting",
+    "value": 0.453,
+    "actual": "0.453",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB6721",
+    "season_end": 2008,
+    "field": "true_shooting",
+    "value": 0.413,
+    "actual": "0.413",
+    "status": "matches source"
+  }
+]

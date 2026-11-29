@@ -1,0 +1,92 @@
+[
+  {
+    "expression": "sum([4,3.6,1.2])",
+    "value": 8.8,
+    "recomputed": 8.799999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([3.6,1.2])",
+    "value": 2.4,
+    "recomputed": 2.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.4,1.6,0.3,0.2])",
+    "value": 3.5,
+    "recomputed": 3.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([3.6,2.7,-0.3])",
+    "value": 6.0,
+    "recomputed": 6.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([mean([3.6,1.4]),mean([2.7,1.6]),mean([-0.3,0.3]),0.2])",
+    "value": 4.85,
+    "recomputed": 4.8500000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.2/1259*48",
+    "value": 0.0458,
+    "recomputed": 0.04575059571088165,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([1.4,1.6,0.3,0.2])/sum([578,545,377,427])*48",
+    "value": 0.0872,
+    "recomputed": 0.08718214841722885,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([4,3.6,1.2])/sum([1881,2266,1259])*48",
+    "value": 0.0781,
+    "recomputed": 0.07813540510543839,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(2.7+1.6)/(1007+545)*48",
+    "value": 0.133,
+    "recomputed": 0.1329896907216495,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(3.6+1.4)/(1705+578)*48",
+    "value": 0.1051,
+    "recomputed": 0.10512483574244415,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([0.4,0.1])",
+    "value": 0.5,
+    "recomputed": 0.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.3,0,0.4,0.3,-0.2,-0.1,0])",
+    "value": 0.1,
+    "recomputed": 0.1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(-2.3*578+0.1*545-3.2*377-1.8*427)/sum([578,545,377,427])",
+    "value": -1.6865,
+    "recomputed": -1.6865075246497145,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([578,545,377,427])",
+    "value": 1927,
+    "recomputed": 1927,
+    "status": "matches arithmetic"
+  }
+]

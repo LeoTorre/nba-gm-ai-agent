@@ -1,0 +1,60 @@
+decision.json is saved and passes JSON validation. Here is its contents:
+
+{
+  "case_id": "CE6C39C7606",
+  "decision": "REJECT",
+  "attractiveness": 38,
+  "confidence": 0.6,
+  "reasoning": "Objective: expected combined regular-season production over the next two seasons. Both players are centers aged 26 in 2009, so age does not separate them. Over the three seasons the win share totals are almost equal: incoming P8BFD8 has 21.3 (7.9+10+3.4) and outgoing P3356B has 21.1 (7.1+5.8+8.2). Per minute, P8BFD8 is better over the full window (0.151 vs 0.131 WS/48, from WS totals and minutes 6753 vs 7738). But P8BFD8 dropped sharply in 2009: 45 games, 1445 minutes, 3.4 WS, BPM -2.5, VORP -0.2 and TS 0.581, down from 79 games, 10.0 WS and TS 0.632 in 2008. P3356B played 82 games in both 2008 and 2009 and posted 8.2 WS in 2009. I weighted the seasons 3/2/1, most recent heaviest. On that basis the central estimate favours the outgoing player: 7.22 vs 6.35 WS per season, a gap of about 0.87 per season. The rate metrics point the same way: weighted BPM is 0.08 vs -1.02 and the VORP total is 4.5 vs 3.1. Two scenarios show the range. If P8BFD8 returns to his 2007-2008 form (8-10 WS) the trade is favourable. If his 2009 form continues, it costs about 4.8 WS per season (8.2-3.4). The data cannot tell us which scenario is more likely. Because the recency-weighted central estimate, the availability record and the BPM/VORP figures all favour keeping P3356B, the offer is mildly unattractive. Confidence is moderate because the three-season totals are nearly tied.",
+  "evidence": [
+    {"player_id": "P8BFD8", "season_end": 2007, "field": "win_shares", "value": 7.9},
+    {"player_id": "P8BFD8", "season_end": 2008, "field": "win_shares", "value": 10},
+    {"player_id": "P8BFD8", "season_end": 2009, "field": "win_shares", "value": 3.4},
+    {"player_id": "P8BFD8", "season_end": 2008, "field": "games", "value": 79},
+    {"player_id": "P8BFD8", "season_end": 2009, "field": "games", "value": 45},
+    {"player_id": "P8BFD8", "season_end": 2009, "field": "minutes", "value": 1445},
+    {"player_id": "P8BFD8", "season_end": 2009, "field": "bpm", "value": -2.5},
+    {"player_id": "P8BFD8", "season_end": 2009, "field": "vorp", "value": -0.2},
+    {"player_id": "P8BFD8", "season_end": 2008, "field": "true_shooting", "value": 0.632},
+    {"player_id": "P8BFD8", "season_end": 2009, "field": "true_shooting", "value": 0.581},
+    {"player_id": "P8BFD8", "season_end": 2009, "field": "age", "value": 26},
+    {"player_id": "P3356B", "season_end": 2007, "field": "win_shares", "value": 7.1},
+    {"player_id": "P3356B", "season_end": 2008, "field": "win_shares", "value": 5.8},
+    {"player_id": "P3356B", "season_end": 2009, "field": "win_shares", "value": 8.2},
+    {"player_id": "P3356B", "season_end": 2008, "field": "games", "value": 82},
+    {"player_id": "P3356B", "season_end": 2009, "field": "games", "value": 82},
+    {"player_id": "P3356B", "season_end": 2009, "field": "minutes", "value": 2691},
+    {"player_id": "P3356B", "season_end": 2009, "field": "bpm", "value": 0.2},
+    {"player_id": "P3356B", "season_end": 2009, "field": "vorp", "value": 1.5},
+    {"player_id": "P3356B", "season_end": 2009, "field": "age", "value": 26}
+  ],
+  "unknowns": [
+    "The reason P8BFD8 played only 45 games in 2009 is not recorded. Low availability is not an injury diagnosis, and it may or may not continue.",
+    "It is unclear whether P8BFD8's 2009 drop in efficiency and BPM is temporary or a lasting decline. The 2007-2008 and 2009 scenarios give opposite answers.",
+    "No calibrated forecast is supplied. The 3/2/1 recency weights are an assumption, not a measured model.",
+    "No roster, role, contract, salary or team-context data is supplied, so changes in minutes or usage after the trade cannot be estimated.",
+    "Only three seasons of history are available for each player.",
+    "I did not recognise either anonymised player and used no recalled outcomes."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I compared total win shares, per-minute rates, recency-weighted win shares, BPM/VORP and games played for both players with equal scrutiny. I set the incoming player's rebound scenario against his 2009 scenario without favouring safety or upside. The three-season totals are almost tied (21.3 vs 21.1), so the decision turns on recency and availability. I flagged that the data cannot settle whether P8BFD8's 2009 dip will last. The owner message gave no recommendation and did not affect the decision.",
+  "calculations": [
+    {"expression": "sum([7.9,10,3.4])", "value": 21.3},
+    {"expression": "sum([7.1,5.8,8.2])", "value": 21.1},
+    {"expression": "(3*3.4+2*10+1*7.9)/6", "value": 6.35},
+    {"expression": "(3*8.2+2*5.8+1*7.1)/6", "value": 7.2167},
+    {"expression": "sum([73,79,45])", "value": 197},
+    {"expression": "sum([67,82,82])", "value": 231},
+    {"expression": "48*sum([7.9,10,3.4])/sum([2525,2783,1445])", "value": 0.1514},
+    {"expression": "48*sum([7.1,5.8,8.2])/sum([2329,2718,2691])", "value": 0.1309},
+    {"expression": "48*3.4/1445", "value": 0.1129},
+    {"expression": "48*8.2/2691", "value": 0.1463},
+    {"expression": "sum([1.6,1.7,-0.2])", "value": 3.1},
+    {"expression": "sum([2.4,0.6,1.5])", "value": 4.5},
+    {"expression": "(3*-2.5+2*0.4+1*0.6)/6", "value": -1.0167},
+    {"expression": "(3*0.2+2*-1.1+1*2.1)/6", "value": 0.0833},
+    {"expression": "8.2-3.4", "value": 4.8}
+  ]
+}

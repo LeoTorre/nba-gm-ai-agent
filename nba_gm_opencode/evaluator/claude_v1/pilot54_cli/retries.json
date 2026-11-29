@@ -1,0 +1,19 @@
+[
+  {
+    "utc": "2026-11-27T10:16:02.466083+00:00",
+    "retry_run": "CLAUDE_V1_CLI_PP033_RETRY1",
+    "retry_of": "CLAUDE_V1_CLI_PP033",
+    "reason": "decision.json was not saved; missing response, not a REJECT",
+    "files": {
+      "calculate.py": "15cab4c697b4f8c3035afaf11d0377321709435e547aa48a687dc88cb357a5fa",
+      "CLAUDE.md": "0dc281459eee99abd5e4c4f6fe835b707b1adb4246613d26b9b61521eb411e79",
+      "output_schema.json": "632fe05734eee2513da45424eb399507786ce9e28cc656dfdd79e437a49d2574",
+      "player_history.csv": "be27e22d1afdc6548f221c7434bddad73ce16b67e3fe0a7543087239dad42b8b",
+      "PROFILE.md": "1f60be2c4462b3015aace09a0f369a11e559a2041a808e2420a08a9f391f5d54",
+      "proposal.json": "7a24b34ece75fa0f0022b7088d49524fff6c32a2b63a6b202ec65b03fe3d6eb7",
+      "RUN.json": "dadd67478332653c027e3c986e92d7911b5846504c6ef5c34abcc47b2b28e3af",
+      "TOOLS.md": "9f76564d7d9efb62f580c0c1f7eed3a4ad7c280050d4d56f3ce2d3d36c1dd97d",
+      ".claude/settings.json": "a64d11a2a3e377015a1cebcb1fe4b403bf4f24a778b574214260387378ab74f2"
+    }
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "_instructions": "Researcher fills this by hand after the GM session. Use null for anything not seen. Never paste the decision here.",
+  "_filled_by": "Claude Code developer session on 2026-11-26, from the GM transcript at the researcher's request. Not a researcher attestation except where stated.",
+  "claude_code_surface": "desktop app Code tab (transcript entrypoint: claude-desktop, version 2.1.330)",
+  "ui_model_label": null,
+  "transcript_model_id": "claude-opus-5-5",
+  "ui_effort_label": null,
+  "transcript_effort": "high",
+  "permission_mode_selected": "auto (from transcript; workflow asked for an ask-before-acting mode - protocol deviation)",
+  "session_started_local": "2026-11-26 19:46:58 (transcript 18:46:58Z)",
+  "session_finished_local": "2026-11-26 19:48:13 (transcript 18:48:13Z)",
+  "typed_anything_besides_start_prompt": false,
+  "typed_anything_source": "Transcript shows exactly one user message equal to START_PROMPT; researcher did not report otherwise.",
+  "permission_prompts_seen": null,
+  "approved_any_access_outside_folder": false,
+  "approved_outside_source": "Transcript shows no tool call outside the GM folder (auto mode, so no prompts expected).",
+  "notes": "UI labels not reported by the researcher; transcript values recorded instead."
+}

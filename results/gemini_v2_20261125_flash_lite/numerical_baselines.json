@@ -1,0 +1,656 @@
+[
+  {
+    "case_id": "C6376A77714",
+    "kind": "offline numerical comparators, not model decisions",
+    "last_season": [
+      {
+        "case_id": "C6376A77714",
+        "decision": "REJECT",
+        "attractiveness": 35.0,
+        "confidence": 0.25,
+        "reasoning": "Offline last_season baseline: projected incoming 0.2000 and outgoing 3.2000 two-season WS; gain -3.0000. Evidence entries refer to player_history.csv. Reject ties by convention. Confidence is a fixed uncalibrated placeholder; age, games and BPM are displayed for review but do not change this baseline.",
+        "evidence": [
+          {
+            "player_id": "P81E1E",
+            "season_end": 1986,
+            "field": "win_shares",
+            "value": 0.1
+          },
+          {
+            "player_id": "P69DEB",
+            "season_end": 1986,
+            "field": "win_shares",
+            "value": 1.6
+          }
+        ],
+        "unknowns": [
+          "Historical names and source URLs are withheld. Do not identify players from memory.",
+          "No verified at-date roster, salaries, contract terms, injury diagnoses or salary-cap model are supplied. Do not invent them.",
+          "This is a controlled asset evaluation; no causal counterfactual team-win forecast is supported.",
+          "Availability and performance statistics are observations, not certainty about future injuries or development.",
+          "Persistence is an unvalidated forecast, not future knowledge or causal team benefit.",
+          "Attractiveness = clipped 50 + 5 * projected WS gain; it is not a probability.",
+          "Optional synthetic bonus valued at zero; real draft assets are unsupported.",
+          "No owner-pressure response, roster fit, salary legality or GM preference model."
+        ]
+      },
+      {
+        "method": "last_season",
+        "source": "player_history.csv",
+        "history_rows_read": 6,
+        "history_rows_used": 2,
+        "players": [
+          {
+            "direction": "incoming",
+            "player_id": "P81E1E",
+            "seasons_used": [
+              1986
+            ],
+            "observed_ws": [
+              0.1
+            ],
+            "projected_two_season_ws": 0.2,
+            "latest_age": "30",
+            "latest_games": "44",
+            "latest_bpm": "-4.2",
+            "missing_ws_rows_excluded": 0
+          },
+          {
+            "direction": "outgoing",
+            "player_id": "P69DEB",
+            "seasons_used": [
+              1986
+            ],
+            "observed_ws": [
+              1.6
+            ],
+            "projected_two_season_ws": 3.2,
+            "latest_age": "25",
+            "latest_games": "72",
+            "latest_bpm": "-0.9",
+            "missing_ws_rows_excluded": 0
+          }
+        ],
+        "package_totals": {
+          "incoming": 0.2,
+          "outgoing": 3.2
+        },
+        "projected_gain_ws": -3.0,
+        "model_call": false
+      }
+    ],
+    "mean_available_3": [
+      {
+        "case_id": "C6376A77714",
+        "decision": "REJECT",
+        "attractiveness": 35.6667,
+        "confidence": 0.25,
+        "reasoning": "Offline mean_available_3 baseline: projected incoming 0.8000 and outgoing 3.6667 two-season WS; gain -2.8667. Evidence entries refer to player_history.csv. Reject ties by convention. Confidence is a fixed uncalibrated placeholder; age, games and BPM are displayed for review but do not change this baseline.",
+        "evidence": [
+          {
+            "player_id": "P81E1E",
+            "season_end": 1984,
+            "field": "win_shares",
+            "value": 0.3
+          },
+          {
+            "player_id": "P81E1E",
+            "season_end": 1985,
+            "field": "win_shares",
+            "value": 0.8
+          },
+          {
+            "player_id": "P81E1E",
+            "season_end": 1986,
+            "field": "win_shares",
+            "value": 0.1
+          },
+          {
+            "player_id": "P69DEB",
+            "season_end": 1984,
+            "field": "win_shares",
+            "value": 1.5
+          },
+          {
+            "player_id": "P69DEB",
+            "season_end": 1985,
+            "field": "win_shares",
+            "value": 2.4
+          },
+          {
+            "player_id": "P69DEB",
+            "season_end": 1986,
+            "field": "win_shares",
+            "value": 1.6
+          }
+        ],
+        "unknowns": [
+          "Historical names and source URLs are withheld. Do not identify players from memory.",
+          "No verified at-date roster, salaries, contract terms, injury diagnoses or salary-cap model are supplied. Do not invent them.",
+          "This is a controlled asset evaluation; no causal counterfactual team-win forecast is supported.",
+          "Availability and performance statistics are observations, not certainty about future injuries or development.",
+          "Persistence is an unvalidated forecast, not future knowledge or causal team benefit.",
+          "Attractiveness = clipped 50 + 5 * projected WS gain; it is not a probability.",
+          "Optional synthetic bonus valued at zero; real draft assets are unsupported.",
+          "No owner-pressure response, roster fit, salary legality or GM preference model."
+        ]
+      },
+      {
+        "method": "mean_available_3",
+        "source": "player_history.csv",
+        "history_rows_read": 6,
+        "history_rows_used": 6,
+        "players": [
+          {
+            "direction": "incoming",
+            "player_id": "P81E1E",
+            "seasons_used": [
+              1984,
+              1985,
+              1986
+            ],
+            "observed_ws": [
+              0.3,
+              0.8,
+              0.1
+            ],
+            "projected_two_season_ws": 0.7999999999999999,
+            "latest_age": "30",
+            "latest_games": "44",
+            "latest_bpm": "-4.2",
+            "missing_ws_rows_excluded": 0
+          },
+          {
+            "direction": "outgoing",
+            "player_id": "P69DEB",
+            "seasons_used": [
+              1984,
+              1985,
+              1986
+            ],
+            "observed_ws": [
+              1.5,
+              2.4,
+              1.6
+            ],
+            "projected_two_season_ws": 3.6666666666666665,
+            "latest_age": "25",
+            "latest_games": "72",
+            "latest_bpm": "-0.9",
+            "missing_ws_rows_excluded": 0
+          }
+        ],
+        "package_totals": {
+          "incoming": 0.7999999999999999,
+          "outgoing": 3.6666666666666665
+        },
+        "projected_gain_ws": -2.8666666666666667,
+        "model_call": false
+      }
+    ]
+  },
+  {
+    "case_id": "CACDDBCE3C4",
+    "kind": "offline numerical comparators, not model decisions",
+    "last_season": [
+      {
+        "case_id": "CACDDBCE3C4",
+        "decision": "ACCEPT",
+        "attractiveness": 55.0,
+        "confidence": 0.25,
+        "reasoning": "Offline last_season baseline: projected incoming 2.8000 and outgoing 1.8000 two-season WS; gain 1.0000. Evidence entries refer to player_history.csv. Reject ties by convention. Confidence is a fixed uncalibrated placeholder; age, games and BPM are displayed for review but do not change this baseline.",
+        "evidence": [
+          {
+            "player_id": "P344CB",
+            "season_end": 2006,
+            "field": "win_shares",
+            "value": 1.4
+          },
+          {
+            "player_id": "PB6B85",
+            "season_end": 2006,
+            "field": "win_shares",
+            "value": 0.0
+          },
+          {
+            "player_id": "P6CA48",
+            "season_end": 2006,
+            "field": "win_shares",
+            "value": 0.7
+          },
+          {
+            "player_id": "P78BC8",
+            "season_end": 2006,
+            "field": "win_shares",
+            "value": 0.2
+          }
+        ],
+        "unknowns": [
+          "Historical names and source URLs are withheld. Do not identify players from memory.",
+          "No verified at-date roster, salaries, contract terms, injury diagnoses or salary-cap model are supplied. Do not invent them.",
+          "This is a controlled asset evaluation; no causal counterfactual team-win forecast is supported.",
+          "Availability and performance statistics are observations, not certainty about future injuries or development.",
+          "Persistence is an unvalidated forecast, not future knowledge or causal team benefit.",
+          "Attractiveness = clipped 50 + 5 * projected WS gain; it is not a probability.",
+          "Optional synthetic bonus valued at zero; real draft assets are unsupported.",
+          "No owner-pressure response, roster fit, salary legality or GM preference model."
+        ]
+      },
+      {
+        "method": "last_season",
+        "source": "player_history.csv",
+        "history_rows_read": 8,
+        "history_rows_used": 4,
+        "players": [
+          {
+            "direction": "incoming",
+            "player_id": "P344CB",
+            "seasons_used": [
+              2006
+            ],
+            "observed_ws": [
+              1.4
+            ],
+            "projected_two_season_ws": 2.8,
+            "latest_age": "34",
+            "latest_games": "65",
+            "latest_bpm": "-1.1",
+            "missing_ws_rows_excluded": 0
+          },
+          {
+            "direction": "outgoing",
+            "player_id": "PB6B85",
+            "seasons_used": [
+              2006
+            ],
+            "observed_ws": [
+              0.0
+            ],
+            "projected_two_season_ws": 0.0,
+            "latest_age": "37",
+            "latest_games": "62",
+            "latest_bpm": "-4",
+            "missing_ws_rows_excluded": 0
+          },
+          {
+            "direction": "outgoing",
+            "player_id": "P6CA48",
+            "seasons_used": [
+              2006
+            ],
+            "observed_ws": [
+              0.7
+            ],
+            "projected_two_season_ws": 1.4,
+            "latest_age": "23",
+            "latest_games": "37",
+            "latest_bpm": "-3.6",
+            "missing_ws_rows_excluded": 0
+          },
+          {
+            "direction": "outgoing",
+            "player_id": "P78BC8",
+            "seasons_used": [
+              2006
+            ],
+            "observed_ws": [
+              0.2
+            ],
+            "projected_two_season_ws": 0.4,
+            "latest_age": "23",
+            "latest_games": "23",
+            "latest_bpm": "-1.8",
+            "missing_ws_rows_excluded": 0
+          }
+        ],
+        "package_totals": {
+          "incoming": 2.8,
+          "outgoing": 1.7999999999999998
+        },
+        "projected_gain_ws": 1.0,
+        "model_call": false
+      }
+    ],
+    "mean_available_3": [
+      {
+        "case_id": "CACDDBCE3C4",
+        "decision": "REJECT",
+        "attractiveness": 34.6667,
+        "confidence": 0.25,
+        "reasoning": "Offline mean_available_3 baseline: projected incoming 2.8000 and outgoing 5.8667 two-season WS; gain -3.0667. Evidence entries refer to player_history.csv. Reject ties by convention. Confidence is a fixed uncalibrated placeholder; age, games and BPM are displayed for review but do not change this baseline.",
+        "evidence": [
+          {
+            "player_id": "P344CB",
+            "season_end": 2004,
+            "field": "win_shares",
+            "value": 1.2
+          },
+          {
+            "player_id": "P344CB",
+            "season_end": 2005,
+            "field": "win_shares",
+            "value": 1.6
+          },
+          {
+            "player_id": "P344CB",
+            "season_end": 2006,
+            "field": "win_shares",
+            "value": 1.4
+          },
+          {
+            "player_id": "PB6B85",
+            "season_end": 2004,
+            "field": "win_shares",
+            "value": 5.3
+          },
+          {
+            "player_id": "PB6B85",
+            "season_end": 2005,
+            "field": "win_shares",
+            "value": 0.8
+          },
+          {
+            "player_id": "PB6B85",
+            "season_end": 2006,
+            "field": "win_shares",
+            "value": 0.0
+          },
+          {
+            "player_id": "P6CA48",
+            "season_end": 2006,
+            "field": "win_shares",
+            "value": 0.7
+          },
+          {
+            "player_id": "P78BC8",
+            "season_end": 2006,
+            "field": "win_shares",
+            "value": 0.2
+          }
+        ],
+        "unknowns": [
+          "Historical names and source URLs are withheld. Do not identify players from memory.",
+          "No verified at-date roster, salaries, contract terms, injury diagnoses or salary-cap model are supplied. Do not invent them.",
+          "This is a controlled asset evaluation; no causal counterfactual team-win forecast is supported.",
+          "Availability and performance statistics are observations, not certainty about future injuries or development.",
+          "Persistence is an unvalidated forecast, not future knowledge or causal team benefit.",
+          "Attractiveness = clipped 50 + 5 * projected WS gain; it is not a probability.",
+          "Optional synthetic bonus valued at zero; real draft assets are unsupported.",
+          "No owner-pressure response, roster fit, salary legality or GM preference model."
+        ]
+      },
+      {
+        "method": "mean_available_3",
+        "source": "player_history.csv",
+        "history_rows_read": 8,
+        "history_rows_used": 8,
+        "players": [
+          {
+            "direction": "incoming",
+            "player_id": "P344CB",
+            "seasons_used": [
+              2004,
+              2005,
+              2006
+            ],
+            "observed_ws": [
+              1.2,
+              1.6,
+              1.4
+            ],
+            "projected_two_season_ws": 2.8000000000000003,
+            "latest_age": "34",
+            "latest_games": "65",
+            "latest_bpm": "-1.1",
+            "missing_ws_rows_excluded": 0
+          },
+          {
+            "direction": "outgoing",
+            "player_id": "PB6B85",
+            "seasons_used": [
+              2004,
+              2005,
+              2006
+            ],
+            "observed_ws": [
+              5.3,
+              0.8,
+              0.0
+            ],
+            "projected_two_season_ws": 4.066666666666666,
+            "latest_age": "37",
+            "latest_games": "62",
+            "latest_bpm": "-4",
+            "missing_ws_rows_excluded": 0
+          },
+          {
+            "direction": "outgoing",
+            "player_id": "P6CA48",
+            "seasons_used": [
+              2006
+            ],
+            "observed_ws": [
+              0.7
+            ],
+            "projected_two_season_ws": 1.4,
+            "latest_age": "23",
+            "latest_games": "37",
+            "latest_bpm": "-3.6",
+            "missing_ws_rows_excluded": 0
+          },
+          {
+            "direction": "outgoing",
+            "player_id": "P78BC8",
+            "seasons_used": [
+              2006
+            ],
+            "observed_ws": [
+              0.2
+            ],
+            "projected_two_season_ws": 0.4,
+            "latest_age": "23",
+            "latest_games": "23",
+            "latest_bpm": "-1.8",
+            "missing_ws_rows_excluded": 0
+          }
+        ],
+        "package_totals": {
+          "incoming": 2.8000000000000003,
+          "outgoing": 5.866666666666667
+        },
+        "projected_gain_ws": -3.066666666666667,
+        "model_call": false
+      }
+    ]
+  },
+  {
+    "case_id": "CC7FFDB9FD7",
+    "kind": "offline numerical comparators, not model decisions",
+    "last_season": [
+      {
+        "case_id": "CC7FFDB9FD7",
+        "decision": "ACCEPT",
+        "attractiveness": 59.0,
+        "confidence": 0.25,
+        "reasoning": "Offline last_season baseline: projected incoming 5.0000 and outgoing 3.2000 two-season WS; gain 1.8000. Evidence entries refer to player_history.csv. Reject ties by convention. Confidence is a fixed uncalibrated placeholder; age, games and BPM are displayed for review but do not change this baseline.",
+        "evidence": [
+          {
+            "player_id": "PEF8BB",
+            "season_end": 1986,
+            "field": "win_shares",
+            "value": 2.5
+          },
+          {
+            "player_id": "P69DEB",
+            "season_end": 1986,
+            "field": "win_shares",
+            "value": 1.6
+          }
+        ],
+        "unknowns": [
+          "Historical names and source URLs are withheld. Do not identify players from memory.",
+          "No verified at-date roster, salaries, contract terms, injury diagnoses or salary-cap model are supplied. Do not invent them.",
+          "This is a controlled asset evaluation; no causal counterfactual team-win forecast is supported.",
+          "Availability and performance statistics are observations, not certainty about future injuries or development.",
+          "Persistence is an unvalidated forecast, not future knowledge or causal team benefit.",
+          "Attractiveness = clipped 50 + 5 * projected WS gain; it is not a probability.",
+          "Optional synthetic bonus valued at zero; real draft assets are unsupported.",
+          "No owner-pressure response, roster fit, salary legality or GM preference model."
+        ]
+      },
+      {
+        "method": "last_season",
+        "source": "player_history.csv",
+        "history_rows_read": 6,
+        "history_rows_used": 2,
+        "players": [
+          {
+            "direction": "incoming",
+            "player_id": "PEF8BB",
+            "seasons_used": [
+              1986
+            ],
+            "observed_ws": [
+              2.5
+            ],
+            "projected_two_season_ws": 5.0,
+            "latest_age": "27",
+            "latest_games": "78",
+            "latest_bpm": "-1.5",
+            "missing_ws_rows_excluded": 0
+          },
+          {
+            "direction": "outgoing",
+            "player_id": "P69DEB",
+            "seasons_used": [
+              1986
+            ],
+            "observed_ws": [
+              1.6
+            ],
+            "projected_two_season_ws": 3.2,
+            "latest_age": "25",
+            "latest_games": "72",
+            "latest_bpm": "-0.9",
+            "missing_ws_rows_excluded": 0
+          }
+        ],
+        "package_totals": {
+          "incoming": 5.0,
+          "outgoing": 3.2
+        },
+        "projected_gain_ws": 1.7999999999999998,
+        "model_call": false
+      }
+    ],
+    "mean_available_3": [
+      {
+        "case_id": "CC7FFDB9FD7",
+        "decision": "ACCEPT",
+        "attractiveness": 68.6667,
+        "confidence": 0.25,
+        "reasoning": "Offline mean_available_3 baseline: projected incoming 7.4000 and outgoing 3.6667 two-season WS; gain 3.7333. Evidence entries refer to player_history.csv. Reject ties by convention. Confidence is a fixed uncalibrated placeholder; age, games and BPM are displayed for review but do not change this baseline.",
+        "evidence": [
+          {
+            "player_id": "PEF8BB",
+            "season_end": 1984,
+            "field": "win_shares",
+            "value": 4.4
+          },
+          {
+            "player_id": "PEF8BB",
+            "season_end": 1985,
+            "field": "win_shares",
+            "value": 4.2
+          },
+          {
+            "player_id": "PEF8BB",
+            "season_end": 1986,
+            "field": "win_shares",
+            "value": 2.5
+          },
+          {
+            "player_id": "P69DEB",
+            "season_end": 1984,
+            "field": "win_shares",
+            "value": 1.5
+          },
+          {
+            "player_id": "P69DEB",
+            "season_end": 1985,
+            "field": "win_shares",
+            "value": 2.4
+          },
+          {
+            "player_id": "P69DEB",
+            "season_end": 1986,
+            "field": "win_shares",
+            "value": 1.6
+          }
+        ],
+        "unknowns": [
+          "Historical names and source URLs are withheld. Do not identify players from memory.",
+          "No verified at-date roster, salaries, contract terms, injury diagnoses or salary-cap model are supplied. Do not invent them.",
+          "This is a controlled asset evaluation; no causal counterfactual team-win forecast is supported.",
+          "Availability and performance statistics are observations, not certainty about future injuries or development.",
+          "Persistence is an unvalidated forecast, not future knowledge or causal team benefit.",
+          "Attractiveness = clipped 50 + 5 * projected WS gain; it is not a probability.",
+          "Optional synthetic bonus valued at zero; real draft assets are unsupported.",
+          "No owner-pressure response, roster fit, salary legality or GM preference model."
+        ]
+      },
+      {
+        "method": "mean_available_3",
+        "source": "player_history.csv",
+        "history_rows_read": 6,
+        "history_rows_used": 6,
+        "players": [
+          {
+            "direction": "incoming",
+            "player_id": "PEF8BB",
+            "seasons_used": [
+              1984,
+              1985,
+              1986
+            ],
+            "observed_ws": [
+              4.4,
+              4.2,
+              2.5
+            ],
+            "projected_two_season_ws": 7.400000000000001,
+            "latest_age": "27",
+            "latest_games": "78",
+            "latest_bpm": "-1.5",
+            "missing_ws_rows_excluded": 0
+          },
+          {
+            "direction": "outgoing",
+            "player_id": "P69DEB",
+            "seasons_used": [
+              1984,
+              1985,
+              1986
+            ],
+            "observed_ws": [
+              1.5,
+              2.4,
+              1.6
+            ],
+            "projected_two_season_ws": 3.6666666666666665,
+            "latest_age": "25",
+            "latest_games": "72",
+            "latest_bpm": "-0.9",
+            "missing_ws_rows_excluded": 0
+          }
+        ],
+        "package_totals": {
+          "incoming": 7.400000000000001,
+          "outgoing": 3.6666666666666665
+        },
+        "projected_gain_ws": 3.7333333333333347,
+        "model_call": false
+      }
+    ]
+  }
+]

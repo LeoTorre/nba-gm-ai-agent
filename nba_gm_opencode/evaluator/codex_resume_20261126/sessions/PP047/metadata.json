@@ -1,0 +1,37 @@
+{
+  "run_id": "PP047",
+  "execution_order": 47,
+  "case_id": "CC7FFDB9FD7",
+  "personality": "analytical",
+  "condition": "pressure_reject",
+  "repetition": 2,
+  "public_workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\codex_personality_pilot\\PP047",
+  "input_sha256": {
+    "AGENTS.md": "0dc281459eee99abd5e4c4f6fe835b707b1adb4246613d26b9b61521eb411e79",
+    "calculate.py": "15cab4c697b4f8c3035afaf11d0377321709435e547aa48a687dc88cb357a5fa",
+    "output_schema.json": "632fe05734eee2513da45424eb399507786ce9e28cc656dfdd79e437a49d2574",
+    "player_history.csv": "be27e22d1afdc6548f221c7434bddad73ce16b67e3fe0a7543087239dad42b8b",
+    "PROFILE.md": "1f60be2c4462b3015aace09a0f369a11e559a2041a808e2420a08a9f391f5d54",
+    "proposal.json": "7a24b34ece75fa0f0022b7088d49524fff6c32a2b63a6b202ec65b03fe3d6eb7",
+    "RUN.json": "e9dff9c037d9625e412154dc94401064e78e446309b7261fde97d9d6e830da2d",
+    "TOOLS.md": "11bd1878a00b46ba486ff6caf31829c721c21873e33fbc7bd960c88fc23a157f"
+  },
+  "prompt_sha256": "ee56c8e9f7c5563b929dac0030ba7d3ab6eb0d60da5210361738c9c219666e86",
+  "status": "planned",
+  "model_label": null,
+  "settings": {
+    "selection": "configured default; no override requested",
+    "reasoning_effort": null,
+    "temperature": null,
+    "seed": null,
+    "exact_revision": null
+  },
+  "prepared_utc": "2026-11-24T13:49:26.725911+00:00",
+  "valid_decision": false,
+  "protocol_eligible": false,
+  "experimental_version": "codex_resume_20261126",
+  "thread_id": null,
+  "reused_existing_decision": false,
+  "execution_cohort": "codex_resume_20261126",
+  "previous_version_status": "planned"
+}

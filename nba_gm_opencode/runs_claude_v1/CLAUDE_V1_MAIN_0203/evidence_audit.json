@@ -1,0 +1,226 @@
+[
+  {
+    "player_id": "P6D7CE",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 4.9,
+    "actual": "4.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6D7CE",
+    "season_end": 1998,
+    "field": "minutes",
+    "value": 2527,
+    "actual": "2527",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6D7CE",
+    "season_end": 1998,
+    "field": "bpm",
+    "value": -1.1,
+    "actual": "-1.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6D7CE",
+    "season_end": 1998,
+    "field": "vorp",
+    "value": 0.5,
+    "actual": "0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6D7CE",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6D7CE",
+    "season_end": 1999,
+    "field": "minutes",
+    "value": 702,
+    "actual": "702",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6D7CE",
+    "season_end": 1999,
+    "field": "games",
+    "value": 25,
+    "actual": "25",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6D7CE",
+    "season_end": 1999,
+    "field": "bpm",
+    "value": -6.3,
+    "actual": "-6.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6D7CE",
+    "season_end": 1999,
+    "field": "vorp",
+    "value": -0.8,
+    "actual": "-0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6D7CE",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 0.6,
+    "actual": "0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6D7CE",
+    "season_end": 2000,
+    "field": "minutes",
+    "value": 1773,
+    "actual": "1773",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6D7CE",
+    "season_end": 2000,
+    "field": "games",
+    "value": 69,
+    "actual": "69",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6D7CE",
+    "season_end": 2000,
+    "field": "bpm",
+    "value": -4.9,
+    "actual": "-4.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6D7CE",
+    "season_end": 2000,
+    "field": "vorp",
+    "value": -1.3,
+    "actual": "-1.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6D7CE",
+    "season_end": 2000,
+    "field": "true_shooting",
+    "value": 0.481,
+    "actual": "0.481",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6D7CE",
+    "season_end": 2000,
+    "field": "age",
+    "value": 26,
+    "actual": "26",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 2.6,
+    "actual": "2.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 1999,
+    "field": "minutes",
+    "value": 1114,
+    "actual": "1114",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 1999,
+    "field": "games",
+    "value": 50,
+    "actual": "50",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 1999,
+    "field": "bpm",
+    "value": -1.7,
+    "actual": "-1.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 1999,
+    "field": "vorp",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 1999,
+    "field": "true_shooting",
+    "value": 0.533,
+    "actual": "0.533",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 2000,
+    "field": "minutes",
+    "value": 63,
+    "actual": "63",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 2000,
+    "field": "games",
+    "value": 4,
+    "actual": "4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 2000,
+    "field": "bpm",
+    "value": 3.2,
+    "actual": "3.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 2000,
+    "field": "vorp",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B890",
+    "season_end": 2000,
+    "field": "age",
+    "value": 23,
+    "actual": "23",
+    "status": "matches source"
+  }
+]

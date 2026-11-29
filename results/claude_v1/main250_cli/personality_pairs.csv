@@ -1,0 +1,10 @@
+﻿base_id,case_id,personality,analytical_decision,personality_decision,analytical_attr,personality_attr,delta_accept,delta_attr
+B031,C307F2FCFD3,risk_averse,ACCEPT,ACCEPT,74,72,0,-2
+B043,CDA909552A5,risk_averse,ACCEPT,ACCEPT,72,66,0,-6
+B048,C9960A4B212,risk_averse,ACCEPT,REJECT,53,42,-1,-11
+B048,C9960A4B212,upside_seeking,ACCEPT,ACCEPT,53,56,0,3
+B032,C24C6417D99,risk_averse,ACCEPT,ACCEPT,70,66,0,-4
+B032,C24C6417D99,upside_seeking,ACCEPT,ACCEPT,70,74,0,4
+B031,C307F2FCFD3,upside_seeking,ACCEPT,ACCEPT,74,78,0,4
+B043,CDA909552A5,upside_seeking,ACCEPT,ACCEPT,72,72,0,0
+B018,C625768FEC0,upside_seeking,ACCEPT,ACCEPT,74,80,0,6

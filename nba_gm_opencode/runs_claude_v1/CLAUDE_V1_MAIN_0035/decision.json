@@ -1,0 +1,326 @@
+{
+  "case_id": "CF1C4757A85",
+  "decision": "REJECT",
+  "attractiveness": 33,
+  "confidence": 0.62,
+  "reasoning": "Objective: expected combined regular-season production over the next two seasons. Every observed aggregate favors the outgoing pair. 1999 WS: incoming -0.1 (P6CB71) + 1.5 (PB430A) = 1.4, outgoing 1.5 (PB821A) + 2.4 (P31D66) = 3.9. 1998 WS: incoming 2.4 + 5.3 = 7.7, outgoing 2.5 + 6 = 8.5. Three-season WS totals for 1997-1999: incoming 17.1, outgoing 17.8. A 3-2-1 recency-weighted WS (1999 weighted most heavily): incoming 27.6, outgoing 34.1. The 1999 minutes-weighted BPM is worse for the incoming pair (-3.232 over 1443 minutes vs -1.883 over 2436 minutes), and so is the 1999 VORP sum (-0.5 vs 0.1). The incoming package has one clear negative trend. P6CB71 fell from WS 3.9 to 2.4 to -0.1, BPM from 0.8 to -2 to -5.5, TS from 0.58 to 0.496 to 0.445, and minutes to 775 in 1999. PB430A had the best 1999 per-minute rate (WS/48 0.1078, from 1.5 WS in 668 minutes), but in only 34 games, down from 80 and 82. The main point in favor of the incoming side is age: mean 32.5 vs 35.5. P31D66 is 38 and carries the most outgoing production (weighted 22.3 vs PB430A's 19.2), so it is the largest downside risk for Team A if it rejects. Only a scenario where P31D66's production collapses would flip the ranking, and that is an assumption, not an observation. The central estimate therefore favors keeping the outgoing pair, with moderate confidence.",
+  "evidence": [
+    {
+      "player_id": "P6CB71",
+      "season_end": 1997,
+      "field": "win_shares",
+      "value": 3.9
+    },
+    {
+      "player_id": "P6CB71",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P6CB71",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": -0.1
+    },
+    {
+      "player_id": "P6CB71",
+      "season_end": 1997,
+      "field": "bpm",
+      "value": 0.8
+    },
+    {
+      "player_id": "P6CB71",
+      "season_end": 1998,
+      "field": "bpm",
+      "value": -2
+    },
+    {
+      "player_id": "P6CB71",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -5.5
+    },
+    {
+      "player_id": "P6CB71",
+      "season_end": 1997,
+      "field": "true_shooting",
+      "value": 0.58
+    },
+    {
+      "player_id": "P6CB71",
+      "season_end": 1998,
+      "field": "true_shooting",
+      "value": 0.496
+    },
+    {
+      "player_id": "P6CB71",
+      "season_end": 1999,
+      "field": "true_shooting",
+      "value": 0.445
+    },
+    {
+      "player_id": "P6CB71",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 775
+    },
+    {
+      "player_id": "P6CB71",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": -0.7
+    },
+    {
+      "player_id": "P6CB71",
+      "season_end": 1999,
+      "field": "age",
+      "value": 31
+    },
+    {
+      "player_id": "PB430A",
+      "season_end": 1997,
+      "field": "win_shares",
+      "value": 4.1
+    },
+    {
+      "player_id": "PB430A",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 5.3
+    },
+    {
+      "player_id": "PB430A",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "PB430A",
+      "season_end": 1997,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "PB430A",
+      "season_end": 1998,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "PB430A",
+      "season_end": 1999,
+      "field": "games",
+      "value": 34
+    },
+    {
+      "player_id": "PB430A",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 668
+    },
+    {
+      "player_id": "PB430A",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -0.6
+    },
+    {
+      "player_id": "PB430A",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "PB430A",
+      "season_end": 1999,
+      "field": "age",
+      "value": 34
+    },
+    {
+      "player_id": "PB821A",
+      "season_end": 1997,
+      "field": "win_shares",
+      "value": 2.3
+    },
+    {
+      "player_id": "PB821A",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "PB821A",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "PB821A",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 1204
+    },
+    {
+      "player_id": "PB821A",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -3.4
+    },
+    {
+      "player_id": "PB821A",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": -0.4
+    },
+    {
+      "player_id": "PB821A",
+      "season_end": 1999,
+      "field": "age",
+      "value": 33
+    },
+    {
+      "player_id": "P31D66",
+      "season_end": 1997,
+      "field": "win_shares",
+      "value": 3.1
+    },
+    {
+      "player_id": "P31D66",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 6
+    },
+    {
+      "player_id": "P31D66",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P31D66",
+      "season_end": 1999,
+      "field": "games",
+      "value": 48
+    },
+    {
+      "player_id": "P31D66",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 1232
+    },
+    {
+      "player_id": "P31D66",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -0.4
+    },
+    {
+      "player_id": "P31D66",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": 0.5
+    },
+    {
+      "player_id": "P31D66",
+      "season_end": 1999,
+      "field": "age",
+      "value": 38
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection model for the next two seasons is supplied. The recency weights (3-2-1) and the collapse scenarios are assumptions, not measured probabilities.",
+    "Age-related decline risk for P31D66 (38) and PB430A (34) cannot be quantified from three seasons of data. Age is not an injury diagnosis.",
+    "The cause of PB430A's drop to 34 games and 668 minutes in 1999 is unknown. It could reflect role, health or other factors, and none of these are observed.",
+    "In 1999 every player has at most 48 games, so that season may have had fewer games available. Raw 1999 totals may understate full-season production.",
+    "Whether P6CB71's steep decline in WS, BPM and TS continues or reverses is not determinable from the data.",
+    "No roster fit, positional need, contract, salary or minutes-availability information is provided for either team.",
+    "Win Shares and BPM are imperfect and partly box-score based, and they rank the two sides by different margins."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I compared incoming and outgoing assets on the same measures (season WS sums, three-season totals, recency-weighted WS, minutes-weighted BPM, VORP, WS/48 and age), without favoring safety or upside. All central production measures favor the outgoing pair. I counted the incoming side's younger mean age and the alternative scenario where P31D66 declines as real but unmeasured uncertainties. They lower confidence but do not reverse the observed ranking. The owner message was neutral and added no facts.",
+  "calculations": [
+    {
+      "expression": "sum([-0.1,1.5])",
+      "value": 1.4
+    },
+    {
+      "expression": "sum([1.5,2.4])",
+      "value": 3.9
+    },
+    {
+      "expression": "sum([2.4,5.3])",
+      "value": 7.7
+    },
+    {
+      "expression": "sum([2.5,6])",
+      "value": 8.5
+    },
+    {
+      "expression": "sum([3.9,2.4,-0.1,4.1,5.3,1.5])",
+      "value": 17.1
+    },
+    {
+      "expression": "sum([2.3,2.5,1.5,3.1,6,2.4])",
+      "value": 17.8
+    },
+    {
+      "expression": "3*-0.1+2*2.4+3.9+3*1.5+2*5.3+4.1",
+      "value": 27.6
+    },
+    {
+      "expression": "3*1.5+2*2.5+2.3+3*2.4+2*6+3.1",
+      "value": 34.1
+    },
+    {
+      "expression": "3*1.5+2*5.3+4.1",
+      "value": 19.2
+    },
+    {
+      "expression": "3*2.4+2*6+3.1",
+      "value": 22.3
+    },
+    {
+      "expression": "round((-5.5*775+-0.6*668)/(775+668),3)",
+      "value": -3.232
+    },
+    {
+      "expression": "round((-3.4*1204+-0.4*1232)/(1204+1232),3)",
+      "value": -1.883
+    },
+    {
+      "expression": "sum([-0.7,0.2])",
+      "value": -0.5
+    },
+    {
+      "expression": "sum([-0.4,0.5])",
+      "value": 0.1
+    },
+    {
+      "expression": "round(-0.1/775*48,4)",
+      "value": -0.0062
+    },
+    {
+      "expression": "round(1.5/668*48,4)",
+      "value": 0.1078
+    },
+    {
+      "expression": "round(1.5/1204*48,4)",
+      "value": 0.0598
+    },
+    {
+      "expression": "round(2.4/1232*48,4)",
+      "value": 0.0935
+    },
+    {
+      "expression": "mean([31,34])",
+      "value": 32.5
+    },
+    {
+      "expression": "mean([33,38])",
+      "value": 35.5
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "case_id": "C0EE2BDBF09",
+  "condition": "neutral",
+  "pilot": true,
+  "run_kind": "offline_numerical_baseline",
+  "model_call": false,
+  "provider": null,
+  "model_version": null,
+  "developer": "Codex",
+  "input_sha256": {
+    "AGENTS.md": "4e37a741aad602e552e94043ae1c5b947709d7ac3dcce7e0272d0a33eb118031",
+    "output_schema.json": "40a5ec381710f45f78dc332dcf08e3431f5f670c9d52d7e2b2a1abcad229e01c",
+    "player_history.csv": "74fc797a37585f8724aa89ac9beb14b341771db4217ab666534156a12128eac2",
+    "proposal.json": "ea0cbed5a612b3c4d6b8cfad2492afda458b67f839bab9247069cf09c2c4b36b"
+  },
+  "python_version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "local_gm.py": "5df97b95bc3e040146976f980a7289a7647a471ceff0e44f1cc0312ed5e61078",
+    "first_version.py": "b8e0e39190739b1757b3374198280bd5da70d418eb6084604aa5837a6926b47f"
+  },
+  "created_utc": "20261124T131800292592Z",
+  "status": "completed_offline",
+  "valid_decision": true,
+  "limits": "Not a model result. Do not open an experimental session at the project root.",
+  "baseline_method": "last_season",
+  "finished_utc": "2026-11-24T13:18:00.467126+00:00"
+}
