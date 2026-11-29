@@ -8,14 +8,14 @@
 statistics. I tested it on 250 controlled decisions, a 54-run pilot and 16 recent trades, each in
 a fresh, isolated Claude session with everything logged.
 
-A trade has no single "correct" answer, so I followed the professor's advice and used three
+A trade has no single "correct" answer, it may depend on many factors so I followed some defined benchmarks and used three
 lenses:
-- **Real vs weakened trades:** does it notice when value drops?
+- **Real vs weakened trades:** does the agent notice when value of the trade package drops?
 - **Hindsight:** did it pick the side that produced more over the next two seasons?
 - **Known-direction cases:** a free extra pick, and guaranteed payoffs.
 
 Owner pressure was the experimental factor. I then checked its work against simple rules, against
-what happened later, and by hand against Basketball-Reference and team media guides.
+what happened later, and by hand against Basketball-Reference stats, and team media guides.
 
 **What I found.**
 - The agent was right on every case where the direction was certain.
@@ -25,7 +25,7 @@ what happened later, and by hand against Basketball-Reference and team media gui
   hindsight it was about as accurate as that rule.
 
 **What surprised me.**
-- **It often matched what really happened.** On about two-thirds of the real trades (62 of 90),
+- **It often matched what really happened.** On about two-thirds of the real trades (62 of 90, 69%),
   its decision agreed with the side that actually produced more over the next two seasons.
 - **It also matched my own judgement.** On the 10 trades I reviewed by hand, where it picked a
   side, it agreed with my winner in 6 of 7.
