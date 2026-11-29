@@ -11,6 +11,41 @@ For each error, the entry gives what happened, where the evidence is, how it was
 analysed, the consequence, and what was changed. The full dated log is in
 [`docs/development_history/mistakes.md`](docs/development_history/mistakes.md).
 
+## Summary by error type
+
+The error types follow the course taxonomy ("Knowledge for Agents", slide 19):
+- data changed without telling you;
+- wrong method;
+- invented number;
+- overclaiming;
+- cannot be rerun.
+
+I added one type the list does not cover: **instruction not followed**.
+
+| # | Error | Who | Type |
+|---|---|---|---|
+| A1 | Prose before the JSON (21 main runs) | GM agent | Instruction not followed |
+| A2 | Long reasoning that reproduces a one-line rule | GM agent | Overclaiming (implied insight) |
+| A3 | Prose statement contradicting the supplied numbers | GM agent | Invented number / unsupported claim |
+| A4 | "I did not recognise the players": self-report, unverifiable | GM agent | Overclaiming |
+| B1 | Team names and example numbers written from memory | Development agent | Invented number / fact |
+| B2 | "50 independently checked trades" | Development agent | Overclaiming |
+| B3 | Stop rule counted format failures as technical failures | Development agent | Wrong method |
+| B4 | BOM reads, extra column, wrong PDF page, rounding counted as error | Development agent | Wrong method (small) |
+| C1 | App added hidden text to the prompt | Environment | Data changed without telling you |
+| C2 | Usage limits, outages, a crash, Gemini never answering | Environment | Cannot be rerun (without intervention) |
+| D1 | Run opened in the wrong folder; agent read an old decision | Me | Data changed without telling you (contaminated input) |
+| D3 | BPM revised on the website; B054 measured differently; wrong row read | Data source / me | Data changed without telling you; wrong method (definition) |
+
+**Which type happened most, and why.** The most common types were **overclaiming** (A2, A4, B2)
+and **invented or unsupported facts** (A3, B1). Both come from the same cause: language models
+produce fluent, confident text whether or not something backs it.
+
+The agents almost never got the *numbers* wrong. The automatic checks found 0 contradictions in
+294 Claude runs. Where they went wrong was in the *claims around* the numbers: what a sentence
+says, what a summary implies, what was "checked". This is why the checks that compared outputs
+with something external caught the errors, and reading the agent's own account did not.
+
 **General method.**
 - Every run passes an automatic importer. It checks the exact prompt, the model and settings, any
   access outside the folder, every quoted number against the case file, every calculation, and

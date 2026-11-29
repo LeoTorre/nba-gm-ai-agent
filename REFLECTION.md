@@ -1,7 +1,9 @@
 # Reflection
 
-> DRAFT. Check it against the reflection points in the syllabus, rewrite it in my own words and
-> keep it to one page.
+> DRAFT. It is structured on the course's reflection guidance: the brief ("what went wrong, why,
+> and what that implies for relying on the agent next time"), the professor's email ("what you
+> did, how, why, and how you connect the dots") and the error-type taxonomy in the "Knowledge for
+> Agents" slides. Rewrite it in my own words and keep it to one page.
 
 **What I did.** I built an AI general manager that judges NBA trades from anonymous statistics.
 I tested it on 250 controlled decisions plus a pilot and 16 recent trades. Each decision ran in a
@@ -35,6 +37,10 @@ badly. They were reliability and trust problems:
 - **The environment:** the app silently added text to the prompt.
 - **My own mistakes:** I opened a run in the wrong folder, and in verification I read the wrong
   season row.
+
+I tagged each error with the course's error types (see [ERROR_ANALYSIS.md](ERROR_ANALYSIS.md)).
+The most frequent were **overclaiming** and **invented or unsupported facts**, not wrong
+numbers: the automatic checks found 0 numerical contradictions in 294 runs.
 
 None of these was visible in the agent's polished output. Each was caught only by a check that
 compared the output with something outside it: the exact prompt, a file, a register, a website or
