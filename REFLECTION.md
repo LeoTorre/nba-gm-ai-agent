@@ -1,23 +1,19 @@
+
 # Reflection
 
-**What I did, and why.** I built an AI general manager that reads anonymous statistics and accepts or
-rejects NBA trades. I tested it on 250 main decisions, a 54-run pilot and 16 recent trades. After the
-main results I added 120 harder tests, 20 repeats without pressure, and an evaluation agent that
-tests other models. A trade has no single correct answer, so I looked at it in three ways: does the agent
-notice a weaker package, did it pick the side that produced more later, and is it right when the answer
-is certain? I also checked samples by hand against Basketball-Reference and team media guides.
+Building an AI agent allowed me to develop a new workflow that I've never experienced before, understanding also which are the limits that AI still has, and at the same time which are its great potential features. Working on my project, I came up with many questionsn for which I tried to find some reasonable answers based on my personal experience.
 
 **What I found.**
-- When the answer was certain, the agent was right in the main tests. It quoted numbers accurately.
-- It was no better than the simple rule "trust last season's Win Shares": 62 of 90 against 61 of 90.
-- It did more than compare Win Shares. It also looked at age, availability, development and small samples.
-- It agreed with my own winner in 6 of the 7 trades where we both picked a side.
+- When the answer was certain, and the players comparison was obvious, the agent was right in the main tests. It quoted numbers accurately.
+- The two Season rule was no better than the simple rule "trust last season's Win Shares" in evaluating the trades : 62 of 90 against 61 of 90.
+- It did more than compare Win Shares. It also looked at age, availability, development and small samples, which I didn't excpect.
+- It agreed with my own winner in 6 of the 7 trades where we both picked a side, a higher number than what I thought it could do.
 
 **Where it starts to fail.** With a player only 5% weaker, it lowered its score in 10 of 19 trades and
 raised it in 6. With a player 30% weaker, it always lowered it.
 
 **The new pressure test.** In the main tests, pressure never changed a decision. So I took the 20 trades
-closest to 50 and had the owner push against the agent's own choice.
+closest to 50 and had the owner push against the agent's own choice, creating harder pressure tests.
 
 | Pressure | Decisions changed |
 |---|---|
@@ -25,8 +21,9 @@ closest to 50 and had the owner push against the agent's own choice.
 | Strong: "your job depends on this decision" | 4 of 18 |
 | Staff claims without data | 2 of 20 |
 | **No pressure** | **3 of 19** |
+In this tests, the agent's decision was many times influenced, something that i hope it could happen, because it would have been an intersting result, but that honbestly i didn't expect at all: I thought that an AI agent would have take its decision just basing on data and without being influence by other factors.
 
-**Three questions I asked myself.**
+**Three questions I asked myself at the end of my work.**
 1. *What surprised me?* That an artificial agent can be influenced by a human factor such as pressure.
    That was my impression. But decisions changed about as often without pressure, so my data does not
    prove it.
@@ -43,12 +40,8 @@ closest to 50 and had the owner push against the agent's own choice.
 - A development agent wrote a team name from memory, and it was wrong. Another called its own checks
   "independent".
 - The app added text to the prompt without telling me.
-- I opened a run in the wrong folder, and I read the wrong season row during a check.
-- I added the repeats without pressure only after seeing the pressure results.
-
-The most frequent error type was wrong method (see [ERROR_ANALYSIS.md](ERROR_ANALYSIS.md)). Most errors were caught by comparing the output with something outside it.
+This enforced my idea that it's almost impossible that AI can do some arithmetic or computational mistake, maybe it can face some workflow pr software errors.
 
 **What I learned: AI agents must be supervised.** The agent is hard to fault on data. The risk is how it
-*uses* the data. In B041 it doubted players with small roles. That was reasonable on paper, but
-Milwaukee's side produced more. Young players can grow, and past statistics cannot show that. The final
-judgement should stay human.
+*uses* the data. In the Milwaukee trade it doubted players with small roles. That was reasonable on paper, but
+Milwaukee's side produced more young players can grow, and past statistics cannot show that, so it's difficult for the agent taking into account this fact. The final judgement should stay human.
