@@ -1,0 +1,32 @@
+[
+  {
+    "expression": "2*1",
+    "value": 2,
+    "recomputed": 2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*7",
+    "value": 14,
+    "recomputed": 14,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*1-2*7",
+    "value": -12,
+    "recomputed": -12,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1,1,1])",
+    "value": 1,
+    "recomputed": 1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([7,7,7])",
+    "value": 7,
+    "recomputed": 7,
+    "status": "matches arithmetic"
+  }
+]

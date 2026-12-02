@@ -1,0 +1,75 @@
+[
+  {
+    "expression": "sum([4, 3.6, 1.2])",
+    "value": 8.8,
+    "recomputed": 8.799999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([4, 3.6, 1.2])",
+    "value": 2.9333,
+    "recomputed": 2.9333333333333336,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([1.4, 2.5, 0.3, 0.2])",
+    "value": 4.4,
+    "recomputed": 4.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.4, 2.5, 0.3, 0.2]) - 1.2",
+    "value": 3.2,
+    "recomputed": 3.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([3.6, 2.0, -0.3])",
+    "value": 5.3,
+    "recomputed": 5.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0, 0.8, -0.1, 0])",
+    "value": 0.7,
+    "recomputed": 0.7000000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([578, 1231, 377, 427])",
+    "value": 2613,
+    "recomputed": 2613,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1.2 / 1259 * 48, 4)",
+    "value": 0.0458,
+    "recomputed": 0.0458,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([1.4, 2.5, 0.3, 0.2]) / sum([578, 1231, 377, 427]) * 48, 4)",
+    "value": 0.0808,
+    "recomputed": 0.0808,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([4, 3.6, 1.2]) / sum([1881, 2266, 1259]) * 48, 4)",
+    "value": 0.0781,
+    "recomputed": 0.0781,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2.5 / 1231 * 48, 4)",
+    "value": 0.0975,
+    "recomputed": 0.0975,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([2.0, 2.5]) + mean([3.6, 1.4]), 2)",
+    "value": 4.75,
+    "recomputed": 4.75,
+    "status": "matches arithmetic"
+  }
+]

@@ -1,0 +1,58 @@
+Saved decision.json and checked that it parses. Returning it now.
+
+```json
+{
+  "case_id": "CDA909552A5",
+  "decision": "ACCEPT",
+  "attractiveness": 68,
+  "confidence": 0.62,
+  "reasoning": "Objective is combined regular-season production over the next two seasons. Incoming PDAF93 (age 24) produced 5.3 WS in 1998 (1839 min) and 2.1 WS in 1999 in only 978 min, with positive BPM (1.7, 1.6) and VORP (1.7, 0.9). Per 1000 minutes in 1998-99 PDAF93 is 2.627 WS vs 1.335 for outgoing P8F365. Incoming P7ABA1 (age 35) is weak by rate metrics (BPM -2.6, -2.6, -3.1; VORP -0.3 each season) but still posted 2.7 and 1.2 WS; 1999 WS per 1000 min is 1.264 vs 0.228 for P8F365 (0.3 WS, BPM -2.1, VORP 0 in 1999). Mean-of-1998-99 WS sums to 5.65 for the two incoming players vs 2.6 for P8F365; 1998-99 VORP sums to 2.0 incoming vs 1.6 outgoing (a closer margin, VORP being lower for the older player). P8F365 (age 25) had a strong 1998 (4.9 WS, 15.4 ppg) but regressed sharply in 1999 (TS 0.473, BPM -2.1), so his upside scenario is plausible but not supported by the latest data. Central estimate favors the incoming pair on total WS and rate; alternative scenarios (P7ABA1 age decline at 36, PDAF93 availability: 38 games in 1999, P8F365 rebound toward 1998) narrow but do not clearly reverse the gap. WS, VORP are totals; BPM, TS, usage and per-game stats were not summed. The margin is moderate, not decisive, because there is no roster, minutes-allocation or injury information and two-for-one consolidation effects cannot be measured.",
+  "evidence": [
+    {"player_id": "PDAF93", "season_end": 1998, "field": "win_shares", "value": 5.3},
+    {"player_id": "PDAF93", "season_end": 1999, "field": "win_shares", "value": 2.1},
+    {"player_id": "PDAF93", "season_end": 1999, "field": "games", "value": 38},
+    {"player_id": "PDAF93", "season_end": 1999, "field": "minutes", "value": 978},
+    {"player_id": "PDAF93", "season_end": 1999, "field": "bpm", "value": 1.6},
+    {"player_id": "PDAF93", "season_end": 1999, "field": "vorp", "value": 0.9},
+    {"player_id": "PDAF93", "season_end": 1999, "field": "age", "value": 24},
+    {"player_id": "P7ABA1", "season_end": 1998, "field": "win_shares", "value": 2.7},
+    {"player_id": "P7ABA1", "season_end": 1999, "field": "win_shares", "value": 1.2},
+    {"player_id": "P7ABA1", "season_end": 1999, "field": "minutes", "value": 949},
+    {"player_id": "P7ABA1", "season_end": 1999, "field": "bpm", "value": -3.1},
+    {"player_id": "P7ABA1", "season_end": 1999, "field": "vorp", "value": -0.3},
+    {"player_id": "P7ABA1", "season_end": 1999, "field": "age", "value": 35},
+    {"player_id": "P8F365", "season_end": 1998, "field": "win_shares", "value": 4.9},
+    {"player_id": "P8F365", "season_end": 1999, "field": "win_shares", "value": 0.3},
+    {"player_id": "P8F365", "season_end": 1999, "field": "minutes", "value": 1317},
+    {"player_id": "P8F365", "season_end": 1999, "field": "bpm", "value": -2.1},
+    {"player_id": "P8F365", "season_end": 1999, "field": "vorp", "value": 0},
+    {"player_id": "P8F365", "season_end": 1999, "field": "true_shooting", "value": 0.473},
+    {"player_id": "P8F365", "season_end": 1999, "field": "age", "value": 25}
+  ],
+  "unknowns": [
+    "No at-date roster, contract, salary, cap or injury information; minutes available to each player and fit are unknown.",
+    "PDAF93 played only 38 games in 1999; the cause is not given and future availability is uncertain.",
+    "P7ABA1 is 35 with negative BPM/VORP; the size of further age-related decline is not measurable from this data.",
+    "P8F365's 1999 drop (0.3 WS, BPM -2.1) versus 1998 (4.9 WS) could be noise or real; the data cannot distinguish which.",
+    "Scenario ranges are assumptions, not calibrated probabilities; WS and VORP rank the pair differently in margin, and 2-for-1 consolidation and replacement-level effects are unmodeled.",
+    "Possible recognition: none intended; no player identities were inferred."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I weighted the central production estimate (WS totals and per-minute rates, VORP) against alternative scenarios (P7ABA1 age decline, PDAF93 availability, P8F365 rebound) with equal attention to incoming and outgoing assets, and noted where WS and VORP margins differ and where the data cannot separate noise from trend. The owner message supplied no basketball facts or recommendation.",
+  "calculations": [
+    {"expression": "sum([2.1,1.2])", "value": 3.3},
+    {"expression": "sum([2.1,1.2])-0.3", "value": 3.0},
+    {"expression": "round(2.1/978*1000,3)", "value": 2.147},
+    {"expression": "round(1.2/949*1000,3)", "value": 1.264},
+    {"expression": "round(0.3/1317*1000,3)", "value": 0.228},
+    {"expression": "round(sum([5.3,2.1])/sum([1839,978])*1000,3)", "value": 2.627},
+    {"expression": "round(sum([4.9,0.3])/sum([2579,1317])*1000,3)", "value": 1.335},
+    {"expression": "mean([5.3,2.1])+mean([2.7,1.2])", "value": 5.65},
+    {"expression": "mean([4.9,0.3])", "value": 2.6},
+    {"expression": "sum([1.7,0.9,-0.3,-0.3])", "value": 2.0},
+    {"expression": "sum([1.6,0])", "value": 1.6}
+  ]
+}
+```

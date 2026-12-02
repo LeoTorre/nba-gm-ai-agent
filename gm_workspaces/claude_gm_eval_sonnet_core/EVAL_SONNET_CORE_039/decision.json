@@ -1,0 +1,48 @@
+{
+  "case_id": "C67D6386575",
+  "decision": "REJECT",
+  "attractiveness": 20,
+  "confidence": 0.75,
+  "reasoning": "Under the objective (maximise combined regular-season production over the next two seasons), Team A would give up PBB64F and P52DFD for P802D0. Total WS over the three observed seasons is 1.6 for the incoming player (sum([1.9,-0.4,0.1])) against 12.9 for the two outgoing players (sum([5.5,5,1.1,1.2,0.1,0])). The 2010 gap is smaller but still negative for the incoming side: 0.1 WS versus 1.1 + 0 (difference -1.0), and VORP is -0.2 versus 0 + 0 (difference -0.2). PBB64F declined sharply in 2010 (44 games, 786 minutes, WS 1.1, BPM -2.1, from 70 games, WS 5.0, BPM 1.9 in 2009), so the outgoing side is a much weaker asset than its 2008-09 record. Even so, its 2010 WS per 1000 minutes (1.40) exceeds the incoming player's (0.20), and the incoming player's 2008-2010 history is weak and declining (WS 1.9, -0.4, 0.1; BPM -2.0, -6.3, -4.0; minutes 2963, 785, 499; age 30 at cutoff). P52DFD adds almost nothing (7 minutes in 2010), so the trade is effectively PBB64F for P802D0. The incoming player's best WS season (1.9) is below PBB64F's mean WS (3.87), and the incoming 3-season mean is 0.53. The most favourable plausible case for the incoming side is a return to his 2008 level, which is not supported by the 2009-2010 trend. The decline in PBB64F is the main uncertainty, and a continued fall could narrow the gap. The data cannot distinguish a permanent decline from a temporary one in either player. The 2010 evidence points to REJECT. Offer 'depth' is not a numerical benefit here: neither the roster nor the roster-slot value is supplied.",
+  "evidence": [
+    {"player_id": "P802D0", "season_end": 2008, "field": "win_shares", "value": 1.9},
+    {"player_id": "P802D0", "season_end": 2009, "field": "win_shares", "value": -0.4},
+    {"player_id": "P802D0", "season_end": 2010, "field": "win_shares", "value": 0.1},
+    {"player_id": "P802D0", "season_end": 2010, "field": "bpm", "value": -4},
+    {"player_id": "P802D0", "season_end": 2010, "field": "vorp", "value": -0.2},
+    {"player_id": "P802D0", "season_end": 2010, "field": "minutes", "value": 499},
+    {"player_id": "P802D0", "season_end": 2010, "field": "age", "value": 30},
+    {"player_id": "PBB64F", "season_end": 2008, "field": "win_shares", "value": 5.5},
+    {"player_id": "PBB64F", "season_end": 2009, "field": "win_shares", "value": 5},
+    {"player_id": "PBB64F", "season_end": 2010, "field": "win_shares", "value": 1.1},
+    {"player_id": "PBB64F", "season_end": 2009, "field": "bpm", "value": 1.9},
+    {"player_id": "PBB64F", "season_end": 2010, "field": "bpm", "value": -2.1},
+    {"player_id": "PBB64F", "season_end": 2010, "field": "games", "value": 44},
+    {"player_id": "PBB64F", "season_end": 2010, "field": "minutes", "value": 786},
+    {"player_id": "P52DFD", "season_end": 2008, "field": "win_shares", "value": 1.2},
+    {"player_id": "P52DFD", "season_end": 2010, "field": "minutes", "value": 7},
+    {"player_id": "P52DFD", "season_end": 2010, "field": "games", "value": 2}
+  ],
+  "unknowns": [
+    "No at-date roster, contract, salary, injury or cap information is supplied, so roster fit and cost cannot be assessed.",
+    "The cause of the 2009-2010 reduced games and minutes for PBB64F and P802D0 is unknown (injury, role, or other).",
+    "Whether PBB64F's 2010 decline is a lasting decline or noise cannot be distinguished from three seasons.",
+    "Small minute totals in 2009-2010 (P802D0 499 min, P52DFD 7 min) make rate stats like BPM unreliable.",
+    "Scenario ranges are assumptions, not calibrated probabilities; WS and VORP are different estimates and may disagree.",
+    "Possible recognition of players from the stat lines cannot be ruled out; no identities or recalled outcomes were used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical style: I compared both sides of the trade on the same metrics (WS totals, 2010 WS and VORP, WS per 1000 minutes) and tested the central case against the better-case scenario for each side, rather than leaning towards safety or upside. The incoming side trails in every comparison I made, despite PBB64F's 2010 decline, and the incomplete histories limit confidence.",
+  "calculations": [
+    {"expression": "sum([1.9,-0.4,0.1])", "value": 1.6},
+    {"expression": "sum([5.5,5,1.1,1.2,0.1,0])", "value": 12.9},
+    {"expression": "sum([0.1])-sum([1.1,0])", "value": -1.0},
+    {"expression": "sum([-0.2])-sum([0,0])", "value": -0.2},
+    {"expression": "mean([5.5,5,1.1])", "value": 3.8666666666666667},
+    {"expression": "mean([1.9,-0.4,0.1])", "value": 0.5333333333333333},
+    {"expression": "1.1/786*1000", "value": 1.3994910941475829},
+    {"expression": "0.1/499*1000", "value": 0.20040080160320642}
+  ]
+}

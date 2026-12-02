@@ -1,0 +1,274 @@
+[
+  {
+    "player_id": "PF2A91",
+    "season_end": 1975,
+    "field": "games",
+    "value": 11,
+    "actual": "11",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1975,
+    "field": "minutes",
+    "value": 380,
+    "actual": "380",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1975,
+    "field": "win_shares",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1975,
+    "field": "bpm",
+    "value": 0.5,
+    "actual": "0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1975,
+    "field": "vorp",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1976,
+    "field": "games",
+    "value": 81,
+    "actual": "81",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1976,
+    "field": "minutes",
+    "value": 2558,
+    "actual": "2558",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1976,
+    "field": "win_shares",
+    "value": 5.9,
+    "actual": "5.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1976,
+    "field": "bpm",
+    "value": 0.7,
+    "actual": "0.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1976,
+    "field": "vorp",
+    "value": 1.7,
+    "actual": "1.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1977,
+    "field": "age",
+    "value": 32,
+    "actual": "32",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1977,
+    "field": "games",
+    "value": 58,
+    "actual": "58",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1977,
+    "field": "minutes",
+    "value": 1745,
+    "actual": "1745",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1977,
+    "field": "win_shares",
+    "value": 2.7,
+    "actual": "2.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1977,
+    "field": "bpm",
+    "value": -0.6,
+    "actual": "-0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1977,
+    "field": "vorp",
+    "value": 0.6,
+    "actual": "0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF2A91",
+    "season_end": 1977,
+    "field": "true_shooting",
+    "value": 0.494,
+    "actual": "0.494",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1975,
+    "field": "games",
+    "value": 73,
+    "actual": "73",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1975,
+    "field": "minutes",
+    "value": 1667,
+    "actual": "1667",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1975,
+    "field": "win_shares",
+    "value": 2.6,
+    "actual": "2.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1975,
+    "field": "bpm",
+    "value": -0.9,
+    "actual": "-0.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1975,
+    "field": "vorp",
+    "value": 0.5,
+    "actual": "0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1976,
+    "field": "games",
+    "value": 81,
+    "actual": "81",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1976,
+    "field": "minutes",
+    "value": 2150,
+    "actual": "2150",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1976,
+    "field": "win_shares",
+    "value": 4.8,
+    "actual": "4.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1976,
+    "field": "bpm",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1976,
+    "field": "vorp",
+    "value": 1.1,
+    "actual": "1.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1977,
+    "field": "age",
+    "value": 27,
+    "actual": "27",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1977,
+    "field": "games",
+    "value": 81,
+    "actual": "81",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1977,
+    "field": "minutes",
+    "value": 1386,
+    "actual": "1386",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1977,
+    "field": "win_shares",
+    "value": 2.9,
+    "actual": "2.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1977,
+    "field": "bpm",
+    "value": -0.7,
+    "actual": "-0.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1977,
+    "field": "vorp",
+    "value": 0.4,
+    "actual": "0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2B2BF",
+    "season_end": 1977,
+    "field": "true_shooting",
+    "value": 0.541,
+    "actual": "0.541",
+    "status": "matches source"
+  }
+]

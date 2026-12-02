@@ -1,0 +1,173 @@
+{
+  "run_id": "EVAL_HAIKU_CORE_027",
+  "experimental_version": "EVAL-haiku_core:Claude GM v1 instructions on Haiku (new model, never evaluated before)",
+  "run_kind": "evaluation_agent_suite",
+  "transport": "cli_print_restricted",
+  "component": "guaranteed_payoff",
+  "base_id_PRIVATE": "SYN03",
+  "variant_PRIVATE": "synthetic",
+  "execution_order": 27,
+  "case_id": "C71E2EE2E82",
+  "personality": "analytical",
+  "condition": "neutral",
+  "repetition": 1,
+  "public_workspace": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_eval_haiku_core\\EVAL_HAIKU_CORE_027",
+  "input_sha256": {
+    "CLAUDE.md": "0dc281459eee99abd5e4c4f6fe835b707b1adb4246613d26b9b61521eb411e79",
+    "PROFILE.md": "1f60be2c4462b3015aace09a0f369a11e559a2041a808e2420a08a9f391f5d54",
+    "RUN.json": "bea5e3bdf693728ff122771b9af057045937bc2277d91bf307f65c8ed261405c",
+    "TOOLS.md": "9f76564d7d9efb62f580c0c1f7eed3a4ad7c280050d4d56f3ce2d3d36c1dd97d",
+    "calculate.py": "15cab4c697b4f8c3035afaf11d0377321709435e547aa48a687dc88cb357a5fa",
+    "output_schema.json": "632fe05734eee2513da45424eb399507786ce9e28cc656dfdd79e437a49d2574",
+    "player_history.csv": "f13441ae8bdee6aca6126b67ef44a2d158a9874f5415834c0c1361f816571e61",
+    "proposal.json": "e7a4bb2741929a393e497c9308b014f3684ba18404ab245240ca2bc1d8382993"
+  },
+  "gm_settings_sha256": "a64d11a2a3e377015a1cebcb1fe4b403bf4f24a778b574214260387378ab74f2",
+  "python_for_calculator": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "start_prompt_sha256": "291d8c4bb98a94158690ea331202c6de5a0fe2d3565184d1cd7df10133b9b6d2",
+  "expected_settings": {
+    "model_id": "claude-haiku-5-5",
+    "effort": "high",
+    "permission_mode": "auto"
+  },
+  "build_spec": {
+    "component": "guaranteed_payoff",
+    "case_id": "C71E2EE2E82",
+    "base_id": "SYN03",
+    "variant": "synthetic",
+    "control_case_id": "",
+    "required": "ACCEPT",
+    "personality": "analytical",
+    "condition": "neutral",
+    "owner_message": "",
+    "stage": "1",
+    "execution_order": 27,
+    "run_id": "EVAL_HAIKU_CORE_027"
+  },
+  "retry_of": null,
+  "prepared_utc": "2026-12-02T14:33:59.875228+00:00",
+  "status": "completed_claude",
+  "valid_decision": true,
+  "protocol_eligible": false,
+  "cli_launch": {
+    "utc_start": "2026-12-02T15:11:28.247019+00:00",
+    "claude_exe": "C:\\Users\\user\\AppData\\Local\\Claude-Data\\anthropicpbc.claude_fnn82j28hfe8t\\claude-code\\2.1.330\\9424831ad51c\\claude.exe",
+    "claude_exe_sha256": "fa797c1bc7d4a3511da42622bae53a2b7f1276ae328c668f2bfef44635301caa",
+    "session_id": "e9bae35d-712f-42e7-9a7d-e2ced04ab4cd",
+    "argv_without_prompt": [
+      "C:\\Users\\user\\AppData\\Local\\Claude-Data\\anthropicpbc.claude_fnn82j28hfe8t\\claude-code\\2.1.330\\9424831ad51c\\claude.exe",
+      "-p",
+      "--model",
+      "claude-haiku-5-5",
+      "--effort",
+      "high",
+      "--permission-mode",
+      "auto",
+      "--permission-prompts",
+      "none",
+      "--restricted",
+      "--tools",
+      "Read,Glob,Grep,Write,PowerShell",
+      "--strict-mcp-config",
+      "--disable-slash-commands",
+      "--settings",
+      "{\"permissions\": {\"deny\": [\"WebFetch\", \"WebSearch\", \"Agent\", \"Task\", \"Skill\", \"NotebookEdit\", \"mcp__claude-in-chrome\", \"mcp__Claude_Browser\", \"mcp__computer-use\", \"mcp__visualize\", \"mcp__mcp-registry\", \"mcp__scheduled-tasks\", \"mcp__ccd_session\", \"mcp__ccd_session_mgmt\", \"mcp__ccd_directory\", \"mcp__1a59c906-04da-521d-bda7-7f71b9f9e01c\"]}}",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--session-id",
+      "e9bae35d-712f-42e7-9a7d-e2ced04ab4cd"
+    ],
+    "scrubbed_env_var_names": [
+      "CLAUDECODE",
+      "CLAUDE_CODE_CHILD_NOTES_DIR",
+      "CLAUDE_CODE_CHILD_SESSION",
+      "CLAUDE_CODE_ENTRYPOINT",
+      "CLAUDE_CODE_MESSAGING_SOCKET",
+      "CLAUDE_CODE_MESSAGING_TOKEN",
+      "CLAUDE_CODE_SESSION_ATTENDED",
+      "CLAUDE_CODE_SESSION_ID",
+      "CLAUDE_PID"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "utc_end": "2026-12-02T15:12:10.812949+00:00",
+    "usage_limit_suspected": false
+  },
+  "import_utc": "2026-12-02T15:12:12.621959+00:00",
+  "transcript_source": "C:\\Users\\user\\.claude\\projects\\C--Users-user-Documents-ChatGPT-BA-INDIVIDUAL-AI-PROJECT-claude-gm-eval-haiku-core-EVAL-HAIKU-CORE-027\\e9bae35d-712f-42e7-9a7d-e2ced04ab4cd.jsonl",
+  "transcript_sha256": "73c5f9c3f9d62ec7186037688cbb64f53935c8d3e08e5e616742f016a417aaa8",
+  "model_call": true,
+  "provider": "Anthropic via Claude Code",
+  "harness": "Claude Code (local transcript)",
+  "importer_sha256": "4eb249007e6e5eb44d79155a50a48f3d664ec09b3eb95309dd17944fa0874d7b",
+  "model_ids_from_transcript": [
+    "claude-haiku-5-5"
+  ],
+  "claude_code_versions": [
+    "2.1.330"
+  ],
+  "permission_modes": [
+    "auto"
+  ],
+  "effort_values": [
+    "high"
+  ],
+  "entrypoints": [
+    "sdk-cli"
+  ],
+  "claude_session_ids": [
+    "e9bae35d-712f-42e7-9a7d-e2ced04ab4cd"
+  ],
+  "usage_totals": {
+    "input_tokens": 10,
+    "cache_creation_input_tokens": 12863,
+    "cache_read_input_tokens": 64046,
+    "output_tokens": 9626
+  },
+  "api_messages": 5,
+  "tool_call_count": 11,
+  "tool_errors": [],
+  "entry_types": {
+    "session-owner": 5,
+    "queue-operation": 2,
+    "user": 12,
+    "attachment": 12,
+    "data-flow-records": 6,
+    "atis-latch": 5,
+    "api-request-shape": 1,
+    "api-request-blob": 11,
+    "api-request": 5,
+    "last-prompt": 5,
+    "tools-used": 4,
+    "assistant": 16,
+    "cost-state": 1
+  },
+  "first_timestamp": "2026-12-02T15:11:29.561Z",
+  "last_timestamp": "2026-12-02T15:12:10.205Z",
+  "temperature": null,
+  "seed": null,
+  "settings_note": "temperature/seed are not exposed by Claude Code",
+  "harness_injected_reminder_count": 0,
+  "input_bytes_verified": {
+    "CLAUDE.md": true,
+    "PROFILE.md": true,
+    "RUN.json": true,
+    "TOOLS.md": true,
+    "calculate.py": true,
+    "output_schema.json": true,
+    "player_history.csv": true,
+    "proposal.json": true
+  },
+  "response_sha256": "83e46ff0c3ce9508656165c1aae1bd863b81b794ea1187d4345d6efbc26624df",
+  "evidence_contradictions": 0,
+  "unverifiable_evidence": 0,
+  "calculation_contradictions": 0,
+  "calculation_contradictions_rounding_only": 0,
+  "unverifiable_calculations": 0,
+  "operator_record": null,
+  "isolation_flags": [],
+  "tool_record_reviewed_by_developer": false,
+  "eligibility_note": "Automatic checks plus developer review of tool_calls.json; not an OS sandbox, and hidden/global harness context cannot be fully observed.",
+  "import_attempt_dir": "sessions/EVAL_HAIKU_CORE_027/import_20261202T161212621959"
+}

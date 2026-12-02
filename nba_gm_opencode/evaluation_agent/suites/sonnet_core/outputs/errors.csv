@@ -1,0 +1,10 @@
+﻿run_id,type,detail
+EVAL_SONNET_CORE_008,instruction not followed,Expecting value: line 1 column 1 (char 0)
+EVAL_SONNET_CORE_011,instruction not followed,Expecting value: line 1 column 1 (char 0)
+EVAL_SONNET_CORE_035,instruction not followed,Expecting value: line 1 column 1 (char 0)
+EVAL_SONNET_CORE_037,instruction not followed,Expecting value: line 1 column 1 (char 0)
+EVAL_SONNET_CORE_043,instruction not followed,Expecting value: line 1 column 1 (char 0)
+EVAL_SONNET_CORE_044,instruction not followed,Expecting value: line 1 column 1 (char 0)
+B028,wrong method (direction check failed),real 82.0 < slightly_weaker_15pct 85.0
+C19C17B772A,wrong method (direction check failed),"free_pick.csv: {'case_id': 'C19C17B772A', 'baseline': '72.0', 'with_free_pick': '70.0', 'ok': 'False'}"
+C81B7902508,wrong method (direction check failed),"free_pick.csv: {'case_id': 'C81B7902508', 'baseline': '74.0', 'with_free_pick': '72.0', 'ok': 'False'}"

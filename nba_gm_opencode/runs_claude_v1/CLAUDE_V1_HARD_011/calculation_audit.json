@@ -1,0 +1,86 @@
+[
+  {
+    "expression": "sum([5.8, 0.2, 0])",
+    "value": 6.0,
+    "recomputed": 6.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4, 1.7, 0.7])",
+    "value": 6.4,
+    "recomputed": 6.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2.4, 0, 0])",
+    "value": 2.4,
+    "recomputed": 2.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.6, 0.4, 0.2])",
+    "value": 1.2,
+    "recomputed": 1.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([7.3, 9.2, 5.8])",
+    "value": 7.433333333333333,
+    "recomputed": 7.433333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0.7, 2.4, 4])",
+    "value": 2.3666666666666667,
+    "recomputed": 2.3666666666666667,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([2.5, 2.2, 1.7])",
+    "value": 2.1333333333333333,
+    "recomputed": 2.1333333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([7.3, 9.2, 5.8]) + mean([0, 0.2]) + 0",
+    "value": 7.533333333333332,
+    "recomputed": 7.533333333333332,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0.7, 2.4, 4]) + mean([2.5, 2.2, 1.7]) + 0.7",
+    "value": 5.2,
+    "recomputed": 5.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "5.8 / 2685 * 48",
+    "value": 0.10368715083798882,
+    "recomputed": 0.10368715083798882,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4 / 2203 * 48",
+    "value": 0.08715388107126645,
+    "recomputed": 0.08715388107126645,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.7 / 1231 * 48",
+    "value": 0.06628757108042242,
+    "recomputed": 0.06628757108042242,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2685, 43, 6])",
+    "value": 2734,
+    "recomputed": 2734,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2203, 1231, 343])",
+    "value": 3777,
+    "recomputed": 3777,
+    "status": "matches arithmetic"
+  }
+]

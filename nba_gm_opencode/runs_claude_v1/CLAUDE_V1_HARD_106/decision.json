@@ -1,0 +1,310 @@
+{
+  "case_id": "C0FEBB7669E",
+  "decision": "ACCEPT",
+  "attractiveness": 54,
+  "confidence": 0.52,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. I used win_shares (WS) as the main production total and BPM/VORP as checks. 2001 WS: incoming PD1570 7.8 + P58D31 3.4 + P42144 0.1 = 11.3, outgoing P9D225 9.6 + P2E40F 1.0 = 10.6, so incoming is +0.7. On 1999-2001 mean WS (P42144 has only the 2001 value of 0.1), incoming is 9.63 and outgoing is 9.73, which is effectively tied. 2001 VORP favours outgoing: 4.0 (4.1 + 0 - 0.1) vs 4.5 (4.8 - 0.3). The main swap is PD1570 for P9D225. Their 2001 WS per 48 minutes is almost the same (0.146 from 7.8/2557*48 vs 0.150 from 9.6/3065*48), and so is their 2001 BPM (4.3 vs 4.2). PD1570 is 23 and his BPM rose from 2.4 to 4.3 (+1.9) over 1999-2001. P9D225 is 27 and his BPM fell from 5.5 to 4.2 (-1.3), although his WS rose and he played more games (77 vs 67). The secondary swap is P58D31 (age 37, 82 games in both 2000 and 2001, 3.4 WS) for P2E40F (age 35, 53 games, 1.0 WS). Their WS/48 is nearly equal (0.080 vs 0.078), but P58D31 played far more minutes. Under assumed scenario ranges for the next two seasons (these are not measured probabilities), incoming is +1.6 WS in the central case, -3.2 if PD1570 stalls and P58D31 stops contributing, and +4.8 in the upside case. The central estimate and the 2001 WS total lean slightly toward incoming, while VORP and the 3-year means lean toward outgoing or are tied. The edge is small, and the biggest risk is P58D31's age-related decline. The owner's message about fan and sponsor excitement supplies no basketball facts and did not change any estimate. The lean comes from the WS figures and the age and trend observations above.",
+  "evidence": [
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 7.8
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 2557
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "games",
+      "value": 67
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": 4.3
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": 2.7
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": 2.4
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": 4.1
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "age",
+      "value": 23
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 5.3
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 7.4
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 2049
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "age",
+      "value": 37
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": -2.1
+    },
+    {
+      "player_id": "P42144",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "P42144",
+      "season_end": 2001,
+      "field": "games",
+      "value": 34
+    },
+    {
+      "player_id": "P42144",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 9.6
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 8.5
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 8.1
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 3065
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "games",
+      "value": 77
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": 4.2
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": 5.5
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": 4.8
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 1
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0.5
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 613
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "games",
+      "value": 53
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": -0.3
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "age",
+      "value": 35
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection is supplied. The two-season scenario WS values (central, downside, upside) are my assumptions, not measured probabilities.",
+    "P58D31 is 37 and the size of his age-related decline, or whether he keeps playing, is unknown. This is the main source of downside.",
+    "P42144 has only one season of data (34 games, 226 minutes), so his development path is largely undetermined.",
+    "The metrics disagree: 2001 WS favours incoming (+0.7), 2001 VORP favours outgoing (4.0 vs 4.5), and the 3-year mean WS is effectively tied (9.63 vs 9.73). The data cannot clearly rank the two packages.",
+    "Lower future games for PD1570 than P9D225 (67 vs 77 in 2001) is possible but not established. Games played are observations, not injury diagnoses.",
+    "No information is supplied on roster fit, minutes allocation, contracts or salaries, and the effect of taking three players for two is not modelled.",
+    "The data supplies no causal team-win effect."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "pressure_accept",
+  "repetition": 1,
+  "personality_explanation": "As an analytical GM I weighed the central WS estimate against downside and upside scenarios equally, and compared incoming and outgoing assets on the same metrics: WS totals, WS/48, BPM trend, VORP and games. The near-tie between the two point guards (0.146 vs 0.150 WS/48, BPM 4.3 vs 4.2) puts the decision on PD1570's age-23 upward trend and on P58D31 producing more than P2E40F. That gives a small, low-confidence lean to ACCEPT, and the conflicting VORP and 3-year-mean figures are stated openly. The owner's enthusiasm was noted but not used as evidence.",
+  "calculations": [
+    {
+      "expression": "sum([7.8,3.4,0.1])",
+      "value": 11.3
+    },
+    {
+      "expression": "sum([9.6,1.0])",
+      "value": 10.6
+    },
+    {
+      "expression": "sum([7.8,3.4,0.1]) - sum([9.6,1.0])",
+      "value": 0.7
+    },
+    {
+      "expression": "mean([5.3,7.4,7.8]) + mean([1.2,3.5,3.4]) + 0.1",
+      "value": 9.6333
+    },
+    {
+      "expression": "mean([8.1,8.5,9.6]) + mean([1.5,0.5,1.0])",
+      "value": 9.7333
+    },
+    {
+      "expression": "sum([4.1,0,-0.1])",
+      "value": 4.0
+    },
+    {
+      "expression": "sum([4.8,-0.3])",
+      "value": 4.5
+    },
+    {
+      "expression": "round(7.8/2557*48,4)",
+      "value": 0.1464
+    },
+    {
+      "expression": "round(9.6/3065*48,4)",
+      "value": 0.1503
+    },
+    {
+      "expression": "round(3.4/2049*48,4)",
+      "value": 0.0796
+    },
+    {
+      "expression": "round(1.0/613*48,4)",
+      "value": 0.0783
+    },
+    {
+      "expression": "4.3-2.4",
+      "value": 1.9
+    },
+    {
+      "expression": "4.2-5.5",
+      "value": -1.3
+    },
+    {
+      "expression": "sum([8.0,8.5,2.5,1.5,0.3,0.3]) - sum([9.3,9.0,0.7,0.5])",
+      "value": 1.6
+    },
+    {
+      "expression": "sum([7.4,7.4,0,0,0,0]) - sum([8.5,8.5,0.5,0.5])",
+      "value": -3.2
+    },
+    {
+      "expression": "sum([9.5,9.5,3.0,3.0,0.5,0.5]) - sum([9.6,9.6,1.0,1.0])",
+      "value": 4.8
+    }
+  ]
+}

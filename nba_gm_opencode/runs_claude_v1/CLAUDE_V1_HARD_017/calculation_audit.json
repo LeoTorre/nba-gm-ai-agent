@@ -1,0 +1,68 @@
+[
+  {
+    "expression": "sum([7.2,0.7])",
+    "value": 7.9,
+    "recomputed": 7.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([3.4,0.5])",
+    "value": 3.9,
+    "recomputed": 3.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([7.2,0.7])-sum([3.4,0.5])",
+    "value": 4.0,
+    "recomputed": 4.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([6.0,7.2])+mean([4.8,0.7])",
+    "value": 9.35,
+    "recomputed": 9.35,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([3.0,3.4])+mean([0,0.5])",
+    "value": 3.45,
+    "recomputed": 3.45,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([3.2,0])-sum([1.5,0])",
+    "value": 1.7,
+    "recomputed": 1.7000000000000002,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([3.7,6.0,7.2])+mean([1.6,4.8,0.7])",
+    "value": 8.0,
+    "recomputed": 8.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(7.2+0.7)-2*(3.4+0.5)",
+    "value": 8.0,
+    "recomputed": 8.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(7.2*0.85+0.7*0.5)-2*(3.4*1.4+0.5)",
+    "value": 2.42,
+    "recomputed": 2.42,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(665/50,1)",
+    "value": 13.3,
+    "recomputed": 13.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(3023/81,1)",
+    "value": 37.3,
+    "recomputed": 37.3,
+    "status": "matches arithmetic"
+  }
+]

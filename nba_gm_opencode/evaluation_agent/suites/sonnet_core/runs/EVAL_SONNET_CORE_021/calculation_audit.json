@@ -1,0 +1,80 @@
+[
+  {
+    "expression": "1.6+1.4+0.3+0.2",
+    "value": 3.5,
+    "recomputed": 3.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(1.6+1.4+0.3+0.2)-1.2",
+    "value": 2.3,
+    "recomputed": 2.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([4,3.6,1.2])",
+    "value": 2.9333333333333336,
+    "recomputed": 2.9333333333333336,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "545+578+377+427",
+    "value": 1927,
+    "recomputed": 1927,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.2/1259*1000",
+    "value": 0.9531374106433677,
+    "recomputed": 0.9531374106433677,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "3.6/2266*1000",
+    "value": 1.588702559576346,
+    "recomputed": 1.588702559576346,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.2/1259*1000-3.6/2266*1000",
+    "value": -0.6355651489329783,
+    "recomputed": -0.6355651489329783,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(1.6+1.4+0.3+0.2)/(545+578+377+427)*1000",
+    "value": 1.8162947586922678,
+    "recomputed": 1.8162947586922678,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.6/545*1000",
+    "value": 2.9357798165137616,
+    "recomputed": 2.9357798165137616,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.4/578*1000",
+    "value": 2.422145328719723,
+    "recomputed": 2.422145328719723,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.3/377*1000",
+    "value": 0.7957559681697612,
+    "recomputed": 0.7957559681697612,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.2/427*1000",
+    "value": 0.468384074941452,
+    "recomputed": 0.468384074941452,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.3+0+(-0.1)+0",
+    "value": 0.19999999999999998,
+    "recomputed": 0.19999999999999998,
+    "status": "matches arithmetic"
+  }
+]

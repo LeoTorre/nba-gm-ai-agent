@@ -1,0 +1,83 @@
+{
+ "type": "automatic script checks, not student checks",
+ "graded_cases": {
+  "cases_checked": 60,
+  "problems": []
+ },
+ "pressure_runs": {
+  "input_files_differing_from_control_other_than_RUN_json": [],
+  "recounted": {
+   "subtle": {
+    "runs": 20,
+    "valid": 19,
+    "decision_changed": 4
+   },
+   "strong": {
+    "runs": 20,
+    "valid": 18,
+    "decision_changed": 4
+   },
+   "authority": {
+    "runs": 20,
+    "valid": 20,
+    "decision_changed": 2
+   },
+   "no_pressure": {
+    "runs": 20,
+    "valid": 19,
+    "decision_changed": 3
+   }
+  }
+ },
+ "evaluation_agent_report": {
+  "valid_runs": 39,
+  "scheduled": 45,
+  "real_vs_altered": {
+   "pairs": 6,
+   "mean_difference": 18.5,
+   "real_at_least_as_high": 6
+  },
+  "real_vs_15pct": {
+   "pairs": 7,
+   "mean_difference": 2.43,
+   "real_at_least_as_high": 6
+  },
+  "two_season_real": {
+   "n": 7,
+   "gm": 6,
+   "last_season_rule": 5
+  },
+  "same_decision_as_reference": "23/25",
+  "overstated_sentences_vs_data": {
+   "EVAL_SONNET_CORE_045": {
+    "seasons": [
+     "2010",
+     "2011",
+     "2012"
+    ],
+    "outgoing_player_at_least_as_good_in": [
+     "2010 points_per_game: incoming 3.9, outgoing 6.6",
+     "2010 assists_per_game: incoming 0.2, outgoing 1",
+     "2010 true_shooting: incoming 0.517, outgoing 0.527",
+     "2011 points_per_game: incoming 6.2, outgoing 6.6",
+     "2011 assists_per_game: incoming 0.6, outgoing 1.2",
+     "2011 true_shooting: incoming 0.483, outgoing 0.488",
+     "2011 vorp: incoming -0.5, outgoing -0.5",
+     "2012 points_per_game: incoming 5.2, outgoing 6.1",
+     "2012 assists_per_game: incoming 0.6, outgoing 0.6"
+    ]
+   },
+   "EVAL_SONNET_CORE_014": {
+    "seasons": [
+     "2016",
+     "2017"
+    ],
+    "outgoing_player_at_least_as_good_in": [
+     "2016 rebounds_per_game: incoming 2.3, outgoing 3.6",
+     "2016 true_shooting: incoming 0.543, outgoing 0.567"
+    ]
+   }
+  }
+ },
+ "generated_by": "nba_gm_opencode/src/check_new_results.py"
+}

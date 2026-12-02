@@ -1,0 +1,110 @@
+[
+  {
+    "expression": "mean([5.3/66*82, 2.1/38*82])",
+    "value": 5.558213716108453,
+    "recomputed": 5.558213716108453,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "min([5.3/66*82, 2.1/38*82])",
+    "value": 4.531578947368422,
+    "recomputed": 4.531578947368422,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "max([5.3/66*82, 2.1/38*82])",
+    "value": 6.584848484848485,
+    "recomputed": 6.584848484848485,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([2.8/82*82, 2.7/74*82, 1.2/50*82])",
+    "value": 2.586630630630631,
+    "recomputed": 2.586630630630631,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "min([2.8/82*82, 2.7/74*82, 1.2/50*82])",
+    "value": 1.968,
+    "recomputed": 1.968,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "max([2.8/82*82, 2.7/74*82, 1.2/50*82])",
+    "value": 2.991891891891892,
+    "recomputed": 2.991891891891892,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([2.1/74*82, 4.9/79*82, 0.3/50*82])",
+    "value": 2.6350343254647055,
+    "recomputed": 2.6350343254647055,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "min([2.1/74*82, 4.9/79*82, 0.3/50*82])",
+    "value": 0.492,
+    "recomputed": 0.492,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "max([2.1/74*82, 4.9/79*82, 0.3/50*82])",
+    "value": 5.086075949367089,
+    "recomputed": 5.086075949367089,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*mean([5.3/66*82, 2.1/38*82]) + 2*mean([2.8/82*82, 2.7/74*82, 1.2/50*82]) - 2*mean([2.1/74*82, 4.9/79*82, 0.3/50*82])",
+    "value": 11.019620042548759,
+    "recomputed": 11.019620042548759,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*min([5.3/66*82, 2.1/38*82]) + 2*min([2.8/82*82, 2.7/74*82, 1.2/50*82]) - 2*max([2.1/74*82, 4.9/79*82, 0.3/50*82])",
+    "value": 2.827005996002665,
+    "recomputed": 2.827005996002665,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*max([5.3/66*82, 2.1/38*82]) + 2*max([2.8/82*82, 2.7/74*82, 1.2/50*82]) - 2*min([2.1/74*82, 4.9/79*82, 0.3/50*82])",
+    "value": 18.169480753480755,
+    "recomputed": 18.169480753480755,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(1.7*1839+1.6*978)/2817",
+    "value": 1.6652822151224709,
+    "recomputed": 1.6652822151224709,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(-2.6*2060-2.6*2176-3.1*949)/5185",
+    "value": -2.6915139826422374,
+    "recomputed": -2.6915139826422374,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(-0.8*1295+0.5*2579-2.1*1317)/5191",
+    "value": -0.48395299556925453,
+    "recomputed": -0.48395299556925453,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(1.7+0.9)+(-0.3-0.3)-(1.6+0)",
+    "value": 0.3999999999999999,
+    "recomputed": 0.3999999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(66+38)/(2*82)",
+    "value": 0.6341463414634146,
+    "recomputed": 0.6341463414634146,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([5.3,2.1])",
+    "value": 7.4,
+    "recomputed": 7.4,
+    "status": "matches arithmetic"
+  }
+]

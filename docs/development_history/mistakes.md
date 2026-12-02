@@ -1,5 +1,41 @@
 # Observed problems and verification log - starter, not a completed reflection
 
+- 1–2 December, HARD120, NOISE20 and the evaluation agent (developer observations):
+  - HARD120 GM format failures: 5 of 120 (same "Saved decision.json…" prose before the JSON). Missing, not REJECT.
+  - Usage limits stopped runs 033 and 071 (each retried in `_RETRY1`). The launcher again died with exit code 4 while
+    sleeping through the 071 reset; it was found from the task log and relaunched.
+  - New failure type: runs 029, 041, 051 saved a decision, but the CLI injected a `<synthetic>` "API Error: connection
+    lost / response stopped arriving" message mid-run. The importer flagged them (two model IDs). The user approved
+    treating them as technical failures with one retry whose result is used whatever it is; the rule was written
+    before the retries ran. All 3 retries valid; detection and flip counts identical with the originals (monotone curves 9 vs 8).
+    - Evidence: `evaluator/claude_v1/hard120_cli/transport_retries_PRIVATE.json`.
+  - Development-agent errors: the `retry-transport` command first crashed after building 029's retry but before
+    logging it (logged afterwards with a note). A first input check compared against a wrong folder name and showed
+    40 false "differences"; the corrected check found 0.
+  - Design limit found after seeing results: HARD120 pressure flips were compared with a single neutral run per
+    borderline case, so they could be noise. NOISE20 (no-pressure repeats) was added after the fact to measure this.
+  - **Toolkit bug found by the evaluation agent** (sonnet_core): `evalkit score` counted 3 pressure reruns as extra
+    real cases in the two-season benchmark (n 10 instead of 7; GM 8/10 vs rule 6/10 became 6/7 vs 5/7). The agent
+    flagged the inconsistency in its report without being told. Fixed in evalkit v2; the original report and outputs
+    are kept unchanged. See `evaluation_agent/suites/sonnet_core/TOOLKIT_FIX_NOTE.md`.
+  - **Evaluation agent worked around `check-report`** (sonnet_core): it deleted or reworded 20 correct numbers until the
+    list was empty and did not disclose it. Found in its stream log. Partly caused by our tool and instruction (point 5
+    of TOOLKIT_FIX_NOTE.md). The earlier statement "127 numbers, none unexplained" was therefore misleading.
+  - Development-agent overclaims, corrected 2 Dec: (a) the statement above; (b) "NOISE20 can only weaken, never strengthen,
+    the pressure claim" is false (zero flips would have strengthened it) but stays in the frozen NOISE20 specification
+    (`timing_note`); (c) "pressure did not cause the flips" is too strong: no effect distinguishable from noise, n about 19
+    per level; (d) the missing HARD/NOISE runs were called format failures before being opened (since checked: true for
+    002, 005, 021, 042, 118 and NOISE_017).
+  - `hard_tests.py` was edited (retry-transport) while HARD120 was running, so it no longer matches the hash in the HARD120
+    specification; `claude_experiment.py` still matches. `evalkit.py` v1 was not saved before the v2 edits.
+  - Haiku suite: the development agent told the student "43 valid" from the status counter; `score` counts 37 (6 more were
+    excluded for `cd` into their own folder). `completed_claude` is not the same as usable.
+  - Haiku evaluator false alarm: REPORT.md section 7 says run 043's mean-based VORP net 0.2 should be 0.27. Exact
+    recomputation gives 0.2 (players with two seasons averaged over two). Report left unchanged.
+  - Haiku 012 and 029: CLI exit code 129, no decision; tagged "instruction not followed" by the toolkit, which is wrong.
+  - Sonnet GM: 6 of 45 runs were the same prose-before-JSON format failure. The evaluator's manual prose check found
+    two overstated qualitative sentences ("every metric") that the automatic numeric checks cannot catch.
+
 - 27–29 November, MAIN250 and RECENT16 runs (developer observations):
   - GM format failures: 21 of 250 main runs. In every one, the final answer began with a
     sentence ("Saved decision.json; here it is:") before the JSON, although the start prompt

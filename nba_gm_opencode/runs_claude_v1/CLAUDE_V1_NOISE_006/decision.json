@@ -1,0 +1,368 @@
+{
+  "case_id": "C53DFFC0049",
+  "decision": "REJECT",
+  "attractiveness": 34,
+  "confidence": 0.66,
+  "reasoning": "The objective is combined regular-season production over the next two seasons. Using observed season win_shares, outgoing PF91C1 averages 4.87 (5.7, 4.0, 4.9) against 3.70 for incoming P641B8 (2.7, 4.2, 4.2). Carrying those means forward gives an illustrative two-season difference of -2.33 WS for Team A. Dividing WS by observed minutes gives PF91C1 the edge per 48 minutes over three seasons (0.120 vs 0.086) and in 2012 (0.157 vs 0.116). The box-based metrics disagree: mean vorp favors P641B8 (1.13 vs 0.93), as does minutes-weighted bpm (+0.16 vs -0.09), but these gaps are small, and in the latest season vorp is tied at 1.2 while bpm favors PF91C1 (1.3 vs 0.8). Availability is close: 198 games and 6216 minutes for P641B8 against 203 games and 5833 minutes for PF91C1, and both players' minutes declined each season. P641B8 supplies more scoring and playmaking, but points per game fell 16.9 to 15.2 to 11.3 and usage fell 25.5 to 24.6 to 19.5, while PF91C1 was stable near 10 points per game with usage rising 15.5 to 17.2 to 18.0. PF91C1 is three years younger (25 vs 28), a modest and uncertain consideration over two years. Scenario ranges (assumptions, not probabilities): P641B8 repeating 4.2 WS while PF91C1 repeats the low of 4.0 yields +0.4 WS over two seasons; P641B8 repeating 2.7 while PF91C1 repeats 5.7 yields -6.0. The WS advantage, latest-season rates and trends outweigh the small multi-year vorp/bpm advantage of the incoming player, so the central estimate favors keeping PF91C1, with moderate confidence.",
+  "evidence": [
+    {
+      "player_id": "P641B8",
+      "season_end": 2010,
+      "field": "win_shares",
+      "value": 2.7
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2011,
+      "field": "win_shares",
+      "value": 4.2
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "win_shares",
+      "value": 4.2
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2010,
+      "field": "win_shares",
+      "value": 5.7
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2011,
+      "field": "win_shares",
+      "value": 4.0
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2012,
+      "field": "win_shares",
+      "value": 4.9
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2010,
+      "field": "vorp",
+      "value": 0.7
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2011,
+      "field": "vorp",
+      "value": 1.5
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "vorp",
+      "value": 1.2
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2010,
+      "field": "vorp",
+      "value": 1.0
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2011,
+      "field": "vorp",
+      "value": 0.6
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2012,
+      "field": "vorp",
+      "value": 1.2
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2010,
+      "field": "bpm",
+      "value": -0.8
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2011,
+      "field": "bpm",
+      "value": 0.6
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "bpm",
+      "value": 0.8
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2010,
+      "field": "bpm",
+      "value": -0.4
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2011,
+      "field": "bpm",
+      "value": -0.8
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2012,
+      "field": "bpm",
+      "value": 1.3
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2010,
+      "field": "minutes",
+      "value": 2221
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2011,
+      "field": "minutes",
+      "value": 2254
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "minutes",
+      "value": 1741
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2010,
+      "field": "minutes",
+      "value": 2468
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2011,
+      "field": "minutes",
+      "value": 1865
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2012,
+      "field": "minutes",
+      "value": 1500
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2010,
+      "field": "games",
+      "value": 64
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2011,
+      "field": "games",
+      "value": 71
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "games",
+      "value": 63
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2010,
+      "field": "games",
+      "value": 81
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2011,
+      "field": "games",
+      "value": 65
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2012,
+      "field": "games",
+      "value": 57
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2010,
+      "field": "points_per_game",
+      "value": 16.9
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2011,
+      "field": "points_per_game",
+      "value": 15.2
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "points_per_game",
+      "value": 11.3
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2010,
+      "field": "points_per_game",
+      "value": 10.1
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2011,
+      "field": "points_per_game",
+      "value": 10.4
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2012,
+      "field": "points_per_game",
+      "value": 10.2
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "assists_per_game",
+      "value": 5.0
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2012,
+      "field": "assists_per_game",
+      "value": 1.2
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2010,
+      "field": "usage_pct",
+      "value": 25.5
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2011,
+      "field": "usage_pct",
+      "value": 24.6
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "usage_pct",
+      "value": 19.5
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2010,
+      "field": "usage_pct",
+      "value": 15.5
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2011,
+      "field": "usage_pct",
+      "value": 17.2
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2012,
+      "field": "usage_pct",
+      "value": 18.0
+    },
+    {
+      "player_id": "P641B8",
+      "season_end": 2012,
+      "field": "age",
+      "value": 28
+    },
+    {
+      "player_id": "PF91C1",
+      "season_end": 2012,
+      "field": "age",
+      "value": 25
+    }
+  ],
+  "unknowns": [
+    "Future minutes, roles and health are unknown; missed games and falling minutes are not injury diagnoses.",
+    "No at-date roster, contract, salary or positional-need information is supplied, so retention through both seasons and PG-versus-SF fit cannot be assessed.",
+    "WS favors PF91C1 while three-season vorp and bpm slightly favor P641B8; the supplied data cannot establish which metric better measures the declared production objective.",
+    "WS can partly reflect team context, which is not supplied.",
+    "Only three seasons per player are available, and PF91C1's 2012 bpm improvement over 2011 may not persist.",
+    "Scenario results are assumptions based on repeating observed seasons, not calibrated forecasts or probabilities; no aging adjustment or season-length adjustment was applied.",
+    "The statistical profiles of both players could be recognizable from general basketball knowledge; no identity or recalled outcome was used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "The analytical emphasis compared both players on the same production, availability and trend measures and weighed a central estimate against favorable and unfavorable scenarios. The WS gap and latest-season bpm favored keeping PF91C1; the conflicting multi-year vorp and bpm comparison limited confidence. The neutral owner message added no directional weight.",
+  "calculations": [
+    {
+      "expression": "mean([2.7,4.2,4.2])",
+      "value": 3.7
+    },
+    {
+      "expression": "mean([5.7,4.0,4.9])",
+      "value": 4.866666666666667
+    },
+    {
+      "expression": "2*(mean([2.7,4.2,4.2])-mean([5.7,4.0,4.9]))",
+      "value": -2.333333333333334
+    },
+    {
+      "expression": "48*(2.7+4.2+4.2)/(2221+2254+1741)",
+      "value": 0.08571428571428573
+    },
+    {
+      "expression": "48*(5.7+4.0+4.9)/(2468+1865+1500)",
+      "value": 0.12014400822904166
+    },
+    {
+      "expression": "48*4.2/1741",
+      "value": 0.1157955198161976
+    },
+    {
+      "expression": "48*4.9/1500",
+      "value": 0.15680000000000002
+    },
+    {
+      "expression": "mean([0.7,1.5,1.2])",
+      "value": 1.1333333333333333
+    },
+    {
+      "expression": "mean([1.0,0.6,1.2])",
+      "value": 0.9333333333333333
+    },
+    {
+      "expression": "(2221*(-0.8)+2254*0.6+1741*0.8)/(2221+2254+1741)",
+      "value": 0.15579150579150577
+    },
+    {
+      "expression": "(2468*(-0.4)+1865*(-0.8)+1500*1.3)/(2468+1865+1500)",
+      "value": -0.09072518429624547
+    },
+    {
+      "expression": "sum([64,71,63])",
+      "value": 198
+    },
+    {
+      "expression": "sum([81,65,57])",
+      "value": 203
+    },
+    {
+      "expression": "sum([2221,2254,1741])",
+      "value": 6216
+    },
+    {
+      "expression": "sum([2468,1865,1500])",
+      "value": 5833
+    },
+    {
+      "expression": "2*(4.2-4.0)",
+      "value": 0.40000000000000036
+    },
+    {
+      "expression": "2*(2.7-5.7)",
+      "value": -6.0
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "expression": "sum([2.8, 1.1, 0])",
+    "value": 3.9,
+    "recomputed": 3.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2.8, 1.1, 0]) - 2",
+    "value": 1.9,
+    "recomputed": 1.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.7, 0.3, 2.8, 2.7, 1.9, 1.1, -0.2, 0])",
+    "value": 9.3,
+    "recomputed": 9.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([7.6, 0.3, 2])",
+    "value": 9.9,
+    "recomputed": 9.899999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.4, -0.2, -0.3]) - -1.3",
+    "value": 1.2,
+    "recomputed": 1.2000000000000002,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1781, 944, 212]) - 2465",
+    "value": 472,
+    "recomputed": 472,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(-1*1781 + -2.7*944 + -7.1*212) / (1781+944+212)",
+    "value": -1.9867,
+    "recomputed": -1.9867211440245147,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(3*2.8 + 2*0.3 + 1*0.7)/6 + (3*1.1 + 2*1.9 + 1*2.7)/6 + (3*0 + 2*-0.2)/5",
+    "value": 3.17,
+    "recomputed": 3.17,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*2 + 2*0.3 + 1*7.6)/6",
+    "value": 2.3667,
+    "recomputed": 2.3666666666666667,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "round(2.8/1781*48, 4)",
+    "value": 0.0755,
+    "recomputed": 0.0755,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1.1/944*48, 4)",
+    "value": 0.0559,
+    "recomputed": 0.0559,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2/2465*48, 4)",
+    "value": 0.0389,
+    "recomputed": 0.0389,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(7.6/2777*48, 4)",
+    "value": 0.1314,
+    "recomputed": 0.1314,
+    "status": "matches arithmetic"
+  }
+]

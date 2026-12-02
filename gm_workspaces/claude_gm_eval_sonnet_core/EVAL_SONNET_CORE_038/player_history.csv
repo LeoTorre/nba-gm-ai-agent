@@ -1,0 +1,6 @@
+player_id,season_end,age,position,games,minutes,points_per_game,rebounds_per_game,assists_per_game,true_shooting,win_shares,bpm,vorp,usage_pct
+P82607,1979,22,SG,29,153,2.8,0.8,0.5,0.441,0,-4.8,-0.1,26.9
+P82607,1980,23,SG,78,1512,11.3,2.4,1.3,0.536,2.6,-1.9,0.1,24.4
+PE64FA,1978,26,PG,81,2496,8,3.1,4.8,0.471,4.4,0.9,1.6,14.6
+PE64FA,1979,27,PG,55,1753,8.6,3.1,4.9,0.501,2.9,1.1,1.3,14.8
+PE64FA,1980,28,PG,76,2422,8.0,3.2,7,0.501,5.2,1.6,2.0,13.2

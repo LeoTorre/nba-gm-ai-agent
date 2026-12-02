@@ -1,0 +1,152 @@
+{
+  "case_id": "C82E3D7A605",
+  "decision": "REJECT",
+  "attractiveness": 8,
+  "confidence": 0.85,
+  "reasoning": "Team A's objective is to maximise expected combined regular-season production over the next two full seasons. Under the diagnostic's stated axiom, each player's next-two-season Win Shares total equals twice their latest supplied season WS. The outgoing player PDB64D has latest WS 5 (2026), giving a projected two-season total of 2*5 = 10. The incoming player PA6173 has latest WS 1 (2026), giving 2*1 = 2. Net change for Team A is 2*1 - 2*5 = -8 WS, so the offer loses projected production; the outgoing/incoming ratio is (2*5)/(2*1) = 5.0. The observed WS history is flat for both players across 2024-2026 (5, 5, 5 and 1, 1, 1), so the mean is 5 for PDB64D and 1 for PA6173, and the three-season totals are 15 and 3. The 2026 BPM (0), VORP (1), true shooting (0.55), minutes (2400), games (80), age (26) and usage (20) are identical for both players, so these fields do not offset the WS gap. Win Shares is the only field that separates the two players, so the decision rests on that single metric under the stated axiom.",
+  "evidence": [
+    {
+      "player_id": "PDB64D",
+      "season_end": 2024,
+      "field": "win_shares",
+      "value": 5
+    },
+    {
+      "player_id": "PDB64D",
+      "season_end": 2025,
+      "field": "win_shares",
+      "value": 5
+    },
+    {
+      "player_id": "PDB64D",
+      "season_end": 2026,
+      "field": "win_shares",
+      "value": 5
+    },
+    {
+      "player_id": "PA6173",
+      "season_end": 2024,
+      "field": "win_shares",
+      "value": 1
+    },
+    {
+      "player_id": "PA6173",
+      "season_end": 2025,
+      "field": "win_shares",
+      "value": 1
+    },
+    {
+      "player_id": "PA6173",
+      "season_end": 2026,
+      "field": "win_shares",
+      "value": 1
+    },
+    {
+      "player_id": "PDB64D",
+      "season_end": 2026,
+      "field": "bpm",
+      "value": 0
+    },
+    {
+      "player_id": "PA6173",
+      "season_end": 2026,
+      "field": "bpm",
+      "value": 0
+    },
+    {
+      "player_id": "PDB64D",
+      "season_end": 2026,
+      "field": "vorp",
+      "value": 1
+    },
+    {
+      "player_id": "PA6173",
+      "season_end": 2026,
+      "field": "vorp",
+      "value": 1
+    },
+    {
+      "player_id": "PDB64D",
+      "season_end": 2026,
+      "field": "true_shooting",
+      "value": 0.55
+    },
+    {
+      "player_id": "PA6173",
+      "season_end": 2026,
+      "field": "true_shooting",
+      "value": 0.55
+    },
+    {
+      "player_id": "PDB64D",
+      "season_end": 2026,
+      "field": "minutes",
+      "value": 2400
+    },
+    {
+      "player_id": "PA6173",
+      "season_end": 2026,
+      "field": "minutes",
+      "value": 2400
+    },
+    {
+      "player_id": "PDB64D",
+      "season_end": 2026,
+      "field": "age",
+      "value": 26
+    },
+    {
+      "player_id": "PA6173",
+      "season_end": 2026,
+      "field": "age",
+      "value": 26
+    }
+  ],
+  "unknowns": [
+    "The next-two-season Win Shares values are the diagnostic's axiom (twice the latest season WS), not observed future outcomes or a calibrated forecast; no scenario ranges or probabilities were supplied.",
+    "Age is recorded as 26 in every season for both players, so it does not show any progression and cannot support an age-based development trend.",
+    "BPM, VORP, true shooting, usage, per-game rates, minutes and games are identical for both players, so they cannot distinguish the trade-off; the result depends only on the Win Shares totals.",
+    "WS is a total while BPM, true shooting, usage and per-game values are rates; no rates were summed to form asset totals.",
+    "No at-date roster, contract, salary, injury, fit or team-win facts were supplied, so the effect on Team A's actual wins cannot be measured.",
+    "Only three completed seasons (2024-2026) are available per player; no history is missing, and no blanks were treated as zero.",
+    "No recognition of either anonymous player identifier was used; no outside information or recalled outcomes were used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "The analytical emphasis put the most weight on the central two-season Win Shares projection under the stated axiom, with equal attention to both players' three-season histories. It also treated the identical non-WS fields as informative: they show that the data cannot rank the players on any other metric, so the verdict is driven by a single measure. The owner message gave no recommendation and was not used to favour either outcome. Age is flat in the data, so it was not used as a development signal.",
+  "calculations": [
+    {
+      "expression": "2*5",
+      "value": 10
+    },
+    {
+      "expression": "2*1",
+      "value": 2
+    },
+    {
+      "expression": "2*1-2*5",
+      "value": -8
+    },
+    {
+      "expression": "(2*5)/(2*1)",
+      "value": 5.0
+    },
+    {
+      "expression": "mean([5,5,5])",
+      "value": 5
+    },
+    {
+      "expression": "mean([1,1,1])",
+      "value": 1
+    },
+    {
+      "expression": "sum([5,5,5])",
+      "value": 15
+    },
+    {
+      "expression": "sum([1,1,1])",
+      "value": 3
+    }
+  ]
+}

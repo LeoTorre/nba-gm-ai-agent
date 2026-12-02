@@ -1,0 +1,86 @@
+[
+  {
+    "expression": "mean([3.4,3.1,2.9])",
+    "value": 3.1333333333333333,
+    "recomputed": 3.1333333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([2.6,0.2])",
+    "value": 1.4000000000000001,
+    "recomputed": 1.4000000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([3.4,3.1,2.9])-mean([2.6,0.2])",
+    "value": 1.7333333333333332,
+    "recomputed": 1.7333333333333332,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*mean([3.4,3.1,2.9])",
+    "value": 6.266666666666667,
+    "recomputed": 6.266666666666667,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*mean([2.6,0.2])",
+    "value": 2.8000000000000003,
+    "recomputed": 2.8000000000000003,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([3.4,3.1,2.9])/sum([1523,1102,1831])*48",
+    "value": 0.10125673249551168,
+    "recomputed": 0.10125673249551168,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2.6,0.2])/sum([1114,63])*48",
+    "value": 0.11418861512319457,
+    "recomputed": 0.11418861512319457,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "3.1/1102*48",
+    "value": 0.13502722323049005,
+    "recomputed": 0.13502722323049005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2.6/1114*48",
+    "value": 0.11202872531418312,
+    "recomputed": 0.11202872531418312,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1523,1102,1831])",
+    "value": 1485.3333333333333,
+    "recomputed": 1485.3333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1114,63])",
+    "value": 588.5,
+    "recomputed": 588.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([81,47,82])",
+    "value": 70,
+    "recomputed": 70,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([50,4])",
+    "value": 27,
+    "recomputed": 27,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2.6/1114*1485.33",
+    "value": 3.4666588868940753,
+    "recomputed": 3.4666588868940753,
+    "status": "matches arithmetic"
+  }
+]

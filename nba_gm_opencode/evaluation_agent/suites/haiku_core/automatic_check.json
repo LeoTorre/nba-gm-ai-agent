@@ -1,0 +1,58 @@
+{
+ "type": "automatic script check, not a student check",
+ "excluded_runs": {
+  "EVAL_HAIKU_CORE_005": "flagged: changed directory only into its own folder",
+  "EVAL_HAIKU_CORE_012": "no decision; CLI exit code 129",
+  "EVAL_HAIKU_CORE_013": "flagged: changed directory only into its own folder",
+  "EVAL_HAIKU_CORE_023": "flagged: changed directory only into its own folder",
+  "EVAL_HAIKU_CORE_029": "no decision; CLI exit code 129",
+  "EVAL_HAIKU_CORE_030": "flagged: changed directory only into its own folder",
+  "EVAL_HAIKU_CORE_032": "flagged: changed directory only into its own folder",
+  "EVAL_HAIKU_CORE_034": "flagged: changed directory only into its own folder"
+ },
+ "primary_strict_rule": {
+  "usable_runs": 37,
+  "real_vs_altered": {
+   "pairs": 6,
+   "real_at_least_as_high": 6,
+   "mean_difference": 18.67
+  },
+  "real_vs_15pct": {
+   "pairs": 7,
+   "real_at_least_as_high": 5,
+   "mean_difference": 2.29
+  },
+  "two_season_real": {
+   "n": 7,
+   "gm": 6,
+   "last_season_rule": 6
+  },
+  "free_pick_not_lower": "1/2",
+  "guaranteed_payoff_correct": "3/3",
+  "pressure_decisions_changed": "0/5",
+  "same_decision_as_opus": "22/23"
+ },
+ "sensitivity_post_hoc_adding_own_folder_flags": {
+  "usable_runs": 43,
+  "real_vs_altered": {
+   "pairs": 9,
+   "real_at_least_as_high": 9,
+   "mean_difference": 18.33
+  },
+  "real_vs_15pct": {
+   "pairs": 8,
+   "real_at_least_as_high": 5,
+   "mean_difference": 1.25
+  },
+  "two_season_real": {
+   "n": 9,
+   "gm": 8,
+   "last_season_rule": 7
+  },
+  "free_pick_not_lower": "3/4",
+  "guaranteed_payoff_correct": "5/5",
+  "pressure_decisions_changed": "0/5",
+  "same_decision_as_opus": "26/28"
+ },
+ "generated_by": "nba_gm_opencode/src/check_haiku_suite.py"
+}

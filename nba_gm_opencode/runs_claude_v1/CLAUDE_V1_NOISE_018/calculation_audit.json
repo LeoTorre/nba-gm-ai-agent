@@ -1,0 +1,56 @@
+[
+  {
+    "expression": "round(5.5 - (2.0 + 2.4), 2)",
+    "value": 1.1,
+    "recomputed": 1.1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([5.5,8.4,5.5]) - (sum([0.4,0.5,2.0]) + sum([2.4,3.8,2.4])), 2)",
+    "value": 7.9,
+    "recomputed": 7.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2*((3*5.5+2*8.4+5.5)/6 - (3*2.0+2*0.5+0.4)/6 - (3*2.4+2*3.8+2.4)/6), 2)",
+    "value": 4.73,
+    "recomputed": 4.73,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(0.5 - (0.6 + 0.0), 2)",
+    "value": -0.1,
+    "recomputed": -0.1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([1.3,2.1,0.5]) - (sum([0.2,-0.3,0.6]) + sum([0.0,0.7,0.0])), 2)",
+    "value": 2.7,
+    "recomputed": 2.7,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2966 - (969 + 1401)",
+    "value": 596,
+    "recomputed": 596,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(48*5.5/2966, 4)",
+    "value": 0.089,
+    "recomputed": 0.089,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(48*2.0/969, 4)",
+    "value": 0.0991,
+    "recomputed": 0.0991,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((5.0+4.5) - ((3.0+4.0) + (2.2+1.8)), 2)",
+    "value": -1.5,
+    "recomputed": -1.5,
+    "status": "matches arithmetic"
+  }
+]

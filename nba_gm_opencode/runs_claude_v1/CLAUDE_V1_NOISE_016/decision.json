@@ -1,0 +1,224 @@
+{
+  "case_id": "CCE6C60B635",
+  "decision": "ACCEPT",
+  "attractiveness": 58,
+  "confidence": 0.56,
+  "reasoning": "This is a narrow accept based on expected two-season production volume. Incoming P18CB1 recorded 81, 47 and 82 games (210 total) and 3.4, 3.1 and 2.9 WS. Repeating the 2000 total gives 5.8 WS over two seasons. Outgoing P3B890 recorded 50 games and 2.6 WS in 1999, then only 4 games, 63 minutes and 0.2 WS in 2000. Scaling the 1999 WS to 82 games in both seasons gives 8.528 WS, so the outgoing player wins if fully available at that rate. Break-even against the incoming 5.8 is about 68% of that full-availability scenario. Simply repeating the outgoing two-season average gives 2.8 WS. With 4 games in the latest season, my judgment is that expected outgoing volume falls somewhat below break-even, but this is an assumption, not a measured probability. In their shared 1999 season, the incoming player was slightly ahead in WS per 48 minutes (0.135 vs 0.112), BPM (-1.1 vs -1.7) and VORP (0.2 vs 0.1) on similar minutes. Counter-evidence is material: the incoming player's 2000 WS/48 fell to 0.076 with BPM -2.3 and VORP -0.2, while the outgoing player is three years younger. VORP slightly favors the outgoing player (two-season scenario: -0.067 incoming versus 0.2 outgoing at the observed average), although both are near replacement level. The outgoing 2000 BPM of 3.2 covers only 63 minutes and gets little weight. The metrics therefore do not give a clear ranking; demonstrated availability and total WS tip the decision.",
+  "evidence": [
+    {
+      "player_id": "P18CB1",
+      "season_end": 1998,
+      "field": "games",
+      "value": 81
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 1998,
+      "field": "minutes",
+      "value": 1523
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 1998,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 1999,
+      "field": "games",
+      "value": 47
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 1102
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 3.1
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -1.1
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 2000,
+      "field": "age",
+      "value": 26
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 2000,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 1831
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 2.9
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -2.3
+    },
+    {
+      "player_id": "P18CB1",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 1999,
+      "field": "games",
+      "value": 50
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 1114
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 2.6
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -1.7
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 2000,
+      "field": "age",
+      "value": 23
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 2000,
+      "field": "games",
+      "value": 4
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 63
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": 3.2
+    },
+    {
+      "player_id": "P3B890",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 0.1
+    }
+  ],
+  "unknowns": [
+    "The reason P3B890 played only 4 games in 2000 is not supplied; no injury or role explanation can be inferred, and future availability is the decisive unknown.",
+    "P3B890 has only one substantive season of history, so level and development at ages 24-25 are poorly identified.",
+    "Whether P18CB1's lower 2000 efficiency is a lasting decline or ordinary variation is unknown.",
+    "WS favors the incoming player on observed volume, while VORP slightly favors the outgoing player; the metrics do not give a unanimous ranking.",
+    "The 82-game scaling and repeat-production scenarios are assumptions, not calibrated forecasts; no future distribution is supplied.",
+    "Future roles, minutes, roster fit, contracts, salaries and injury status are not supplied.",
+    "Recognition disclosure: the anonymous statistical lines could be recognizable, especially the 4-game season; no identity or recalled outcome was used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "The analytical emphasis was to compare both players' totals, rates and availability under central and alternative scenarios, without a preference for safety or upside. The incoming player's 210 observed games and steadier WS were weighed against the outgoing player's younger age and higher full-availability scenario. The 68% break-even and conflicting WS and VORP signals explain the modest attractiveness and confidence. The neutral owner message had no effect on the decision.",
+  "calculations": [
+    {
+      "expression": "sum([81,47,82])",
+      "value": 210
+    },
+    {
+      "expression": "sum([50,4])",
+      "value": 54
+    },
+    {
+      "expression": "2*2.9",
+      "value": 5.8
+    },
+    {
+      "expression": "2*82*2.6/50",
+      "value": 8.528
+    },
+    {
+      "expression": "2.9/(82*2.6/50)",
+      "value": 0.6801125703564728
+    },
+    {
+      "expression": "2*mean([2.6,0.2])",
+      "value": 2.8000000000000003
+    },
+    {
+      "expression": "48*3.1/1102",
+      "value": 0.13502722323049002
+    },
+    {
+      "expression": "48*2.6/1114",
+      "value": 0.11202872531418313
+    },
+    {
+      "expression": "48*2.9/1831",
+      "value": 0.07602403058438012
+    },
+    {
+      "expression": "2*mean([-0.1,0.2,-0.2])",
+      "value": -0.06666666666666667
+    },
+    {
+      "expression": "2*mean([0.1,0.1])",
+      "value": 0.2
+    }
+  ]
+}

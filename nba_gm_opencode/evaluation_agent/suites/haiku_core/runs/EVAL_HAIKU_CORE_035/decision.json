@@ -1,0 +1,220 @@
+{
+  "case_id": "C24C6417D99",
+  "decision": "ACCEPT",
+  "attractiveness": 62,
+  "confidence": 0.45,
+  "reasoning": "Objective is maximising expected combined regular-season production over the next two seasons. Win_shares is the only total production field, so it carries the comparison; BPM, per-game and per-82 values are rates and are not summed. Central estimate per player = mean of observed win_shares per season, doubled for two seasons, then summed across incoming players. Incoming (P09A00, P17A83, P2860E, P80901) gives 9.5 versus 5.866666666666667 for outgoing P89470, a difference of 3.633333333333333 in favour of incoming. The central means use P89470 win_shares 4, 3.6, 1.2 (1997-1999); P09A00 3.6 and 1.4 (1998-1999); P17A83 -0.2, 2.9, 3.6 (1997-1999); P2860E 0, -0.3, 0.3; P80901 0.1 and 0.2 (1997, 1999; 1998 missing). Alternative scenarios: latest-season persistence gives incoming 11.0 versus outgoing 2.4. The advantage is not robust at the edges: excluding P17A83 gives incoming 5.3 versus outgoing 5.866666666666667, and a worst-observed-season scenario gives incoming 1.9999999999999998 versus outgoing 2.4. The incoming case therefore depends on P17A83's improving trend (win_shares -0.2, 2.9, 3.6; bpm -8.3, 0.7, 1.7; 1999 per-82 win_shares 6.417391304347826 over 46 games). Outgoing P89470's 1999 availability fell to 49 games and its 1999 per-82 win_shares is 2.0081632653061225. Decline or small-sample caveats apply to P09A00 (age 31, games 74 to 37), P2860E (8 games in 1998) and P80901 (13 games in 1997). Overall, central production favours ACCEPT with moderate confidence.",
+  "evidence": [
+    {
+      "player_id": "P89470",
+      "season_end": 1997,
+      "field": "win_shares",
+      "value": 4
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "games",
+      "value": 49
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -1.8
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.4
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1999,
+      "field": "games",
+      "value": 37
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1999,
+      "field": "age",
+      "value": 31
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1997,
+      "field": "win_shares",
+      "value": -0.2
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 2.9
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1999,
+      "field": "games",
+      "value": 46
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1997,
+      "field": "bpm",
+      "value": -8.3
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": 1.7
+    },
+    {
+      "player_id": "P2860E",
+      "season_end": 1997,
+      "field": "win_shares",
+      "value": 0
+    },
+    {
+      "player_id": "P2860E",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": -0.3
+    },
+    {
+      "player_id": "P2860E",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "P2860E",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -3.2
+    },
+    {
+      "player_id": "P80901",
+      "season_end": 1997,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "P80901",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "P80901",
+      "season_end": 1999,
+      "field": "games",
+      "value": 35
+    }
+  ],
+  "unknowns": [
+    "No at-date roster, contract, salary, salary-cap, injury or verified team-win data is supplied; roster-slot feasibility of a 4-for-1 exchange cannot be assessed.",
+    "The information cutoff is the end of the 1999 season; 2000 and 2001 outcomes are unobserved. The persistence, mean and worst-season scenarios are assumptions, not calibrated forecasts or probabilities.",
+    "P80901 has no 1998 row; it is treated as missing, not zero, so its mean uses two observed seasons.",
+    "Samples are small or unstable for several players: P2860E 8 games in 1998, P80901 13 games in 1997 and 35 in 1999, P17A83 46 games in 1999.",
+    "The incoming central advantage depends on P17A83: excluding it gives 5.3 versus 5.866666666666667 for outgoing P89470.",
+    "Under the worst-observed-season scenario the outgoing player is slightly ahead (2.4 versus 1.9999999999999998).",
+    "P09A00 shows decline at age 31 (games 74 to 37, win_shares 3.6 to 1.4); P89470's 1999 games fell to 49 but the cause is not observed.",
+    "Per-82-game rates (6.417391304347826 and 2.0081632653061225) rely on partial seasons and are not summed or used as totals.",
+    "Age, games and trends are imperfect evidence, not injury diagnoses or certain development. BPM and VORP are rates or season estimates and were not used as asset totals.",
+    "Player identities are withheld. No recognition or outside identity or outcome information was used.",
+    "The owner_message contains no basketball facts and was not used as evidence or as a recommendation."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I emphasised the central per-player production estimate (mean observed win_shares per season, doubled for two seasons) and then tested it against persistence and worst-season alternatives, without favouring either safety or upside for its own sake. The result is sensitive to P17A83's improving trend and to missing or small samples (P80901 1998, P2860E, P80901 1997), so the trade-off is only moderately separable from this data. The owner_message supplied no basketball facts and was not used.",
+  "calculations": [
+    {
+      "expression": "mean([4,3.6,1.2])",
+      "value": 2.9333333333333336
+    },
+    {
+      "expression": "mean([3.6,1.4])",
+      "value": 2.5
+    },
+    {
+      "expression": "mean([-0.2,2.9,3.6])",
+      "value": 2.1
+    },
+    {
+      "expression": "mean([0,-0.3,0.3])",
+      "value": 0.0
+    },
+    {
+      "expression": "mean([0.1,0.2])",
+      "value": 0.15000000000000002
+    },
+    {
+      "expression": "2*(mean([3.6,1.4])+mean([-0.2,2.9,3.6])+mean([0,-0.3,0.3])+mean([0.1,0.2]))",
+      "value": 9.5
+    },
+    {
+      "expression": "2*mean([4,3.6,1.2])",
+      "value": 5.866666666666667
+    },
+    {
+      "expression": "2*(mean([3.6,1.4])+mean([0,-0.3,0.3])+mean([0.1,0.2]))",
+      "value": 5.3
+    },
+    {
+      "expression": "2*(1.4+3.6+0.3+0.2)",
+      "value": 11.0
+    },
+    {
+      "expression": "2*1.2",
+      "value": 2.4
+    },
+    {
+      "expression": "2*(min([3.6,1.4])+min([-0.2,2.9,3.6])+min([0,-0.3,0.3])+min([0.1,0.2]))",
+      "value": 1.9999999999999998
+    },
+    {
+      "expression": "2*min([4,3.6,1.2])",
+      "value": 2.4
+    },
+    {
+      "expression": "3.6/46*82",
+      "value": 6.417391304347826
+    },
+    {
+      "expression": "1.2/49*82",
+      "value": 2.0081632653061225
+    },
+    {
+      "expression": "2*(mean([3.6,1.4])+mean([-0.2,2.9,3.6])+mean([0,-0.3,0.3])+mean([0.1,0.2]))-2*mean([4,3.6,1.2])",
+      "value": 3.633333333333333
+    }
+  ]
+}

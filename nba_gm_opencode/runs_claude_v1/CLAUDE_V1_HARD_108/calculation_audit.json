@@ -1,0 +1,111 @@
+[
+  {
+    "expression": "sum([4.3,0.2,2.2])",
+    "value": 6.7,
+    "recomputed": 6.7,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.5,0.8,2.2])",
+    "value": 3.5,
+    "recomputed": 3.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.2,2.2])",
+    "value": 2.4,
+    "recomputed": 2.4000000000000004,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.8,2.2])",
+    "value": 3.0,
+    "recomputed": 3.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*2.2+2*0.2+1*4.3)/6",
+    "value": 1.8833,
+    "recomputed": 1.8833333333333335,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(3*2.2+2*0.8+1*0.5)/6",
+    "value": 1.45,
+    "recomputed": 1.4500000000000002,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2.2/625*48",
+    "value": 0.169,
+    "recomputed": 0.16896,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "2.2/1206*48",
+    "value": 0.0876,
+    "recomputed": 0.08756218905472637,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "6.7/sum([2216,223,625])*48",
+    "value": 0.105,
+    "recomputed": 0.1049608355091384,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "3.5/sum([279,575,1206])*48",
+    "value": 0.0816,
+    "recomputed": 0.08155339805825243,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([17,56])",
+    "value": 73,
+    "recomputed": 73,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([47,71])",
+    "value": 118,
+    "recomputed": 118,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(-2*2216-4.6*223-4*625)/sum([2216,223,625])",
+    "value": -2.5972,
+    "recomputed": -2.5971932114882508,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(-3*279-3.3*575-1.8*1206)/sum([279,575,1206])",
+    "value": -2.3812,
+    "recomputed": -2.38121359223301,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([0,-0.1,-0.4])",
+    "value": -0.5,
+    "recomputed": -0.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0,-0.2,0])",
+    "value": -0.2,
+    "recomputed": -0.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "-4-(-1.8)",
+    "value": -2.2,
+    "recomputed": -2.2,
+    "status": "matches arithmetic"
+  }
+]

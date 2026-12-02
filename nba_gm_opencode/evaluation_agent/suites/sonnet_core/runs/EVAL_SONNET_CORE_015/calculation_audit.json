@@ -1,0 +1,74 @@
+[
+  {
+    "expression": "sum([4.5,1.8,2.7,1.2])",
+    "value": 10.2,
+    "recomputed": 10.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.9,0.3])",
+    "value": 5.2,
+    "recomputed": 5.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.5,1.8,2.7,1.2])-sum([4.9,0.3])",
+    "value": 5.0,
+    "recomputed": 4.999999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.8,1.2])",
+    "value": 3.0,
+    "recomputed": 3.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1839,978,2176,949])",
+    "value": 5942,
+    "recomputed": 5942,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2579,1317])",
+    "value": 3896,
+    "recomputed": 3896,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.5,1.8,2.7,1.2])/sum([1839,978,2176,949])*1000",
+    "value": 1.7165937394816557,
+    "recomputed": 1.7165937394816557,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.9,0.3])/sum([2579,1317])*1000",
+    "value": 1.3347022587268993,
+    "recomputed": 1.3347022587268993,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.4,0.8,-0.3,-0.3])",
+    "value": 1.6,
+    "recomputed": 1.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.6,0])",
+    "value": 1.6,
+    "recomputed": 1.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1.4,1.4,-2.6,-3.1])",
+    "value": -0.7250000000000001,
+    "recomputed": -0.7250000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0.5,-2.1])",
+    "value": -0.8,
+    "recomputed": -0.8,
+    "status": "matches arithmetic"
+  }
+]

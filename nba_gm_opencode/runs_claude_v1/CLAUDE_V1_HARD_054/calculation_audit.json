@@ -1,0 +1,87 @@
+[
+  {
+    "expression": "mean([4.7,7.1,4.7])",
+    "value": 5.5,
+    "recomputed": 5.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0.4,0.5,2.0]) + mean([2.4,3.8,2.4])",
+    "value": 3.833,
+    "recomputed": 3.8333333333333335,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "4.7 - (2.0 + 2.4)",
+    "value": 0.3,
+    "recomputed": 0.2999999999999998,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*4.7 + 2*7.1 + 1*4.7)/6",
+    "value": 5.5,
+    "recomputed": 5.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*2.0 + 2*0.5 + 1*0.4)/6 + (3*2.4 + 2*3.8 + 1*2.4)/6",
+    "value": 4.1,
+    "recomputed": 4.1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*4.7 + 2*7.1 + 1*4.7)/6 - ((3*2.0 + 2*0.5 + 1*0.4)/6 + (3*2.4 + 2*3.8 + 1*2.4)/6)",
+    "value": 1.4,
+    "recomputed": 1.4000000000000004,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.7/2966*48, 3)",
+    "value": 0.076,
+    "recomputed": 0.076,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2.0/969*48, 3)",
+    "value": 0.099,
+    "recomputed": 0.099,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2.4/1401*48, 3)",
+    "value": 0.082,
+    "recomputed": 0.082,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2966 - (969 + 1401)",
+    "value": 596,
+    "recomputed": 596,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.1,1.8,0.4]) - (sum([0.2,-0.3,0.6]) + sum([0,0.7,0]))",
+    "value": 2.1,
+    "recomputed": 2.1000000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.4 - (0.6 + 0)",
+    "value": -0.2,
+    "recomputed": -0.19999999999999996,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((0.5*969 + -2*1401)/(969+1401), 3)",
+    "value": -0.978,
+    "recomputed": -0.978,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*4.7 - 2*(2.0 + 2.4)",
+    "value": 0.6,
+    "recomputed": 0.5999999999999996,
+    "status": "matches arithmetic"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "expression": "2*6",
+    "value": 12,
+    "recomputed": 12,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*1",
+    "value": 2,
+    "recomputed": 2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*6 - 2*1",
+    "value": 10,
+    "recomputed": 10,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([6,6,6])",
+    "value": 18,
+    "recomputed": 18,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1,1,1])",
+    "value": 3,
+    "recomputed": 3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "max([6,6,6]) - min([6,6,6])",
+    "value": 0,
+    "recomputed": 0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2400/80",
+    "value": 30.0,
+    "recomputed": 30.0,
+    "status": "matches arithmetic"
+  }
+]

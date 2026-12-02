@@ -1,0 +1,70 @@
+[
+  {
+    "expression": "8.2+1.0",
+    "value": 9.2,
+    "recomputed": 9.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "7.8+3.4+0.1",
+    "value": 11.3,
+    "recomputed": 11.299999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([6.9,7.2,8.2])+mean([1.5,0.5,1.0])",
+    "value": 8.4333,
+    "recomputed": 8.433333333333334,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "mean([5.3,7.4,7.8])+mean([1.2,3.5,3.4])+0.1",
+    "value": 9.6333,
+    "recomputed": 9.633333333333333,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "4.1+(-0.3)",
+    "value": 3.8,
+    "recomputed": 3.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4.1+0+(-0.1)",
+    "value": 4.0,
+    "recomputed": 3.9999999999999996,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(8.2/3065*48,4)",
+    "value": 0.1284,
+    "recomputed": 0.1284,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(7.8/2557*48,4)",
+    "value": 0.1464,
+    "recomputed": 0.1464,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(8.2+1.0)-(7.8+0.1)",
+    "value": 1.3,
+    "recomputed": 1.2999999999999998,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(8.2+1.0)-(7.8+3.4+0.1)",
+    "value": -2.1,
+    "recomputed": -2.0999999999999996,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(7.433333+1.0)-(6.833333+0.1)",
+    "value": 1.5,
+    "recomputed": 1.5000000000000018,
+    "status": "matches arithmetic"
+  }
+]

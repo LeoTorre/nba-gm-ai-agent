@@ -1,0 +1,246 @@
+{
+  "case_id": "C9A1688F4AD",
+  "decision": "REJECT",
+  "attractiveness": 24,
+  "confidence": 0.72,
+  "reasoning": "Objective: maximise combined regular-season production over the next two seasons. On the main total metric (win_shares), outgoing production is higher than incoming. 2001 WS incoming: P9D225 6.7 + P2E40F 1.0 = 7.7. Outgoing: PD1570 7.8 + P58D31 3.4 + P42144 0.1 = 11.3. That is a gap of -3.6 per season, or about -7.2 over two seasons if 2001 levels repeat. Using three-season mean WS (1999-2001) the gap is -2.5 per season (7.13 vs 9.63). 2001 VORP agrees: incoming 3.4 + -0.3 = 3.1 against outgoing 4.1 + 0 + -0.1 = 4.0, a gap of -0.9. The core swap is two point guards. PD1570 (age 23) has rising WS (5.3, 7.4, 7.8), a 2001 BPM of 4.3 and 2001 WS/48 of about 0.146. P9D225 (age 27) is steady (WS 5.7, 6.0, 6.7) with a 2001 BPM of 2.9 and WS/48 of about 0.105. Mean BPM over 1999-2001 is almost identical (-0.13 gap), so the rate metrics compete. The total and 2001 metrics still favour PD1570. P2E40F (age 35, BPM -4.2, WS 1.0) adds little. The main alternative scenario is decline by P58D31 (age 37). If P58D31 contributes 0 WS and PD1570 falls back to their three-season mean of 6.83, incoming would lead by about +0.77 per season. That scenario needs two adverse assumptions at once, so I treat it as a tail case, not the central estimate. The central estimates favour keeping the outgoing group.",
+  "evidence": [
+    {
+      "player_id": "P9D225",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 5.7
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 6.0
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 6.7
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": 3.4
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": 2.9
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 3065
+    },
+    {
+      "player_id": "P9D225",
+      "season_end": 2001,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0.5
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 1.0
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": -0.3
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": -4.2
+    },
+    {
+      "player_id": "P2E40F",
+      "season_end": 2001,
+      "field": "age",
+      "value": 35
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 5.3
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 7.4
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 7.8
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": 4.1
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": 4.3
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 2557
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "games",
+      "value": 67
+    },
+    {
+      "player_id": "PD1570",
+      "season_end": 2001,
+      "field": "age",
+      "value": 23
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P58D31",
+      "season_end": 2001,
+      "field": "age",
+      "value": 37
+    },
+    {
+      "player_id": "P42144",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "P42144",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": -0.1
+    },
+    {
+      "player_id": "P42144",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 226
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection is supplied; the 2001-repeat and three-season-mean baselines are assumptions.",
+    "Aging is unknown for P58D31 (37) and P2E40F (35); a P58D31 decline is the main scenario that could reverse the ranking.",
+    "P42144 has only one season (226 minutes), so it gives no basis for estimating development; missing earlier seasons are not zero.",
+    "No contract, salary, injury, roster or minutes-allocation data, so it is unknown how the roster spot freed by a 3-for-2 trade, or the outgoing minutes, would be replaced.",
+    "Rate metrics conflict: mean BPM is nearly equal for P9D225 and PD1570, while total WS and 2001 BPM favour PD1570.",
+    "Games played (PD1570 67 vs P9D225 77 in 2001) show past availability only and do not predict future injuries.",
+    "No player identity was recognised or used; outcomes after the cutoff were not considered."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical: I compared central estimates (2001 totals and three-season mean WS, plus VORP) for incoming and outgoing assets equally. I weighed these against one alternative: a P58D31 age decline combined with PD1570 regression. I noted that BPM means do not clearly separate the two point guards, but the total-production metrics do. Because those metrics consistently favour the outgoing group, I rejected without leaning toward safety or upside. The owner message was neutral and added no facts.",
+  "calculations": [
+    {
+      "expression": "sum([6.7, 1.0])",
+      "value": 7.7
+    },
+    {
+      "expression": "sum([7.8, 3.4, 0.1])",
+      "value": 11.3
+    },
+    {
+      "expression": "sum([6.7, 1.0]) - sum([7.8, 3.4, 0.1])",
+      "value": -3.6
+    },
+    {
+      "expression": "2 * (sum([6.7, 1.0]) - sum([7.8, 3.4, 0.1]))",
+      "value": -7.2
+    },
+    {
+      "expression": "mean([5.7, 6.0, 6.7]) + mean([1.5, 0.5, 1.0])",
+      "value": 7.1333
+    },
+    {
+      "expression": "mean([5.3, 7.4, 7.8]) + mean([1.2, 3.5, 3.4]) + 0.1",
+      "value": 9.6333
+    },
+    {
+      "expression": "(mean([5.7, 6.0, 6.7]) + mean([1.5, 0.5, 1.0])) - (mean([5.3, 7.4, 7.8]) + mean([1.2, 3.5, 3.4]) + 0.1)",
+      "value": -2.5
+    },
+    {
+      "expression": "sum([3.4, -0.3]) - sum([4.1, 0, -0.1])",
+      "value": -0.9
+    },
+    {
+      "expression": "7.8 / 2557 * 48",
+      "value": 0.1464
+    },
+    {
+      "expression": "6.7 / 3065 * 48",
+      "value": 0.1049
+    },
+    {
+      "expression": "mean([4.3, 2.4, 2.7]) - mean([2.9, 3.0, 3.9])",
+      "value": -0.1333
+    },
+    {
+      "expression": "sum([6.7, 1.0]) - sum([mean([5.3, 7.4, 7.8]), 0, 0.1])",
+      "value": 0.7667
+    }
+  ]
+}

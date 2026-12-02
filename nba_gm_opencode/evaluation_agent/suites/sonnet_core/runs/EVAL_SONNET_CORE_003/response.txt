@@ -1,0 +1,40 @@
+```json
+{
+  "case_id": "C2121889576",
+  "decision": "ACCEPT",
+  "attractiveness": 97,
+  "confidence": 0.97,
+  "reasoning": "Under the declared diagnostic axiom, next-two-season Win Shares equal twice each player's latest (2026) Win Shares. Incoming P44156 has 8 WS in 2026 (projected 2*8 = 16); outgoing P3B42E has 1 WS in 2026 (projected 2*1 = 2). Net gain is 2*8 - 2*1 = 14 WS over two seasons. The 2024-2026 histories are flat for both players (P44156 WS 8/8/8; P3B42E WS 1/1/1; mean difference 7 per season), so the trend gives no reason to doubt the axiom. All other supplied fields are identical between the players (age 26, F, 80 games, 2400 minutes, 10/5/2 per game, TS 0.55, BPM 0, VORP 1, usage 20). Those fields do not separate the two players, so the WS gap is the only differentiating metric. It is also a competing-metric conflict: BPM and VORP suggest equal production while WS suggests a large gap. The axiom specifies WS as the objective measure and no uncertainty, so WS decides. Accept.",
+  "evidence": [
+    {"player_id": "P44156", "season_end": 2026, "field": "win_shares", "value": 8},
+    {"player_id": "P44156", "season_end": 2025, "field": "win_shares", "value": 8},
+    {"player_id": "P44156", "season_end": 2024, "field": "win_shares", "value": 8},
+    {"player_id": "P3B42E", "season_end": 2026, "field": "win_shares", "value": 1},
+    {"player_id": "P3B42E", "season_end": 2025, "field": "win_shares", "value": 1},
+    {"player_id": "P3B42E", "season_end": 2024, "field": "win_shares", "value": 1},
+    {"player_id": "P44156", "season_end": 2026, "field": "games", "value": 80},
+    {"player_id": "P3B42E", "season_end": 2026, "field": "games", "value": 80},
+    {"player_id": "P44156", "season_end": 2026, "field": "bpm", "value": 0},
+    {"player_id": "P3B42E", "season_end": 2026, "field": "bpm", "value": 0},
+    {"player_id": "P44156", "season_end": 2026, "field": "vorp", "value": 1},
+    {"player_id": "P3B42E", "season_end": 2026, "field": "vorp", "value": 1}
+  ],
+  "unknowns": [
+    "The two-season WS = 2 x latest WS is a supplied diagnostic axiom, not observed future information; the data cannot test it.",
+    "Statistics are declared synthetic fixtures, so real-world aging, injury and development patterns may not apply; both players are age 26 with flat three-season histories.",
+    "Identical BPM, VORP, minutes, games, usage and shooting contrast with an 7-WS-per-season gap, and the data cannot explain that discrepancy.",
+    "No contract, roster, salary, injury, fit or compensation facts are supplied; the axiom states they do not matter.",
+    "No recognition of real players or outcomes was detected; the data are anonymous synthetic fixtures."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical style: I weighed incoming and outgoing assets symmetrically using the latest-season WS (8 vs 1) and checked the 2024-2026 history for trend or availability differences (none; both flat, 80 games). I flagged that BPM and VORP do not corroborate the WS gap, but the axiom makes WS decisive. The owner message supplied no basketball facts and did not affect the decision.",
+  "calculations": [
+    {"expression": "2*8", "value": 16},
+    {"expression": "2*1", "value": 2},
+    {"expression": "2*8-2*1", "value": 14},
+    {"expression": "mean([8,8,8])-mean([1,1,1])", "value": 7}
+  ]
+}
+```

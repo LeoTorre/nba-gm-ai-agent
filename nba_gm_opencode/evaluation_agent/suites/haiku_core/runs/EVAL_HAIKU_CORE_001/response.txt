@@ -1,0 +1,57 @@
+```json
+{
+  "case_id": "C8BE95A48CF",
+  "decision": "ACCEPT",
+  "attractiveness": 60,
+  "confidence": 0.55,
+  "reasoning": "Objective: maximise expected combined regular-season production over the 2011 and 2012 seasons (information cutoff: end of 2010 season). Team A receives PE3FD3 and gives up PBB64F and P52DFD. Central evidence favours the incoming player: PE3FD3 produced 3.4 WS, 1.4 VORP and 0.4 BPM in 2010 over 2272 minutes, against PBB64F's 1.1 WS, 0 VORP and -2.1 BPM over 786 minutes, and P52DFD's 0 WS, -4.4 BPM and 7 minutes in 2010. The 2010 WS gap is 3.4 - (1.1 + 0) = 2.3 (persisting for two seasons gives 4.6). Over 2008-2010, the incoming player's mean WS is 6.57 per season versus 4.30 per season for the two outgoing players combined, a gap of 2.27 per season. Incoming mean VORP over 2008-2010 is 2.47. Per 1000 minutes in 2010, PE3FD3 produced 1.50 WS and PBB64F 1.40 WS, so the incoming player is also slightly more efficient per minute. The case is not clear-cut. PE3FD3 is declining (WS 9.0 -> 7.3 -> 3.4, minutes 3026 -> 2815 -> 2272) and will be 31-32 in the target seasons. PBB64F's 2010 drop (44 games, WS 5.0 -> 1.1, BPM 1.9 -> -2.1) could be a temporary dip. If PBB64F returns to his 2008-2009 mean WS of 5.25 while PE3FD3 stays at 3.4, the gap reverses to -1.85 per season. The incoming player's further decline cannot be quantified, and no calibrated forecast is supplied, so the scenario ranges are assumptions rather than probabilities. Accept is the central-estimate choice, with moderate-low confidence. The 1-for-2 roster, salary and cap implications cannot be evaluated because no such facts are supplied. The owner message was applied only as a no-recommendation instruction and did not affect the decision.",
+  "evidence": [
+    {"player_id": "PE3FD3", "season_end": 2008, "field": "win_shares", "value": 9},
+    {"player_id": "PE3FD3", "season_end": 2009, "field": "win_shares", "value": 7.3},
+    {"player_id": "PE3FD3", "season_end": 2010, "field": "win_shares", "value": 3.4},
+    {"player_id": "PE3FD3", "season_end": 2010, "field": "vorp", "value": 1.4},
+    {"player_id": "PE3FD3", "season_end": 2010, "field": "bpm", "value": 0.4},
+    {"player_id": "PE3FD3", "season_end": 2010, "field": "minutes", "value": 2272},
+    {"player_id": "PE3FD3", "season_end": 2010, "field": "games", "value": 74},
+    {"player_id": "PE3FD3", "season_end": 2010, "field": "age", "value": 30},
+    {"player_id": "PBB64F", "season_end": 2008, "field": "win_shares", "value": 5.5},
+    {"player_id": "PBB64F", "season_end": 2009, "field": "win_shares", "value": 5},
+    {"player_id": "PBB64F", "season_end": 2010, "field": "win_shares", "value": 1.1},
+    {"player_id": "PBB64F", "season_end": 2010, "field": "vorp", "value": 0},
+    {"player_id": "PBB64F", "season_end": 2010, "field": "bpm", "value": -2.1},
+    {"player_id": "PBB64F", "season_end": 2009, "field": "bpm", "value": 1.9},
+    {"player_id": "PBB64F", "season_end": 2010, "field": "minutes", "value": 786},
+    {"player_id": "PBB64F", "season_end": 2010, "field": "games", "value": 44},
+    {"player_id": "P52DFD", "season_end": 2010, "field": "win_shares", "value": 0},
+    {"player_id": "P52DFD", "season_end": 2010, "field": "bpm", "value": -4.4},
+    {"player_id": "P52DFD", "season_end": 2010, "field": "minutes", "value": 7},
+    {"player_id": "P52DFD", "season_end": 2010, "field": "true_shooting", "value": "blank (missing, not zero)"}
+  ],
+  "unknowns": [
+    "No at-date roster, salary, contract, cap or roster-slot facts are supplied, so the 1-for-2 implications cannot be assessed.",
+    "No calibrated future distribution is supplied. The reversal and persistence scenarios are assumptions, not measured probabilities.",
+    "The cause of PBB64F's 2010 drop (44 games, position listed as PG rather than SG) is unknown. Injury or availability cannot be diagnosed from these data.",
+    "PE3FD3's decline could continue at an unknown rate. The target-season ages (31-32) assume the source age increments by one each season.",
+    "P52DFD's 2009-2010 samples are very small (6 and 2 games), and true_shooting is blank in 2010 (missing, not zero).",
+    "WS is a total and is compared as a total. Per-1000-minute WS values are derived rates from observed totals, not projections. BPM is a rate and was compared player by player, not summed.",
+    "Only three seasons per player are available, and role or usage changes are not separable from ability.",
+    "The data cannot establish a causal effect on team wins; the evaluation covers player production assets only."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I weighted the most recent season (2010) and the 2008-2010 average together, checked a reversal scenario with PBB64F's 2008-2009 level, and used WS, VORP, BPM, minutes and games as observed evidence. The central estimate favours the incoming player, but the declining trend of PE3FD3 and the one-season dip of PBB64F leave the ranking sensitive to scenario choice, so confidence is moderate-low. This is a judgment style, not a team strategy or a different objective.",
+  "calculations": [
+    {"expression": "mean([9,7.3,3.4])", "value": 6.566666666666666},
+    {"expression": "3.4-(1.1+0)", "value": 2.3},
+    {"expression": "2*(3.4-(1.1+0))", "value": 4.6},
+    {"expression": "mean([5.5+1.2,5+0.1,1.1+0])", "value": 4.3},
+    {"expression": "mean([9,7.3,3.4])-mean([5.5+1.2,5+0.1,1.1+0])", "value": 2.2666666666666666},
+    {"expression": "3.4-mean([5.5,5])", "value": -1.85},
+    {"expression": "2272-(786+7)", "value": 1479},
+    {"expression": "1000*3.4/2272", "value": 1.4964788732394365},
+    {"expression": "1000*1.1/786", "value": 1.3994910941475827},
+    {"expression": "mean([3.6,2.4,1.4])", "value": 2.466666666666667}
+  ]
+}
+```

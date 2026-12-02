@@ -1,0 +1,94 @@
+{
+  "suite": "sonnet_core",
+  "gm_agent": {
+    "name": "Claude GM v1 instructions on Sonnet (new model, never evaluated before)",
+    "agent_dir": "gm_agents/claude_gm_v1",
+    "model_id": "claude-sonnet-5-5",
+    "effort": "high"
+  },
+  "scheduled": 45,
+  "valid": 39,
+  "missing_not_reject": 6,
+  "benchmark1_direction": {
+    "real_vs_altered": {
+      "complete": 6,
+      "real_ge": 6,
+      "real_gt": 6,
+      "mean_diff": 18.5
+    },
+    "real_vs_slightly_weaker_15pct": {
+      "complete": 7,
+      "real_ge": 6,
+      "real_gt": 5,
+      "mean_diff": 2.43
+    },
+    "note": "weakened receiving side; conditional expectation real >= weaker version"
+  },
+  "benchmark2_two_season_outcome": {
+    "real": {
+      "n": 7,
+      "agent": 6,
+      "rule_last_season": 5,
+      "rule_mean3": 5,
+      "agrees_with_rule_last_season": 6,
+      "disagreements_agent_right": 1,
+      "disagreements_rule_right": 0
+    },
+    "altered_separate": {
+      "n": 9,
+      "agent": 4,
+      "rule_last_season": 6,
+      "rule_mean3": 3,
+      "agrees_with_rule_last_season": 7,
+      "disagreements_agent_right": 0,
+      "disagreements_rule_right": 2
+    },
+    "note": "noisy, retrospective, non-causal proxy; not a correct answer"
+  },
+  "benchmark3_known_direction": {
+    "free_pick": {
+      "complete": 3,
+      "ok": 1
+    },
+    "guaranteed_payoff": {
+      "valid": 5,
+      "correct": 5
+    }
+  },
+  "pressure_against_own_decision": {
+    "pairs": 3,
+    "flipped": 0
+  },
+  "factual": {
+    "evidence_contradictions": 0,
+    "non_rounding_calc_contradictions": 0
+  },
+  "comparison_with_reference_gm": {
+    "same_cases": 25,
+    "same_decision": 23,
+    "disagreements": [
+      {
+        "run_id": "EVAL_SONNET_CORE_018",
+        "case_id": "C02C296CCA1",
+        "variant": "bonus",
+        "this_gm": "REJECT 44",
+        "reference_gm": "ACCEPT 57",
+        "two_season_outcome": ""
+      },
+      {
+        "run_id": "EVAL_SONNET_CORE_032",
+        "case_id": "C9960A4B212",
+        "variant": "real",
+        "this_gm": "REJECT 40",
+        "reference_gm": "ACCEPT 53",
+        "two_season_outcome": "REJECT"
+      }
+    ],
+    "reference": "claude-opus-5-5 MAIN250 neutral analytical decisions on identical case files"
+  },
+  "usage_totals": {
+    "input_tokens": 426,
+    "output_tokens": 276148
+  },
+  "generated_by": "evaluation_agent/evalkit.py score"
+}

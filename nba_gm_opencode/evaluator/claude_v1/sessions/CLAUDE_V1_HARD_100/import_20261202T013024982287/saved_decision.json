@@ -1,0 +1,50 @@
+{
+  "case_id": "C8B6E906B5A",
+  "decision": "ACCEPT",
+  "attractiveness": 78,
+  "confidence": 0.75,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming PF1C53 outproduced outgoing PEAF98 on every production metric in the shared 1988 season. 1988 WS 2.4 vs -0.3 gives a gap of 2.7. VORP 0.6 vs -0.6 gives 1.2. BPM -0.5 vs -4.2 gives 3.7. Per-48-minute WS is 0.0599 (2.4/1922*48) vs -0.0128 (-0.3/1122*48), so the gap is not only a minutes effect. The incoming player also had a larger role: 26.33 vs 14.96 minutes per game (1922/73 vs 1122/75). Both played at age 23 in 1988 with similar availability (73 vs 75 games). The incoming player improved from 1987 to 1988: WS +0.8 (2.4-1.6) and BPM from -2.1 to -0.5. A conservative scenario uses the incoming player's 1987-88 WS mean (2.0) for each of two seasons against the outgoing player's 1988 WS (-0.3) for each season. Even that gives a two-season advantage of 4.6 WS. The outgoing player would need a large unobserved improvement to close the gap. Remaining limits: the outgoing player has only one season of history, the sample is small, and there is no contract, roster-fit or injury information.",
+  "evidence": [
+    {"player_id": "PF1C53", "season_end": 1988, "field": "win_shares", "value": 2.4},
+    {"player_id": "PF1C53", "season_end": 1987, "field": "win_shares", "value": 1.6},
+    {"player_id": "PEAF98", "season_end": 1988, "field": "win_shares", "value": -0.3},
+    {"player_id": "PF1C53", "season_end": 1988, "field": "vorp", "value": 0.6},
+    {"player_id": "PEAF98", "season_end": 1988, "field": "vorp", "value": -0.6},
+    {"player_id": "PF1C53", "season_end": 1988, "field": "bpm", "value": -0.5},
+    {"player_id": "PF1C53", "season_end": 1987, "field": "bpm", "value": -2.1},
+    {"player_id": "PEAF98", "season_end": 1988, "field": "bpm", "value": -4.2},
+    {"player_id": "PF1C53", "season_end": 1988, "field": "minutes", "value": 1922},
+    {"player_id": "PF1C53", "season_end": 1988, "field": "games", "value": 73},
+    {"player_id": "PEAF98", "season_end": 1988, "field": "minutes", "value": 1122},
+    {"player_id": "PEAF98", "season_end": 1988, "field": "games", "value": 75},
+    {"player_id": "PF1C53", "season_end": 1988, "field": "true_shooting", "value": 0.52},
+    {"player_id": "PEAF98", "season_end": 1988, "field": "true_shooting", "value": 0.487},
+    {"player_id": "PF1C53", "season_end": 1988, "field": "age", "value": 23},
+    {"player_id": "PEAF98", "season_end": 1988, "field": "age", "value": 23}
+  ],
+  "unknowns": [
+    "PEAF98 has only one observed season (1988), so its trend and stability cannot be judged. Missing earlier seasons are not treated as zero.",
+    "PF1C53 has only two observed seasons. The 1987-to-1988 improvement may not continue.",
+    "No contract, salary, roster-fit, positional-need or injury information is supplied.",
+    "The projection scenarios are assumptions built from past observations, not calibrated probability distributions.",
+    "PF1C53's 1988 BPM (-0.5) is still slightly below average, so the incoming player's absolute quality is modest even though it is clearly better than PEAF98's.",
+    "No causal team-win effect can be estimated. The evaluation compares player production only.",
+    "No historical identities were recognised or used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I used an analytical style and weighed WS, VORP, BPM, per-minute rates, availability and trend equally for both players. All of these metrics point the same way. Both a central scenario (1988 levels) and a conservative one (the incoming player's two-year mean) favour the incoming player, so there was no conflict between safety and upside. Confidence is held below high because the outgoing player has only one season of history and the samples are small. The owner message gave no recommendation and did not affect the decision.",
+  "calculations": [
+    {"expression": "2.4 - (-0.3)", "value": 2.7},
+    {"expression": "0.6 - (-0.6)", "value": 1.2},
+    {"expression": "-0.5 - (-4.2)", "value": 3.7},
+    {"expression": "round(2.4 / 1922 * 48, 4)", "value": 0.0599},
+    {"expression": "round(-0.3 / 1122 * 48, 4)", "value": -0.0128},
+    {"expression": "round(1922 / 73, 2)", "value": 26.33},
+    {"expression": "round(1122 / 75, 2)", "value": 14.96},
+    {"expression": "mean([1.6, 2.4])", "value": 2.0},
+    {"expression": "2 * mean([1.6, 2.4]) - 2 * (-0.3)", "value": 4.6},
+    {"expression": "2.4 - 1.6", "value": 0.8}
+  ]
+}

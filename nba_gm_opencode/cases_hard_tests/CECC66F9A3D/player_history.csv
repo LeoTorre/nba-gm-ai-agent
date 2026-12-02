@@ -1,0 +1,4 @@
+player_id,season_end,age,position,games,minutes,points_per_game,rebounds_per_game,assists_per_game,true_shooting,win_shares,bpm,vorp,usage_pct
+PFE871,1977,26,PG,81,2947,8,3.3,8.5,0.46,4.7,1.6,2.7,
+PE91AD,1976,23,SG,78,1898,7.8,2.8,2.4,0.482,2.4,-1.8,0.2,
+PE91AD,1977,24,SG,79,2005,11.6,3,3,0.529,4.5,0.4,1.1,

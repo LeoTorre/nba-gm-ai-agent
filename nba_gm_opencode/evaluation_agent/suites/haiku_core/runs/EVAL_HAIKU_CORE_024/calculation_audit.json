@@ -1,0 +1,50 @@
+[
+  {
+    "expression": "2*5",
+    "value": 10,
+    "recomputed": 10,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*1",
+    "value": 2,
+    "recomputed": 2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*1-2*5",
+    "value": -8,
+    "recomputed": -8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(2*5)/(2*1)",
+    "value": 5.0,
+    "recomputed": 5.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([5,5,5])",
+    "value": 5,
+    "recomputed": 5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1,1,1])",
+    "value": 1,
+    "recomputed": 1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([5,5,5])",
+    "value": 15,
+    "recomputed": 15,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1,1,1])",
+    "value": 3,
+    "recomputed": 3,
+    "status": "matches arithmetic"
+  }
+]

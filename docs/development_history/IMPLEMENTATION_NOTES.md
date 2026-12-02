@@ -40,8 +40,8 @@ OpenCode skill is preserved and copied only for prepared experimental workspaces
 These design choices make outputs checkable; they do not themselves establish decision
 quality or prove a pressure effect. See lecture pages 4, 23, 28-33 and 37-48.
 
-The assignment grades analysis, reflection and verification separately. The professor's
-real/altered and known-direction guidance requires care about perspective: replacement
+The assignment grades analysis, reflection and verification separately. The
+real/altered and known-direction tests require care about perspective: replacement
 weakens the incoming offer only for the identified receiving side. Occurrence of a real
 trade is not a correct-accept label. Hindsight WS stays a noisy retrospective proxy.
 

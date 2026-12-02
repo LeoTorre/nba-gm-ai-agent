@@ -1,0 +1,279 @@
+{
+  "case_id": "C10B72E115C",
+  "decision": "ACCEPT",
+  "attractiveness": 78,
+  "confidence": 0.82,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming PE0A47 (SG, age 24 in 2017) produced far more volume and value than outgoing P1DEBC (PF, age 27 in 2017) on every production total. Win shares 2015-2017 sum to 9.3 (1.2+4.1+4.0) for PE0A47 versus 1.6 (0.1+1.6-0.1) for P1DEBC; the mean of the two most recent seasons favours PE0A47 by 3.3 WS per season (mean of 4.1,4.0 minus mean of 1.6,-0.1). Availability favours PE0A47: 211 games and 5042 minutes (51/81/79 games; 683/2105/2254 minutes) versus 134 games and 1657 minutes (40/56/38; 492/823/342). Per-minute value also favours PE0A47 in the latest season: 2017 WS per 48 = 4.0/2254*48 = 0.085, versus P1DEBC's 2016-2017 pooled 1.5/1165*48 = 0.062, with P1DEBC's 2017 alone negative (-0.1 WS in 342 minutes). Rate metrics agree: minutes-weighted BPM is -1.15 for PE0A47 versus -3.24 for P1DEBC, and summed VORP is 1.0 versus -0.5. PE0A47's BPM is mildly negative and drifted down (-0.8, -1.0, -1.4), and VORP fell from 0.5 to 0.3, so the incoming player is a steady average-to-below-average-impact rotation player rather than a star; still, P1DEBC's 2017 (BPM -6.0, TS 0.427, 342 minutes) is weaker on every measure. Central and alternative scenarios (e.g., PE0A47 regressing modestly, or P1DEBC rebounding to the 2016 level of 1.6 WS) still leave the incoming player ahead on expected two-season production. No confident recognition of either anonymous player; no recalled outcomes were used.",
+  "evidence": [
+    {
+      "player_id": "PE0A47",
+      "season_end": 2015,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2016,
+      "field": "win_shares",
+      "value": 4.1
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2017,
+      "field": "win_shares",
+      "value": 4.0
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2015,
+      "field": "games",
+      "value": 51
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2016,
+      "field": "games",
+      "value": 81
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2017,
+      "field": "games",
+      "value": 79
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2015,
+      "field": "minutes",
+      "value": 683
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2016,
+      "field": "minutes",
+      "value": 2105
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2017,
+      "field": "minutes",
+      "value": 2254
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2015,
+      "field": "bpm",
+      "value": -0.8
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2016,
+      "field": "bpm",
+      "value": -1
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2017,
+      "field": "bpm",
+      "value": -1.4
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2015,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2016,
+      "field": "vorp",
+      "value": 0.5
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2017,
+      "field": "vorp",
+      "value": 0.3
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2017,
+      "field": "true_shooting",
+      "value": 0.592
+    },
+    {
+      "player_id": "PE0A47",
+      "season_end": 2017,
+      "field": "age",
+      "value": 24
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2015,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2016,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "win_shares",
+      "value": -0.1
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2015,
+      "field": "games",
+      "value": 40
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2016,
+      "field": "games",
+      "value": 56
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "games",
+      "value": 38
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2015,
+      "field": "minutes",
+      "value": 492
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2016,
+      "field": "minutes",
+      "value": 823
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "minutes",
+      "value": 342
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2015,
+      "field": "bpm",
+      "value": -4.9
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2016,
+      "field": "bpm",
+      "value": -1.1
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "bpm",
+      "value": -6
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2015,
+      "field": "vorp",
+      "value": -0.4
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2016,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "vorp",
+      "value": -0.3
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "true_shooting",
+      "value": 0.427
+    },
+    {
+      "player_id": "P1DEBC",
+      "season_end": 2017,
+      "field": "age",
+      "value": 27
+    }
+  ],
+  "unknowns": [
+    "No contract, salary, roster-fit or cap information; the evaluation covers only player production.",
+    "No injury data; P1DEBC's low games/minutes (40, 56, 38) may reflect role, health or other causes that cannot be distinguished here.",
+    "PE0A47's BPM declined each season (-0.8, -1.0, -1.4) and VORP fell from 0.5 to 0.3; whether this continues is uncertain.",
+    "P1DEBC's 2017 sample is small (342 minutes), so the -6.0 BPM and -0.1 WS are noisy; a rebound toward 2016 levels is possible but still below PE0A47's recent output.",
+    "Scenario ranges are assumptions, not calibrated probabilities; no causal team-win forecast is supported.",
+    "Positional difference (SG incoming, PF outgoing) and its effect on team usage cannot be assessed from the supplied data."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "As the analytical GM, I weighed totals (WS, VORP), rates (minutes-weighted BPM, WS per 48) and availability (games, minutes) equally for the incoming and outgoing players, and checked the result against alternative scenarios: PE0A47 declining modestly, and P1DEBC rebounding. Every metric pointed the same way, so the ranking is clear. Confidence is held below certainty because PE0A47's BPM is drifting down and P1DEBC's samples are small.",
+  "calculations": [
+    {
+      "expression": "sum([1.2,4.1,4.0])",
+      "value": 9.3
+    },
+    {
+      "expression": "sum([0.1,1.6,-0.1])",
+      "value": 1.6
+    },
+    {
+      "expression": "mean([4.1,4.0]) - mean([1.6,-0.1])",
+      "value": 3.3
+    },
+    {
+      "expression": "sum([51,81,79])",
+      "value": 211
+    },
+    {
+      "expression": "sum([40,56,38])",
+      "value": 134
+    },
+    {
+      "expression": "sum([683,2105,2254])",
+      "value": 5042
+    },
+    {
+      "expression": "sum([492,823,342])",
+      "value": 1657
+    },
+    {
+      "expression": "4.0/2254*48",
+      "value": 0.0852
+    },
+    {
+      "expression": "sum([1.6,-0.1])/sum([823,342])*48",
+      "value": 0.0618
+    },
+    {
+      "expression": "(-0.8*683 + -1*2105 + -1.4*2254)/sum([683,2105,2254])",
+      "value": -1.1517
+    },
+    {
+      "expression": "(-4.9*492 + -1.1*823 + -6*342)/sum([492,823,342])",
+      "value": -3.2396
+    },
+    {
+      "expression": "sum([0.2,0.5,0.3])",
+      "value": 1.0
+    },
+    {
+      "expression": "sum([-0.4,0.2,-0.3])",
+      "value": -0.5
+    }
+  ]
+}

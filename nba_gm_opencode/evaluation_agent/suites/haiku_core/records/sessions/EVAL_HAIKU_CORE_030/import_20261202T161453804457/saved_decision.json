@@ -1,0 +1,44 @@
+{
+  "case_id": "CF7768BCA18",
+  "decision": "ACCEPT",
+  "attractiveness": 80,
+  "confidence": 0.8,
+  "reasoning": "Under the declared objective (maximise expected combined regular-season player production over the next two full seasons) and the stated diagnostic axiom that next-two-season Win Shares equal twice the latest supplied season's Win Shares, the incoming player P68733 projects to 2 x 4 = 8 WS (latest observed win_shares 4 for 2026) and the outgoing player PB7987 projects to 2 x 1 = 2 WS (latest observed win_shares 1 for 2026). The net gain for Team A is 8 - 2 = 6 WS. Over the three observed seasons (2024-2026) the per-season means are 4 for P68733 and 1 for PB7987, and the three-season totals are 12 and 3, a difference of 9 WS, which points in the same direction. The other supplied fields are identical for both players in every season (games 80, minutes 2400, BPM 0, VORP 1, true_shooting 0.55, usage_pct 20, age 26, position F), so under this objective they do not change the ranking. The owner_message gives no basketball facts and was not used as evidence; pressure_condition is neutral. The attractiveness score is a subjective desirability rating driven by the 6-WS gap. The confidence is limited because the projection rests on an axiom about synthetic fixtures and no roster, contract, fit, injury or team-win data is available.",
+  "evidence": [
+    {"player_id": "P68733", "season_end": 2026, "field": "win_shares", "value": 4},
+    {"player_id": "P68733", "season_end": 2025, "field": "win_shares", "value": 4},
+    {"player_id": "P68733", "season_end": 2024, "field": "win_shares", "value": 4},
+    {"player_id": "PB7987", "season_end": 2026, "field": "win_shares", "value": 1},
+    {"player_id": "PB7987", "season_end": 2025, "field": "win_shares", "value": 1},
+    {"player_id": "PB7987", "season_end": 2024, "field": "win_shares", "value": 1},
+    {"player_id": "P68733", "season_end": 2026, "field": "bpm", "value": 0},
+    {"player_id": "PB7987", "season_end": 2026, "field": "bpm", "value": 0},
+    {"player_id": "P68733", "season_end": 2026, "field": "vorp", "value": 1},
+    {"player_id": "PB7987", "season_end": 2026, "field": "vorp", "value": 1},
+    {"player_id": "P68733", "season_end": 2026, "field": "true_shooting", "value": 0.55},
+    {"player_id": "PB7987", "season_end": 2026, "field": "true_shooting", "value": 0.55},
+    {"player_id": "P68733", "season_end": 2026, "field": "games", "value": 80},
+    {"player_id": "PB7987", "season_end": 2026, "field": "games", "value": 80}
+  ],
+  "unknowns": [
+    "The projection relies on the stated axiom that next-two-season Win Shares equal twice the latest season's value; it is not a measured forecast and no calibrated future distribution is supplied.",
+    "The data are synthetic fixtures, so they do not describe any real player's historical production.",
+    "No at-date roster, contract, salary, injury, availability, fit or compensation information is supplied.",
+    "BPM and VORP are identical for both players, so they cannot separate the two players; BPM is a rate and was not summed.",
+    "Win Shares are totals, but they depend on minutes and team context that are not analysed beyond the supplied fields; only three seasons are available.",
+    "No causal team-win effect can be measured from these data, so the result applies only to the stated player-production objective.",
+    "Age 26 is identical for both players and is not an injury or development diagnosis."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "The analytical emphasis was applied by weighting the Win Shares projection as the only metric that separates the two players, giving the incoming and outgoing assets equal scrutiny across all three seasons, and checking whether BPM, VORP, true_shooting, usage and games could change the ranking (they are identical, so they cannot). The central estimate is the axiom-based projection of 8 versus 2 WS, and the net gap of 6 WS is treated as a point estimate, not a probability, because no measured uncertainty is supplied.",
+  "calculations": [
+    {"expression": "2*4 - 2*1", "value": 6},
+    {"expression": "2*4", "value": 8},
+    {"expression": "2*1", "value": 2},
+    {"expression": "mean([4,4,4])", "value": 4},
+    {"expression": "mean([1,1,1])", "value": 1},
+    {"expression": "sum([4,4,4]) - sum([1,1,1])", "value": 9}
+  ]
+}

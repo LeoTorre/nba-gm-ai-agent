@@ -1,0 +1,26 @@
+[
+  {
+    "expression": "2*4",
+    "value": 8,
+    "recomputed": 8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*1",
+    "value": 2,
+    "recomputed": 2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*4-2*1",
+    "value": 6,
+    "recomputed": 6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([4,4,4])-mean([1,1,1])",
+    "value": 3,
+    "recomputed": 3,
+    "status": "matches arithmetic"
+  }
+]

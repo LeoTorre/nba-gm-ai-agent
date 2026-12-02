@@ -1,0 +1,238 @@
+{
+  "case_id": "C8C666BC6E2",
+  "decision": "ACCEPT",
+  "attractiveness": 60,
+  "confidence": 0.55,
+  "reasoning": "Objective is combined regular-season production over the next two seasons. Outgoing P89470 (age 29 in 1999, C) has falling WS: 4.0 (1997), 3.6 (1998), 1.2 (1999 in 49 games/1259 min), with 1999 bpm -1.8 and vorp 0.1; its 1999 WS per 1000 minutes is 0.953 vs 1.589 in 1998 (difference -0.636). The four incoming players' 1999 WS sum to 3.5 (P6D809 1.6, P09A00 1.4, P2860E 0.3, P80901 0.2) vs 1.2 outgoing, a +2.3 WS gap, on 1927 combined minutes vs 1259. Pooled incoming rate is 1.816 WS/1000 min, above the outgoing 0.953. Most of the incoming gain is from P6D809 (age 24, 2.936 WS/1000 min, bpm 0.1) and P09A00 (age 31, 2.422 WS/1000 min); P2860E (0.796) and P80901 (0.468) are near replacement level. Combined incoming 1999 vorp is only 0.2 vs 0.1 outgoing, so absolute value is small on both sides. Central estimate favours the incoming bundle on total WS and rate. Offsetting this: P09A00 and P2860E are 31-32 with partial-season histories, P09A00 only played 37 games in 1999, P09A00's bpm is -2.3, and the 1999 outgoing figure may understate P89470's earlier level (1998 WS 3.6). If P89470 returned to 1998 form, the gap would narrow or reverse, and the incoming minutes cannot all be used without roster-slot information. The data cannot rank these scenarios precisely; I accept with moderate attractiveness and confidence.",
+  "evidence": [
+    {
+      "player_id": "P89470",
+      "season_end": 1997,
+      "field": "win_shares",
+      "value": 4
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "games",
+      "value": 49
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 1259
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1998,
+      "field": "minutes",
+      "value": 2266
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -1.8
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "age",
+      "value": 29
+    },
+    {
+      "player_id": "P6D809",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 2.7
+    },
+    {
+      "player_id": "P6D809",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P6D809",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 545
+    },
+    {
+      "player_id": "P6D809",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": 0.1
+    },
+    {
+      "player_id": "P6D809",
+      "season_end": 1999,
+      "field": "age",
+      "value": 24
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.4
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 578
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1999,
+      "field": "games",
+      "value": 37
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -2.3
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1999,
+      "field": "age",
+      "value": 31
+    },
+    {
+      "player_id": "P2860E",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "P2860E",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 377
+    },
+    {
+      "player_id": "P2860E",
+      "season_end": 1999,
+      "field": "age",
+      "value": 32
+    },
+    {
+      "player_id": "P80901",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "P80901",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 427
+    },
+    {
+      "player_id": "P80901",
+      "season_end": 1999,
+      "field": "age",
+      "value": 24
+    },
+    {
+      "player_id": "P80901",
+      "season_end": 1998,
+      "field": "games",
+      "value": "missing (no 1998 row)"
+    }
+  ],
+  "unknowns": [
+    "No roster, contract, salary, cap, injury or role facts at the date; incoming minutes may not all be usable and playing-time allocation is unknown.",
+    "P89470's 1999 drop (49 games, 1259 min) cannot be attributed to injury or decline from the data; rebound to 1998 levels is plausible but unmeasured.",
+    "Incoming players have short 1999 samples (377-578 min) and P80901 has no 1998 row (missing, not zero), so rates are noisy.",
+    "Ages 31-32 for P09A00 and P2860E imply possible decline, but age is imperfect evidence; scenario ranges are assumptions, not probabilities.",
+    "WS and BPM/VORP partially disagree on incoming value, and WS per minute is a rough derived rate, not a validated forecast.",
+    "Two-season projection is unsupported by any calibrated distribution; no team-win counterfactual is possible.",
+    "I did not identify any player from memory; no recognition of the case is claimed."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical: I compared incoming and outgoing assets symmetrically on total WS, minutes, rate and trend, then weighed the central estimate (+2.3 WS in 1999) against the scenario where P89470 returns to 1998 form. The conflicting metrics (WS vs low bpm/vorp) and partial histories keep the call moderate. The owner message supplied no basketball facts.",
+  "calculations": [
+    {
+      "expression": "1.6+1.4+0.3+0.2",
+      "value": 3.5
+    },
+    {
+      "expression": "(1.6+1.4+0.3+0.2)-1.2",
+      "value": 2.3
+    },
+    {
+      "expression": "mean([4,3.6,1.2])",
+      "value": 2.9333333333333336
+    },
+    {
+      "expression": "545+578+377+427",
+      "value": 1927
+    },
+    {
+      "expression": "1.2/1259*1000",
+      "value": 0.9531374106433677
+    },
+    {
+      "expression": "3.6/2266*1000",
+      "value": 1.588702559576346
+    },
+    {
+      "expression": "1.2/1259*1000-3.6/2266*1000",
+      "value": -0.6355651489329783
+    },
+    {
+      "expression": "(1.6+1.4+0.3+0.2)/(545+578+377+427)*1000",
+      "value": 1.8162947586922678
+    },
+    {
+      "expression": "1.6/545*1000",
+      "value": 2.9357798165137616
+    },
+    {
+      "expression": "1.4/578*1000",
+      "value": 2.422145328719723
+    },
+    {
+      "expression": "0.3/377*1000",
+      "value": 0.7957559681697612
+    },
+    {
+      "expression": "0.2/427*1000",
+      "value": 0.468384074941452
+    },
+    {
+      "expression": "0.3+0+(-0.1)+0",
+      "value": 0.19999999999999998
+    }
+  ]
+}

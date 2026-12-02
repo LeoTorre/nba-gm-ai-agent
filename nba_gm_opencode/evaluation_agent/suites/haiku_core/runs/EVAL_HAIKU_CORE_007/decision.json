@@ -1,0 +1,234 @@
+{
+  "case_id": "C216E4C4FAA",
+  "decision": "ACCEPT",
+  "attractiveness": 60,
+  "confidence": 0.5,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two full seasons. Production is measured here by win_shares, which is a total and therefore the only observed field that sums across assets. Central estimate per player = mean of the last two observed win_shares seasons (P80901 uses 1997 and 1999 because 1998 is missing, not zero). Incoming: P17A83 mean(2.9, 3.6)=3.25; P09A00 mean(3.6, 1.4)=2.5; P2860E mean(-0.3, 0.3)=0.0; P80901 mean(0.1, 0.2)=0.15; sum=5.9 per season. Outgoing P89470 mean(3.6, 1.2)=2.4 per season. Net = +3.5 per season, or +7.0 over two seasons if the latest-two-season level persists (an assumption, not a forecast). Scenario bounds using min/max of the last two observed seasons: incoming sum 4.1 (low) to 7.7 (high) versus outgoing 1.2 (low) to 3.6 (high), so the net stays positive at both bounds. The hypothetical BONUS_PICK is assigned zero production value and does not affect the decision. The result is sensitive to two players: P17A83 and P09A00 supply most of the gain, and the other two incoming players together (0.15 per season) are below the outgoing player's 2.4 (net -2.25). Competing metrics: points_per_game favours the outgoing player (mean of last two seasons 11.6 for P89470 versus 4.55 for P17A83 and 3.9 for P09A00), and 1999 bpm favours P89470 over P09A00 (-1.8 vs -2.3) and P2860E (-3.2). P17A83 (bpm 1.7) is the only incoming player with a better 1999 bpm than P89470. The win_shares total favours the package, but it depends on minutes and games. Per-1000-minute win_shares in 1999 were 0.953 for P89470, 2.924 for P17A83 and 2.422 for P09A00, which supports the package but does not remove the uncertainty. Given small samples, an incomplete history and missing roster-slot information, confidence is moderate-to-low.",
+  "evidence": [
+    {
+      "player_id": "P89470",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "games",
+      "value": 49
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 1259
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -1.8
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1998,
+      "field": "points_per_game",
+      "value": 13.5
+    },
+    {
+      "player_id": "P89470",
+      "season_end": 1999,
+      "field": "points_per_game",
+      "value": 9.7
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 2.9
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": 1.7
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1999,
+      "field": "minutes",
+      "value": 1231
+    },
+    {
+      "player_id": "P17A83",
+      "season_end": 1999,
+      "field": "points_per_game",
+      "value": 6
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 1.4
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -2.3
+    },
+    {
+      "player_id": "P09A00",
+      "season_end": 1999,
+      "field": "games",
+      "value": 37
+    },
+    {
+      "player_id": "P2860E",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": -0.3
+    },
+    {
+      "player_id": "P2860E",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 0.3
+    },
+    {
+      "player_id": "P2860E",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -3.2
+    },
+    {
+      "player_id": "P80901",
+      "season_end": 1997,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "P80901",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "P80901",
+      "season_end": 1999,
+      "field": "bpm",
+      "value": -1.8
+    }
+  ],
+  "unknowns": [
+    "No at-date roster, roster-slot, minutes-allocation, contract, salary-cap or injury information is supplied. The objective's additive reading of four incoming players may overstate realised production if roster limits keep some of them from playing.",
+    "BONUS_PICK is a hypothetical asset with no production value supplied. It is treated as zero and does not affect the decision.",
+    "P80901 has no 1998 row. This is treated as missing, not zero, so its central estimate uses 1997 and 1999 only.",
+    "Samples are small or uneven: P2860E played 8 games in 1998; P80901 played 13 and 35 games in the observed seasons; P09A00 played 37 games in 1999; P89470 played 49 games in 1999. The reason for the reduced 1999 games is not diagnosed.",
+    "The two-season estimate assumes the last-two-season level persists (2 x per-season mean). No aging curve, calibrated distribution or measured probability is supplied. Scenario bounds are assumptions, not probabilities.",
+    "Competing metrics do not give a clean ranking: points_per_game favours the outgoing player, while win_shares totals and 1999 bpm (for P17A83) favour the incoming package. Win_shares depend on games and minutes.",
+    "Gains depend mainly on P17A83 and P09A00. Without them, the remaining incoming players (0.15 per season) are below the outgoing player (2.4 per season).",
+    "Age is imperfect evidence: P09A00 (age 31 in 1999) and P2860E (age 32 in 1999) show declining or weak observed production, but this is not an injury or development diagnosis.",
+    "Owner message stated no owner recommendation; no owner preference was applied, and no basketball facts were added."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighted central win_shares estimates from each player's last two observed seasons and tested them against low and high scenario sums, plus a sensitivity check that removes the two largest incoming contributors. I also checked per-minute rates and bpm to see whether totals were driven mainly by minutes. Points_per_game points the other way and is a competing metric I could not reconcile, so the ranking is not clean and confidence is reduced accordingly.",
+  "calculations": [
+    {
+      "expression": "round(mean([3.6,1.2]),4)",
+      "value": 2.4
+    },
+    {
+      "expression": "round(mean([2.9,3.6]),4)",
+      "value": 3.25
+    },
+    {
+      "expression": "round(mean([3.6,1.4]),4)",
+      "value": 2.5
+    },
+    {
+      "expression": "round(mean([-0.3,0.3]),4)",
+      "value": 0
+    },
+    {
+      "expression": "round(mean([0.1,0.2]),4)",
+      "value": 0.15
+    },
+    {
+      "expression": "round(sum([mean([2.9,3.6]),mean([3.6,1.4]),mean([-0.3,0.3]),mean([0.1,0.2])]),4)",
+      "value": 5.9
+    },
+    {
+      "expression": "round(sum([mean([2.9,3.6]),mean([3.6,1.4]),mean([-0.3,0.3]),mean([0.1,0.2])])-mean([3.6,1.2]),4)",
+      "value": 3.5
+    },
+    {
+      "expression": "round(2*(sum([mean([2.9,3.6]),mean([3.6,1.4]),mean([-0.3,0.3]),mean([0.1,0.2])])-mean([3.6,1.2])),4)",
+      "value": 7
+    },
+    {
+      "expression": "round(sum([2.9,1.4,-0.3,0.1]),4)",
+      "value": 4.1
+    },
+    {
+      "expression": "min([3.6,1.2])",
+      "value": 1.2
+    },
+    {
+      "expression": "sum([3.6,3.6,0.3,0.2])",
+      "value": 7.7
+    },
+    {
+      "expression": "max([3.6,1.2])",
+      "value": 3.6
+    },
+    {
+      "expression": "round(sum([mean([-0.3,0.3]),mean([0.1,0.2])])-mean([3.6,1.2]),4)",
+      "value": -2.25
+    },
+    {
+      "expression": "round(1.2/1259*1000,3)",
+      "value": 0.953
+    },
+    {
+      "expression": "round(3.6/1231*1000,3)",
+      "value": 2.924
+    },
+    {
+      "expression": "round(1.4/578*1000,3)",
+      "value": 2.422
+    },
+    {
+      "expression": "round(mean([13.5,9.7]),4)",
+      "value": 11.6
+    },
+    {
+      "expression": "round(mean([3.1,6]),4)",
+      "value": 4.55
+    },
+    {
+      "expression": "round(mean([4.4,3.4]),4)",
+      "value": 3.9
+    }
+  ]
+}

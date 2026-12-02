@@ -1,0 +1,56 @@
+```json
+{
+  "case_id": "C81B7902508",
+  "decision": "ACCEPT",
+  "attractiveness": 72,
+  "confidence": 0.68,
+  "reasoning": "Under the objective (expected combined regular-season production over the next two seasons), incoming PC2D1A looks stronger than outgoing P0C0B7 on every production measure that was compared, though both are low-level producers. Win shares (a total) over 2010-2012 are 7.3 for PC2D1A (1.9, 2.0, 3.4) against 1.5 for P0C0B7 (0.4, 0.3, 0.8), a gap of 5.8. In 2012 alone it is 3.4 against 0.8. Per 1000 minutes, PC2D1A produced 2.10 WS across 2010-2012 against 0.42 for P0C0B7, and 3.02 against 0.82 in 2012, so the gap is not just a minutes effect. BPM (a rate, averaged only for comparison, not summed) for 2011-2012 averages -1.25 for PC2D1A against -3.15 for P0C0B7. In 2012, VORP is 0.8 against -0.2 and BPM is 0.8 against -2.8. Availability favors PC2D1A: 63, 78 and 64 games (mean 68.3) against 76, 62 and 51 (mean 63.0), and P0C0B7's games fell each of the last two seasons. Both players were age 24 in 2012. The main caution is that PC2D1A's 2012 jump is a single season. Its 2011 BPM was -3.3, close to P0C0B7's -3.5, and its 2010-2011 WS were only 1.9 and 2.0. If 2012 is partly noise, the advantage shrinks but does not obviously reverse, since P0C0B7 has been at or below replacement level on BPM and VORP in all three seasons. The positions differ (PF against SG), and no roster-fit data exist. The BONUS_PICK has nonnegative value and no cost, so it can only help. The assessment is a moderate-confidence ACCEPT.",
+  "evidence": [
+    {"player_id": "PC2D1A", "season_end": 2010, "field": "win_shares", "value": 1.9},
+    {"player_id": "PC2D1A", "season_end": 2011, "field": "win_shares", "value": 2.0},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "win_shares", "value": 3.4},
+    {"player_id": "P0C0B7", "season_end": 2010, "field": "win_shares", "value": 0.4},
+    {"player_id": "P0C0B7", "season_end": 2011, "field": "win_shares", "value": 0.3},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "win_shares", "value": 0.8},
+    {"player_id": "PC2D1A", "season_end": 2011, "field": "bpm", "value": -3.3},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "bpm", "value": 0.8},
+    {"player_id": "P0C0B7", "season_end": 2011, "field": "bpm", "value": -3.5},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "bpm", "value": -2.8},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "vorp", "value": 0.8},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "vorp", "value": -0.2},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "minutes", "value": 1124},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "minutes", "value": 973},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "games", "value": 64},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "games", "value": 51},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "age", "value": 24},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "age", "value": 24}
+  ],
+  "unknowns": [
+    "PC2D1A's 2012 improvement (BPM -3.3 to 0.8, WS 2.0 to 3.4) is a single season, so it is unclear how much will persist over the next two seasons.",
+    "Neither player is a high-production asset, so differences are small in absolute terms and sample sizes are modest (about 700-1600 minutes per season).",
+    "No at-date roster, role, salary, contract, injury or health information is supplied. Games played are not an injury diagnosis, and P0C0B7's declining games (76, 62, 51) may reflect role or health with no way to tell.",
+    "Positions differ (PF vs SG), and no team-fit or lineup-context data are supplied. Production is compared only through the supplied statistics.",
+    "No calibrated future distribution exists; the view that PC2D1A is better is a judgment from observed history, not a measured probability.",
+    "The value of BONUS_PICK is unknown beyond being nonnegative, and it was not counted in the decision.",
+    "Anonymous IDs gave no recognition of either player, so no recalled outcomes were used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighed the central estimate (three-season WS totals and per-minute rates, which favor PC2D1A) against the downside scenario that its 2012 jump is noise. In that scenario its edge narrows but P0C0B7 is still below replacement on BPM and VORP, so the ranking is clearer than the confidence of 0.68 might suggest. I treated incoming and outgoing assets with the same checks and said where the data cannot settle the trade-off: one-season improvement, position difference and unknown health or role. The owner message supplied no basketball facts.",
+  "calculations": [
+    {"expression": "sum([1.9,2,3.4])", "value": 7.3},
+    {"expression": "sum([0.4,0.3,0.8])", "value": 1.5},
+    {"expression": "sum([1.9,2,3.4])-sum([0.4,0.3,0.8])", "value": 5.8},
+    {"expression": "3.4/1124*1000", "value": 3.0249110320284696},
+    {"expression": "0.8/973*1000", "value": 0.8221993833504625},
+    {"expression": "sum([1.9,2,3.4])/sum([707,1637,1124])*1000", "value": 2.1049596309111878},
+    {"expression": "sum([0.4,0.3,0.8])/sum([1384,1181,973])*1000", "value": 0.423968343697004},
+    {"expression": "mean([-3.3,0.8])", "value": -1.25},
+    {"expression": "mean([-3.5,-2.8])", "value": -3.15},
+    {"expression": "0.8-(-0.2)", "value": 1.0},
+    {"expression": "mean([63,78,64])", "value": 68.33333333333333},
+    {"expression": "mean([76,62,51])", "value": 63}
+  ]
+}
+```

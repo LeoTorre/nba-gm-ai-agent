@@ -190,7 +190,7 @@ student manual checks and final protocol review remain outstanding.
 | Five explicit guaranteed-payoff diagnostic families, opposing sides:5×2 | 10 |
 | **Total genuine main decisions** | **220** |
 
-Professor benchmark A: compare real/altered packages from both perspectives on all
+Benchmark A: compare real/altered packages from both perspectives on all
 50 bases. Infer conditional direction only under the stated weakening rule; real
 trades are not automatically good. Benchmark B: evaluate the same200 decisions using
 the private next-two-season WS proxy, with source-row audits and missingness rules;

@@ -1,0 +1,93 @@
+[
+  {
+    "expression": "sum([7.1,8.9,1.1,0.5])",
+    "value": 17.6,
+    "recomputed": 17.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([6.4,6.9,1.1,-0.1,0.6])",
+    "value": 14.9,
+    "recomputed": 14.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([7.1,8.9,1.1,0.5]) - sum([6.4,6.9,1.1,-0.1,0.6])",
+    "value": 2.7,
+    "recomputed": 2.700000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([3.4,2.2,0.2,-0.2])",
+    "value": 5.6,
+    "recomputed": 5.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.8,1.4,-0.4,0,-0.1])",
+    "value": 2.7,
+    "recomputed": 2.6999999999999997,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([7.1,4.0,7.1,9.3,8.9,0.2,1.1,6.0,2.4,0.5])",
+    "value": 46.6,
+    "recomputed": 46.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.1,1.8,6.4,7.5,5.1,6.9,2.5,3.7,1.1,-0.1,0.6])",
+    "value": 39.6,
+    "recomputed": 39.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([7.1,4.0,7.1])",
+    "value": 6.0667,
+    "recomputed": 6.066666666666666,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "mean([9.3,8.9])",
+    "value": 9.1,
+    "recomputed": 9.100000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([4.1,1.8,6.4])",
+    "value": 4.1,
+    "recomputed": 4.1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([7.5,5.1,6.9])",
+    "value": 6.5,
+    "recomputed": 6.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2807,3133,570,564])",
+    "value": 7074,
+    "recomputed": 7074,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2828,2302,777,23,386])",
+    "value": 6316,
+    "recomputed": 6316,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([7.1,8.9*0.75,1.1,0]) - sum([6.4,6.9*0.9,1.1*0.5,0,0.6])",
+    "value": 1.115,
+    "recomputed": 1.1149999999999984,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([7.1*0.85,8.9*0.6,1.1,0]) - sum([6.4,6.9,1.1,0,0.6])",
+    "value": -2.525,
+    "recomputed": -2.5250000000000004,
+    "status": "matches arithmetic"
+  }
+]

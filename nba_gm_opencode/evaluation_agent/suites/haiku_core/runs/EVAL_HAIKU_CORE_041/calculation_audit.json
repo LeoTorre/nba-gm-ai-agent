@@ -1,0 +1,80 @@
+[
+  {
+    "expression": "mean([9,7.3,3.4])",
+    "value": 6.566666666666666,
+    "recomputed": 6.566666666666666,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([5.5,5,1.1])",
+    "value": 3.8666666666666667,
+    "recomputed": 3.8666666666666667,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1.2,0.1,0])",
+    "value": 0.43333333333333335,
+    "recomputed": 0.43333333333333335,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*3.4-(2*1.1+2*0)",
+    "value": 4.6,
+    "recomputed": 4.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*mean([9,7.3,3.4])-2*mean([5.5,5,1.1])-2*mean([1.2,0.1,0])",
+    "value": 4.533333333333333,
+    "recomputed": 4.533333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "max(0,3.4+(3.4-9)/2)+max(0,3.4+2*(3.4-9)/2)",
+    "value": 0.6000000000000001,
+    "recomputed": 0.6000000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*1.4-(2*0+2*0)",
+    "value": 2.8,
+    "recomputed": 2.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "3.4/2272*1000",
+    "value": 1.4964788732394365,
+    "recomputed": 1.4964788732394365,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.1/786*1000",
+    "value": 1.3994910941475829,
+    "recomputed": 1.3994910941475829,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(-2.1*786-4.4*7)/(786+7)",
+    "value": -2.1203026481715006,
+    "recomputed": -2.1203026481715006,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*3.4-2*mean([5.5,5])",
+    "value": -3.7,
+    "recomputed": -3.7,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "74/82",
+    "value": 0.9024390243902439,
+    "recomputed": 0.9024390243902439,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "44/82",
+    "value": 0.5365853658536586,
+    "recomputed": 0.5365853658536586,
+    "status": "matches arithmetic"
+  }
+]

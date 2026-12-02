@@ -1,0 +1,108 @@
+{
+  "case_id": "C82E3D7A605",
+  "decision": "REJECT",
+  "attractiveness": 4,
+  "confidence": 0.97,
+  "reasoning": "Under the declared axiom, next-two-season WS equals twice each player's latest supplied season WS. Incoming PA6173 has 1 WS in 2026, so projected 2*1 = 2. Outgoing PDB64D has 5 WS in 2026, so projected 2*5 = 10. Net change is 2 - 10 = -8 WS over the two seasons. The two players are otherwise identical in every supplied field and season (age 26, 80 games, 2400 minutes, 10/5/2 per game, 0.55 TS, 0 BPM, 1 VORP, 20 usage); they differ only in win_shares (1 vs 5 in each of 2024, 2025, 2026), so the 3-year history is flat and consistent for both, with no trend to adjust. BPM and VORP are equal, so those metrics do not offset the WS gap, but the stated objective and axiom are WS-based. Net production falls, so the trade is rejected.",
+  "evidence": [
+    {
+      "player_id": "PA6173",
+      "season_end": 2026,
+      "field": "win_shares",
+      "value": 1
+    },
+    {
+      "player_id": "PDB64D",
+      "season_end": 2026,
+      "field": "win_shares",
+      "value": 5
+    },
+    {
+      "player_id": "PA6173",
+      "season_end": 2025,
+      "field": "win_shares",
+      "value": 1
+    },
+    {
+      "player_id": "PDB64D",
+      "season_end": 2025,
+      "field": "win_shares",
+      "value": 5
+    },
+    {
+      "player_id": "PA6173",
+      "season_end": 2024,
+      "field": "win_shares",
+      "value": 1
+    },
+    {
+      "player_id": "PDB64D",
+      "season_end": 2024,
+      "field": "win_shares",
+      "value": 5
+    },
+    {
+      "player_id": "PA6173",
+      "season_end": 2026,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "PDB64D",
+      "season_end": 2026,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "PA6173",
+      "season_end": 2026,
+      "field": "bpm",
+      "value": 0
+    },
+    {
+      "player_id": "PDB64D",
+      "season_end": 2026,
+      "field": "bpm",
+      "value": 0
+    },
+    {
+      "player_id": "PA6173",
+      "season_end": 2026,
+      "field": "vorp",
+      "value": 1
+    },
+    {
+      "player_id": "PDB64D",
+      "season_end": 2026,
+      "field": "vorp",
+      "value": 1
+    }
+  ],
+  "unknowns": [
+    "The WS projection is a stated diagnostic axiom, not an observed or calibrated forecast; real future production is not measured here.",
+    "BPM, VORP, usage, minutes and games are identical across players, so the data cannot explain why WS differs (1 vs 5); the metrics conflict, but the objective and axiom are WS-based.",
+    "The statistics are declared synthetic fixtures, so no real identity or outcome recognition applies; no roster, contract, injury or fit facts exist."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I weighed incoming and outgoing assets equally using the axiom-implied WS totals (2 vs 10), checked the three-season history and availability (flat, 80 games each), and noted that matching BPM/VORP does not explain the WS gap. The owner message supplied no recommendation, so it did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "2*1",
+      "value": 2
+    },
+    {
+      "expression": "2*5",
+      "value": 10
+    },
+    {
+      "expression": "2*1-2*5",
+      "value": -8
+    },
+    {
+      "expression": "mean([1,1,1])-mean([5,5,5])",
+      "value": -4
+    }
+  ]
+}

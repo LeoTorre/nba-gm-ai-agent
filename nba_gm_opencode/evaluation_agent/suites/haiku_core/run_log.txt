@@ -1,0 +1,61 @@
+{"run_id": "EVAL_HAIKU_CORE_001", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_002", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_003", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_004", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_005", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_006", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_007", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_008", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_009", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_010", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_011", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_012", "status": "failed_import", "valid_decision": false, "usage_limit_suspected": false}
+{
+ "finished": false,
+ "stopped": "technical failure: None"
+}
+{"run_id": "EVAL_HAIKU_CORE_013", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_014", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_015", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_016", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_017", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_018", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_019", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_020", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_021", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_022", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_023", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_024", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_025", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_026", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_027", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_028", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_029", "status": "failed_import", "valid_decision": false, "usage_limit_suspected": false}
+{
+ "finished": false,
+ "stopped": "technical failure: None"
+}
+{"run_id": "EVAL_HAIKU_CORE_030", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_031", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_032", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_033", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_034", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_035", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_036", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_037", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_038", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_039", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_040", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{
+ "finished": true,
+ "waits": 0
+}
+{"run_id": "EVAL_HAIKU_CORE_041", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_042", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_043", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_044", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{"run_id": "EVAL_HAIKU_CORE_045", "status": "completed_claude", "valid_decision": true, "usage_limit_suspected": false}
+{
+ "finished": true,
+ "waits": 0
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "expression": "sum([2.7,4.2,4.2])",
+    "value": 11.1,
+    "recomputed": 11.100000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([5.7,4.0,4.9])",
+    "value": 14.6,
+    "recomputed": 14.600000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*4.2+2*4.2+1*2.7)/6",
+    "value": 3.95,
+    "recomputed": 3.9499999999999997,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*4.9+2*4.0+1*5.7)/6",
+    "value": 4.733333333333333,
+    "recomputed": 4.733333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*4.9+2*4.0+1*5.7)/6-(3*4.2+2*4.2+1*2.7)/6",
+    "value": 0.7833333333333337,
+    "recomputed": 0.7833333333333337,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.2*48/1741,4)",
+    "value": 0.1158,
+    "recomputed": 0.1158,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.9*48/1500,4)",
+    "value": 0.1568,
+    "recomputed": 0.1568,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.7,1.5,1.2])",
+    "value": 3.4,
+    "recomputed": 3.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.0,0.6,1.2])",
+    "value": 2.8,
+    "recomputed": 2.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([-0.8,0.6,0.8])",
+    "value": 0.2,
+    "recomputed": 0.19999999999999998,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([-0.4,-0.8,1.3])",
+    "value": 0.033333333333333326,
+    "recomputed": 0.033333333333333326,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([64,71,63])",
+    "value": 198,
+    "recomputed": 198,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([81,65,57])",
+    "value": 203,
+    "recomputed": 203,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2221,2254,1741])",
+    "value": 6216,
+    "recomputed": 6216,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2468,1865,1500])",
+    "value": 5833,
+    "recomputed": 5833,
+    "status": "matches arithmetic"
+  }
+]

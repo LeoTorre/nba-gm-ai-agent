@@ -1,0 +1,110 @@
+[
+  {
+    "expression": "4.1 + 0.2 + 0",
+    "value": 4.3,
+    "recomputed": 4.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4 + 1.7 + 0.7",
+    "value": 6.4,
+    "recomputed": 6.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(4.1 + 0.2 + 0) - (4 + 1.7 + 0.7)",
+    "value": -2.1000000000000005,
+    "recomputed": -2.1000000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([5.1, 6.4, 4.1]) + mean([0, 0.2]) + 0",
+    "value": 5.3,
+    "recomputed": 5.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0.7, 2.4, 4]) + mean([2.5, 2.2, 1.7]) + 0.7",
+    "value": 5.2,
+    "recomputed": 5.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2 * (4.1 + 0.2 + 0)",
+    "value": 8.6,
+    "recomputed": 8.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2 * (4 + 1.7 + 0.7)",
+    "value": 12.8,
+    "recomputed": 12.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2 * (mean([5.1, 6.4, 4.1]) + mean([0, 0.2]) + 0)",
+    "value": 10.6,
+    "recomputed": 10.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2 * (mean([0.7, 2.4, 4]) + mean([2.5, 2.2, 1.7]) + 0.7)",
+    "value": 10.4,
+    "recomputed": 10.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1.7 + 0 + 0",
+    "value": 1.7,
+    "recomputed": 1.7,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.6 + 0.4 + 0.2",
+    "value": 1.2,
+    "recomputed": 1.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1.7, 4.1, 1.7]) + mean([-0.1, 0]) + 0",
+    "value": 2.45,
+    "recomputed": 2.45,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([-0.6, -0.1, 0.6]) + mean([0, 0.1, 0.4]) + 0.2",
+    "value": 0.33333333333333337,
+    "recomputed": 0.33333333333333337,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2685 + 43 + 6",
+    "value": 2734,
+    "recomputed": 2734,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2203 + 1231 + 343",
+    "value": 3777,
+    "recomputed": 3777,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.1 / 2685 * 48, 4)",
+    "value": 0.0733,
+    "recomputed": 0.0733,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4 / 2203 * 48, 4)",
+    "value": 0.0872,
+    "recomputed": 0.0872,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4 - 0.7",
+    "value": 3.3,
+    "recomputed": 3.3,
+    "status": "matches arithmetic"
+  }
+]

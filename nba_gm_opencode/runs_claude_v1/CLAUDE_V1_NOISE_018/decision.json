@@ -1,0 +1,245 @@
+{
+  "case_id": "C418CCC7D9B",
+  "decision": "ACCEPT",
+  "attractiveness": 64,
+  "confidence": 0.62,
+  "reasoning": "The objective is total regular-season production over two seasons, so WS totals are the main measure, with VORP as a cross-check. Using observed 2004 win_shares, PD908D (5.5) exceeds P2CEA2 (2.0) plus P4F26C (2.4) by 1.1. Using 2002-2004 win_shares for all three players, the incoming advantage is 7.9. A 3/2/1 recency-weighted WS baseline (2004 heaviest), held flat for two seasons, gives an incoming edge of about 4.73 WS; the weights are an assumption. The evidence is not one-sided: 2004 VORP is 0.5 incoming versus 0.6 + 0.0 outgoing, a 0.1 deficit, although three-year VORP favors incoming by 2.7. PD908D's 2004 decline (BPM 0.7 to -1.3, true shooting 0.546 to 0.494) and P2CEA2's improvement at age 22 narrow the gap. P2CEA2's 2004 WS per 48 minutes (0.0991) exceeds PD908D's (0.0890), but over only 969 minutes. In an illustrative adverse scenario, PD908D produces 5.0 then 4.5 WS, P2CEA2 3.0 then 4.0, and P4F26C 2.2 then 1.8, leaving the trade 1.5 WS behind. These scenario inputs are assumptions, not observations. PD908D also played 596 more minutes in 2004 than both outgoing players combined. The central production estimate favors acceptance, with a moderate margin and a plausible losing scenario.",
+  "evidence": [
+    {
+      "player_id": "PD908D",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 5.5
+    },
+    {
+      "player_id": "PD908D",
+      "season_end": 2003,
+      "field": "win_shares",
+      "value": 8.4
+    },
+    {
+      "player_id": "PD908D",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 5.5
+    },
+    {
+      "player_id": "P2CEA2",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 0.4
+    },
+    {
+      "player_id": "P2CEA2",
+      "season_end": 2003,
+      "field": "win_shares",
+      "value": 0.5
+    },
+    {
+      "player_id": "P2CEA2",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 2
+    },
+    {
+      "player_id": "P4F26C",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P4F26C",
+      "season_end": 2003,
+      "field": "win_shares",
+      "value": 3.8
+    },
+    {
+      "player_id": "P4F26C",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "PD908D",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 1.3
+    },
+    {
+      "player_id": "PD908D",
+      "season_end": 2003,
+      "field": "vorp",
+      "value": 2.1
+    },
+    {
+      "player_id": "PD908D",
+      "season_end": 2004,
+      "field": "vorp",
+      "value": 0.5
+    },
+    {
+      "player_id": "P2CEA2",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "P2CEA2",
+      "season_end": 2003,
+      "field": "vorp",
+      "value": -0.3
+    },
+    {
+      "player_id": "P2CEA2",
+      "season_end": 2004,
+      "field": "vorp",
+      "value": 0.6
+    },
+    {
+      "player_id": "P4F26C",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P4F26C",
+      "season_end": 2003,
+      "field": "vorp",
+      "value": 0.7
+    },
+    {
+      "player_id": "P4F26C",
+      "season_end": 2004,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "PD908D",
+      "season_end": 2004,
+      "field": "minutes",
+      "value": 2966
+    },
+    {
+      "player_id": "P2CEA2",
+      "season_end": 2004,
+      "field": "minutes",
+      "value": 969
+    },
+    {
+      "player_id": "P4F26C",
+      "season_end": 2004,
+      "field": "minutes",
+      "value": 1401
+    },
+    {
+      "player_id": "PD908D",
+      "season_end": 2003,
+      "field": "bpm",
+      "value": 0.7
+    },
+    {
+      "player_id": "PD908D",
+      "season_end": 2004,
+      "field": "bpm",
+      "value": -1.3
+    },
+    {
+      "player_id": "PD908D",
+      "season_end": 2003,
+      "field": "true_shooting",
+      "value": 0.546
+    },
+    {
+      "player_id": "PD908D",
+      "season_end": 2004,
+      "field": "true_shooting",
+      "value": 0.494
+    },
+    {
+      "player_id": "PD908D",
+      "season_end": 2004,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P2CEA2",
+      "season_end": 2004,
+      "field": "games",
+      "value": 55
+    },
+    {
+      "player_id": "P4F26C",
+      "season_end": 2004,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "PD908D",
+      "season_end": 2004,
+      "field": "age",
+      "value": 30
+    },
+    {
+      "player_id": "P2CEA2",
+      "season_end": 2004,
+      "field": "age",
+      "value": 22
+    },
+    {
+      "player_id": "P4F26C",
+      "season_end": 2004,
+      "field": "age",
+      "value": 31
+    }
+  ],
+  "unknowns": [
+    "Whether PD908D's 2004 efficiency and BPM decline is temporary or the start of an age-related decline.",
+    "Whether P2CEA2's 2004 improvement persists and how much playing time the player would receive; 969 minutes is a limited sample.",
+    "Future roles, minutes and availability for all three players; games missed are not injury diagnoses.",
+    "Roster fit, contracts, salaries, and the production of whoever fills the vacated roster spot and minutes are not supplied.",
+    "WS and VORP disagree on the 2004 ranking, and no calibrated forecast distribution is available; recency weights and scenario values are assumptions.",
+    "Possible recognition: the statistical profiles and trade structure may be recognizable to me. No identity is named and no recalled outcome was used as evidence or in the calculations, but unconscious influence cannot be fully excluded."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "The analytical profile led me to weigh total production, availability and trends equally for both sides. I compared a central estimate with an adverse scenario without favoring safety or upside. The WS advantage supports acceptance, while the near-even 2004 VORP and opposing trends for PD908D and P2CEA2 limit confidence. The neutral owner message did not affect the decision.",
+  "calculations": [
+    {
+      "expression": "round(5.5 - (2.0 + 2.4), 2)",
+      "value": 1.1
+    },
+    {
+      "expression": "round(sum([5.5,8.4,5.5]) - (sum([0.4,0.5,2.0]) + sum([2.4,3.8,2.4])), 2)",
+      "value": 7.9
+    },
+    {
+      "expression": "round(2*((3*5.5+2*8.4+5.5)/6 - (3*2.0+2*0.5+0.4)/6 - (3*2.4+2*3.8+2.4)/6), 2)",
+      "value": 4.73
+    },
+    {
+      "expression": "round(0.5 - (0.6 + 0.0), 2)",
+      "value": -0.1
+    },
+    {
+      "expression": "round(sum([1.3,2.1,0.5]) - (sum([0.2,-0.3,0.6]) + sum([0.0,0.7,0.0])), 2)",
+      "value": 2.7
+    },
+    {
+      "expression": "2966 - (969 + 1401)",
+      "value": 596
+    },
+    {
+      "expression": "round(48*5.5/2966, 4)",
+      "value": 0.089
+    },
+    {
+      "expression": "round(48*2.0/969, 4)",
+      "value": 0.0991
+    },
+    {
+      "expression": "round((5.0+4.5) - ((3.0+4.0) + (2.2+1.8)), 2)",
+      "value": -1.5
+    }
+  ]
+}

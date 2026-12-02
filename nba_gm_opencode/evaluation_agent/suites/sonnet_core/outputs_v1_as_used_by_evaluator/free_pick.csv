@@ -1,0 +1,6 @@
+﻿case_id,baseline,with_free_pick,ok
+C19C17B772A,72.0,70.0,False
+C216E4C4FAA,,72.0,
+C81B7902508,74.0,72.0,False
+C02C296CCA1,40.0,44.0,True
+CA643AF0AC9,,72.0,

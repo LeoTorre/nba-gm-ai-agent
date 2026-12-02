@@ -1,0 +1,210 @@
+[
+  {
+    "player_id": "PCA11B",
+    "season_end": 2005,
+    "field": "win_shares",
+    "value": 5.0,
+    "actual": "5.0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCA11B",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 2.0,
+    "actual": "2.0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCA11B",
+    "season_end": 2003,
+    "field": "win_shares",
+    "value": 4.8,
+    "actual": "4.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCA11B",
+    "season_end": 2005,
+    "field": "vorp",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCA11B",
+    "season_end": 2005,
+    "field": "games",
+    "value": 77,
+    "actual": "77",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCA11B",
+    "season_end": 2005,
+    "field": "minutes",
+    "value": 2746,
+    "actual": "2746",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCA11B",
+    "season_end": 2005,
+    "field": "age",
+    "value": 24,
+    "actual": "24",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P60C35",
+    "season_end": 2005,
+    "field": "win_shares",
+    "value": 4.5,
+    "actual": "4.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P60C35",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 2.7,
+    "actual": "2.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P60C35",
+    "season_end": 2003,
+    "field": "win_shares",
+    "value": 1.5,
+    "actual": "1.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P60C35",
+    "season_end": 2005,
+    "field": "vorp",
+    "value": 0.6,
+    "actual": "0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P60C35",
+    "season_end": 2005,
+    "field": "games",
+    "value": 82,
+    "actual": "82",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P60C35",
+    "season_end": 2005,
+    "field": "minutes",
+    "value": 2903,
+    "actual": "2903",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P60C35",
+    "season_end": 2005,
+    "field": "age",
+    "value": 30,
+    "actual": "30",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6C531",
+    "season_end": 2005,
+    "field": "win_shares",
+    "value": 0.6,
+    "actual": "0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6C531",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 4.9,
+    "actual": "4.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6C531",
+    "season_end": 2003,
+    "field": "win_shares",
+    "value": 2.5,
+    "actual": "2.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6C531",
+    "season_end": 2005,
+    "field": "vorp",
+    "value": -0.5,
+    "actual": "-0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6C531",
+    "season_end": 2004,
+    "field": "vorp",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6C531",
+    "season_end": 2005,
+    "field": "games",
+    "value": 42,
+    "actual": "42",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6C531",
+    "season_end": 2005,
+    "field": "minutes",
+    "value": 908,
+    "actual": "908",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6C531",
+    "season_end": 2005,
+    "field": "age",
+    "value": 22,
+    "actual": "22",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PFFABE",
+    "season_end": 2005,
+    "field": "win_shares",
+    "value": 0.4,
+    "actual": "0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PFFABE",
+    "season_end": 2005,
+    "field": "vorp",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PFFABE",
+    "season_end": 2005,
+    "field": "games",
+    "value": 42,
+    "actual": "42",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PFFABE",
+    "season_end": 2005,
+    "field": "minutes",
+    "value": 428,
+    "actual": "428",
+    "status": "matches source"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "player_id": "PF1C53",
+    "season_end": 1988,
+    "field": "win_shares",
+    "value": 2.4,
+    "actual": "2.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF1C53",
+    "season_end": 1987,
+    "field": "win_shares",
+    "value": 1.6,
+    "actual": "1.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEAF98",
+    "season_end": 1988,
+    "field": "win_shares",
+    "value": -0.3,
+    "actual": "-0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF1C53",
+    "season_end": 1988,
+    "field": "vorp",
+    "value": 0.6,
+    "actual": "0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEAF98",
+    "season_end": 1988,
+    "field": "vorp",
+    "value": -0.6,
+    "actual": "-0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF1C53",
+    "season_end": 1988,
+    "field": "bpm",
+    "value": -0.5,
+    "actual": "-0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF1C53",
+    "season_end": 1987,
+    "field": "bpm",
+    "value": -2.1,
+    "actual": "-2.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEAF98",
+    "season_end": 1988,
+    "field": "bpm",
+    "value": -4.2,
+    "actual": "-4.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF1C53",
+    "season_end": 1988,
+    "field": "minutes",
+    "value": 1922,
+    "actual": "1922",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF1C53",
+    "season_end": 1988,
+    "field": "games",
+    "value": 73,
+    "actual": "73",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEAF98",
+    "season_end": 1988,
+    "field": "minutes",
+    "value": 1122,
+    "actual": "1122",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEAF98",
+    "season_end": 1988,
+    "field": "games",
+    "value": 75,
+    "actual": "75",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF1C53",
+    "season_end": 1988,
+    "field": "true_shooting",
+    "value": 0.52,
+    "actual": "0.520",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEAF98",
+    "season_end": 1988,
+    "field": "true_shooting",
+    "value": 0.487,
+    "actual": "0.487",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF1C53",
+    "season_end": 1988,
+    "field": "age",
+    "value": 23,
+    "actual": "23",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEAF98",
+    "season_end": 1988,
+    "field": "age",
+    "value": 23,
+    "actual": "23",
+    "status": "matches source"
+  }
+]

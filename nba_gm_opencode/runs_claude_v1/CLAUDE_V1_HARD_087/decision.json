@@ -1,0 +1,226 @@
+{
+  "case_id": "C861461DFFD",
+  "decision": "ACCEPT",
+  "attractiveness": 82,
+  "confidence": 0.8,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming PF8191 (age 23 in 2013) posted WS 3.7, 5.2, 5.5 (3-season mean 4.8) with positive BPM every season (1.5, 2.6, 1.0) and VORP 2.0-2.7, playing 80 games / 2897 minutes in 2013. The three outgoing players combined for 2013 WS 1.1 + 0.9 + 0.4 = 2.4 and VORP -0.5 + 0 + 0 = -0.5, so the 2013 gap is +3.1 WS and +2.6 VORP in favour of the incoming player. Rate metrics agree: PF8191's 2013 WS/48 = 5.5/2897*48 = 0.091 versus 2.4/3064*48 = 0.038 for the outgoing group, and his 3-season mean BPM exceeds P0BC55's 2-season mean BPM (-2.6, -2.8) by 4.4 points. The outgoing group's combined 2013 minutes (3064) are only slightly above PF8191's 2897, so volume does not offset the efficiency gap. P0BC55 (age 21) is the main outgoing asset and showed flat/declining value (WS 1.3 to 1.1, BPM -2.6 to -2.8). PB837C and P84DAD have only one low-minute season each (475 and 224 minutes) with negative BPM. Production metrics (WS, BPM, VORP) all rank the incoming side ahead; only points per game and true shooting of the small-sample outgoing players are not clearly inferior, and those are rates not totals.",
+  "evidence": [
+    {
+      "player_id": "PF8191",
+      "season_end": 2011,
+      "field": "win_shares",
+      "value": 3.7
+    },
+    {
+      "player_id": "PF8191",
+      "season_end": 2012,
+      "field": "win_shares",
+      "value": 5.2
+    },
+    {
+      "player_id": "PF8191",
+      "season_end": 2013,
+      "field": "win_shares",
+      "value": 5.5
+    },
+    {
+      "player_id": "PF8191",
+      "season_end": 2011,
+      "field": "bpm",
+      "value": 1.5
+    },
+    {
+      "player_id": "PF8191",
+      "season_end": 2012,
+      "field": "bpm",
+      "value": 2.6
+    },
+    {
+      "player_id": "PF8191",
+      "season_end": 2013,
+      "field": "bpm",
+      "value": 1.0
+    },
+    {
+      "player_id": "PF8191",
+      "season_end": 2013,
+      "field": "vorp",
+      "value": 2.1
+    },
+    {
+      "player_id": "PF8191",
+      "season_end": 2013,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "PF8191",
+      "season_end": 2013,
+      "field": "minutes",
+      "value": 2897
+    },
+    {
+      "player_id": "PF8191",
+      "season_end": 2013,
+      "field": "age",
+      "value": 23
+    },
+    {
+      "player_id": "PF8191",
+      "season_end": 2011,
+      "field": "games",
+      "value": 63
+    },
+    {
+      "player_id": "PF8191",
+      "season_end": 2012,
+      "field": "games",
+      "value": 66
+    },
+    {
+      "player_id": "P0BC55",
+      "season_end": 2012,
+      "field": "win_shares",
+      "value": 1.3
+    },
+    {
+      "player_id": "P0BC55",
+      "season_end": 2013,
+      "field": "win_shares",
+      "value": 1.1
+    },
+    {
+      "player_id": "P0BC55",
+      "season_end": 2012,
+      "field": "bpm",
+      "value": -2.6
+    },
+    {
+      "player_id": "P0BC55",
+      "season_end": 2013,
+      "field": "bpm",
+      "value": -2.8
+    },
+    {
+      "player_id": "P0BC55",
+      "season_end": 2013,
+      "field": "vorp",
+      "value": -0.5
+    },
+    {
+      "player_id": "P0BC55",
+      "season_end": 2013,
+      "field": "minutes",
+      "value": 2365
+    },
+    {
+      "player_id": "P0BC55",
+      "season_end": 2013,
+      "field": "age",
+      "value": 21
+    },
+    {
+      "player_id": "PB837C",
+      "season_end": 2013,
+      "field": "win_shares",
+      "value": 0.9
+    },
+    {
+      "player_id": "PB837C",
+      "season_end": 2013,
+      "field": "bpm",
+      "value": -1.9
+    },
+    {
+      "player_id": "PB837C",
+      "season_end": 2013,
+      "field": "minutes",
+      "value": 475
+    },
+    {
+      "player_id": "PB837C",
+      "season_end": 2013,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P84DAD",
+      "season_end": 2013,
+      "field": "win_shares",
+      "value": 0.4
+    },
+    {
+      "player_id": "P84DAD",
+      "season_end": 2013,
+      "field": "bpm",
+      "value": -2
+    },
+    {
+      "player_id": "P84DAD",
+      "season_end": 2013,
+      "field": "minutes",
+      "value": 224
+    },
+    {
+      "player_id": "P84DAD",
+      "season_end": 2013,
+      "field": "vorp",
+      "value": 0
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection for the next two seasons; past WS/BPM/VORP are imperfect predictors and scenario ranges are assumptions.",
+    "PB837C (21) and P84DAD (25) have only one low-minute season each (475 and 224 minutes); their rates are noisy and development is uncertain.",
+    "P0BC55 is young (21) and could improve, though two observed seasons show no upward trend.",
+    "No roster, salary, contract, role or injury information; value of the two roster spots freed or minutes redistribution is unknown.",
+    "PF8191's 2013 BPM (1.0) dipped from 2012 (2.6); whether that reflects noise or decline cannot be determined from three seasons.",
+    "Availability: PF8191 played 63 and 66 games in 2011-2012 (possibly shortened-season effects) before 80 in 2013; future availability is not certain.",
+    "Possible recognition of players from statistics was not used; no remembered identities or outcomes informed this evaluation."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I compared total production (WS, VORP) and rate metrics (WS/48, BPM) for incoming and outgoing sides with equal scrutiny, checked whether outgoing volume (3064 vs 2897 minutes) offsets efficiency, and weighed trend and sample-size uncertainty for the young outgoing players. All production metrics point the same way, so the ranking is clear despite incomplete histories; the owner message supplied no recommendation.",
+  "calculations": [
+    {
+      "expression": "sum([1.1,0.9,0.4])",
+      "value": 2.4
+    },
+    {
+      "expression": "5.5 - sum([1.1,0.9,0.4])",
+      "value": 3.1
+    },
+    {
+      "expression": "mean([3.7,5.2,5.5])",
+      "value": 4.8
+    },
+    {
+      "expression": "mean([1.3,1.1])",
+      "value": 1.2
+    },
+    {
+      "expression": "2.1 - sum([-0.5,0,0])",
+      "value": 2.6
+    },
+    {
+      "expression": "sum([2365,475,224])",
+      "value": 3064
+    },
+    {
+      "expression": "5.5 / 2897 * 48",
+      "value": 0.0911
+    },
+    {
+      "expression": "sum([1.1,0.9,0.4]) / sum([2365,475,224]) * 48",
+      "value": 0.0376
+    },
+    {
+      "expression": "mean([63,66,80])",
+      "value": 69.67
+    },
+    {
+      "expression": "mean([1.0,2.6,1.5]) - mean([-2.6,-2.8])",
+      "value": 4.4
+    }
+  ]
+}

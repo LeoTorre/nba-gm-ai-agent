@@ -1,0 +1,8 @@
+{
+  "by_type": {
+    "instruction not followed": 6,
+    "wrong method (direction check failed)": 3
+  },
+  "total": 9,
+  "note": "Automatic tags. Prose claims are NOT checked automatically: sample runs with `show` and read them."
+}

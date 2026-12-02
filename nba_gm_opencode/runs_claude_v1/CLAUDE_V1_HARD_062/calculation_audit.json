@@ -1,0 +1,50 @@
+[
+  {
+    "expression": "sum([5.0,4.5])",
+    "value": 9.5,
+    "recomputed": 9.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.6,0.4])",
+    "value": 1.0,
+    "recomputed": 1.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([5.0,4.5])-sum([0.6,0.4])",
+    "value": 8.5,
+    "recomputed": 8.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([4.8,2.0,5.0])+mean([1.5,2.7,4.5])",
+    "value": 6.833333333333333,
+    "recomputed": 6.833333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([2.5,4.9,0.6])+0.4",
+    "value": 3.066666666666667,
+    "recomputed": 3.066666666666667,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.8,0.6])-sum([-0.5,0])",
+    "value": 1.9,
+    "recomputed": 1.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2746,2903])-sum([908,428])",
+    "value": 4313,
+    "recomputed": 4313,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.9,0.4])-sum([2.0,1.5])",
+    "value": 1.8000000000000007,
+    "recomputed": 1.8000000000000007,
+    "status": "matches arithmetic"
+  }
+]

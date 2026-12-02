@@ -1,0 +1,194 @@
+[
+  {
+    "player_id": "P072FB",
+    "season_end": 2003,
+    "field": "win_shares",
+    "value": 3.3,
+    "actual": "3.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P072FB",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 5.0,
+    "actual": "5.0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P072FB",
+    "season_end": 2004,
+    "field": "minutes",
+    "value": 2441,
+    "actual": "2441",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P072FB",
+    "season_end": 2004,
+    "field": "games",
+    "value": 79,
+    "actual": "79",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P072FB",
+    "season_end": 2004,
+    "field": "age",
+    "value": 23,
+    "actual": "23",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P072FB",
+    "season_end": 2003,
+    "field": "bpm",
+    "value": -3.2,
+    "actual": "-3.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P072FB",
+    "season_end": 2004,
+    "field": "bpm",
+    "value": -0.8,
+    "actual": "-0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P072FB",
+    "season_end": 2003,
+    "field": "vorp",
+    "value": -0.6,
+    "actual": "-0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P072FB",
+    "season_end": 2004,
+    "field": "vorp",
+    "value": 0.7,
+    "actual": "0.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P072FB",
+    "season_end": 2004,
+    "field": "true_shooting",
+    "value": 0.488,
+    "actual": "0.488",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P072FB",
+    "season_end": 2004,
+    "field": "points_per_game",
+    "value": 11.3,
+    "actual": "11.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P072FB",
+    "season_end": 2002,
+    "field": "games",
+    "value": 44,
+    "actual": "44",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1FEE7",
+    "season_end": 2003,
+    "field": "win_shares",
+    "value": 4.8,
+    "actual": "4.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1FEE7",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 4.4,
+    "actual": "4.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1FEE7",
+    "season_end": 2004,
+    "field": "minutes",
+    "value": 2940,
+    "actual": "2940",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1FEE7",
+    "season_end": 2004,
+    "field": "games",
+    "value": 80,
+    "actual": "80",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1FEE7",
+    "season_end": 2004,
+    "field": "age",
+    "value": 25,
+    "actual": "25",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1FEE7",
+    "season_end": 2003,
+    "field": "bpm",
+    "value": 0.9,
+    "actual": "0.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1FEE7",
+    "season_end": 2004,
+    "field": "bpm",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1FEE7",
+    "season_end": 2003,
+    "field": "vorp",
+    "value": 1.7,
+    "actual": "1.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1FEE7",
+    "season_end": 2004,
+    "field": "vorp",
+    "value": 1.5,
+    "actual": "1.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1FEE7",
+    "season_end": 2004,
+    "field": "true_shooting",
+    "value": 0.521,
+    "actual": "0.521",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1FEE7",
+    "season_end": 2004,
+    "field": "points_per_game",
+    "value": 18.1,
+    "actual": "18.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1FEE7",
+    "season_end": 2004,
+    "field": "usage_pct",
+    "value": 25,
+    "actual": "25",
+    "status": "matches source"
+  }
+]

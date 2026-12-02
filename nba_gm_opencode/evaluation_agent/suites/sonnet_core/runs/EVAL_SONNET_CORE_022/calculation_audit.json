@@ -1,0 +1,80 @@
+[
+  {
+    "expression": "mean([1.5,1.7,2.0])",
+    "value": 1.7333333333333334,
+    "recomputed": 1.7333333333333334,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0.1,1.6,-0.1])",
+    "value": 0.5333333333333333,
+    "recomputed": 0.5333333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.5,1.7,2.0])",
+    "value": 5.2,
+    "recomputed": 5.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.1,1.6,-0.1])",
+    "value": 1.6,
+    "recomputed": 1.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1545,1316,1937])",
+    "value": 1599.3333333333333,
+    "recomputed": 1599.3333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([492,823,342])",
+    "value": 552.3333333333334,
+    "recomputed": 552.3333333333334,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.5,1.7,2.0])/sum([1545,1316,1937])*1000",
+    "value": 1.083784910379325,
+    "recomputed": 1.083784910379325,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.1,1.6,-0.1])/sum([492,823,342])*1000",
+    "value": 0.9656004828002415,
+    "recomputed": 0.9656004828002415,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([-0.9,-1.5,-2.3])",
+    "value": -1.5666666666666667,
+    "recomputed": -1.5666666666666667,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([-4.9,-1.1,-6])",
+    "value": -4.0,
+    "recomputed": -4.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.4,0.1,-0.1])",
+    "value": 0.4,
+    "recomputed": 0.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.4,0.2,-0.3])",
+    "value": -0.5,
+    "recomputed": -0.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(mean([1.5,1.7,2.0])-mean([0.1,1.6,-0.1]))",
+    "value": 2.4000000000000004,
+    "recomputed": 2.4000000000000004,
+    "status": "matches arithmetic"
+  }
+]

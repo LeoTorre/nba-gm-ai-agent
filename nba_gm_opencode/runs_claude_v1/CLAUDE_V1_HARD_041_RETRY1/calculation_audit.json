@@ -1,0 +1,70 @@
+[
+  {
+    "expression": "9.8+0.7",
+    "value": 10.5,
+    "recomputed": 10.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "3.4+0.5",
+    "value": 3.9,
+    "recomputed": 3.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(9.8+0.7)-(3.4+0.5)",
+    "value": 6.6,
+    "recomputed": 6.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "8+9.8+4.8+0.7",
+    "value": 23.3,
+    "recomputed": 23.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "3+3.4+0.5",
+    "value": 6.9,
+    "recomputed": 6.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(4.3+0)-(1.5+0)",
+    "value": 2.8,
+    "recomputed": 2.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([5.0,8,9.8])",
+    "value": 7.6,
+    "recomputed": 7.6000000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1.6,4.8,0.7])",
+    "value": 2.3667,
+    "recomputed": 2.3666666666666667,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "mean([3,3.4])",
+    "value": 3.2,
+    "recomputed": 3.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([45,78,50])",
+    "value": 57.6667,
+    "recomputed": 57.666666666666664,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "3.7-0.6",
+    "value": 3.1,
+    "recomputed": 3.1,
+    "status": "matches arithmetic"
+  }
+]

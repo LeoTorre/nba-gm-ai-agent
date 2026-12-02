@@ -1,0 +1,210 @@
+[
+  {
+    "player_id": "PDDE8A",
+    "season_end": 1988,
+    "field": "win_shares",
+    "value": 4.1,
+    "actual": "4.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PDDE8A",
+    "season_end": 1989,
+    "field": "win_shares",
+    "value": 3.6,
+    "actual": "3.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PDDE8A",
+    "season_end": 1990,
+    "field": "win_shares",
+    "value": 3.8,
+    "actual": "3.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0361A",
+    "season_end": 1988,
+    "field": "win_shares",
+    "value": 7.1,
+    "actual": "7.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0361A",
+    "season_end": 1989,
+    "field": "win_shares",
+    "value": 4.8,
+    "actual": "4.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0361A",
+    "season_end": 1990,
+    "field": "win_shares",
+    "value": 3.0,
+    "actual": "3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PDDE8A",
+    "season_end": 1988,
+    "field": "vorp",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PDDE8A",
+    "season_end": 1989,
+    "field": "vorp",
+    "value": 0.7,
+    "actual": "0.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PDDE8A",
+    "season_end": 1990,
+    "field": "vorp",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0361A",
+    "season_end": 1988,
+    "field": "vorp",
+    "value": 3.2,
+    "actual": "3.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0361A",
+    "season_end": 1989,
+    "field": "vorp",
+    "value": 2.3,
+    "actual": "2.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0361A",
+    "season_end": 1990,
+    "field": "vorp",
+    "value": 1.2,
+    "actual": "1.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PDDE8A",
+    "season_end": 1990,
+    "field": "bpm",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0361A",
+    "season_end": 1990,
+    "field": "bpm",
+    "value": 1.3,
+    "actual": "1.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PDDE8A",
+    "season_end": 1988,
+    "field": "games",
+    "value": 70,
+    "actual": "70",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PDDE8A",
+    "season_end": 1989,
+    "field": "games",
+    "value": 64,
+    "actual": "64",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PDDE8A",
+    "season_end": 1990,
+    "field": "games",
+    "value": 78,
+    "actual": "78",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0361A",
+    "season_end": 1988,
+    "field": "games",
+    "value": 75,
+    "actual": "75",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0361A",
+    "season_end": 1989,
+    "field": "games",
+    "value": 67,
+    "actual": "67",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0361A",
+    "season_end": 1990,
+    "field": "games",
+    "value": 57,
+    "actual": "57",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PDDE8A",
+    "season_end": 1988,
+    "field": "minutes",
+    "value": 2227,
+    "actual": "2227",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PDDE8A",
+    "season_end": 1990,
+    "field": "minutes",
+    "value": 1438,
+    "actual": "1438",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0361A",
+    "season_end": 1988,
+    "field": "minutes",
+    "value": 2484,
+    "actual": "2484",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0361A",
+    "season_end": 1990,
+    "field": "minutes",
+    "value": 1400,
+    "actual": "1400",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PDDE8A",
+    "season_end": 1990,
+    "field": "age",
+    "value": 30,
+    "actual": "30",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0361A",
+    "season_end": 1990,
+    "field": "age",
+    "value": 31,
+    "actual": "31",
+    "status": "matches source"
+  }
+]

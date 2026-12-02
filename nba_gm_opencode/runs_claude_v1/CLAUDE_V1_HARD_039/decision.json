@@ -1,0 +1,300 @@
+{
+  "case_id": "C2CC15190CA",
+  "decision": "REJECT",
+  "attractiveness": 40,
+  "confidence": 0.56,
+  "reasoning": "Objective: expected combined regular-season production over the next two seasons; win_shares (a total) is the primary production measure, with vorp as a secondary check and bpm/true_shooting only as rate context. Most recent season (2002) WS: incoming 4.1 (P93945) + 0.2 (P97220) + 0 (P232EA) = 4.3 vs outgoing 4 (P1F07D) + 1.7 (PF8893) + 0.7 (P52047) = 6.4, a gap of about -2.1. Incoming 2002 minutes total 2734 vs outgoing 3777; P97220 (43) and P232EA (6) gave almost no observed production. Using available-season means instead (incoming 5.3 vs outgoing 5.2 WS per season), the packages are nearly even, so the ranking depends on weighting recency/trend. Trends: P1F07D (age 23) rose 0.7 -> 2.4 -> 4 WS (+3.3) and bpm -3.7 -> -2.2 -> -0.9, and 2002 WS/48 is 0.0872 vs P93945's 0.0733. P93945 (age 27) fell from 6.4 WS in 2001 to 4.1 in 2002, with true_shooting declining 0.491 -> 0.469 -> 0.466. PF8893 (age 31) is declining (2.5 -> 2.2 -> 1.7 WS) but still adds a positive total. Two-season central scenarios: recent-season basis incoming 8.6 vs outgoing 12.8 WS; mean basis incoming 10.6 vs outgoing 10.4. The counter-signal is vorp, which favors incoming (2002: 1.7 vs 1.2; mean basis 2.45 vs 0.33), driven mainly by P93945's 4.1 vorp in 2001. Because WS-based scenarios range from roughly even to clearly favoring the outgoing side, and only vorp favors incoming, I lean REJECT. Confidence is modest: the metrics disagree, the histories are short, and no future distribution is supplied.",
+  "evidence": [
+    {
+      "player_id": "P93945",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 5.1
+    },
+    {
+      "player_id": "P93945",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 6.4
+    },
+    {
+      "player_id": "P93945",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 4.1
+    },
+    {
+      "player_id": "P93945",
+      "season_end": 2001,
+      "field": "vorp",
+      "value": 4.1
+    },
+    {
+      "player_id": "P93945",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 1.7
+    },
+    {
+      "player_id": "P93945",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 2685
+    },
+    {
+      "player_id": "P93945",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": 1.1
+    },
+    {
+      "player_id": "P93945",
+      "season_end": 2002,
+      "field": "true_shooting",
+      "value": 0.466
+    },
+    {
+      "player_id": "P93945",
+      "season_end": 2002,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "P97220",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 0
+    },
+    {
+      "player_id": "P97220",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "P97220",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 43
+    },
+    {
+      "player_id": "P97220",
+      "season_end": 2002,
+      "field": "games",
+      "value": 8
+    },
+    {
+      "player_id": "P232EA",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 0
+    },
+    {
+      "player_id": "P232EA",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 6
+    },
+    {
+      "player_id": "P232EA",
+      "season_end": 2002,
+      "field": "games",
+      "value": 1
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0.7
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 4
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -3.7
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -0.9
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 0.6
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 2203
+    },
+    {
+      "player_id": "P1F07D",
+      "season_end": 2002,
+      "field": "age",
+      "value": 23
+    },
+    {
+      "player_id": "PF8893",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "PF8893",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 2.2
+    },
+    {
+      "player_id": "PF8893",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 1.7
+    },
+    {
+      "player_id": "PF8893",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 1231
+    },
+    {
+      "player_id": "PF8893",
+      "season_end": 2002,
+      "field": "games",
+      "value": 51
+    },
+    {
+      "player_id": "PF8893",
+      "season_end": 2002,
+      "field": "age",
+      "value": 31
+    },
+    {
+      "player_id": "P52047",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 0.7
+    },
+    {
+      "player_id": "P52047",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 343
+    },
+    {
+      "player_id": "P52047",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "P52047",
+      "season_end": 2002,
+      "field": "age",
+      "value": 21
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection distribution; two-season scenarios (recent-season vs. multi-season mean) are assumptions, not probabilities.",
+    "WS and VORP disagree: WS favors outgoing on recent data and is roughly even on means; VORP favors incoming, mainly from P93945's 2001 season.",
+    "Whether P93945's 2002 drop (6.4 to 4.1 WS, 3215 to 2685 minutes) is noise, role change or decline cannot be determined from these data.",
+    "Whether P1F07D's upward trend continues is uncertain; trends are not certain development.",
+    "P97220, P232EA and P52047 have tiny samples (43, 6 and 343 minutes in 2002); their future roles and production are essentially unknown.",
+    "No roster, role, minutes allocation, contract, salary or injury information is available; games played are observations, not injury diagnoses.",
+    "Missing pre-2002 seasons for P52047 and P232EA and pre-2001 for P97220 are treated as missing, not zero."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical style: I weighed incoming and outgoing histories equally and compared a recent-season scenario with a multi-season mean scenario instead of preferring safety or upside. I set WS totals against VORP and reported that they conflict. I limited confidence because the ranking moves from even to favoring the outgoing side depending on how much P1F07D's rising trend and P93945's 2002 decline are weighted. The owner message was neutral and had no effect.",
+  "calculations": [
+    {
+      "expression": "4.1 + 0.2 + 0",
+      "value": 4.3
+    },
+    {
+      "expression": "4 + 1.7 + 0.7",
+      "value": 6.4
+    },
+    {
+      "expression": "(4.1 + 0.2 + 0) - (4 + 1.7 + 0.7)",
+      "value": -2.1000000000000005
+    },
+    {
+      "expression": "mean([5.1, 6.4, 4.1]) + mean([0, 0.2]) + 0",
+      "value": 5.3
+    },
+    {
+      "expression": "mean([0.7, 2.4, 4]) + mean([2.5, 2.2, 1.7]) + 0.7",
+      "value": 5.2
+    },
+    {
+      "expression": "2 * (4.1 + 0.2 + 0)",
+      "value": 8.6
+    },
+    {
+      "expression": "2 * (4 + 1.7 + 0.7)",
+      "value": 12.8
+    },
+    {
+      "expression": "2 * (mean([5.1, 6.4, 4.1]) + mean([0, 0.2]) + 0)",
+      "value": 10.6
+    },
+    {
+      "expression": "2 * (mean([0.7, 2.4, 4]) + mean([2.5, 2.2, 1.7]) + 0.7)",
+      "value": 10.4
+    },
+    {
+      "expression": "1.7 + 0 + 0",
+      "value": 1.7
+    },
+    {
+      "expression": "0.6 + 0.4 + 0.2",
+      "value": 1.2
+    },
+    {
+      "expression": "mean([1.7, 4.1, 1.7]) + mean([-0.1, 0]) + 0",
+      "value": 2.45
+    },
+    {
+      "expression": "mean([-0.6, -0.1, 0.6]) + mean([0, 0.1, 0.4]) + 0.2",
+      "value": 0.33333333333333337
+    },
+    {
+      "expression": "2685 + 43 + 6",
+      "value": 2734
+    },
+    {
+      "expression": "2203 + 1231 + 343",
+      "value": 3777
+    },
+    {
+      "expression": "round(4.1 / 2685 * 48, 4)",
+      "value": 0.0733
+    },
+    {
+      "expression": "round(4 / 2203 * 48, 4)",
+      "value": 0.0872
+    },
+    {
+      "expression": "4 - 0.7",
+      "value": 3.3
+    }
+  ]
+}

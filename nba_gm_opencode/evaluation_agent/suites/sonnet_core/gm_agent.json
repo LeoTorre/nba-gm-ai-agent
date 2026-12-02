@@ -1,0 +1,6 @@
+{
+  "name": "Claude GM v1 instructions on Sonnet (new model, never evaluated before)",
+  "agent_dir": "gm_agents/claude_gm_v1",
+  "model_id": "claude-sonnet-5-5",
+  "effort": "high"
+}

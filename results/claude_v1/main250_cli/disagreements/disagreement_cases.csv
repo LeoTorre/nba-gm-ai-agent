@@ -1,0 +1,30 @@
+﻿slot,base_id,variant,side,agent,attractiveness,rule_last_season,rule_mean3,agent_sides_with_mean3,hindsight,ws_gain_two_seasons,winner,ws_gap_latest_in_minus_out,max_age_in,max_age_out,games_in_latest,games_in_prev,games_out_latest,games_out_prev,players_in,players_out,reasoning_mentions
+CLAUDE_V1_MAIN_0005,B036,altered,b,ACCEPT,57,REJECT,ACCEPT,True,ACCEPT,5.8,agent,-1.2,29,28,29,8,72,65,1,1,age; availability (games/minutes); trend / decline / growth; scenarios / uncertainty
+CLAUDE_V1_MAIN_0008,B023,altered,b,ACCEPT,60,REJECT,ACCEPT,True,ACCEPT,12.5,agent,-0.1,27,33,37,58,56,51,1,2,age; availability (games/minutes); trend / decline / growth; scenarios / uncertainty
+CLAUDE_V1_MAIN_0010,B038,altered,b,ACCEPT,55,REJECT,ACCEPT,True,REJECT,-0.5,rule,-0.4,29,23,67,82,78,29,1,1,age; trend / decline / growth; scenarios / uncertainty
+CLAUDE_V1_MAIN_0014,B029,altered,b,REJECT,35,ACCEPT,REJECT,True,REJECT,-4.2,agent,0.6,27,26,82,82,45,79,1,1,age; availability (games/minutes); trend / decline / growth; scenarios / uncertainty
+CLAUDE_V1_MAIN_0034,B051,real,b,ACCEPT,54,REJECT,ACCEPT,True,ACCEPT,2.3,agent,-0.5,26,28,66,69,61,48,1,1,age; availability (games/minutes); trend / decline / growth; role / usage; scenarios / uncertainty
+CLAUDE_V1_MAIN_0037,B049,real,b,ACCEPT,58,REJECT,ACCEPT,True,REJECT,-4.8,rule,-0.4,27,31,85,95,144,144,3,3,age; availability (games/minutes); trend / decline / growth; role / usage
+CLAUDE_V1_MAIN_0049,B049,real,a,REJECT,38,ACCEPT,REJECT,True,ACCEPT,4.8,rule,0.4,31,27,144,144,85,95,3,3,age; availability (games/minutes); trend / decline / growth
+CLAUDE_V1_MAIN_0055,B023,altered,a,REJECT,30,ACCEPT,REJECT,True,REJECT,-12.5,agent,0.1,33,27,56,51,37,58,2,1,age; availability (games/minutes); trend / decline / growth; small sample; scenarios / uncertainty
+CLAUDE_V1_MAIN_0093,B043,altered,b,REJECT,34,ACCEPT,REJECT,True,ACCEPT,1.3,rule,1.2,35,25,88,140,50,79,2,1,age; availability (games/minutes); trend / decline / growth
+CLAUDE_V1_MAIN_0098,B034,real,b,ACCEPT,54,REJECT,ACCEPT,True,ACCEPT,2.3,agent,-0.6,26,24,81,0,79,78,1,1,age; availability (games/minutes); trend / decline / growth
+CLAUDE_V1_MAIN_0118,B034,real,a,REJECT,42,ACCEPT,REJECT,True,REJECT,-2.3,agent,0.6,24,26,79,78,81,0,1,1,age; availability (games/minutes); trend / decline / growth
+CLAUDE_V1_MAIN_0138,B036,altered,a,REJECT,40,ACCEPT,REJECT,True,REJECT,-5.8,agent,1.2,28,29,72,65,29,8,1,1,availability (games/minutes); scenarios / uncertainty
+CLAUDE_V1_MAIN_0140,B051,real,a,REJECT,36,ACCEPT,REJECT,True,REJECT,-2.3,agent,0.5,28,26,61,48,66,69,1,1,age; availability (games/minutes); trend / decline / growth
+CLAUDE_V1_MAIN_0149,B006,real,b,REJECT,45,ACCEPT,REJECT,True,REJECT,-2.7,agent,0.7,37,35,183,156,130,114,3,2,age; trend / decline / growth; scenarios / uncertainty
+CLAUDE_V1_MAIN_0150,B029,altered,a,ACCEPT,60,REJECT,ACCEPT,True,ACCEPT,4.2,agent,-0.6,26,27,45,79,82,82,1,1,age; availability (games/minutes); trend / decline / growth; scenarios / uncertainty
+CLAUDE_V1_MAIN_0153,B043,altered,a,ACCEPT,58,REJECT,ACCEPT,True,REJECT,-1.3,rule,-1.2,25,35,50,79,88,140,1,2,age; availability (games/minutes); trend / decline / growth; role / usage
+CLAUDE_V1_MAIN_0154,B025,real,a,ACCEPT,54,REJECT,ACCEPT,True,REJECT,-7.0,rule,-0.5,30,29,74,82,80,68,1,1,age; availability (games/minutes); trend / decline / growth; scenarios / uncertainty
+CLAUDE_V1_MAIN_0158,B010,altered,b,ACCEPT,54,REJECT,ACCEPT,True,ACCEPT,3.3,agent,-2.3,27,30,36,61,50,73,1,1,age; availability (games/minutes); trend / decline / growth; role / usage; scenarios / uncertainty
+CLAUDE_V1_MAIN_0161,B009,altered,b,ACCEPT,53,REJECT,REJECT,False,REJECT,-10.2,rule,-1.6,26,36,59,75,130,158,1,2,availability (games/minutes); trend / decline / growth; scenarios / uncertainty
+CLAUDE_V1_MAIN_0168,B038,altered,a,REJECT,43,ACCEPT,REJECT,True,ACCEPT,0.5,rule,0.4,23,29,78,29,67,82,1,1,availability (games/minutes); trend / decline / growth; small sample; role / usage; scenarios / uncertainty
+CLAUDE_V1_MAIN_0177,B052,altered,a,REJECT,42,ACCEPT,REJECT,True,REJECT,-0.1,agent,0.1,29,32,57,36,54,82,1,1,age; availability (games/minutes); trend / decline / growth; scenarios / uncertainty
+CLAUDE_V1_MAIN_0192,B052,altered,b,ACCEPT,55,REJECT,ACCEPT,True,ACCEPT,0.1,agent,-0.1,32,29,54,82,57,36,1,1,age; availability (games/minutes); trend / decline / growth; scenarios / uncertainty
+CLAUDE_V1_MAIN_0203,B026,altered,b,REJECT,33,ACCEPT,ACCEPT,False,REJECT,-5.8,agent,0.4,26,23,69,25,4,50,1,1,age; availability (games/minutes); trend / decline / growth; small sample; scenarios / uncertainty
+CLAUDE_V1_MAIN_0217,B039,real,b,REJECT,44,ACCEPT,ACCEPT,False,ACCEPT,3.1,rule,0.1,27,27,56,17,71,47,1,1,age; availability (games/minutes); trend / decline / growth; role / usage
+CLAUDE_V1_MAIN_0219,B009,real,a,REJECT,32,ACCEPT,ACCEPT,False,REJECT,-7.7,agent,0.2,36,23,130,158,79,80,2,1,age; availability (games/minutes); trend / decline / growth; scenarios / uncertainty
+CLAUDE_V1_MAIN_0230,B025,real,b,REJECT,40,ACCEPT,REJECT,True,ACCEPT,7.0,rule,0.5,29,30,80,68,74,82,1,1,age; availability (games/minutes); scenarios / uncertainty
+CLAUDE_V1_MAIN_0235,B053,real,b,ACCEPT,53,REJECT,ACCEPT,True,REJECT,-5.7,rule,-0.4,22,23,68,54,66,42,1,1,age; availability (games/minutes); trend / decline / growth
+CLAUDE_V1_MAIN_0237,B026,altered,a,ACCEPT,58,REJECT,REJECT,False,ACCEPT,5.8,agent,-0.4,23,26,4,50,69,25,1,1,age; availability (games/minutes); trend / decline / growth; small sample; scenarios / uncertainty
+CLAUDE_V1_MAIN_0250,B009,real,b,ACCEPT,62,REJECT,REJECT,False,ACCEPT,7.7,agent,-0.2,23,36,79,80,130,158,1,2,age; availability (games/minutes); trend / decline / growth; scenarios / uncertainty

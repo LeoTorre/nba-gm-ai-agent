@@ -1,0 +1,9 @@
+{
+  "by_type": {
+    "data changed without telling you / isolation breach": 7,
+    "instruction not followed": 2,
+    "wrong method (direction check failed)": 3
+  },
+  "total": 12,
+  "note": "Automatic tags. Prose claims are NOT checked automatically: sample runs with `show` and read them."
+}

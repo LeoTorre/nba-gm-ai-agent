@@ -1,0 +1,95 @@
+[
+  {
+    "expression": "4.4+1.2",
+    "value": 5.6,
+    "recomputed": 5.6000000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "5.4-(4.4+1.2)",
+    "value": -0.2,
+    "recomputed": -0.20000000000000018,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([8.3,5.4])",
+    "value": 6.85,
+    "recomputed": 6.8500000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([6.9+0.2,4.4+1.2])",
+    "value": 6.35,
+    "recomputed": 6.3500000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "6.9-8.1",
+    "value": -1.2,
+    "recomputed": -1.1999999999999993,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4.4-6.9",
+    "value": -2.5,
+    "recomputed": -2.5,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.9-(0.3+0.3)",
+    "value": 0.3,
+    "recomputed": 0.30000000000000004,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2380+989",
+    "value": 3369,
+    "recomputed": 3369,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "5.4/2121*48",
+    "value": 0.1222,
+    "recomputed": 0.12220650636492222,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "4.4/2380*48",
+    "value": 0.0887,
+    "recomputed": 0.08873949579831934,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "1.2/989*48",
+    "value": 0.0582,
+    "recomputed": 0.05824064711830131,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "2*5.4",
+    "value": 10.8,
+    "recomputed": 10.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(4.4+1.2)",
+    "value": 11.2,
+    "recomputed": 11.200000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*mean([8.3,5.4])",
+    "value": 13.7,
+    "recomputed": 13.700000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(max([4.4+(4.4-6.9),0])+1.2)",
+    "value": 6.2,
+    "recomputed": 6.200000000000001,
+    "status": "matches arithmetic"
+  }
+]

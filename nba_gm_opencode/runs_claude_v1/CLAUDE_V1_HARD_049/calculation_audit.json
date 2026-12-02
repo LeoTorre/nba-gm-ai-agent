@@ -1,0 +1,92 @@
+[
+  {
+    "expression": "3.2+2",
+    "value": 5.2,
+    "recomputed": 5.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2.5,3.7,3.2])+sum([1.8,1.2,2])",
+    "value": 14.4,
+    "recomputed": 14.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.7,1.8,3.4])",
+    "value": 5.9,
+    "recomputed": 5.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([2.5,3.7,3.2])+mean([1.8,1.2,2])",
+    "value": 4.8,
+    "recomputed": 4.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0.7,1.8,3.4])",
+    "value": 1.9666666666666666,
+    "recomputed": 1.9666666666666666,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.8+0",
+    "value": 0.8,
+    "recomputed": 0.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1878+1052",
+    "value": 2930,
+    "recomputed": 2930,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(3.4/1139*48,3)",
+    "value": 0.143,
+    "recomputed": 0.143,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(3.2/1878*48,3)",
+    "value": 0.082,
+    "recomputed": 0.082,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2/1052*48,3)",
+    "value": 0.091,
+    "recomputed": 0.091,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((3.2+2)*2,2)",
+    "value": 10.4,
+    "recomputed": 10.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(3.4*2,2)",
+    "value": 6.8,
+    "recomputed": 6.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(10.4-6.8,2)",
+    "value": 3.6,
+    "recomputed": 3.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((3.2+1.2)*2,2)",
+    "value": 8.8,
+    "recomputed": 8.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(3.4/1139*48*2000/48*2,2)",
+    "value": 11.94,
+    "recomputed": 11.94,
+    "status": "matches arithmetic"
+  }
+]

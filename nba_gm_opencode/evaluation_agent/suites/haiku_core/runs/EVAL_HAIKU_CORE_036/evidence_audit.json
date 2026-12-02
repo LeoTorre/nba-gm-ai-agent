@@ -1,0 +1,346 @@
+[
+  {
+    "player_id": "P3125D",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 4.1,
+    "actual": "4.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3125D",
+    "season_end": 2001,
+    "field": "win_shares",
+    "value": 1.6,
+    "actual": "1.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3125D",
+    "season_end": 2002,
+    "field": "win_shares",
+    "value": 1.1,
+    "actual": "1.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3125D",
+    "season_end": 2000,
+    "field": "minutes",
+    "value": 1548,
+    "actual": "1548",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3125D",
+    "season_end": 2001,
+    "field": "minutes",
+    "value": 856,
+    "actual": "856",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3125D",
+    "season_end": 2002,
+    "field": "minutes",
+    "value": 1514,
+    "actual": "1514",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3125D",
+    "season_end": 2000,
+    "field": "bpm",
+    "value": 1.2,
+    "actual": "1.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3125D",
+    "season_end": 2001,
+    "field": "bpm",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3125D",
+    "season_end": 2002,
+    "field": "bpm",
+    "value": -1.9,
+    "actual": "-1.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3125D",
+    "season_end": 2002,
+    "field": "age",
+    "value": 34,
+    "actual": "34",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3125D",
+    "season_end": 2002,
+    "field": "points_per_game",
+    "value": 7.9,
+    "actual": "7.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3125D",
+    "season_end": 2002,
+    "field": "games",
+    "value": 60,
+    "actual": "60",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2D522",
+    "season_end": 2002,
+    "field": "win_shares",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2D522",
+    "season_end": 2002,
+    "field": "minutes",
+    "value": 39,
+    "actual": "39",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2D522",
+    "season_end": 2002,
+    "field": "games",
+    "value": 8,
+    "actual": "8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2D522",
+    "season_end": 2002,
+    "field": "bpm",
+    "value": -6.7,
+    "actual": "-6.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB8A7",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 2.5,
+    "actual": "2.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB8A7",
+    "season_end": 2001,
+    "field": "win_shares",
+    "value": 3.4,
+    "actual": "3.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB8A7",
+    "season_end": 2002,
+    "field": "win_shares",
+    "value": 3.1,
+    "actual": "3.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB8A7",
+    "season_end": 2000,
+    "field": "minutes",
+    "value": 1797,
+    "actual": "1797",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB8A7",
+    "season_end": 2001,
+    "field": "minutes",
+    "value": 1901,
+    "actual": "1901",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB8A7",
+    "season_end": 2002,
+    "field": "minutes",
+    "value": 1343,
+    "actual": "1343",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB8A7",
+    "season_end": 2002,
+    "field": "points_per_game",
+    "value": 4.6,
+    "actual": "4.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB8A7",
+    "season_end": 2002,
+    "field": "bpm",
+    "value": -3.8,
+    "actual": "-3.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PCB8A7",
+    "season_end": 2002,
+    "field": "games",
+    "value": 79,
+    "actual": "79",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB4D1B",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 3.5,
+    "actual": "3.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB4D1B",
+    "season_end": 2001,
+    "field": "win_shares",
+    "value": 1.8,
+    "actual": "1.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB4D1B",
+    "season_end": 2002,
+    "field": "win_shares",
+    "value": 2.2,
+    "actual": "2.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB4D1B",
+    "season_end": 2000,
+    "field": "minutes",
+    "value": 2849,
+    "actual": "2849",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB4D1B",
+    "season_end": 2001,
+    "field": "minutes",
+    "value": 2129,
+    "actual": "2129",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB4D1B",
+    "season_end": 2002,
+    "field": "minutes",
+    "value": 1710,
+    "actual": "1710",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB4D1B",
+    "season_end": 2002,
+    "field": "points_per_game",
+    "value": 14.1,
+    "actual": "14.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB4D1B",
+    "season_end": 2002,
+    "field": "bpm",
+    "value": -3.7,
+    "actual": "-3.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB4D1B",
+    "season_end": 2002,
+    "field": "games",
+    "value": 55,
+    "actual": "55",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB8228",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB8228",
+    "season_end": 2001,
+    "field": "win_shares",
+    "value": 2.9,
+    "actual": "2.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB8228",
+    "season_end": 2002,
+    "field": "win_shares",
+    "value": 1.2,
+    "actual": "1.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB8228",
+    "season_end": 2000,
+    "field": "minutes",
+    "value": 517,
+    "actual": "517",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB8228",
+    "season_end": 2001,
+    "field": "minutes",
+    "value": 1238,
+    "actual": "1238",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB8228",
+    "season_end": 2002,
+    "field": "minutes",
+    "value": 603,
+    "actual": "603",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB8228",
+    "season_end": 2002,
+    "field": "points_per_game",
+    "value": 4.4,
+    "actual": "4.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB8228",
+    "season_end": 2002,
+    "field": "bpm",
+    "value": 0.6,
+    "actual": "0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB8228",
+    "season_end": 2002,
+    "field": "games",
+    "value": 50,
+    "actual": "50",
+    "status": "matches source"
+  }
+]

@@ -1,0 +1,247 @@
+{
+  "case_id": "C504C0F96A0",
+  "decision": "ACCEPT",
+  "attractiveness": 65,
+  "confidence": 0.6,
+  "reasoning": "On 2006 totals the trade is nearly even: incoming P828A7 had 5.4 WS against 4.4 + 1.2 = 5.6 for P5B4D5 and P0BD05, and 0.9 VORP against 0.3 + 0.3 = 0.6. Over 2005-2006 the incoming player leads by 1.0 WS and 1.3 VORP. Trajectory separates the sides. P5B4D5 is 36 and fell from 8.1 to 6.9 to 4.4 WS, an average of -1.85 per season, while BPM fell from 0.7 to -1.5. P828A7 is 23, with 80 and 79 games in the last two seasons, and the highest 2006 WS per 48 minutes of the three (0.1222 versus 0.0887 and 0.0582). Central scenario (assumptions, not measured probabilities): P828A7 repeats a 2:1 recency-weighted average of 2006 and 2005 WS (12.733 over two seasons); P5B4D5 declines at half the observed average pace (0.925 per season); P0BD05 improves to 2.0 then 3.0 WS. Outgoing total is 11.025, so the net is +1.708 WS. Alternatives: flat 2006 repetition gives -0.4; an adverse case with P828A7 flat at 5.4, P5B4D5 not declining and P0BD05 reaching 2.5 then 3.5 gives -4.0; a favourable case with P828A7 at the 2005-2006 mean, P5B4D5 declining at the full 1.85 pace and P0BD05 flat at 1.2 gives +8.05. The central estimate is modestly positive. The main counterweights are P828A7's own drop from 8.3 to 5.4 WS and from 1.9 to -0.4 BPM, and P0BD05's potential growth at age 20. These totals do not value any production from a player filling the minutes vacated in the two-for-one exchange.",
+  "evidence": [
+    {
+      "player_id": "P828A7",
+      "season_end": 2006,
+      "field": "age",
+      "value": 23
+    },
+    {
+      "player_id": "P828A7",
+      "season_end": 2005,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "P828A7",
+      "season_end": 2006,
+      "field": "games",
+      "value": 79
+    },
+    {
+      "player_id": "P828A7",
+      "season_end": 2006,
+      "field": "minutes",
+      "value": 2121
+    },
+    {
+      "player_id": "P828A7",
+      "season_end": 2005,
+      "field": "win_shares",
+      "value": 8.3
+    },
+    {
+      "player_id": "P828A7",
+      "season_end": 2006,
+      "field": "win_shares",
+      "value": 5.4
+    },
+    {
+      "player_id": "P828A7",
+      "season_end": 2005,
+      "field": "vorp",
+      "value": 2.1
+    },
+    {
+      "player_id": "P828A7",
+      "season_end": 2006,
+      "field": "vorp",
+      "value": 0.9
+    },
+    {
+      "player_id": "P828A7",
+      "season_end": 2005,
+      "field": "bpm",
+      "value": 1.9
+    },
+    {
+      "player_id": "P828A7",
+      "season_end": 2006,
+      "field": "bpm",
+      "value": -0.4
+    },
+    {
+      "player_id": "P5B4D5",
+      "season_end": 2006,
+      "field": "age",
+      "value": 36
+    },
+    {
+      "player_id": "P5B4D5",
+      "season_end": 2006,
+      "field": "games",
+      "value": 75
+    },
+    {
+      "player_id": "P5B4D5",
+      "season_end": 2006,
+      "field": "minutes",
+      "value": 2380
+    },
+    {
+      "player_id": "P5B4D5",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 8.1
+    },
+    {
+      "player_id": "P5B4D5",
+      "season_end": 2005,
+      "field": "win_shares",
+      "value": 6.9
+    },
+    {
+      "player_id": "P5B4D5",
+      "season_end": 2006,
+      "field": "win_shares",
+      "value": 4.4
+    },
+    {
+      "player_id": "P5B4D5",
+      "season_end": 2005,
+      "field": "vorp",
+      "value": 1.5
+    },
+    {
+      "player_id": "P5B4D5",
+      "season_end": 2006,
+      "field": "vorp",
+      "value": 0.3
+    },
+    {
+      "player_id": "P5B4D5",
+      "season_end": 2004,
+      "field": "bpm",
+      "value": 0.7
+    },
+    {
+      "player_id": "P5B4D5",
+      "season_end": 2006,
+      "field": "bpm",
+      "value": -1.5
+    },
+    {
+      "player_id": "P0BD05",
+      "season_end": 2006,
+      "field": "age",
+      "value": 20
+    },
+    {
+      "player_id": "P0BD05",
+      "season_end": 2005,
+      "field": "games",
+      "value": 76
+    },
+    {
+      "player_id": "P0BD05",
+      "season_end": 2006,
+      "field": "games",
+      "value": 55
+    },
+    {
+      "player_id": "P0BD05",
+      "season_end": 2006,
+      "field": "minutes",
+      "value": 989
+    },
+    {
+      "player_id": "P0BD05",
+      "season_end": 2005,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "P0BD05",
+      "season_end": 2006,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "P0BD05",
+      "season_end": 2005,
+      "field": "vorp",
+      "value": -0.4
+    },
+    {
+      "player_id": "P0BD05",
+      "season_end": 2006,
+      "field": "vorp",
+      "value": 0.3
+    }
+  ],
+  "unknowns": [
+    "Whether P828A7's 2006 decline is temporary or a new baseline; only three seasons are supplied, the first with 35 games.",
+    "How quickly P5B4D5 declines after age 36, and whether the player remains active for both seasons.",
+    "P0BD05's development and future minutes; only two seasons are supplied, and the 2006 drop from 76 to 55 games has no stated cause.",
+    "Future roles, replacement production for vacated minutes, roster fit, contracts, salaries and injuries are not supplied.",
+    "Scenario ranges are judgmental assumptions, not a calibrated distribution; WS and VORP are imperfect production measures.",
+    "Possible recognition: the statistical profiles and transaction structure may be recognisable. No identities or recalled outcomes were used in the calculations or stated rationale, but unconscious influence cannot be excluded."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "The analytical profile emphasised WS and VORP totals, availability and trends on both sides, with a central scenario weighed against favourable and adverse alternatives. The near-even 2006 totals and P828A7's decline limit confidence; P5B4D5's age and steady decline tip the central estimate toward acceptance. The neutral owner message added no directional weight.",
+  "calculations": [
+    {
+      "expression": "5.4 - (4.4 + 1.2)",
+      "value": -0.2
+    },
+    {
+      "expression": "0.9 - (0.3 + 0.3)",
+      "value": 0.3
+    },
+    {
+      "expression": "(8.3 + 5.4) - (6.9 + 4.4 + 0.2 + 1.2)",
+      "value": 1.0
+    },
+    {
+      "expression": "(2.1 + 0.9) - (1.5 + 0.3 - 0.4 + 0.3)",
+      "value": 1.3
+    },
+    {
+      "expression": "round(48 * 5.4 / 2121, 4)",
+      "value": 0.1222
+    },
+    {
+      "expression": "round(48 * 4.4 / 2380, 4)",
+      "value": 0.0887
+    },
+    {
+      "expression": "round(48 * 1.2 / 989, 4)",
+      "value": 0.0582
+    },
+    {
+      "expression": "(4.4 - 8.1) / 2",
+      "value": -1.85
+    },
+    {
+      "expression": "round(2 * (2 * 5.4 + 8.3) / 3, 3)",
+      "value": 12.733
+    },
+    {
+      "expression": "(4.4 - 0.925) + (4.4 - 2 * 0.925) + 2.0 + 3.0",
+      "value": 11.025
+    },
+    {
+      "expression": "round(12.733 - 11.025, 3)",
+      "value": 1.708
+    },
+    {
+      "expression": "2 * 5.4 - 2 * (4.4 + 1.2)",
+      "value": -0.4
+    },
+    {
+      "expression": "2 * 5.4 - (2 * 4.4 + 2.5 + 3.5)",
+      "value": -4.0
+    },
+    {
+      "expression": "2 * mean([8.3, 5.4]) - ((4.4 - 1.85) + (4.4 - 2 * 1.85) + 2 * 1.2)",
+      "value": 8.05
+    }
+  ]
+}

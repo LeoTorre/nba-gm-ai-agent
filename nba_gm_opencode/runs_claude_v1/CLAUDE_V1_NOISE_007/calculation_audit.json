@@ -1,0 +1,80 @@
+[
+  {
+    "expression": "sum([7.8,3.4,0.1])-sum([9.6,1.0])",
+    "value": 0.7,
+    "recomputed": 0.6999999999999993,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.1,0,-0.1])-sum([4.8,-0.3])",
+    "value": -0.5,
+    "recomputed": -0.5000000000000004,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([mean([7.4,7.8]),mean([3.5,3.4]),0.1])-sum([mean([8.5,9.6]),mean([0.5,1.0])])",
+    "value": 1.35,
+    "recomputed": 1.3499999999999996,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([mean([3.2,4.1]),mean([0.1,0]),-0.1])-sum([mean([4.2,4.8]),mean([-0.4,-0.3])])",
+    "value": -0.55,
+    "recomputed": -0.5500000000000003,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "7.8-9.6",
+    "value": -1.8,
+    "recomputed": -1.7999999999999998,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4.1-4.8",
+    "value": -0.7,
+    "recomputed": -0.7000000000000002,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(7.8*1.05+3.4*0.6+0.1)-2*(9.6*0.97+1.0*0.5)",
+    "value": 1.036,
+    "recomputed": 1.0360000000000014,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(4.1*1.05-0.2-0.1)-2*(4.8*0.97-0.3*0.5)",
+    "value": -1.002,
+    "recomputed": -1.001999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(7.8+0+0.1)-2*(9.6*0.97+1.0*0.5)",
+    "value": -3.824,
+    "recomputed": -3.824,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(4.1+0-0.1)-2*(4.8*0.97-0.3*0.5)",
+    "value": -1.012,
+    "recomputed": -1.0119999999999996,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(7.8*1.2+3.4+0.1)-2*(9.6*0.97+1.0*0.5)",
+    "value": 6.096,
+    "recomputed": 6.096,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(4.1*1.2+0-0.1)-2*(4.8*0.97-0.3*0.5)",
+    "value": 0.628,
+    "recomputed": 0.6280000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(4.8*0.97-0.3*0.5+0.2+0.1)/4.1-1",
+    "value": 0.17219512195121944,
+    "recomputed": 0.17219512195121944,
+    "status": "matches arithmetic"
+  }
+]

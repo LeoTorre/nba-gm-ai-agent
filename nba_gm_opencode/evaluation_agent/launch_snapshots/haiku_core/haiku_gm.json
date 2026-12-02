@@ -1,0 +1,6 @@
+{
+  "name": "Claude GM v1 instructions on Haiku (new model, never evaluated before)",
+  "agent_dir": "gm_agents/claude_gm_v1",
+  "model_id": "claude-haiku-5-5",
+  "effort": "high"
+}

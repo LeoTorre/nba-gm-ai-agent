@@ -1,0 +1,73 @@
+[
+  {
+    "id": "toolu_01Qzh7vuL5GXG9ztxrxfzP6u",
+    "name": "Glob",
+    "input": {
+      "pattern": "**/*",
+      "path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_eval_haiku_core\\EVAL_HAIKU_CORE_012"
+    }
+  },
+  {
+    "id": "toolu_01DWvgAodjbnAMUq5f2VhUpP",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_eval_haiku_core\\EVAL_HAIKU_CORE_012\\CLAUDE.md"
+    }
+  },
+  {
+    "id": "toolu_01DxEdx63DC4AZSuD1CHrTe6",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_eval_haiku_core\\EVAL_HAIKU_CORE_012\\PROFILE.md"
+    }
+  },
+  {
+    "id": "toolu_01GMUaiYsAin1kTABvNfutor",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_eval_haiku_core\\EVAL_HAIKU_CORE_012\\RUN.json"
+    }
+  },
+  {
+    "id": "toolu_01UN4umnUZNTZ3FStbmKwwAt",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_eval_haiku_core\\EVAL_HAIKU_CORE_012\\TOOLS.md"
+    }
+  },
+  {
+    "id": "toolu_01LPZkGPdswdKTUX6x6ttBv6",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_eval_haiku_core\\EVAL_HAIKU_CORE_012\\output_schema.json"
+    }
+  },
+  {
+    "id": "toolu_015xGF5MHUfmUYuWXDR4zBQA",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_eval_haiku_core\\EVAL_HAIKU_CORE_012\\proposal.json"
+    }
+  },
+  {
+    "id": "toolu_015uTjzdZ6cnx8tDHdYFQLGY",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_eval_haiku_core\\EVAL_HAIKU_CORE_012\\player_history.csv"
+    }
+  },
+  {
+    "id": "toolu_01ErDXrV8t9G4FGpYG3hfBG3",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_eval_haiku_core\\EVAL_HAIKU_CORE_012\\calculate.py"
+    }
+  },
+  {
+    "id": "toolu_01EhV1mdL4mNeqL2jLbTDpJk",
+    "name": "Read",
+    "input": {
+      "file_path": "C:\\Users\\user\\Documents\\ChatGPT\\BA INDIVIDUAL AI PROJECT\\claude_gm_eval_haiku_core\\EVAL_HAIKU_CORE_012\\.claude\\settings.json"
+    }
+  }
+]

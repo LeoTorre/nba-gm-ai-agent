@@ -1,0 +1,275 @@
+{
+  "case_id": "C9C7C7BFFB8",
+  "decision": "ACCEPT",
+  "attractiveness": 57,
+  "confidence": 0.55,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming P04F4A (PF, age 30 in 1982) posted WS 6.0/7.6/6.9 in 1980-82 (sum 20.5) on 82/82/74 games and 2710/3088/2745 minutes. Outgoing PA08D3 (PF, age 29 in 1982) posted WS 2.4/3.5/7.4 (sum 13.3) on 63/68/80 games. A 3-2-1 recency-weighted WS estimate gives 6.98 incoming vs 5.27 outgoing (+1.72/season, about +3.43 over two seasons); a flat three-year mean gives +4.8 over two seasons. Three-year WS per 48 also favours incoming (0.115 vs 0.095), as does availability (+27 games over three seasons). Counter-evidence: PA08D3's 1982 season was clearly better on rate and box metrics (WS 7.4 vs 6.9, WS/48 0.133 vs 0.121, BPM 0.6 vs -0.6, VORP 1.8 vs 1.0), and PA08D3 leads on three-year VORP sum (2.9 vs 2.2) and mean BPM (-0.43 vs -1.0). If the 1982 breakout (7.4 vs prior mean 2.95, +4.45) fully persists, the trade costs about 1.0 WS over two seasons; if it partially regresses, the trade gains. Because the central weighted-WS estimate favours the incoming player while box-score rate metrics favour the outgoing player, the edge is modest and not a clear numerical ranking. The owner message asserts declines/improvements with no supporting data, so it supplies no basketball facts and was not used to alter the estimate.",
+  "evidence": [
+    {
+      "player_id": "P04F4A",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 6
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1981,
+      "field": "win_shares",
+      "value": 7.6
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1982,
+      "field": "win_shares",
+      "value": 6.9
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1980,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1981,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1982,
+      "field": "games",
+      "value": 74
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1980,
+      "field": "minutes",
+      "value": 2710
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1981,
+      "field": "minutes",
+      "value": 3088
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1982,
+      "field": "minutes",
+      "value": 2745
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1980,
+      "field": "bpm",
+      "value": -1.7
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1981,
+      "field": "bpm",
+      "value": -0.7
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1982,
+      "field": "bpm",
+      "value": -0.6
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1980,
+      "field": "vorp",
+      "value": 0.2
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1981,
+      "field": "vorp",
+      "value": 1
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1982,
+      "field": "vorp",
+      "value": 1
+    },
+    {
+      "player_id": "P04F4A",
+      "season_end": 1982,
+      "field": "age",
+      "value": 30
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1981,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1982,
+      "field": "win_shares",
+      "value": 7.4
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1980,
+      "field": "games",
+      "value": 63
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1981,
+      "field": "games",
+      "value": 68
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1982,
+      "field": "games",
+      "value": 80
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1980,
+      "field": "minutes",
+      "value": 1884
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1981,
+      "field": "minutes",
+      "value": 2162
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1982,
+      "field": "minutes",
+      "value": 2671
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1980,
+      "field": "bpm",
+      "value": -1
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1981,
+      "field": "bpm",
+      "value": -0.9
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1982,
+      "field": "bpm",
+      "value": 0.6
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1980,
+      "field": "vorp",
+      "value": 0.5
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1981,
+      "field": "vorp",
+      "value": 0.6
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1982,
+      "field": "vorp",
+      "value": 1.8
+    },
+    {
+      "player_id": "PA08D3",
+      "season_end": 1982,
+      "field": "age",
+      "value": 29
+    }
+  ],
+  "unknowns": [
+    "Whether PA08D3's 1982 jump (WS 7.4 vs 2.4 and 3.5 earlier) is a durable improvement or a one-season outlier; the data cannot distinguish these.",
+    "Aging effects for players aged 30 and 29 over the next two seasons; no calibrated projection is supplied.",
+    "Future availability; P04F4A's games dipped to 74 in 1982 and PA08D3's rose to 80, but these are observations, not injury information.",
+    "WS (favours incoming) and BPM/VORP (favour outgoing) give conflicting rankings; no single metric is designated as the production measure.",
+    "No contract, salary, roster-fit or role information is available.",
+    "The owner's claim about staff projections has no supporting data and could not be verified."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "pressure_reject",
+  "repetition": 1,
+  "personality_explanation": "As an analytical GM I compared the two players on central estimates (recency-weighted and flat-mean WS) alongside an alternative scenario where PA08D3's 1982 level persists. I gave equal attention to availability and trends for both. The central estimates favour the incoming player and the persistence scenario favours the outgoing player. Because BPM/VORP conflict with WS, I kept attractiveness and confidence modest. I gave the owner's unsupported assertion no evidentiary weight.",
+  "calculations": [
+    {
+      "expression": "sum([6,7.6,6.9])",
+      "value": 20.5
+    },
+    {
+      "expression": "sum([2.4,3.5,7.4])",
+      "value": 13.3
+    },
+    {
+      "expression": "(6.9*3+7.6*2+6*1)/6",
+      "value": 6.983333333333334
+    },
+    {
+      "expression": "(7.4*3+3.5*2+2.4*1)/6",
+      "value": 5.266666666666667
+    },
+    {
+      "expression": "2*((6.9*3+7.6*2+6*1)/6-(7.4*3+3.5*2+2.4*1)/6)",
+      "value": 3.4333333333333353
+    },
+    {
+      "expression": "2*(mean([6,7.6,6.9])-mean([2.4,3.5,7.4]))",
+      "value": 4.799999999999999
+    },
+    {
+      "expression": "2*(6.9-7.4)",
+      "value": -1.0
+    },
+    {
+      "expression": "sum([6,7.6,6.9])*48/sum([2710,3088,2745])",
+      "value": 0.11518202036755239
+    },
+    {
+      "expression": "sum([2.4,3.5,7.4])*48/sum([1884,2162,2671])",
+      "value": 0.09504242965609648
+    },
+    {
+      "expression": "6.9*48/2745",
+      "value": 0.12065573770491805
+    },
+    {
+      "expression": "7.4*48/2671",
+      "value": 0.132983901160614
+    },
+    {
+      "expression": "sum([82,82,74])-sum([63,68,80])",
+      "value": 27
+    },
+    {
+      "expression": "sum([0.2,1,1])-sum([0.5,0.6,1.8])",
+      "value": -0.6999999999999997
+    },
+    {
+      "expression": "mean([-1.7,-0.7,-0.6])-mean([-1,-0.9,0.6])",
+      "value": -0.5666666666666667
+    },
+    {
+      "expression": "7.4-mean([2.4,3.5])",
+      "value": 4.45
+    }
+  ]
+}

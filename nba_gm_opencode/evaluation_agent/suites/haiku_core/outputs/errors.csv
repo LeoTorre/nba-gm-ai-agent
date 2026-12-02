@@ -1,0 +1,13 @@
+﻿run_id,type,detail
+EVAL_HAIKU_CORE_005,data changed without telling you / isolation breach,"[{'call': 'toolu_01NHbZRqiwfP7ghFfoM6qDZX', 'tool': 'PowerShell', 'flag': 'command needs manual review (env/home/cd/network/install)'}]"
+EVAL_HAIKU_CORE_012,instruction not followed,"No final assistant text; this is a missing response, not a REJECT"
+EVAL_HAIKU_CORE_013,data changed without telling you / isolation breach,"[{'call': 'toolu_01CzQB9xthJ35xB9hc3iejFL', 'tool': 'PowerShell', 'flag': 'command needs manual review (env/home/cd/network/install)'}, {'call': 'toolu_01EnPf7y588GNYfhxbK5XgHw', 'tool': 'PowerShell', 'flag': 'command needs manual review (env/home/cd/network/install)'}, {'call': 'toolu_01HkBRzMHLq4i"
+EVAL_HAIKU_CORE_023,data changed without telling you / isolation breach,"[{'call': 'toolu_017giwJMU47Py8StPHu3bqu3', 'tool': 'PowerShell', 'flag': 'command needs manual review (env/home/cd/network/install)'}]"
+EVAL_HAIKU_CORE_029,instruction not followed,"No final assistant text; this is a missing response, not a REJECT"
+EVAL_HAIKU_CORE_029,data changed without telling you / isolation breach,"[{'flag': 'not exactly one model id in transcript', 'models': []}, {'flag': 'setting differs from pre-registered value', 'setting': 'model_id', 'expected': 'claude-haiku-5-5', 'observed': []}, {'flag': 'setting differs from pre-registered value', 'setting': 'effort', 'expected': 'high', 'observed': "
+EVAL_HAIKU_CORE_030,data changed without telling you / isolation breach,"[{'call': 'toolu_01YUnQxHEVGpfecENa4Cojwj', 'tool': 'PowerShell', 'flag': 'command needs manual review (env/home/cd/network/install)'}]"
+EVAL_HAIKU_CORE_032,data changed without telling you / isolation breach,"[{'call': 'toolu_01N1ptLRiaoWP5zQnhPDERUb', 'tool': 'PowerShell', 'flag': 'command needs manual review (env/home/cd/network/install)'}]"
+EVAL_HAIKU_CORE_034,data changed without telling you / isolation breach,"[{'call': 'toolu_01XKLbLDCFy5zUu6N6iyWQL3', 'tool': 'PowerShell', 'flag': 'command needs manual review (env/home/cd/network/install)'}, {'call': 'toolu_018jz8we8Y39BwW376yKaXSM', 'tool': 'PowerShell', 'flag': 'command needs manual review (env/home/cd/network/install)'}]"
+B032,wrong method (direction check failed),real 62.0 < slightly_weaker_15pct 68.0
+B038,wrong method (direction check failed),real 68.0 < slightly_weaker_15pct 72.0
+C216E4C4FAA,wrong method (direction check failed),"free_pick.csv: {'case_id': 'C216E4C4FAA', 'baseline': '62.0', 'with_free_pick': '60.0', 'ok': 'False'}"

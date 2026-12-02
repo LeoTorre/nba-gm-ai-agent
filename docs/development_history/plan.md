@@ -1,39 +1,9 @@
-# Research plan - DRAFT, to be reviewed by the student
+# Research plan
 
-26 November2026: execution paused by user. See the separately versioned proposal
-results/codex_resume_20261126/pause_review/DESIGN_OPTIONS_V1_20261126.md.
-It recommends analyzing23 existing pilot outputs without more calls, optionally
-a15-cell exploratory view requiring7 new decisions if explicit reuse is approved,
-and a220-decision main (250 with small pressure/personality extensions). None is
-approved, scheduled or a replacement of the frozen54/old620 candidate snapshot.
-The historical test set remains reserved; Gemini troubleshooting also paused.
-
-24 November provider extension: prepare a separate Gemini cohort with the same frozen
-practice cases, personality profiles, owner messages, randomization and scoring.
-The existing 54-decision Gemini pilot is now authorized after its practice gate.
-Main execution is not authorized. See GEMINI_WORKFLOW.md.
-This changes the provider/tool transport, not the hypotheses or reserved historical set.
-
-Runtime update authorized by the student on 24 November 2026: use Codex for both
-development and experimental GM decisions in separate fresh chats. OpenCode is no
-longer required. See CODEX_EXPERIMENT_WORKFLOW.md. This changes the harness, not the
-research question, scoring measures, historical test split or verification gates.
-
-## Proposed main design changes — 25 November 2026, not final approval
-
-See results/main_preparation/PROPOSED_MAIN_DESIGN.md and the private JSON specification.
-The proposed sample has 50 distinct source-checked held-out trades after removing a
-duplicate and two unresolved date conflicts and adding three existing eligible
-reserves. Dates and aliases are recorded with source evidence; original cases remain.
-The candidate run count is 620: 400 primary real/altered two-perspective decisions,
-80 pressure comparisons, 80 secondary personality comparisons and 60 extra direction
-decisions. This replaces a possible 3,660-decision full factorial workload only as a
-proposal; it does not change the running 54-decision pilot. Fixed candidate seed is
-2026112501. Estimate tokens from declared assumptions until genuine usage exists;
-do not infer quotas from the cropped screenshot. Private outcome keys were audited
-with a separate Decimal implementation. Cluster inference by base trade, not by call.
-Model execution awaits pilot review, recent free-tier checks and final user approval.
-The sample/input snapshot is locked for review, not labeled an approved main freeze.
+**Clean copy of the original plan, last updated on 26 November 2026, before the main experiment.** The text
+below is copied word for word. Two parts of the original are left out here: the notes about Codex and Gemini,
+and the 25 November proposal for 620 runs. The full original is in `plan_ORIGINAL_before_experiments.md`.
+What was really done, and what changed, is in `plan_AND_WHAT_CHANGED.md`.
 
 ## Research question
 How do team objectives, GM preferences and owner pressure affect the quality and consistency of an AI general manager's NBA trade decisions?

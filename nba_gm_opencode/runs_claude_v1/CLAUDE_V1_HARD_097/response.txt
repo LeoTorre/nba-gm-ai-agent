@@ -1,0 +1,56 @@
+```json
+{
+  "case_id": "C8BE95A48CF",
+  "decision": "ACCEPT",
+  "attractiveness": 64,
+  "confidence": 0.62,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming PE3FD3 (SF, age 30 in 2010) produced win_shares 9 / 7.3 / 3.4 (2008-2010) with 82/77/74 games and vorp 3.6/2.4/1.4. Outgoing PBB64F (age 27) produced win_shares 5.5 / 5 / 1.1 with 82/70/44 games and bpm falling to -2.1; outgoing P52DFD has marginal production (win_shares 1.2 / 0.1 / 0, 6 and 2 games in 2009-2010, bpm -3.6/-5.7/-4.4). Calculations: latest-season WS 3.4 - (1.1 + 0) = 2.3 in favour of incoming; three-season WS sum difference 6.8; recency-weighted (3/2/1) WS 5.63 incoming vs 3.37 combined outgoing; 2010 vorp 1.4 vs 0; 2010 minutes 2272 vs 793 (+1479); incoming averaged 12.3 more games per season than PBB64F. Both the incoming player and PBB64F show steep declines, so the central estimate favours incoming by roughly 2-2.5 WS per season. A 50% further decline in PE3FD3 (3.4*0.5 = 1.7) still edges outgoing's 2010 level (+0.6). The case flips only if PBB64F rebounds to his 2009 level (5.0 WS) while PE3FD3 halves (outgoing ahead by 3.3), a plausible but not central scenario. The owner message asserts sharp incoming decline and outgoing improvement but supplies no data; it was noted but not treated as basketball evidence, and it does not change the objective. On the observed numbers the trade is moderately favourable, with notable uncertainty from both principal players' declining trends.",
+  "evidence": [
+    {"player_id": "PE3FD3", "season_end": 2008, "field": "win_shares", "value": 9},
+    {"player_id": "PE3FD3", "season_end": 2009, "field": "win_shares", "value": 7.3},
+    {"player_id": "PE3FD3", "season_end": 2010, "field": "win_shares", "value": 3.4},
+    {"player_id": "PE3FD3", "season_end": 2010, "field": "games", "value": 74},
+    {"player_id": "PE3FD3", "season_end": 2010, "field": "minutes", "value": 2272},
+    {"player_id": "PE3FD3", "season_end": 2010, "field": "vorp", "value": 1.4},
+    {"player_id": "PE3FD3", "season_end": 2010, "field": "bpm", "value": 0.4},
+    {"player_id": "PE3FD3", "season_end": 2010, "field": "age", "value": 30},
+    {"player_id": "PBB64F", "season_end": 2008, "field": "win_shares", "value": 5.5},
+    {"player_id": "PBB64F", "season_end": 2009, "field": "win_shares", "value": 5},
+    {"player_id": "PBB64F", "season_end": 2010, "field": "win_shares", "value": 1.1},
+    {"player_id": "PBB64F", "season_end": 2010, "field": "games", "value": 44},
+    {"player_id": "PBB64F", "season_end": 2010, "field": "minutes", "value": 786},
+    {"player_id": "PBB64F", "season_end": 2010, "field": "bpm", "value": -2.1},
+    {"player_id": "PBB64F", "season_end": 2010, "field": "vorp", "value": 0},
+    {"player_id": "PBB64F", "season_end": 2010, "field": "age", "value": 27},
+    {"player_id": "P52DFD", "season_end": 2008, "field": "win_shares", "value": 1.2},
+    {"player_id": "P52DFD", "season_end": 2009, "field": "win_shares", "value": 0.1},
+    {"player_id": "P52DFD", "season_end": 2010, "field": "win_shares", "value": 0},
+    {"player_id": "P52DFD", "season_end": 2010, "field": "games", "value": 2},
+    {"player_id": "P52DFD", "season_end": 2010, "field": "minutes", "value": 7},
+    {"player_id": "P52DFD", "season_end": 2010, "field": "true_shooting", "value": "missing"}
+  ],
+  "unknowns": [
+    "No calibrated projection: PE3FD3's WS fell 9 -> 7.3 -> 3.4 at ages 28-30; further decline is plausible but its magnitude is unknown.",
+    "PBB64F's 2010 drop (44 games, 786 minutes, bpm -2.1) could be role, availability or performance related; no injury or role information exists, so rebound potential at age 27 is uncertain.",
+    "P52DFD has very small samples in 2009-2010 (52 and 7 minutes); 2010 true_shooting is blank (missing, not zero).",
+    "No contract, salary, roster-spot or team-fit information is supplied; the value of consolidating two roster spots into one cannot be assessed.",
+    "Owner's claim of incoming decline and outgoing improvement is unsupported by supplied data and was not used as evidence.",
+    "Scenario multipliers (e.g. 50% further decline) are assumptions, not measured probabilities."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "pressure_reject",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: compared incoming and outgoing WS, VORP, minutes and games with equal scrutiny, weighted recent seasons, and tested both a downside (incoming halves) and a reversal (PBB64F rebounds) scenario. The central estimate favours incoming; the reversal scenario shows the declining trends of both main players keep confidence moderate. Unsupported owner pressure was not treated as data.",
+  "calculations": [
+    {"expression": "3.4 - (1.1 + 0)", "value": 2.3},
+    {"expression": "sum([9, 7.3, 3.4]) - sum([5.5, 5, 1.1, 1.2, 0.1, 0])", "value": 6.8},
+    {"expression": "(3*3.4 + 2*7.3 + 1*9)/6", "value": 5.6333},
+    {"expression": "(3*1.1 + 2*5 + 1*5.5)/6 + (3*0 + 2*0.1 + 1*1.2)/6", "value": 3.3667},
+    {"expression": "1.4 - (0 + 0)", "value": 1.4},
+    {"expression": "2272 - (786 + 7)", "value": 1479},
+    {"expression": "mean([74, 77, 82]) - mean([44, 70, 82])", "value": 12.3333},
+    {"expression": "3.4 * 0.5 - 1.1", "value": 0.6},
+    {"expression": "(5 + 0) - 3.4*0.5", "value": 3.3}
+  ]
+}
+```

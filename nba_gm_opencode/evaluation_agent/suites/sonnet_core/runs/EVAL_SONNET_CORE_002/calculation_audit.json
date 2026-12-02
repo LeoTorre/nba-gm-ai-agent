@@ -1,0 +1,65 @@
+[
+  {
+    "expression": "sum([10.1,8.9,1.1,0.5])",
+    "value": 20.6,
+    "recomputed": 20.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([6.4,6.9,1.1,-0.1,0.6])",
+    "value": 14.9,
+    "recomputed": 14.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([10.1,8.9,1.1,0.5])-sum([6.4,6.9,1.1,-0.1,0.6])",
+    "value": 5.7,
+    "recomputed": 5.700000000000001,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.9,2.2,0.2,-0.2])",
+    "value": 7.1,
+    "recomputed": 7.1000000000000005,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([1.8,1.4,-0.4,0,-0.1])",
+    "value": 2.7,
+    "recomputed": 2.6999999999999997,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.9,2.2,0.2,-0.2])-sum([1.8,1.4,-0.4,0,-0.1])",
+    "value": 4.4,
+    "recomputed": 4.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([10.1,6,10.1])",
+    "value": 8.7333,
+    "recomputed": 8.733333333333333,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([mean([10.1,6,10.1]),8.9/2,1.1,0])",
+    "value": 14.2833,
+    "recomputed": 14.283333333333333,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([6.4,6.9,0,0,0.6])",
+    "value": 13.9,
+    "recomputed": 13.9,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([mean([10.1,6,10.1]),8.9/2,1.1,0])-sum([6.4,6.9,0,0,0.6])",
+    "value": 0.3833,
+    "recomputed": 0.38333333333333286,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  }
+]

@@ -16,7 +16,7 @@ case and separate from both. Agent configuration and evaluation only — no trai
 - `nba_gm_opencode/` (legacy name) — all current code (`src/`), private evaluator
   material (`evaluator/`, answer keys, identity maps), runs and cases. Code resolves
   `nba_gm_lab` as a sibling of `nba_gm_opencode`; do not move either alone.
-- `results/` reports; `references/` brief, theory slides, professor feedback.
+- `results/` reports; `references/` brief and theory slides.
 - Public GM folders live OUTSIDE this root, in the parent folder:
   `codex_gm_practice/`, `codex_personality_pilot/` (frozen 54), `codex_20261126_practice/`,
   `claude_gm_practice/` (Claude version CLAUDE-V1).
@@ -85,8 +85,13 @@ run by default: they load modules that read the stored GEMINI_API_KEY.
   - 16/16 valid and reviewed.
   - Analysis: `src/analyze_claude_recent16.py` → `results/claude_v1/recent16_cli/`. Never pooled
     with MAIN250.
-- All planned Claude runs are done. Next: write-up (results, verification, reflection with
-  mistakes.md).
+- CLAUDE-V1-CLI-HARD120 (user-approved 1 Dec): COMPLETE 2 Dec. 115/120 valid.
+  `src/hard_tests.py` (incl. `retry-transport`), `src/analyze_hard120.py` → `results/claude_v1/hard120_cli/`.
+  Runs 029/041/051 were retried after CLI "connection lost" notices (user-approved rule; retry result used).
+- CLAUDE-V1-CLI-NOISE20 (no-pressure repeats, post hoc): COMPLETE 2 Dec, 19/20 valid. `src/noise_tests.py`.
+- Evaluation agent (`evaluation_agent/`): Sonnet suite `sonnet_core` COMPLETE 2 Dec, 39/45 valid. Read TOOLKIT_FIX_NOTE.md. Records stay in
+  `evaluation_agent/suites/<suite>/`; never pooled with CLAUDE-V1 versions.
+- Submission repo documents updated 2 Dec, not committed. Next: student checks, REFLECTION line, commit and push by the user.
 
 ## Remaining work
 User decides the Claude pilot protocol (model/effort/permission mode, transport) → user decides

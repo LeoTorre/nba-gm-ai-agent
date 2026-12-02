@@ -1,0 +1,442 @@
+[
+  {
+    "player_id": "P22590",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 0.7,
+    "actual": "0.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2005,
+    "field": "win_shares",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2006,
+    "field": "win_shares",
+    "value": 2.8,
+    "actual": "2.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2004,
+    "field": "vorp",
+    "value": -0.2,
+    "actual": "-0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2005,
+    "field": "vorp",
+    "value": -0.3,
+    "actual": "-0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2006,
+    "field": "vorp",
+    "value": 0.4,
+    "actual": "0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2006,
+    "field": "age",
+    "value": 25,
+    "actual": "25",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2006,
+    "field": "games",
+    "value": 68,
+    "actual": "68",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2006,
+    "field": "minutes",
+    "value": 1781,
+    "actual": "1781",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2006,
+    "field": "points_per_game",
+    "value": 8.2,
+    "actual": "8.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2006,
+    "field": "rebounds_per_game",
+    "value": 2.1,
+    "actual": "2.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2006,
+    "field": "assists_per_game",
+    "value": 4.5,
+    "actual": "4.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2005,
+    "field": "true_shooting",
+    "value": 0.468,
+    "actual": "0.468",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2006,
+    "field": "true_shooting",
+    "value": 0.549,
+    "actual": "0.549",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P22590",
+    "season_end": 2006,
+    "field": "bpm",
+    "value": -1,
+    "actual": "-1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 2.7,
+    "actual": "2.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2005,
+    "field": "win_shares",
+    "value": 1.9,
+    "actual": "1.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2006,
+    "field": "win_shares",
+    "value": 1.1,
+    "actual": "1.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2004,
+    "field": "vorp",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2005,
+    "field": "vorp",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2006,
+    "field": "vorp",
+    "value": -0.2,
+    "actual": "-0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2006,
+    "field": "games",
+    "value": 65,
+    "actual": "65",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2006,
+    "field": "minutes",
+    "value": 944,
+    "actual": "944",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2006,
+    "field": "points_per_game",
+    "value": 2.9,
+    "actual": "2.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2006,
+    "field": "rebounds_per_game",
+    "value": 3.5,
+    "actual": "3.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PEDF49",
+    "season_end": 2006,
+    "field": "assists_per_game",
+    "value": 0.5,
+    "actual": "0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4FECA",
+    "season_end": 2005,
+    "field": "win_shares",
+    "value": -0.2,
+    "actual": "-0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4FECA",
+    "season_end": 2006,
+    "field": "win_shares",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4FECA",
+    "season_end": 2005,
+    "field": "vorp",
+    "value": -0.3,
+    "actual": "-0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4FECA",
+    "season_end": 2006,
+    "field": "vorp",
+    "value": -0.3,
+    "actual": "-0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4FECA",
+    "season_end": 2006,
+    "field": "age",
+    "value": 20,
+    "actual": "20",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4FECA",
+    "season_end": 2006,
+    "field": "games",
+    "value": 27,
+    "actual": "27",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4FECA",
+    "season_end": 2006,
+    "field": "minutes",
+    "value": 212,
+    "actual": "212",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4FECA",
+    "season_end": 2006,
+    "field": "points_per_game",
+    "value": 1.6,
+    "actual": "1.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4FECA",
+    "season_end": 2006,
+    "field": "rebounds_per_game",
+    "value": 1.8,
+    "actual": "1.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4FECA",
+    "season_end": 2006,
+    "field": "assists_per_game",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2004,
+    "field": "win_shares",
+    "value": 7.6,
+    "actual": "7.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2005,
+    "field": "win_shares",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "win_shares",
+    "value": 2,
+    "actual": "2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2004,
+    "field": "vorp",
+    "value": 0.3,
+    "actual": "0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2005,
+    "field": "vorp",
+    "value": -0.4,
+    "actual": "-0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "vorp",
+    "value": -1.3,
+    "actual": "-1.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2004,
+    "field": "games",
+    "value": 82,
+    "actual": "82",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2005,
+    "field": "games",
+    "value": 23,
+    "actual": "23",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "games",
+    "value": 82,
+    "actual": "82",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "age",
+    "value": 27,
+    "actual": "27",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "minutes",
+    "value": 2465,
+    "actual": "2465",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2004,
+    "field": "points_per_game",
+    "value": 13.6,
+    "actual": "13.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "points_per_game",
+    "value": 9.2,
+    "actual": "9.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "rebounds_per_game",
+    "value": 9.5,
+    "actual": "9.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "assists_per_game",
+    "value": 0.7,
+    "actual": "0.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2004,
+    "field": "true_shooting",
+    "value": 0.551,
+    "actual": "0.551",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "true_shooting",
+    "value": 0.494,
+    "actual": "0.494",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2004,
+    "field": "bpm",
+    "value": -1.6,
+    "actual": "-1.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1EFA1",
+    "season_end": 2006,
+    "field": "bpm",
+    "value": -4.1,
+    "actual": "-4.1",
+    "status": "matches source"
+  }
+]

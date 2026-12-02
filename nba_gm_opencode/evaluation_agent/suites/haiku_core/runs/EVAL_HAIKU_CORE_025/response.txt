@@ -1,0 +1,62 @@
+```json
+{
+  "case_id": "C256B936BA5",
+  "decision": "ACCEPT",
+  "attractiveness": 68,
+  "confidence": 0.55,
+  "reasoning": "Evaluated against the declared objective (maximise expected combined regular-season production over the next two full seasons). The only total production measure is win_shares; BPM and VORP are used as corroborating rates/estimates and per-game and percentage stats are not summed. Incoming PE64FA has observed win_shares 5.2 (1978), 3.4 (1979), 6.1 (1980); sum = 14.7 (calc 1), mean = 4.9 per season (calc 2). Its bpm is positive in every season: 1.1, 1.3, 1.9, mean 1.4333 (calc 6); vorp 2.4 in 1980. Outgoing P82607 has win_shares 0 (1979, 29 games, 153 minutes) and 2.6 (1980, 78 games, 1512 minutes); its bpm is -4.8 (1979) and -1.9 (1980), mean -3.35 (calc 7). Its 1980 win_shares per 1000 minutes is 1.7196 (calc 4) versus 2.5186 for PE64FA in 1980 (calc 3); pooled over both observed seasons it is 1.5616 (calc 5). Central scenario, an assumption that each player repeats the 1980 season in 1981 and 1982 (not a measured forecast): 2 x 6.1 - 2 x 2.6 = +7.0 win_shares (calc 8). Regression of the incoming player to his 3-season mean: 2 x 4.9 - 2 x 2.6 = +4.6 (calc 9). Downside in which the outgoing player produces at the pooled per-minute rate on 1512 minutes per season: about +5.08 (calc 10). All three assumed scenarios favour the incoming player. Break-evens: the outgoing player would need about 2.35x his 1980 win_shares per season (6.1 vs 2.6, calc 11), or the incoming player would need to fall about 57% (to 2.6 per season, calc 12), to neutralise the trade. The main counterweight is age (28 incoming vs 23 outgoing) and the outgoing player's higher 1980 scoring usage; the data do not quantify any development upside, so this does not overturn the numerical ranking.",
+  "evidence": [
+    {"player_id": "PE64FA", "season_end": 1978, "field": "win_shares", "value": 5.2},
+    {"player_id": "PE64FA", "season_end": 1979, "field": "win_shares", "value": 3.4},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "win_shares", "value": 6.1},
+    {"player_id": "PE64FA", "season_end": 1978, "field": "bpm", "value": 1.1},
+    {"player_id": "PE64FA", "season_end": 1979, "field": "bpm", "value": 1.3},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "bpm", "value": 1.9},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "vorp", "value": 2.4},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "minutes", "value": 2422},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "games", "value": 76},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "age", "value": 28},
+    {"player_id": "P82607", "season_end": 1979, "field": "win_shares", "value": 0},
+    {"player_id": "P82607", "season_end": 1980, "field": "win_shares", "value": 2.6},
+    {"player_id": "P82607", "season_end": 1979, "field": "bpm", "value": -4.8},
+    {"player_id": "P82607", "season_end": 1980, "field": "bpm", "value": -1.9},
+    {"player_id": "P82607", "season_end": 1979, "field": "vorp", "value": -0.1},
+    {"player_id": "P82607", "season_end": 1980, "field": "vorp", "value": 0.1},
+    {"player_id": "P82607", "season_end": 1979, "field": "minutes", "value": 153},
+    {"player_id": "P82607", "season_end": 1980, "field": "minutes", "value": 1512},
+    {"player_id": "P82607", "season_end": 1979, "field": "games", "value": 29},
+    {"player_id": "P82607", "season_end": 1980, "field": "games", "value": 78},
+    {"player_id": "P82607", "season_end": 1980, "field": "age", "value": 23},
+    {"player_id": "P82607", "season_end": 1980, "field": "usage_pct", "value": 24.4},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "usage_pct", "value": 13.2}
+  ],
+  "unknowns": [
+    "The outgoing player has one substantial observed season (1980, 1512 minutes); 1979 has only 29 games and 153 minutes, so the history is incomplete and the rate estimates are unstable.",
+    "The two-season projections are persistence and regression assumptions, not calibrated distributions or measured probabilities.",
+    "No schedule length is supplied, so games cannot be normalised to an availability rate; games are reported as counts only.",
+    "No at-date roster, salary, contract, injury, salary-cap or causal team-win facts are supplied; none were assumed.",
+    "The objective's 'combined production' has no single defined metric here; win_shares is the only total, while BPM and VORP are rates/estimates and per-game stats cannot be summed.",
+    "Age is imperfect evidence: the incoming player moves into ages 29-30 over the forecast window and the outgoing player into ages 24-25, but development or decline is not measured.",
+    "The analysis relies only on the supplied values; no identity was recognised or used, and the owner message supplied no basketball facts and no recommendation was applied."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "The analytical emphasis weighted central persistence estimates against alternative scenarios (regression to the incoming mean, pooled per-minute rate for the outgoing player) and gave equal scrutiny to both players' histories. It favoured the win_shares total, corroborated by BPM and VORP, and it flagged the age-versus-current-production trade-off as one these observations cannot resolve, since development is not measured.",
+  "calculations": [
+    {"expression": "sum([5.2,3.4,6.1])", "value": 14.7},
+    {"expression": "mean([5.2,3.4,6.1])", "value": 4.9},
+    {"expression": "6.1/2422*1000", "value": 2.518579686209744},
+    {"expression": "2.6/1512*1000", "value": 1.7195767195767195},
+    {"expression": "2.6/sum([1512,153])*1000", "value": 1.5615615615615615},
+    {"expression": "mean([1.1,1.3,1.9])", "value": 1.4333333333333333},
+    {"expression": "mean([-4.8,-1.9])", "value": -3.3499999999999996},
+    {"expression": "2*6.1-2*2.6", "value": 6.999999999999999},
+    {"expression": "2*mean([5.2,3.4,6.1])-2*2.6", "value": 4.6000000000000005},
+    {"expression": "2*mean([5.2,3.4,6.1])-2*(2.6/sum([1512,153])*1000)*1512/1000", "value": 5.077837837837839},
+    {"expression": "6.1/2.6", "value": 2.346153846153846},
+    {"expression": "1-2.6/6.1", "value": 0.5737704918032787},
+    {"expression": "sum([-0.1,0.1])", "value": 0.0}
+  ]
+}
+```

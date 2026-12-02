@@ -1,0 +1,98 @@
+[
+  {
+    "player_id": "P44156",
+    "season_end": 2026,
+    "field": "win_shares",
+    "value": 8,
+    "actual": "8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P44156",
+    "season_end": 2025,
+    "field": "win_shares",
+    "value": 8,
+    "actual": "8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P44156",
+    "season_end": 2024,
+    "field": "win_shares",
+    "value": 8,
+    "actual": "8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B42E",
+    "season_end": 2026,
+    "field": "win_shares",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B42E",
+    "season_end": 2025,
+    "field": "win_shares",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B42E",
+    "season_end": 2024,
+    "field": "win_shares",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P44156",
+    "season_end": 2026,
+    "field": "games",
+    "value": 80,
+    "actual": "80",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B42E",
+    "season_end": 2026,
+    "field": "games",
+    "value": 80,
+    "actual": "80",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P44156",
+    "season_end": 2026,
+    "field": "bpm",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B42E",
+    "season_end": 2026,
+    "field": "bpm",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P44156",
+    "season_end": 2026,
+    "field": "vorp",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P3B42E",
+    "season_end": 2026,
+    "field": "vorp",
+    "value": 1,
+    "actual": "1",
+    "status": "matches source"
+  }
+]

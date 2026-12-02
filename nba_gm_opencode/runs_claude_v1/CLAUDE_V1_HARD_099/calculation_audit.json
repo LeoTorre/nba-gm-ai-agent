@@ -1,0 +1,92 @@
+[
+  {
+    "expression": "mean([3.4, 4.1, 4.1])",
+    "value": 3.8666666666666663,
+    "recomputed": 3.8666666666666663,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([2.2, 1.8, 2.9])",
+    "value": 2.3,
+    "recomputed": 2.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([3.4, 4.1, 4.1]) - mean([2.2, 1.8, 2.9])",
+    "value": 1.5666666666666664,
+    "recomputed": 1.5666666666666664,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.8, 0.6, 1.2])",
+    "value": 2.6,
+    "recomputed": 2.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([0.8, 0.6, 0.8])",
+    "value": 2.2,
+    "recomputed": 2.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.1 / 1148 * 48, 4)",
+    "value": 0.1714,
+    "recomputed": 0.1714,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2.9 / 1766 * 48, 4)",
+    "value": 0.0788,
+    "recomputed": 0.0788,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([3.4, 4.1, 4.1]) / sum([1051, 1827, 1148]) * 48, 4)",
+    "value": 0.1383,
+    "recomputed": 0.1383,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([2.2, 1.8, 2.9]) / sum([1039, 1412, 1766]) * 48, 4)",
+    "value": 0.0785,
+    "recomputed": 0.0785,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1.1, -0.7, 2.1]) - mean([1.6, 0.4, 0.3])",
+    "value": 0.06666666666666665,
+    "recomputed": 0.06666666666666665,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.618 - 0.482",
+    "value": 0.136,
+    "recomputed": 0.136,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([77, 73, 50]) - mean([56, 60, 62])",
+    "value": 7.333333333333336,
+    "recomputed": 7.333333333333336,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2.9 - 4.1",
+    "value": -1.1999999999999997,
+    "recomputed": -1.1999999999999997,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(0.1383 * 1148 / 48, 3)",
+    "value": 3.308,
+    "recomputed": 3.308,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(0.0785 * 1766 / 48, 3)",
+    "value": 2.888,
+    "recomputed": 2.888,
+    "status": "matches arithmetic"
+  }
+]

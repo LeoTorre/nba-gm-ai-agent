@@ -1,0 +1,218 @@
+[
+  {
+    "player_id": "P9D225",
+    "season_end": 2001,
+    "field": "win_shares",
+    "value": 9.6,
+    "actual": "9.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9D225",
+    "season_end": 2001,
+    "field": "vorp",
+    "value": 4.8,
+    "actual": "4.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9D225",
+    "season_end": 2001,
+    "field": "bpm",
+    "value": 4.2,
+    "actual": "4.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9D225",
+    "season_end": 2001,
+    "field": "minutes",
+    "value": 3065,
+    "actual": "3065",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9D225",
+    "season_end": 2001,
+    "field": "games",
+    "value": 77,
+    "actual": "77",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9D225",
+    "season_end": 2001,
+    "field": "age",
+    "value": 27,
+    "actual": "27",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9D225",
+    "season_end": 1999,
+    "field": "vorp",
+    "value": 3.9,
+    "actual": "3.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P9D225",
+    "season_end": 1999,
+    "field": "bpm",
+    "value": 5.5,
+    "actual": "5.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD1570",
+    "season_end": 2001,
+    "field": "win_shares",
+    "value": 7.8,
+    "actual": "7.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD1570",
+    "season_end": 2001,
+    "field": "vorp",
+    "value": 4.1,
+    "actual": "4.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD1570",
+    "season_end": 2001,
+    "field": "bpm",
+    "value": 4.3,
+    "actual": "4.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD1570",
+    "season_end": 2001,
+    "field": "minutes",
+    "value": 2557,
+    "actual": "2557",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD1570",
+    "season_end": 2001,
+    "field": "games",
+    "value": 67,
+    "actual": "67",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD1570",
+    "season_end": 2001,
+    "field": "age",
+    "value": 23,
+    "actual": "23",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD1570",
+    "season_end": 1999,
+    "field": "vorp",
+    "value": 2.2,
+    "actual": "2.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD1570",
+    "season_end": 2000,
+    "field": "bpm",
+    "value": 2.4,
+    "actual": "2.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P58D31",
+    "season_end": 2001,
+    "field": "win_shares",
+    "value": 3.4,
+    "actual": "3.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P58D31",
+    "season_end": 2001,
+    "field": "vorp",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P58D31",
+    "season_end": 2001,
+    "field": "bpm",
+    "value": -2.1,
+    "actual": "-2.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P58D31",
+    "season_end": 2001,
+    "field": "minutes",
+    "value": 2049,
+    "actual": "2049",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P58D31",
+    "season_end": 2001,
+    "field": "age",
+    "value": 37,
+    "actual": "37",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P42144",
+    "season_end": 2001,
+    "field": "win_shares",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P42144",
+    "season_end": 2001,
+    "field": "vorp",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P42144",
+    "season_end": 2001,
+    "field": "games",
+    "value": 34,
+    "actual": "34",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2E40F",
+    "season_end": 2001,
+    "field": "win_shares",
+    "value": 1.0,
+    "actual": "1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2E40F",
+    "season_end": 2001,
+    "field": "vorp",
+    "value": -0.3,
+    "actual": "-0.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2E40F",
+    "season_end": 2001,
+    "field": "age",
+    "value": 35,
+    "actual": "35",
+    "status": "matches source"
+  }
+]

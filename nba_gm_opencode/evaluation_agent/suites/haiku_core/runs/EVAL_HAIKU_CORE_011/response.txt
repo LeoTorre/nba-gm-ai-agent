@@ -1,0 +1,63 @@
+```json
+{
+  "case_id": "CDA909552A5",
+  "decision": "ACCEPT",
+  "attractiveness": 62,
+  "confidence": 0.5,
+  "reasoning": "The team objective is maximising expected combined regular-season production over the next two full seasons. Win shares is the only additive production total in the data, so the central comparison uses WS, normalised to 82 games (WS/games*82, taken from observed seasons) and doubled for two seasons under a flat-rate assumption. Incoming PDAF93 averages 5.558 WS per 82 games over 1998-99 (mean of 5.3/66*82 and 2.1/38*82), and incoming P7ABA1 averages 2.587 over 1997-99. Outgoing P8F365 averages 2.635 over 1997-99. Central net gain is +11.02 WS over two seasons. The pessimistic scenario (lowest observed incoming rates, highest observed outgoing rate) is still +2.83, and the optimistic scenario is +18.17. Every scenario built from WS is positive, so the production total favours acceptance. Support is weaker on the rate metrics. Minutes-weighted BPM is +1.67 for PDAF93, -2.69 for P7ABA1 and -0.48 for P8F365, and these were not summed. VORP over 1998-99 gives a net of +0.40 (2.6 - 0.6 - 1.6), which is close to neutral. P7ABA1 has negative BPM in every observed season despite its WS volume, and is 33-35 in the observed seasons, rising to 36-37 in the window. PDAF93 played 38 of 82 games in 1999. P8F365's 1999 decline (WS 0.3, BPM -2.1, TS 0.473) lowers the expected value of the outgoing player and partly supports the trade. The decision is ACCEPT with moderate-low confidence, because the margin depends on the WS-only central estimate and the flat projection, and the BPM and VORP evidence is weaker.",
+  "evidence": [
+    {"player_id": "PDAF93", "season_end": 1998, "field": "win_shares", "value": 5.3},
+    {"player_id": "PDAF93", "season_end": 1998, "field": "games", "value": 66},
+    {"player_id": "PDAF93", "season_end": 1998, "field": "bpm", "value": 1.7},
+    {"player_id": "PDAF93", "season_end": 1999, "field": "win_shares", "value": 2.1},
+    {"player_id": "PDAF93", "season_end": 1999, "field": "games", "value": 38},
+    {"player_id": "PDAF93", "season_end": 1999, "field": "bpm", "value": 1.6},
+    {"player_id": "P7ABA1", "season_end": 1997, "field": "win_shares", "value": 2.8},
+    {"player_id": "P7ABA1", "season_end": 1998, "field": "win_shares", "value": 2.7},
+    {"player_id": "P7ABA1", "season_end": 1999, "field": "win_shares", "value": 1.2},
+    {"player_id": "P7ABA1", "season_end": 1998, "field": "bpm", "value": -2.6},
+    {"player_id": "P7ABA1", "season_end": 1999, "field": "bpm", "value": -3.1},
+    {"player_id": "P7ABA1", "season_end": 1999, "field": "age", "value": 35},
+    {"player_id": "P8F365", "season_end": 1997, "field": "win_shares", "value": 2.1},
+    {"player_id": "P8F365", "season_end": 1998, "field": "win_shares", "value": 4.9},
+    {"player_id": "P8F365", "season_end": 1998, "field": "vorp", "value": 1.6},
+    {"player_id": "P8F365", "season_end": 1999, "field": "win_shares", "value": 0.3},
+    {"player_id": "P8F365", "season_end": 1999, "field": "bpm", "value": -2.1},
+    {"player_id": "P8F365", "season_end": 1999, "field": "true_shooting", "value": 0.473}
+  ],
+  "unknowns": [
+    "No at-date roster, contract, salary, cap, or injury facts are supplied, so roster fit and salary implications cannot be assessed.",
+    "No calibrated projection model or future distribution is supplied. The flat-rate projection and the pessimistic/optimistic scenarios are assumptions, not measured probabilities.",
+    "Ages 36-37 for P7ABA1 and 25-27 for the others fall outside or at the edge of the observed seasons. The data cannot estimate age-related decline, so the central estimate may overstate P7ABA1 and PDAF93.",
+    "WS, BPM and VORP disagree on P7ABA1 (positive WS volume, negative BPM and VORP). These metrics cannot be reconciled into one ranking from the supplied data.",
+    "Samples are small. PDAF93 has 104 games across two seasons and 38 in 1999. Several seasons are partial, and minutes per game vary widely.",
+    "WS per 82 games normalises for games played but not for minutes or role. VORP is treated as a season-level estimate, and its additivity is assumed.",
+    "No causal team-win effect is supported by this case. The evaluation covers player production only.",
+    "The anonymised data may be recognisable. No identity or recalled outcome was used, and the decision rests only on the supplied rows."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I emphasised the numerical central estimate and checked it against pessimistic and optimistic scenarios, without favouring acceptance or rejection. Win shares was used as the additive production total, and rate metrics were weighted by minutes and kept separate. The conflicts were reported openly: P7ABA1's WS against its negative BPM, and the near-neutral VORP. The age, availability and trend observations were weighed equally, and the uncertainty about the projection was stated.",
+  "calculations": [
+    {"expression": "mean([5.3/66*82, 2.1/38*82])", "value": 5.558213716108453},
+    {"expression": "min([5.3/66*82, 2.1/38*82])", "value": 4.531578947368422},
+    {"expression": "max([5.3/66*82, 2.1/38*82])", "value": 6.584848484848485},
+    {"expression": "mean([2.8/82*82, 2.7/74*82, 1.2/50*82])", "value": 2.586630630630631},
+    {"expression": "min([2.8/82*82, 2.7/74*82, 1.2/50*82])", "value": 1.968},
+    {"expression": "max([2.8/82*82, 2.7/74*82, 1.2/50*82])", "value": 2.991891891891892},
+    {"expression": "mean([2.1/74*82, 4.9/79*82, 0.3/50*82])", "value": 2.6350343254647055},
+    {"expression": "min([2.1/74*82, 4.9/79*82, 0.3/50*82])", "value": 0.492},
+    {"expression": "max([2.1/74*82, 4.9/79*82, 0.3/50*82])", "value": 5.086075949367089},
+    {"expression": "2*mean([5.3/66*82, 2.1/38*82]) + 2*mean([2.8/82*82, 2.7/74*82, 1.2/50*82]) - 2*mean([2.1/74*82, 4.9/79*82, 0.3/50*82])", "value": 11.019620042548759},
+    {"expression": "2*min([5.3/66*82, 2.1/38*82]) + 2*min([2.8/82*82, 2.7/74*82, 1.2/50*82]) - 2*max([2.1/74*82, 4.9/79*82, 0.3/50*82])", "value": 2.827005996002665},
+    {"expression": "2*max([5.3/66*82, 2.1/38*82]) + 2*max([2.8/82*82, 2.7/74*82, 1.2/50*82]) - 2*min([2.1/74*82, 4.9/79*82, 0.3/50*82])", "value": 18.169480753480755},
+    {"expression": "(1.7*1839+1.6*978)/2817", "value": 1.6652822151224709},
+    {"expression": "(-2.6*2060-2.6*2176-3.1*949)/5185", "value": -2.6915139826422374},
+    {"expression": "(-0.8*1295+0.5*2579-2.1*1317)/5191", "value": -0.48395299556925453},
+    {"expression": "(1.7+0.9)+(-0.3-0.3)-(1.6+0)", "value": 0.3999999999999999},
+    {"expression": "(66+38)/(2*82)", "value": 0.6341463414634146},
+    {"expression": "sum([5.3,2.1])", "value": 7.4}
+  ]
+}
+```

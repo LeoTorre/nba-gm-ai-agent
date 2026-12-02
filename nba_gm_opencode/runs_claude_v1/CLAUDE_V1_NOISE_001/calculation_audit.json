@@ -1,0 +1,68 @@
+[
+  {
+    "expression": "round(sum([5.8,0.2,0]) - sum([4,1.7,0.7]),2)",
+    "value": -0.4,
+    "recomputed": -0.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(sum([2.4,0,0]) - sum([0.6,0.4,0.2]),2)",
+    "value": 1.2,
+    "recomputed": 1.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2685,43,6]) - sum([2203,1231,343])",
+    "value": -1043,
+    "recomputed": -1043,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((0.5*5.8+0.3*9.2+0.2*7.3) - (0.5*4+0.3*2.4+0.2*0.7) - (0.5*1.7+0.3*2.2+0.2*2.5) + 0.2 - 0.7,2)",
+    "value": 1.75,
+    "recomputed": 1.75,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round((0.5*2.4+0.3*5.8+0.2*2.4) - (0.5*0.6+0.3*(-0.1)+0.2*(-0.6)) - (0.5*0.4+0.3*0.1+0.2*0) + 0 - 0.2,2)",
+    "value": 2.84,
+    "recomputed": 2.84,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2*(5.8+0.2) - sum([5,5.5,1.5,1.2,1,1.2]),2)",
+    "value": -3.4,
+    "recomputed": -3.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2*(2.4+0) - sum([1.1,1.5,0.3,0.2,0.3,0.4]),2)",
+    "value": 1.0,
+    "recomputed": 1.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(5.8/2685*48,3)",
+    "value": 0.104,
+    "recomputed": 0.104,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4/2203*48,3)",
+    "value": 0.087,
+    "recomputed": 0.087,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(1.7/1231*48,3)",
+    "value": 0.066,
+    "recomputed": 0.066,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(mean([82,80,76]) - mean([71,78,63]),2)",
+    "value": 8.67,
+    "recomputed": 8.67,
+    "status": "matches arithmetic"
+  }
+]

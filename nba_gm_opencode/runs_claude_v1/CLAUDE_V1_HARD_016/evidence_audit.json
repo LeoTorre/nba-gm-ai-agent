@@ -1,0 +1,258 @@
+[
+  {
+    "player_id": "P0D172",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 2.6,
+    "actual": "2.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0D172",
+    "season_end": 1999,
+    "field": "minutes",
+    "value": 1184,
+    "actual": "1184",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0D172",
+    "season_end": 1999,
+    "field": "games",
+    "value": 50,
+    "actual": "50",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0D172",
+    "season_end": 1999,
+    "field": "bpm",
+    "value": 0.1,
+    "actual": "0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0D172",
+    "season_end": 1999,
+    "field": "vorp",
+    "value": 0.6,
+    "actual": "0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0D172",
+    "season_end": 1999,
+    "field": "age",
+    "value": 32,
+    "actual": "32",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0D172",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 6.5,
+    "actual": "6.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0D172",
+    "season_end": 1998,
+    "field": "bpm",
+    "value": 2.7,
+    "actual": "2.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0D172",
+    "season_end": 1997,
+    "field": "win_shares",
+    "value": 5.2,
+    "actual": "5.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31D66",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 2.4,
+    "actual": "2.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31D66",
+    "season_end": 1999,
+    "field": "minutes",
+    "value": 1232,
+    "actual": "1232",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31D66",
+    "season_end": 1999,
+    "field": "games",
+    "value": 48,
+    "actual": "48",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31D66",
+    "season_end": 1999,
+    "field": "bpm",
+    "value": -0.4,
+    "actual": "-0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31D66",
+    "season_end": 1999,
+    "field": "vorp",
+    "value": 0.5,
+    "actual": "0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31D66",
+    "season_end": 1999,
+    "field": "age",
+    "value": 38,
+    "actual": "38",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31D66",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 6.0,
+    "actual": "6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P31D66",
+    "season_end": 1997,
+    "field": "win_shares",
+    "value": 3.1,
+    "actual": "3.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6CB71",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6CB71",
+    "season_end": 1999,
+    "field": "minutes",
+    "value": 775,
+    "actual": "775",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6CB71",
+    "season_end": 1999,
+    "field": "bpm",
+    "value": -5.5,
+    "actual": "-5.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6CB71",
+    "season_end": 1999,
+    "field": "vorp",
+    "value": -0.7,
+    "actual": "-0.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6CB71",
+    "season_end": 1999,
+    "field": "true_shooting",
+    "value": 0.445,
+    "actual": "0.445",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6CB71",
+    "season_end": 1999,
+    "field": "age",
+    "value": 31,
+    "actual": "31",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6CB71",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 2.4,
+    "actual": "2.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6CB71",
+    "season_end": 1997,
+    "field": "win_shares",
+    "value": 3.9,
+    "actual": "3.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB430A",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 1.5,
+    "actual": "1.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB430A",
+    "season_end": 1999,
+    "field": "minutes",
+    "value": 668,
+    "actual": "668",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB430A",
+    "season_end": 1999,
+    "field": "games",
+    "value": 34,
+    "actual": "34",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB430A",
+    "season_end": 1999,
+    "field": "vorp",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB430A",
+    "season_end": 1999,
+    "field": "age",
+    "value": 34,
+    "actual": "34",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB430A",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 5.3,
+    "actual": "5.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB430A",
+    "season_end": 1997,
+    "field": "win_shares",
+    "value": 4.1,
+    "actual": "4.1",
+    "status": "matches source"
+  }
+]

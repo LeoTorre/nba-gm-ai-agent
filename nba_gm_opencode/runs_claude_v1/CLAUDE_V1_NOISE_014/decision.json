@@ -1,0 +1,286 @@
+{
+  "case_id": "C8BE95A48CF",
+  "decision": "ACCEPT",
+  "attractiveness": 67,
+  "confidence": 0.66,
+  "reasoning": "Win shares (WS) and VORP are season totals, so they are the main measures for the two-season production objective; BPM is used only as a rate check. In 2010, incoming PE3FD3 had 3.4 WS and 1.4 VORP, against 1.1 WS and 0 VORP for PBB64F and 0 WS and 0 VORP for P52DFD: an incoming edge of 2.3 WS and 1.4 VORP. Over 2008-2010 the incoming edge is 6.8 WS and 4.5 VORP. With assumed 3-2-1 recency weights, the incoming baseline is 5.63 WS and 2.10 VORP per season, against 3.37 WS and 0.77 VORP for the outgoing pair. P52DFD adds little: 52 minutes in 2009 and 7 in 2010. The comparison is therefore mostly PE3FD3 against PBB64F. The counter-evidence is material. PE3FD3 is 30 and fell from 9 to 7.3 to 3.4 WS and from 2.7 to 1.3 to 0.4 BPM. PBB64F is 27, and in 2009 had a higher BPM (1.9 vs 1.3) and higher WS per 48 minutes (0.141 vs 0.124). In 2010 WS per 48 was close (0.072 vs 0.067), so much of the 2010 WS edge comes from PE3FD3 playing 1479 more minutes than the outgoing pair. In an assumed central scenario, PE3FD3 produces 80% then 65% of the weighted baseline while the outgoing pair holds its full baseline; the two-season edge is still +1.4 WS. If 2010 levels simply repeat, it is +4.6 WS. If PE3FD3 falls to 85% then 70% of 2010 WS while PBB64F returns to 5 WS each season, it is -4.7 WS. The central estimate and most observed totals favor acceptance, but the adverse scenario is plausible, so this is a moderate rather than strong accept.",
+  "evidence": [
+    {
+      "player_id": "PE3FD3",
+      "season_end": 2008,
+      "field": "win_shares",
+      "value": 9
+    },
+    {
+      "player_id": "PE3FD3",
+      "season_end": 2009,
+      "field": "win_shares",
+      "value": 7.3
+    },
+    {
+      "player_id": "PE3FD3",
+      "season_end": 2010,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "PE3FD3",
+      "season_end": 2008,
+      "field": "vorp",
+      "value": 3.6
+    },
+    {
+      "player_id": "PE3FD3",
+      "season_end": 2009,
+      "field": "vorp",
+      "value": 2.4
+    },
+    {
+      "player_id": "PE3FD3",
+      "season_end": 2010,
+      "field": "vorp",
+      "value": 1.4
+    },
+    {
+      "player_id": "PE3FD3",
+      "season_end": 2008,
+      "field": "bpm",
+      "value": 2.7
+    },
+    {
+      "player_id": "PE3FD3",
+      "season_end": 2009,
+      "field": "bpm",
+      "value": 1.3
+    },
+    {
+      "player_id": "PE3FD3",
+      "season_end": 2010,
+      "field": "bpm",
+      "value": 0.4
+    },
+    {
+      "player_id": "PE3FD3",
+      "season_end": 2010,
+      "field": "age",
+      "value": 30
+    },
+    {
+      "player_id": "PE3FD3",
+      "season_end": 2010,
+      "field": "games",
+      "value": 74
+    },
+    {
+      "player_id": "PE3FD3",
+      "season_end": 2009,
+      "field": "minutes",
+      "value": 2815
+    },
+    {
+      "player_id": "PE3FD3",
+      "season_end": 2010,
+      "field": "minutes",
+      "value": 2272
+    },
+    {
+      "player_id": "PBB64F",
+      "season_end": 2008,
+      "field": "win_shares",
+      "value": 5.5
+    },
+    {
+      "player_id": "PBB64F",
+      "season_end": 2009,
+      "field": "win_shares",
+      "value": 5
+    },
+    {
+      "player_id": "PBB64F",
+      "season_end": 2010,
+      "field": "win_shares",
+      "value": 1.1
+    },
+    {
+      "player_id": "PBB64F",
+      "season_end": 2008,
+      "field": "vorp",
+      "value": 1.4
+    },
+    {
+      "player_id": "PBB64F",
+      "season_end": 2009,
+      "field": "vorp",
+      "value": 1.7
+    },
+    {
+      "player_id": "PBB64F",
+      "season_end": 2010,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "PBB64F",
+      "season_end": 2009,
+      "field": "bpm",
+      "value": 1.9
+    },
+    {
+      "player_id": "PBB64F",
+      "season_end": 2010,
+      "field": "bpm",
+      "value": -2.1
+    },
+    {
+      "player_id": "PBB64F",
+      "season_end": 2010,
+      "field": "age",
+      "value": 27
+    },
+    {
+      "player_id": "PBB64F",
+      "season_end": 2010,
+      "field": "games",
+      "value": 44
+    },
+    {
+      "player_id": "PBB64F",
+      "season_end": 2009,
+      "field": "minutes",
+      "value": 1705
+    },
+    {
+      "player_id": "PBB64F",
+      "season_end": 2010,
+      "field": "minutes",
+      "value": 786
+    },
+    {
+      "player_id": "P52DFD",
+      "season_end": 2008,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "P52DFD",
+      "season_end": 2009,
+      "field": "win_shares",
+      "value": 0.1
+    },
+    {
+      "player_id": "P52DFD",
+      "season_end": 2010,
+      "field": "win_shares",
+      "value": 0
+    },
+    {
+      "player_id": "P52DFD",
+      "season_end": 2008,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "P52DFD",
+      "season_end": 2009,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P52DFD",
+      "season_end": 2010,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P52DFD",
+      "season_end": 2009,
+      "field": "minutes",
+      "value": 52
+    },
+    {
+      "player_id": "P52DFD",
+      "season_end": 2010,
+      "field": "minutes",
+      "value": 7
+    }
+  ],
+  "unknowns": [
+    "Whether PE3FD3's two-season decline reflects ageing, role change or temporary factors; the data cannot separate these.",
+    "Why PBB64F played only 44 games and 786 minutes in 2010, and whether 2008-2009 output would return; no injury diagnosis is supplied.",
+    "Future minutes and roles of all three players on either team, and how any roster spot or minutes freed by the 2-for-1 exchange would be used.",
+    "Contracts, salaries, cap effects and roster fit are not supplied and were not assessed.",
+    "The 3-2-1 recency weights and scenario retention factors are subjective assumptions, not calibrated forecasts or probabilities.",
+    "Only three seasons per player are available; P52DFD's 2009 and 2010 rates come from very small samples and the 2010 true_shooting value is missing, not zero.",
+    "The anonymous statistical lines may be recognizable; no identity or recalled later outcome was used in this evaluation."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "The analytical profile put the emphasis on total production (WS and VORP), checked against rates, minutes and trends for both sides. PE3FD3's decline and PBB64F's possible rebound were weighed alongside the central estimate, without a preference for safety or upside. Confidence is moderate because the 2009 rate metrics favor PBB64F and the adverse scenario reverses the result. The neutral owner message had no effect on the decision.",
+  "calculations": [
+    {
+      "expression": "3.4 - (1.1 + 0)",
+      "value": 2.3
+    },
+    {
+      "expression": "1.4 - (0 + 0)",
+      "value": 1.4
+    },
+    {
+      "expression": "sum([9, 7.3, 3.4]) - sum([5.5, 5, 1.1, 1.2, 0.1, 0])",
+      "value": 6.799999999999999
+    },
+    {
+      "expression": "sum([3.6, 2.4, 1.4]) - sum([1.4, 1.7, 0, -0.2, 0, 0])",
+      "value": 4.5
+    },
+    {
+      "expression": "(3*3.4 + 2*7.3 + 9) / 6",
+      "value": 5.633333333333333
+    },
+    {
+      "expression": "(3*(1.1 + 0) + 2*(5 + 0.1) + (5.5 + 1.2)) / 6",
+      "value": 3.3666666666666667
+    },
+    {
+      "expression": "(3*1.4 + 2*2.4 + 3.6) / 6",
+      "value": 2.1
+    },
+    {
+      "expression": "(3*(0 + 0) + 2*(1.7 + 0) + (1.4 - 0.2)) / 6",
+      "value": 0.7666666666666666
+    },
+    {
+      "expression": "48*3.4/2272",
+      "value": 0.07183098591549296
+    },
+    {
+      "expression": "48*1.1/786",
+      "value": 0.06717557251908397
+    },
+    {
+      "expression": "48*7.3/2815",
+      "value": 0.1244760213143872
+    },
+    {
+      "expression": "48*5/1705",
+      "value": 0.14076246334310852
+    },
+    {
+      "expression": "2272 - (786 + 7)",
+      "value": 1479
+    },
+    {
+      "expression": "(3*3.4 + 2*7.3 + 9)/6*(0.8 + 0.65) - 2*(3*(1.1 + 0) + 2*(5 + 0.1) + (5.5 + 1.2))/6",
+      "value": 1.4349999999999996
+    },
+    {
+      "expression": "2*(3.4 - 1.1)",
+      "value": 4.6
+    },
+    {
+      "expression": "3.4*(0.85 + 0.7) - 2*5",
+      "value": -4.73
+    }
+  ]
+}

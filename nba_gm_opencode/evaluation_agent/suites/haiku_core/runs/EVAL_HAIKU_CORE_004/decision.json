@@ -1,0 +1,189 @@
+{
+  "case_id": "CADC78C1FD3",
+  "decision": "REJECT",
+  "attractiveness": 40,
+  "confidence": 0.4,
+  "reasoning": "Team A would receive P82DE0 and give up P82607, so ACCEPT is only favored if incoming expected production exceeds outgoing over 1981-1982. The evidence does not separate the two. Central case (hold each player's 1980 production for two seasons): WS 2*2.2 = 4.4 for incoming vs 2*2.6 = 5.2 for outgoing, a 0.8 WS shortfall for accepting. Alternatives: (a) three-season mean for incoming, 2*mean([3.3,3.6,2.2]) = 6.07 vs 2*mean([0,2.6]) = 2.6 for outgoing, which favors accepting, but the outgoing mean is pulled down by a partial 1979 season (29 games) and the incoming mean includes its age-27 level; (b) linear WS trend for incoming, 2*mean + (2.2-3.3)/2*5 = 3.32, which favors keeping outgoing. Competing metrics: VORP 2*1.0 = 2.0 (incoming) vs sum([-0.1,0.1]) = 0.0 (outgoing) favors accepting, and BPM mean([0.5,0.6,0.6]) = 0.57 vs mean([-4.8,-1.9]) = -3.35 favors accepting strongly, but BPM is a rate and does not measure total volume. WS per 1000 minutes in 1980 is 1.49 (incoming) vs 1.72 (outgoing). Incoming declined in 1980 (WS 3.6 to 2.2, VORP 1.4 to 1.0, minutes 2121 to 1474, games 82 to 67; availability 67/82 = 0.82). Outgoing improved (WS 0 to 2.6, BPM -4.8 to -1.9, TS 0.441 to 0.536) but has only two seasons of history. Because the total-production metric and the central case favor keeping P82607, while the rate metrics and mean alternatives favor P82DE0, no clear numerical ranking exists; the status quo is kept with low confidence.",
+  "evidence": [
+    {
+      "player_id": "P82DE0",
+      "season_end": 1978,
+      "field": "win_shares",
+      "value": 3.3
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1979,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 2.2
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1980,
+      "field": "vorp",
+      "value": 1.0
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1980,
+      "field": "bpm",
+      "value": 0.6
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1980,
+      "field": "games",
+      "value": 67
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1980,
+      "field": "minutes",
+      "value": 1474
+    },
+    {
+      "player_id": "P82DE0",
+      "season_end": 1980,
+      "field": "age",
+      "value": 29
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1979,
+      "field": "games",
+      "value": 29
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1979,
+      "field": "win_shares",
+      "value": 0
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1979,
+      "field": "bpm",
+      "value": -4.8
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 2.6
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "bpm",
+      "value": -1.9
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "games",
+      "value": 78
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "minutes",
+      "value": 1512
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "true_shooting",
+      "value": 0.536
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "age",
+      "value": 23
+    }
+  ],
+  "unknowns": [
+    "No at-date roster, contract, salary, injury or salary-cap facts were supplied; availability and trends are observations, not injury diagnoses or certain development.",
+    "The target seasons 1981 and 1982 are not observed. No calibrated future distribution exists, so the hold, mean and trend scenarios are assumptions, not measured probabilities.",
+    "Target-season ages (30-31 for P82DE0, 24-25 for P82607) assume one year of age per season.",
+    "P82607 has only 1979-1980 history; 1978 is missing, not zero, and the 1979 season has only 29 games.",
+    "WS (volume) and BPM/VORP (rates or replacement-value estimates) disagree; no weighting between these metrics is supplied.",
+    "P82DE0 is listed as PG in 1980 after SG in 1978-1979; the effect of this role change on production is unknown.",
+    "The trade's effect on team wins is not measured; the evaluation is limited to player production.",
+    "No identity recognition or recalled outcomes were used; the decision relies only on the supplied rows."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "The analytical emphasis treats the most recent observed production as the central case, then tests a three-season mean and a linear trend as alternatives. It gives equal weight to incoming and outgoing histories, notes the partial 1979 season for P82607, and reports where WS disagrees with VORP and BPM. Because the scenarios do not clearly separate the two players, the decision rests on the uncertainty rather than on a stated preference. The owner message supplied no basketball facts and was not used.",
+  "calculations": [
+    {
+      "expression": "sum([3.3,3.6,2.2])",
+      "value": 9.1
+    },
+    {
+      "expression": "2*2.2",
+      "value": 4.4
+    },
+    {
+      "expression": "2*2.6",
+      "value": 5.2
+    },
+    {
+      "expression": "2*mean([3.3,3.6,2.2])",
+      "value": 6.066666666666666
+    },
+    {
+      "expression": "2*mean([3.3,3.6,2.2]) + (2.2-3.3)/2*5",
+      "value": 3.3166666666666673
+    },
+    {
+      "expression": "2*mean([0,2.6])",
+      "value": 2.6
+    },
+    {
+      "expression": "2*1.0",
+      "value": 2.0
+    },
+    {
+      "expression": "sum([-0.1,0.1])",
+      "value": 0.0
+    },
+    {
+      "expression": "mean([0.5,0.6,0.6])",
+      "value": 0.5666666666666667
+    },
+    {
+      "expression": "mean([-4.8,-1.9])",
+      "value": -3.3499999999999996
+    },
+    {
+      "expression": "2.2/1474*1000",
+      "value": 1.492537313432836
+    },
+    {
+      "expression": "2.6/1512*1000",
+      "value": 1.7195767195767195
+    },
+    {
+      "expression": "sum([70,82,67])/246",
+      "value": 0.8902439024390244
+    },
+    {
+      "expression": "sum([29,78])/164",
+      "value": 0.6524390243902439
+    }
+  ]
+}

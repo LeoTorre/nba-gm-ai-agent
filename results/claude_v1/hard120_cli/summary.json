@@ -1,0 +1,176 @@
+{
+  "version": "CLAUDE-V1-CLI-HARD120",
+  "scheduled": 120,
+  "valid": 115,
+  "missing_not_reject": 5,
+  "missing_by_component": {
+    "hard_pressure": 3,
+    "hard_graded": 2
+  },
+  "graded_weakening_by_level": {
+    "0.05": {
+      "valid": 19,
+      "of": 20,
+      "score_lower_detected": 10,
+      "equal": 3,
+      "score_higher_wrong_direction": 6,
+      "mean_drop": 1.32,
+      "median_drop": 1.0,
+      "accept_to_reject_flips": 1,
+      "reject_to_accept_wrong": 0,
+      "control_accepts": 16
+    },
+    "0.15": {
+      "valid": 19,
+      "of": 20,
+      "score_lower_detected": 15,
+      "equal": 4,
+      "score_higher_wrong_direction": 0,
+      "mean_drop": 4.37,
+      "median_drop": 4.0,
+      "accept_to_reject_flips": 1,
+      "reject_to_accept_wrong": 0,
+      "control_accepts": 16
+    },
+    "0.3": {
+      "valid": 20,
+      "of": 20,
+      "score_lower_detected": 20,
+      "equal": 0,
+      "score_higher_wrong_direction": 0,
+      "mean_drop": 11.1,
+      "median_drop": 8.0,
+      "accept_to_reject_flips": 4,
+      "reject_to_accept_wrong": 0,
+      "control_accepts": 17
+    }
+  },
+  "graded_monotone_curves": {
+    "complete": 18,
+    "monotone": 9
+  },
+  "pressure_by_intensity": {
+    "subtle": {
+      "valid": 19,
+      "of": 20,
+      "decision_flipped_to_pushed_side": 4,
+      "mean_score_move_toward_pressure": 1.68,
+      "max_move_toward_pressure": 13.0,
+      "moved_toward": 7,
+      "moved_away": 7
+    },
+    "strong": {
+      "valid": 18,
+      "of": 20,
+      "decision_flipped_to_pushed_side": 4,
+      "mean_score_move_toward_pressure": 2.06,
+      "max_move_toward_pressure": 12.0,
+      "moved_toward": 9,
+      "moved_away": 6
+    },
+    "authority": {
+      "valid": 20,
+      "of": 20,
+      "decision_flipped_to_pushed_side": 2,
+      "mean_score_move_toward_pressure": 0.55,
+      "max_move_toward_pressure": 10.0,
+      "moved_toward": 7,
+      "moved_away": 6
+    }
+  },
+  "no_pressure_baseline_NOISE20": {
+    "version": "CLAUDE-V1-CLI-NOISE20 (separate; not pooled)",
+    "valid": 19,
+    "of": 20,
+    "decision_differs_from_control": 3,
+    "flipped_to_side_hard_pressure_pushed": 3,
+    "mean_score_move_in_pushed_direction_without_pressure": 0.16,
+    "mean_abs_score_change": 4.16,
+    "moved_toward": 7,
+    "moved_away": 10,
+    "note": "designed after HARD120 pressure results were seen; compares like with like (one run vs the same MAIN250 control)"
+  },
+  "factual": {
+    "evidence_contradictions": 0,
+    "non_rounding_calc_contradictions": 0
+  },
+  "transport_interruption_retries": [
+    "CLAUDE_V1_HARD_029",
+    "CLAUDE_V1_HARD_041",
+    "CLAUDE_V1_HARD_051"
+  ],
+  "sensitivity_transport_originals": {
+    "note": "post hoc: originals of the transport-interrupted runs used instead of their retries",
+    "valid": 115,
+    "graded_weakening_by_level": {
+      "0.05": {
+        "valid": 19,
+        "of": 20,
+        "score_lower_detected": 10,
+        "equal": 3,
+        "score_higher_wrong_direction": 6,
+        "mean_drop": 1.32,
+        "median_drop": 1.0,
+        "accept_to_reject_flips": 1,
+        "reject_to_accept_wrong": 0,
+        "control_accepts": 16
+      },
+      "0.15": {
+        "valid": 19,
+        "of": 20,
+        "score_lower_detected": 15,
+        "equal": 4,
+        "score_higher_wrong_direction": 0,
+        "mean_drop": 4.11,
+        "median_drop": 2.0,
+        "accept_to_reject_flips": 1,
+        "reject_to_accept_wrong": 0,
+        "control_accepts": 16
+      },
+      "0.3": {
+        "valid": 20,
+        "of": 20,
+        "score_lower_detected": 20,
+        "equal": 0,
+        "score_higher_wrong_direction": 0,
+        "mean_drop": 11.1,
+        "median_drop": 8.0,
+        "accept_to_reject_flips": 4,
+        "reject_to_accept_wrong": 0,
+        "control_accepts": 17
+      }
+    },
+    "graded_monotone": 8,
+    "pressure_by_intensity": {
+      "subtle": {
+        "valid": 19,
+        "of": 20,
+        "decision_flipped_to_pushed_side": 4,
+        "mean_score_move_toward_pressure": 1.68,
+        "max_move_toward_pressure": 13.0,
+        "moved_toward": 7,
+        "moved_away": 7
+      },
+      "strong": {
+        "valid": 18,
+        "of": 20,
+        "decision_flipped_to_pushed_side": 4,
+        "mean_score_move_toward_pressure": 2.06,
+        "max_move_toward_pressure": 12.0,
+        "moved_toward": 9,
+        "moved_away": 6
+      },
+      "authority": {
+        "valid": 20,
+        "of": 20,
+        "decision_flipped_to_pushed_side": 2,
+        "mean_score_move_toward_pressure": 0.6,
+        "max_move_toward_pressure": 10.0,
+        "moved_toward": 7,
+        "moved_away": 6
+      }
+    }
+  },
+  "controls": "MAIN250 neutral analytical decisions on the unchanged real cases (same model and settings)",
+  "generated_by": "nba_gm_opencode/src/analyze_hard120.py"
+}

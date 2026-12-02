@@ -1,0 +1,80 @@
+[
+  {
+    "expression": "3.8+2.0-3.4",
+    "value": 2.4,
+    "recomputed": 2.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([2.9,4.3,3.8])+mean([1.8,1.2,2.0])",
+    "value": 5.333333333333333,
+    "recomputed": 5.333333333333333,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0.7,1.8,3.4])",
+    "value": 1.9666666666666666,
+    "recomputed": 1.9666666666666666,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*3.8+2*4.3+1*2.9)/6",
+    "value": 3.8166666666666664,
+    "recomputed": 3.8166666666666664,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*2.0+2*1.2+1*1.8)/6",
+    "value": 1.7000000000000002,
+    "recomputed": 1.7000000000000002,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*3.4+2*1.8+1*0.7)/6",
+    "value": 2.4166666666666665,
+    "recomputed": 2.4166666666666665,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*((3*3.8+2*4.3+1*2.9)/6+(3*2.0+2*1.2+1*1.8)/6)-2*((3*3.4+2*1.8+1*0.7)/6)",
+    "value": 6.2,
+    "recomputed": 6.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*min([2.9,4.3,3.8])+2*0-2*max([0.7,1.8,3.4])",
+    "value": -1.0,
+    "recomputed": -1.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(3.8/1878*48,4)",
+    "value": 0.0971,
+    "recomputed": 0.0971,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(3.4/1139*48,4)",
+    "value": 0.1433,
+    "recomputed": 0.1433,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(2.0/1052*48,4)",
+    "value": 0.0913,
+    "recomputed": 0.0913,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.9+0-(-0.1)",
+    "value": 1.0,
+    "recomputed": 1.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([76,79,60])+mean([76,45,65])-mean([26,56,61])",
+    "value": 86.00000000000003,
+    "recomputed": 86.00000000000003,
+    "status": "matches arithmetic"
+  }
+]

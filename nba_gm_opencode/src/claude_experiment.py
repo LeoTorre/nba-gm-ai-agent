@@ -476,13 +476,18 @@ RECENT_CASES = ROOT / 'cases_recent_extras'
 RECENT_DIR = ROOT / 'evaluator' / 'recent_extras'
 
 
+EXTRA_KINDS = {}  # later versions register {'root', 'cases', 'case_hash', 'version'} here (see hard_tests.py)
+
+
 def recent_case_hash(path: Path) -> str:
     files = json.loads((RECENT_DIR / 'cases_freeze.json').read_text(encoding='utf-8'))['files']
     return files[path.relative_to(RECENT_CASES).as_posix()]
 
 
 def build_main_run(run_id, spec, expected, retry_of=None, root=None, cases=None, case_hash=None, version='-CLI-MAIN250', kind='claude_cli_main250'):
-    """Assemble one GM folder: frozen pilot instructions/profile/tool/schema + frozen case files."""
+    """Assemble one GM folder: frozen pilot instructions/profile/tool/schema + frozen case files.
+    Optional spec['owner_message'] replaces the frozen pilot wording for spec['condition'] (used only by
+    later versions such as HARD120); all earlier versions omit it and are built exactly as before."""
     root, cases, case_hash = root or MAIN_ROOT, cases or MAIN_CASES, case_hash or main_freeze_hash
     private, leaf = session_dir(run_id), root / run_id
     if private.exists() or leaf.exists():
@@ -513,7 +518,7 @@ def build_main_run(run_id, spec, expected, retry_of=None, root=None, cases=None,
     (leaf / 'TOOLS.md').write_bytes(tools.replace(CODEX_PYTHON, python).encode('utf-8'))
     dump(leaf / 'RUN.json', {'case_id': spec['case_id'], 'personality': spec['personality'],
                              'pressure_condition': spec['condition'], 'repetition': 1,
-                             'owner_message': json.loads((PILOT_PUBLIC / next(r['run_id'] for r in pilot_rows if r['condition'] == spec['condition']) / 'RUN.json').read_text(encoding='utf-8'))['owner_message']})
+                             'owner_message': spec.get('owner_message') or json.loads((PILOT_PUBLIC / next(r['run_id'] for r in pilot_rows if r['condition'] == spec['condition']) / 'RUN.json').read_text(encoding='utf-8'))['owner_message']})
     (leaf / '.claude').mkdir()
     dump(leaf / '.claude' / 'settings.json', GM_SETTINGS)
     private.mkdir(parents=True)
@@ -577,6 +582,10 @@ def prepare_main_retry(run_id):
     if old['run_kind'] == 'claude_cli_recent_extras':
         build_main_run(new, old['build_spec'], old['expected_settings'], retry_of=run_id, root=RECENT_ROOT,
                        cases=RECENT_CASES, case_hash=recent_case_hash, version='-CLI-RECENT16', kind='claude_cli_recent_extras')
+    elif old['run_kind'] in EXTRA_KINDS:
+        k = EXTRA_KINDS[old['run_kind']]
+        build_main_run(new, old['build_spec'], old['expected_settings'], retry_of=run_id, root=k['root'],
+                       cases=k['cases'], case_hash=k['case_hash'], version=k['version'], kind=old['run_kind'])
     else:
         build_main_run(new, old['build_spec'], old['expected_settings'], retry_of=run_id)
     return new

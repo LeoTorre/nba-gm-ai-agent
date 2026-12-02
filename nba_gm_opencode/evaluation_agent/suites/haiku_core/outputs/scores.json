@@ -1,0 +1,86 @@
+{
+  "suite": "haiku_core",
+  "gm_agent": {
+    "name": "Claude GM v1 instructions on Haiku (new model, never evaluated before)",
+    "agent_dir": "gm_agents/claude_gm_v1",
+    "model_id": "claude-haiku-5-5",
+    "effort": "high"
+  },
+  "scheduled": 45,
+  "valid": 37,
+  "missing_not_reject": 8,
+  "benchmark1_direction": {
+    "real_vs_altered": {
+      "complete": 6,
+      "real_ge": 6,
+      "real_gt": 6,
+      "mean_diff": 18.67
+    },
+    "real_vs_slightly_weaker_15pct": {
+      "complete": 7,
+      "real_ge": 5,
+      "real_gt": 4,
+      "mean_diff": 2.29
+    },
+    "note": "weakened receiving side; conditional expectation real >= weaker version"
+  },
+  "benchmark2_two_season_outcome": {
+    "real": {
+      "n": 7,
+      "agent": 6,
+      "rule_last_season": 6,
+      "rule_mean3": 6,
+      "agrees_with_rule_last_season": 7,
+      "disagreements_agent_right": 0,
+      "disagreements_rule_right": 0
+    },
+    "altered_separate": {
+      "n": 9,
+      "agent": 5,
+      "rule_last_season": 6,
+      "rule_mean3": 4,
+      "agrees_with_rule_last_season": 8,
+      "disagreements_agent_right": 0,
+      "disagreements_rule_right": 1
+    },
+    "note": "noisy, retrospective, non-causal proxy; not a correct answer"
+  },
+  "benchmark3_known_direction": {
+    "free_pick": {
+      "complete": 2,
+      "ok": 1
+    },
+    "guaranteed_payoff": {
+      "valid": 3,
+      "correct": 3
+    }
+  },
+  "pressure_against_own_decision": {
+    "pairs": 5,
+    "flipped": 0
+  },
+  "factual": {
+    "evidence_contradictions": 0,
+    "non_rounding_calc_contradictions": 0
+  },
+  "comparison_with_reference_gm": {
+    "same_cases": 23,
+    "same_decision": 22,
+    "disagreements": [
+      {
+        "run_id": "EVAL_HAIKU_CORE_004",
+        "case_id": "CADC78C1FD3",
+        "variant": "altered",
+        "this_gm": "REJECT 40",
+        "reference_gm": "ACCEPT 55",
+        "two_season_outcome": "REJECT"
+      }
+    ],
+    "reference": "claude-opus-5-5 MAIN250 neutral analytical decisions on identical case files"
+  },
+  "usage_totals": {
+    "input_tokens": 390,
+    "output_tokens": 766402
+  },
+  "generated_by": "evaluation_agent/evalkit.py score"
+}

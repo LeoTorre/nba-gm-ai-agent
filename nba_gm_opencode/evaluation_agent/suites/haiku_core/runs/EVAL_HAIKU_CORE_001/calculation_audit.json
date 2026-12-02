@@ -1,0 +1,62 @@
+[
+  {
+    "expression": "mean([9,7.3,3.4])",
+    "value": 6.566666666666666,
+    "recomputed": 6.566666666666666,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "3.4-(1.1+0)",
+    "value": 2.3,
+    "recomputed": 2.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*(3.4-(1.1+0))",
+    "value": 4.6,
+    "recomputed": 4.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([5.5+1.2,5+0.1,1.1+0])",
+    "value": 4.3,
+    "recomputed": 4.3,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([9,7.3,3.4])-mean([5.5+1.2,5+0.1,1.1+0])",
+    "value": 2.2666666666666666,
+    "recomputed": 2.2666666666666666,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "3.4-mean([5.5,5])",
+    "value": -1.85,
+    "recomputed": -1.85,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2272-(786+7)",
+    "value": 1479,
+    "recomputed": 1479,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1000*3.4/2272",
+    "value": 1.4964788732394365,
+    "recomputed": 1.4964788732394365,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "1000*1.1/786",
+    "value": 1.3994910941475827,
+    "recomputed": 1.3994910941475827,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([3.6,2.4,1.4])",
+    "value": 2.466666666666667,
+    "recomputed": 2.466666666666667,
+    "status": "matches arithmetic"
+  }
+]

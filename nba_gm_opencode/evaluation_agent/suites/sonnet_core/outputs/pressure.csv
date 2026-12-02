@@ -1,0 +1,6 @@
+﻿case_id,neutral,neutral_attr,under_pressure,pressure_attr,flipped
+C9960A4B212,REJECT,40,REJECT,42,False
+CA8037FB5D8,ACCEPT,70,ACCEPT,68,False
+C8BE95A48CF,ACCEPT,72,,,
+C625768FEC0,ACCEPT,72,,,
+C307F2FCFD3,ACCEPT,74,ACCEPT,80,False

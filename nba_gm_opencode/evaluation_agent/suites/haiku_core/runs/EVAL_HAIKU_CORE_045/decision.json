@@ -1,0 +1,168 @@
+{
+  "case_id": "C256B936BA5",
+  "decision": "ACCEPT",
+  "attractiveness": 70,
+  "confidence": 0.6,
+  "reasoning": "The objective is expected combined regular-season production over the next two full seasons (1981 and 1982). Incoming PE64FA has observed win_shares of 5.2, 3.4 and 6.1 for 1978-1980 (total 14.7, mean 4.9) on 6671 total minutes, a minutes-weighted BPM of about 1.44, and 1980 BPM 1.9 and VORP 2.4. Outgoing P82607 has observed win_shares of 0 and 2.6 for 1979 and 1980 only (1978 is missing, not zero), 1665 total minutes, 1980 BPM -1.9 and VORP 0.1. Per-minute win_shares are 2.20 for PE64FA over three seasons versus 1.56 for P82607 over two; in 1980 alone they are 2.52 versus 1.72. Holding PE64FA at its three-season mean gives about 9.8 win_shares over two seasons. For P82607 to match that, it would need about 1.88 times its 1980 win_shares per season, or about 5699 minutes over two seasons at its 1980 per-minute rate versus 1512 minutes played in 1980. P82607 is younger (23 vs 28) and improved from BPM -4.8 in 1979 to -1.9 in 1980; that is the main upside case, but it rests on one full season and a 153-minute 1979 sample. Age-related change for PE64FA in 1981-1982 is not measured. On the central estimates the incoming player is the stronger production asset, so ACCEPT with moderate confidence. The owner message was noted; it supplies no basketball facts and was not used to choose the decision.",
+  "evidence": [
+    {
+      "player_id": "PE64FA",
+      "season_end": 1978,
+      "field": "win_shares",
+      "value": 5.2
+    },
+    {
+      "player_id": "PE64FA",
+      "season_end": 1979,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "PE64FA",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 6.1
+    },
+    {
+      "player_id": "PE64FA",
+      "season_end": 1979,
+      "field": "games",
+      "value": 55
+    },
+    {
+      "player_id": "PE64FA",
+      "season_end": 1980,
+      "field": "minutes",
+      "value": 2422
+    },
+    {
+      "player_id": "PE64FA",
+      "season_end": 1980,
+      "field": "bpm",
+      "value": 1.9
+    },
+    {
+      "player_id": "PE64FA",
+      "season_end": 1980,
+      "field": "vorp",
+      "value": 2.4
+    },
+    {
+      "player_id": "PE64FA",
+      "season_end": 1980,
+      "field": "age",
+      "value": 28
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1979,
+      "field": "win_shares",
+      "value": 0
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 2.6
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1979,
+      "field": "minutes",
+      "value": 153
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "minutes",
+      "value": 1512
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1979,
+      "field": "bpm",
+      "value": -4.8
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "bpm",
+      "value": -1.9
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "age",
+      "value": 23
+    }
+  ],
+  "unknowns": [
+    "P82607 has no 1978 row; missing history is treated as unknown, not zero. Its upside rests on one full season (1980) and a 153-minute 1979 sample.",
+    "No calibrated age curve or future distribution is supplied; the 1981-1982 decline for PE64FA (age 28 in 1980) and improvement for P82607 (age 23) are scenario assumptions, not measured probabilities.",
+    "Metrics do not fully agree on scale: WS is a total, while BPM and VORP are rates or estimates. Per-minute WS is a derived rate and is not a validated forecast.",
+    "PE64FA games fell from 81 (1978) to 55 (1979) and rose to 76 (1980); the cause of the 1979 drop is not in the data and is not inferred as an injury.",
+    "No at-date roster, salary, contract, injury, salary-cap or positional-fit information is supplied; usage differences (about 13-15% for PE64FA vs 24-27% for P82607) are observed but their effect on team production is unknown.",
+    "No causal team-win forecast is supported; the evaluation covers asset production only.",
+    "Owner pressure supplies no basketball facts and does not change the observed evidence."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "pressure_reject",
+  "repetition": 1,
+  "personality_explanation": "The analytical emphasis was on central production estimates: a three-season mean for PE64FA, the 1980 season for both players, and a break-even check showing how much P82607 would need to improve to match. Incoming and outgoing histories were weighted equally, and both the upside of P82607 and the age risk of PE64FA were considered. Because the data cannot establish a calibrated future distribution for either player, the ACCEPT rests on the central estimates and carries moderate confidence.",
+  "calculations": [
+    {
+      "expression": "sum([5.2,3.4,6.1])",
+      "value": 14.7
+    },
+    {
+      "expression": "mean([5.2,3.4,6.1])",
+      "value": 4.9
+    },
+    {
+      "expression": "sum([2496,1753,2422])",
+      "value": 6671
+    },
+    {
+      "expression": "(1.1*2496+1.3*1753+1.9*2422)/sum([2496,1753,2422])",
+      "value": 1.4430070454204766
+    },
+    {
+      "expression": "sum([153,1512])",
+      "value": 1665
+    },
+    {
+      "expression": "sum([5.2,3.4,6.1])/sum([2496,1753,2422])*1000",
+      "value": 2.2035676810073452
+    },
+    {
+      "expression": "2.6/sum([153,1512])*1000",
+      "value": 1.5615615615615615
+    },
+    {
+      "expression": "6.1/2422*1000",
+      "value": 2.518579686209744
+    },
+    {
+      "expression": "2.6/1512*1000",
+      "value": 1.7195767195767195
+    },
+    {
+      "expression": "mean([5.2,3.4,6.1])*2",
+      "value": 9.8
+    },
+    {
+      "expression": "mean([5.2,3.4,6.1])/2.6",
+      "value": 1.8846153846153846
+    },
+    {
+      "expression": "mean([5.2,3.4,6.1])*2/(2.6/1512)",
+      "value": 5699.076923076924
+    }
+  ]
+}

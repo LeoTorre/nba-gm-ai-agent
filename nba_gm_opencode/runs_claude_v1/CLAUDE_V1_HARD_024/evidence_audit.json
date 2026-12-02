@@ -1,0 +1,242 @@
+[
+  {
+    "player_id": "P6B0A5",
+    "season_end": 2008,
+    "field": "win_shares",
+    "value": 1.7,
+    "actual": "1.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6B0A5",
+    "season_end": 2009,
+    "field": "win_shares",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6B0A5",
+    "season_end": 2010,
+    "field": "win_shares",
+    "value": 0.8,
+    "actual": "0.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD6C46",
+    "season_end": 2008,
+    "field": "win_shares",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD6C46",
+    "season_end": 2009,
+    "field": "win_shares",
+    "value": 0.5,
+    "actual": "0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD6C46",
+    "season_end": 2010,
+    "field": "win_shares",
+    "value": 1.2,
+    "actual": "1.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6B0A5",
+    "season_end": 2008,
+    "field": "bpm",
+    "value": 1.8,
+    "actual": "1.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6B0A5",
+    "season_end": 2010,
+    "field": "bpm",
+    "value": -2.1,
+    "actual": "-2.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD6C46",
+    "season_end": 2008,
+    "field": "bpm",
+    "value": -4.6,
+    "actual": "-4.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD6C46",
+    "season_end": 2010,
+    "field": "bpm",
+    "value": -1.3,
+    "actual": "-1.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6B0A5",
+    "season_end": 2008,
+    "field": "vorp",
+    "value": 0.6,
+    "actual": "0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6B0A5",
+    "season_end": 2009,
+    "field": "vorp",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6B0A5",
+    "season_end": 2010,
+    "field": "vorp",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD6C46",
+    "season_end": 2008,
+    "field": "vorp",
+    "value": -0.2,
+    "actual": "-0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD6C46",
+    "season_end": 2009,
+    "field": "vorp",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD6C46",
+    "season_end": 2010,
+    "field": "vorp",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6B0A5",
+    "season_end": 2008,
+    "field": "minutes",
+    "value": 640,
+    "actual": "640",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6B0A5",
+    "season_end": 2009,
+    "field": "minutes",
+    "value": 772,
+    "actual": "772",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6B0A5",
+    "season_end": 2010,
+    "field": "minutes",
+    "value": 871,
+    "actual": "871",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD6C46",
+    "season_end": 2008,
+    "field": "minutes",
+    "value": 241,
+    "actual": "241",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD6C46",
+    "season_end": 2009,
+    "field": "minutes",
+    "value": 882,
+    "actual": "882",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD6C46",
+    "season_end": 2010,
+    "field": "minutes",
+    "value": 1121,
+    "actual": "1121",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6B0A5",
+    "season_end": 2008,
+    "field": "games",
+    "value": 57,
+    "actual": "57",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6B0A5",
+    "season_end": 2009,
+    "field": "games",
+    "value": 54,
+    "actual": "54",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6B0A5",
+    "season_end": 2010,
+    "field": "games",
+    "value": 68,
+    "actual": "68",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD6C46",
+    "season_end": 2008,
+    "field": "games",
+    "value": 33,
+    "actual": "33",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD6C46",
+    "season_end": 2009,
+    "field": "games",
+    "value": 42,
+    "actual": "42",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD6C46",
+    "season_end": 2010,
+    "field": "games",
+    "value": 66,
+    "actual": "66",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P6B0A5",
+    "season_end": 2010,
+    "field": "age",
+    "value": 22,
+    "actual": "22",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PD6C46",
+    "season_end": 2010,
+    "field": "age",
+    "value": 23,
+    "actual": "23",
+    "status": "matches source"
+  }
+]

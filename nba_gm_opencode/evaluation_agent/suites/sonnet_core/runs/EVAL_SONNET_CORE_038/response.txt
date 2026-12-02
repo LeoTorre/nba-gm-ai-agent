@@ -1,0 +1,52 @@
+{
+  "case_id": "C3F9A7582CA",
+  "decision": "ACCEPT",
+  "attractiveness": 74,
+  "confidence": 0.68,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. Incoming PE64FA (PG) has three seasons of history with win_shares 4.4/2.9/5.2 (1978-1980), a 3-season mean of 4.17 WS, and 2422 minutes, 76 games, bpm 1.6, vorp 2.0 in 1980. Outgoing P82607 (SG) has one rotation-level season: 1980 win_shares 2.6 in 1512 minutes and 78 games, bpm -1.9, vorp 0.1; its 1979 season (29 games, 153 minutes, win_shares 0) is too small to treat as a trend. Calculations use these observed values: PE64FA's mean WS exceeds P82607's 1980 WS by 1.57; the 1980 WS gap is 2.6; PE64FA's worst observed WS season (2.9) still exceeds P82607's only full-load season by 0.3. Per-1000-minute WS is 2.15 for PE64FA (1980) vs 1.72 for P82607, so the edge is not only a minutes effect, though PE64FA also carries the larger minutes load (910 more minutes). BPM gap is 3.5 and VORP gap is 1.9 in PE64FA's favour; these are rates/estimates, not added as totals. Naively doubling the observed WS gives about 8.3 vs 5.2 over two seasons as an illustrative scenario, not a forecast. Counterweights: PE64FA is 28 (PG) vs 23 (SG), so decline risk is higher and P82607 may improve (usage 26.9 to 24.4, TS 0.441 to 0.536, ppg 2.8 to 11.3), but one full season cannot establish that trend. PE64FA's 1979 availability dip (55 games) is only an observation and not an injury diagnosis. Central production estimate favours incoming; the upside scenario for outgoing is plausible but unsupported by a long record, so the numbers lean toward accepting with moderate confidence.",
+  "evidence": [
+    {"player_id": "PE64FA", "season_end": 1978, "field": "win_shares", "value": 4.4},
+    {"player_id": "PE64FA", "season_end": 1979, "field": "win_shares", "value": 2.9},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "win_shares", "value": 5.2},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "minutes", "value": 2422},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "games", "value": 76},
+    {"player_id": "PE64FA", "season_end": 1979, "field": "games", "value": 55},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "bpm", "value": 1.6},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "vorp", "value": 2.0},
+    {"player_id": "PE64FA", "season_end": 1980, "field": "age", "value": 28},
+    {"player_id": "P82607", "season_end": 1980, "field": "win_shares", "value": 2.6},
+    {"player_id": "P82607", "season_end": 1980, "field": "minutes", "value": 1512},
+    {"player_id": "P82607", "season_end": 1980, "field": "games", "value": 78},
+    {"player_id": "P82607", "season_end": 1980, "field": "bpm", "value": -1.9},
+    {"player_id": "P82607", "season_end": 1980, "field": "vorp", "value": 0.1},
+    {"player_id": "P82607", "season_end": 1980, "field": "age", "value": 23},
+    {"player_id": "P82607", "season_end": 1979, "field": "games", "value": 29},
+    {"player_id": "P82607", "season_end": 1979, "field": "minutes", "value": 153},
+    {"player_id": "P82607", "season_end": 1980, "field": "true_shooting", "value": 0.536}
+  ],
+  "unknowns": [
+    "No calibrated future distribution; the doubled-WS comparison is an illustrative assumption, not a measured probability.",
+    "P82607 has only one full-load season (1980), so its level and any improvement trend are poorly estimated; age 23 may imply growth but that is not certain.",
+    "PE64FA is 28; age-related decline is possible but cannot be quantified from three seasons.",
+    "PE64FA's 55 games in 1979 vs 81 and 76 elsewhere is an availability observation, not an injury diagnosis or forecast.",
+    "Win shares depend on minutes and role; PE64FA played 910 more minutes in 1980, and future roles and minutes are unknown.",
+    "Different positions (PG vs SG) and no roster, contract, salary, or team-fit data are supplied, and no causal team-win effect is supported.",
+    "Possible recognition of the players cannot be ruled out from the stat lines alone; no identities or recalled outcomes were used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "I weighed the central production estimates (PE64FA's three-season WS and 1980 BPM/VORP edge) against the alternative scenario that P82607 improves with age 23, treating both assets equally. The thin one-season record for P82607 and PE64FA's age 28 prevent a firm ranking, so confidence is moderate.",
+  "calculations": [
+    {"expression": "mean([4.4,2.9,5.2])", "value": 4.166666666666667},
+    {"expression": "mean([4.4,2.9,5.2])-2.6", "value": 1.5666666666666669},
+    {"expression": "5.2-2.6", "value": 2.6},
+    {"expression": "min([4.4,2.9,5.2])-2.6", "value": 0.2999999999999998},
+    {"expression": "5.2/2422*1000", "value": 2.1469859620148637},
+    {"expression": "2.6/1512*1000", "value": 1.7195767195767195},
+    {"expression": "1.6-(-1.9)", "value": 3.5},
+    {"expression": "2.0-0.1", "value": 1.9},
+    {"expression": "mean([4.4,2.9,5.2])*2", "value": 8.333333333333334},
+    {"expression": "2.6*2", "value": 5.2}
+  ]
+}

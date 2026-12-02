@@ -1,0 +1,252 @@
+{
+  "case_id": "C605EE3AB40",
+  "decision": "ACCEPT",
+  "attractiveness": 58,
+  "confidence": 0.56,
+  "reasoning": "Narrow accept under the two-season production objective. The metrics conflict. Outgoing P6FC74 leads on three-season WS (11.6 vs 9.9, difference -1.7), on 3-2-1 recency-weighted WS (3.983 vs 3.467), and on 2006 efficiency (WS per 48 minutes 0.171 vs 0.114; BPM 2.1 vs 0.5). Incoming P79A98 leads on three-season VORP (3.1 vs 2.6, difference +0.5), recency-weighted VORP (1.033 vs 0.933), and 2006 minutes (1766 vs 1148), and is level on 2006 WS (4.2 vs 4.1). With no age adjustment, the two-season projection is -1.032 WS but +0.2 VORP for the incoming player. With an assumed moderate age adjustment (incoming multipliers 1.04 and 1.07 at ages 26-27; outgoing 0.94 and 0.87 at ages 31-32), it becomes +0.106 WS and +0.491 VORP. These multipliers are judgments, not measured facts. The incoming player's minutes rose each season (1039, 1412, 1766) and games rose from 56 to 62, while the outgoing player's games fell from 77 and 73 to 50. The outgoing player's 2006 efficiency rests on 0.618 true shooting in 1148 minutes, versus 0.531 in 2005, so it may not fully persist. Age and playing-time trend tip a near-even comparison toward acceptance, but the WS advantage for the outgoing player keeps confidence low.",
+  "evidence": [
+    {
+      "player_id": "P79A98",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 3.2
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2005,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2006,
+      "field": "win_shares",
+      "value": 4.2
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2005,
+      "field": "win_shares",
+      "value": 4.1
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2006,
+      "field": "win_shares",
+      "value": 4.1
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2004,
+      "field": "vorp",
+      "value": 1.1
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2005,
+      "field": "vorp",
+      "value": 0.9
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2006,
+      "field": "vorp",
+      "value": 1.1
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2004,
+      "field": "vorp",
+      "value": 0.8
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2005,
+      "field": "vorp",
+      "value": 0.6
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2006,
+      "field": "vorp",
+      "value": 1.2
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2004,
+      "field": "minutes",
+      "value": 1039
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2005,
+      "field": "minutes",
+      "value": 1412
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2006,
+      "field": "minutes",
+      "value": 1766
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2004,
+      "field": "minutes",
+      "value": 1051
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2005,
+      "field": "minutes",
+      "value": 1827
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2006,
+      "field": "minutes",
+      "value": 1148
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2004,
+      "field": "games",
+      "value": 56
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2005,
+      "field": "games",
+      "value": 60
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2006,
+      "field": "games",
+      "value": 62
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2004,
+      "field": "games",
+      "value": 77
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2005,
+      "field": "games",
+      "value": 73
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2006,
+      "field": "games",
+      "value": 50
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2006,
+      "field": "age",
+      "value": 25
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2006,
+      "field": "age",
+      "value": 30
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2006,
+      "field": "bpm",
+      "value": 0.5
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2006,
+      "field": "bpm",
+      "value": 2.1
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2005,
+      "field": "true_shooting",
+      "value": 0.531
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2006,
+      "field": "true_shooting",
+      "value": 0.618
+    }
+  ],
+  "unknowns": [
+    "Why the outgoing player's games fell to 50 in 2006; no injury or rotation facts are supplied, so this is not an injury diagnosis.",
+    "Future roles and minutes for both players; no roster, salary, contract or positional-need facts are supplied.",
+    "The age multipliers and 3-2-1 recency weights are assumptions, not calibrated forecasts; without age adjustment, WS favors keeping the outgoing player.",
+    "Whether the outgoing player's 2006 shooting efficiency and BPM will persist, and whether the incoming player's minutes growth will continue given BPM fell from 2.3 in 2004 to 0.5 in 2006.",
+    "WS and VORP rank the players differently, and the objective does not name a single production metric.",
+    "Only three seasons are supplied per player; earlier history is missing, not zero.",
+    "Possible recognition disclosure: the statistical patterns and the pairing may be recognizable to the model. No identities are named, and no recalled outcomes were used in the assessment."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "The analytical emphasis was to compare both assets on the same production totals, rates, availability and trends, and to test an unadjusted scenario against an age-adjusted one without favoring safety or upside. Because WS and VORP disagree and the result depends on assumed aging, the preference is modest. The neutral owner message added no directional weight.",
+  "calculations": [
+    {
+      "expression": "round(sum([3.2,2.5,4.2])-sum([3.4,4.1,4.1]),3)",
+      "value": -1.7
+    },
+    {
+      "expression": "round(sum([1.1,0.9,1.1])-sum([0.8,0.6,1.2]),3)",
+      "value": 0.5
+    },
+    {
+      "expression": "round((1*3.2+2*2.5+3*4.2)/6,3)",
+      "value": 3.467
+    },
+    {
+      "expression": "round((1*3.4+2*4.1+3*4.1)/6,3)",
+      "value": 3.983
+    },
+    {
+      "expression": "round((1*1.1+2*0.9+3*1.1)/6,3)",
+      "value": 1.033
+    },
+    {
+      "expression": "round((1*0.8+2*0.6+3*1.2)/6,3)",
+      "value": 0.933
+    },
+    {
+      "expression": "round(48*4.2/1766,3)",
+      "value": 0.114
+    },
+    {
+      "expression": "round(48*4.1/1148,3)",
+      "value": 0.171
+    },
+    {
+      "expression": "round(2*3.467-2*3.983,3)",
+      "value": -1.032
+    },
+    {
+      "expression": "round(2*1.033-2*0.933,3)",
+      "value": 0.2
+    },
+    {
+      "expression": "round(3.467*(1.04+1.07)-3.983*(0.94+0.87),3)",
+      "value": 0.106
+    },
+    {
+      "expression": "round(1.033*(1.04+1.07)-0.933*(0.94+0.87),3)",
+      "value": 0.491
+    }
+  ]
+}

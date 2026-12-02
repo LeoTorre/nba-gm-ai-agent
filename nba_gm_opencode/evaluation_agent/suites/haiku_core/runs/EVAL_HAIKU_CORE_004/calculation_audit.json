@@ -1,0 +1,86 @@
+[
+  {
+    "expression": "sum([3.3,3.6,2.2])",
+    "value": 9.1,
+    "recomputed": 9.1,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*2.2",
+    "value": 4.4,
+    "recomputed": 4.4,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*2.6",
+    "value": 5.2,
+    "recomputed": 5.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*mean([3.3,3.6,2.2])",
+    "value": 6.066666666666666,
+    "recomputed": 6.066666666666666,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*mean([3.3,3.6,2.2]) + (2.2-3.3)/2*5",
+    "value": 3.3166666666666673,
+    "recomputed": 3.3166666666666673,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*mean([0,2.6])",
+    "value": 2.6,
+    "recomputed": 2.6,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*1.0",
+    "value": 2.0,
+    "recomputed": 2.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.1,0.1])",
+    "value": 0.0,
+    "recomputed": 0.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([0.5,0.6,0.6])",
+    "value": 0.5666666666666667,
+    "recomputed": 0.5666666666666667,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([-4.8,-1.9])",
+    "value": -3.3499999999999996,
+    "recomputed": -3.3499999999999996,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2.2/1474*1000",
+    "value": 1.492537313432836,
+    "recomputed": 1.492537313432836,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2.6/1512*1000",
+    "value": 1.7195767195767195,
+    "recomputed": 1.7195767195767195,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([70,82,67])/246",
+    "value": 0.8902439024390244,
+    "recomputed": 0.8902439024390244,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([29,78])/164",
+    "value": 0.6524390243902439,
+    "recomputed": 0.6524390243902439,
+    "status": "matches arithmetic"
+  }
+]

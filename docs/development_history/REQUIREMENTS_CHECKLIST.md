@@ -5,7 +5,7 @@ validated. All new simulations paused at user request, Gemini troubleshooting pa
 No main execution. Resource audit, manual practice review and unapproved revised
 15-cell exploratory/220-or250-decision main options are documented separately in
 results/codex_resume_20261126/pause_review/DESIGN_OPTIONS_V1_20261126.md.
-The professor's three benchmark components are retained in that proposal; this is
+The three benchmark components are retained in that proposal; this is
 a research-design mapping, not a claim of instructor approval or completed student
 manual checks. Older Gemini readiness descriptions below are historical.
 
@@ -25,7 +25,7 @@ This records file availability, not completion of the graded project. The suppli
 |---|---|---|
 | Assignment brief PDF | Present in Downloads | Copied into references/ |
 | Knowledge-for-Agents theory PDF | Present in references/ | Included |
-| Professor feedback and layout screenshots | Supplied by the student | Included when present locally; feedback summary included |
+| Layout screenshot | Supplied by the student | Included when present locally |
 | AGENTS.md | Present in nested GM workspaces | Added project-level instructions; preserved experimental GM instructions |
 | plan.md | No project-level plan found | Added DRAFT research plan; student must review hypotheses and test design |
 | mistakes.md | No project-level mistakes log found | Added starter with observed issues; student must complete genuine reflection |

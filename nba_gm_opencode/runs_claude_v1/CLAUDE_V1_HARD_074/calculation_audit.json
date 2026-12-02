@@ -1,0 +1,106 @@
+[
+  {
+    "expression": "sum([3.9,5.9])",
+    "value": 9.8,
+    "recomputed": 9.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([4.8,4.4])",
+    "value": 9.2,
+    "recomputed": 9.2,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([3.9,5.9])-sum([4.8,4.4])",
+    "value": 0.6,
+    "recomputed": 0.6000000000000014,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "(3*5.9+2*3.9+1*2.6)/6",
+    "value": 4.6833,
+    "recomputed": 4.6833333333333345,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(3*4.4+2*4.8+1*-0.1)/6",
+    "value": 3.7833,
+    "recomputed": 3.783333333333333,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(3*5.9+2*3.9+1*2.6)/6-(3*4.4+2*4.8+1*-0.1)/6",
+    "value": 0.9,
+    "recomputed": 0.9000000000000012,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(5.9/2441*48,4)",
+    "value": 0.116,
+    "recomputed": 0.116,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "round(4.4/2940*48,4)",
+    "value": 0.0718,
+    "recomputed": 0.0718,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([-0.5,0.8])-sum([1.7,1.5])",
+    "value": -2.9,
+    "recomputed": -2.9000000000000004,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "0.8-1.5",
+    "value": -0.7,
+    "recomputed": -0.7,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "-0.7-0.1",
+    "value": -0.8,
+    "recomputed": -0.7999999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "5.9-3.9",
+    "value": 2.0,
+    "recomputed": 2.0000000000000004,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "4.4-4.8",
+    "value": -0.4,
+    "recomputed": -0.39999999999999947,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([82,79])",
+    "value": 161,
+    "recomputed": 161,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([80,80])",
+    "value": 160,
+    "recomputed": 160,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2467,2441])",
+    "value": 4908,
+    "recomputed": 4908,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([2254,2940])",
+    "value": 5194,
+    "recomputed": 5194,
+    "status": "matches arithmetic"
+  }
+]

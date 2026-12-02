@@ -1,0 +1,226 @@
+{
+  "case_id": "C7037BF8DCE",
+  "decision": "ACCEPT",
+  "attractiveness": 62,
+  "confidence": 0.5,
+  "reasoning": "Central estimate favours Team A. Using the latest observed season (2000) win_shares as a total, incoming players sum to 18.3 (P2CA81 7.8, P82072 8.9, PE8B86 1.1, P78672 0.5) versus 14.9 outgoing (P8D0C7 6.4, P2A2D6 6.9, P0C7C5 1.1, P72AF8 -0.1, PF503F 0.6), a +3.4 WS gap. VORP (a season total) agrees: 5.3 incoming vs 2.7 outgoing, +2.6. The two best incoming players have higher 2000 bpm than the two best outgoing (P2CA81 3.5 and P82072 0.8, vs P8D0C7 0.5 and P2A2D6 0.3). The surplus is concentrated in P2CA81 (age 28, WS rising 1.1 -> 5.0 -> 7.8 over 1998-2000, but only 19/50/60 games) and P82072 (age 33, 82 games and 3133 minutes in 2000, 9.3 WS in 1998; no 1999 row). Scenario checks (assumed haircuts, not measured probabilities): if P82072 delivers only 75% of 2000 WS and P78672 delivers 0, the gap shrinks to about +0.7; if outgoing P2A2D6 and P0C7C5 decline by 15% and 50% and P82072 holds, the gap widens to about +4.9; a harsher joint haircut (P2CA81 90%, P82072 60%, P78672 0, outgoing P2A2D6 90%, P0C7C5 50%) gives about -0.3. So the sign of the gap is positive in most scenarios but fragile to aging of P82072 and P78672 (age 39, WS 6.0 -> 2.4 -> 0.5, bpm -3.1 in 2000). The outgoing side is also aging or thin (P0C7C5 age 37, 777 minutes in 2000, bpm -4.0), while P8D0C7 (27) and P2A2D6 (30) are steadier. Incoming minutes are also higher in total. Minutes in 2000: incoming 2253+3133+570+564 vs outgoing 2828+2302+777+23+386, a net +204 minutes, so the incoming side is not simply buying production via volume. The data cannot resolve roster fit, replacement of vacated minutes, or the fifth-for-fourth roster-slot effect. Net: modest, not decisive, ACCEPT on the production objective.",
+  "evidence": [
+    {
+      "player_id": "P2CA81",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 7.8
+    },
+    {
+      "player_id": "P2CA81",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 3.1
+    },
+    {
+      "player_id": "P2CA81",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": 3.5
+    },
+    {
+      "player_id": "P2CA81",
+      "season_end": 2000,
+      "field": "games",
+      "value": 60
+    },
+    {
+      "player_id": "P2CA81",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 5
+    },
+    {
+      "player_id": "P2CA81",
+      "season_end": 1998,
+      "field": "games",
+      "value": 19
+    },
+    {
+      "player_id": "P82072",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 8.9
+    },
+    {
+      "player_id": "P82072",
+      "season_end": 2000,
+      "field": "age",
+      "value": 33
+    },
+    {
+      "player_id": "P82072",
+      "season_end": 2000,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P82072",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 2.2
+    },
+    {
+      "player_id": "P82072",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 9.3
+    },
+    {
+      "player_id": "PE8B86",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 1.1
+    },
+    {
+      "player_id": "PE8B86",
+      "season_end": 2000,
+      "field": "age",
+      "value": 20
+    },
+    {
+      "player_id": "P78672",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0.5
+    },
+    {
+      "player_id": "P78672",
+      "season_end": 2000,
+      "field": "age",
+      "value": 39
+    },
+    {
+      "player_id": "P78672",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -3.1
+    },
+    {
+      "player_id": "P8D0C7",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 6.4
+    },
+    {
+      "player_id": "P8D0C7",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 1.8
+    },
+    {
+      "player_id": "P8D0C7",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 2828
+    },
+    {
+      "player_id": "P2A2D6",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 6.9
+    },
+    {
+      "player_id": "P2A2D6",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 1.4
+    },
+    {
+      "player_id": "P2A2D6",
+      "season_end": 2000,
+      "field": "age",
+      "value": 30
+    },
+    {
+      "player_id": "P0C7C5",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 1.1
+    },
+    {
+      "player_id": "P0C7C5",
+      "season_end": 2000,
+      "field": "age",
+      "value": 37
+    },
+    {
+      "player_id": "P0C7C5",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -4
+    },
+    {
+      "player_id": "P72AF8",
+      "season_end": 2000,
+      "field": "games",
+      "value": 4
+    },
+    {
+      "player_id": "PF503F",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0.6
+    }
+  ],
+  "unknowns": [
+    "No at-date roster, contract, salary, injury or cap information; roster-slot and replacement-minute effects of a 4-for-5 deal are unknown.",
+    "P82072 has no 1999 row (missing, not zero), so his availability trend is incompletely observed; P72AF8 and PF503F have only one season of history.",
+    "Aging curves for P82072 (33) and P78672 (39) are uncertain; the haircut scenarios are assumptions, not measured probabilities.",
+    "P2CA81's career games are low in 1998 and 1999 (19, 50) and 60 in 2000, so availability risk is real but not diagnosable from the data.",
+    "Single-season WS, BPM and VORP are noisy and partly overlapping metrics; no causal team-win forecast is supported.",
+    "The two-season horizon requires projecting two future seasons, but only past seasons up to 2000 are observed.",
+    "Players are anonymous; any perceived recognition was not used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical style: I compared incoming and outgoing totals in WS and VORP side by side, then tested the central +3.4 WS gap against assumed aging haircuts. The gap stays positive in most scenarios but nearly vanishes or turns slightly negative under a harsh joint haircut, so I accepted with moderate attractiveness and confidence. I did not tilt toward safety or upside. The data cannot separate aging risk on the incoming veterans from decline risk on the outgoing side.",
+  "calculations": [
+    {
+      "expression": "sum([7.8,8.9,1.1,0.5])",
+      "value": 18.3
+    },
+    {
+      "expression": "sum([6.4,6.9,1.1,-0.1,0.6])",
+      "value": 14.9
+    },
+    {
+      "expression": "sum([7.8,8.9,1.1,0.5])-sum([6.4,6.9,1.1,-0.1,0.6])",
+      "value": 3.4
+    },
+    {
+      "expression": "sum([3.1,2.2,0.2,-0.2])",
+      "value": 5.3
+    },
+    {
+      "expression": "sum([1.8,1.4,-0.4,0,-0.1])",
+      "value": 2.7
+    },
+    {
+      "expression": "sum([3.1,2.2,0.2,-0.2])-sum([1.8,1.4,-0.4,0,-0.1])",
+      "value": 2.6
+    },
+    {
+      "expression": "sum([7.8,8.9*0.75,1.1,0])-sum([6.4,6.9,1.1,-0.1,0.6])",
+      "value": 0.675
+    },
+    {
+      "expression": "sum([7.8,8.9,1.1,0.5])-sum([6.4,6.9*0.85,0.5,0,0.6])",
+      "value": 4.935
+    },
+    {
+      "expression": "sum([7.8*0.9,8.9*0.6,1.1,0])-sum([6.4,6.9*0.9,1.1*0.5,0,0.6])",
+      "value": -0.3
+    },
+    {
+      "expression": "2253+3133+570+564-2828-2302-777-23-386",
+      "value": 204
+    }
+  ]
+}

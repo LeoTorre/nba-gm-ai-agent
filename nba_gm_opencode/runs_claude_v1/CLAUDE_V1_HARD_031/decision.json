@@ -1,0 +1,291 @@
+{
+  "case_id": "C3E6C391643",
+  "decision": "REJECT",
+  "attractiveness": 45,
+  "confidence": 0.53,
+  "reasoning": "Objective: maximise combined regular-season production over the next two seasons; the trade swaps outgoing P6FC74 (PF, age 30 in 2006) for incoming P79A98 (SG, age 25 in 2006). Win shares, the total-production metric, favour the outgoing player: 3-season WS sum 11.6 (3.4+4.1+4.1) vs 9.4 (3.0+2.4+4.0), and a 3/2/1 recency-weighted WS of 3.98 vs 3.30, a gap of -0.68 for Team A. In the latest season the two are almost level (4.1 vs 4.0 WS), but the outgoing player got there in 1148 minutes (0.171 WS/48) against 1766 (0.109 WS/48), and over three seasons the WS/48 figures are 0.138 vs 0.107. The outgoing player's 2006 BPM was 2.1 against 0.4. Other measures point the other way: summed VORP slightly favours the incoming player (2.9 vs 2.6) and so does mean BPM (1.07 vs 0.83). The incoming player's minutes (1039->1412->1766) and games (56->60->62) have risen each season, while the outgoing player dropped to 50 games in 2006. The incoming player is five years younger, so an age-related decline for the outgoing player is plausible. However, weighted WS only breaks even if the outgoing player declines by about 17% relative to the incoming player, and nothing in the data measures that. On the central WS-based estimate the outgoing player is modestly ahead. Because the metrics disagree, the margin is narrow, and the age and minutes trends work against that lead, this is a low-confidence rejection rather than a clear one.",
+  "evidence": [
+    {
+      "player_id": "P6FC74",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2005,
+      "field": "win_shares",
+      "value": 4.1
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2006,
+      "field": "win_shares",
+      "value": 4.1
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2004,
+      "field": "win_shares",
+      "value": 3.0
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2005,
+      "field": "win_shares",
+      "value": 2.4
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2006,
+      "field": "win_shares",
+      "value": 4.0
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2004,
+      "field": "minutes",
+      "value": 1051
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2005,
+      "field": "minutes",
+      "value": 1827
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2006,
+      "field": "minutes",
+      "value": 1148
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2004,
+      "field": "minutes",
+      "value": 1039
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2005,
+      "field": "minutes",
+      "value": 1412
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2006,
+      "field": "minutes",
+      "value": 1766
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2004,
+      "field": "games",
+      "value": 77
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2005,
+      "field": "games",
+      "value": 73
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2006,
+      "field": "games",
+      "value": 50
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2004,
+      "field": "games",
+      "value": 56
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2005,
+      "field": "games",
+      "value": 60
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2006,
+      "field": "games",
+      "value": 62
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2004,
+      "field": "vorp",
+      "value": 0.8
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2005,
+      "field": "vorp",
+      "value": 0.6
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2006,
+      "field": "vorp",
+      "value": 1.2
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2004,
+      "field": "vorp",
+      "value": 1.0
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2005,
+      "field": "vorp",
+      "value": 0.9
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2006,
+      "field": "vorp",
+      "value": 1.0
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2004,
+      "field": "bpm",
+      "value": 1.1
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2005,
+      "field": "bpm",
+      "value": -0.7
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2006,
+      "field": "bpm",
+      "value": 2.1
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2004,
+      "field": "bpm",
+      "value": 2.2
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2005,
+      "field": "bpm",
+      "value": 0.6
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2006,
+      "field": "bpm",
+      "value": 0.4
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2006,
+      "field": "age",
+      "value": 30
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2006,
+      "field": "age",
+      "value": 25
+    },
+    {
+      "player_id": "P6FC74",
+      "season_end": 2006,
+      "field": "true_shooting",
+      "value": 0.618
+    },
+    {
+      "player_id": "P79A98",
+      "season_end": 2006,
+      "field": "true_shooting",
+      "value": 0.526
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection or aging curve is supplied; the outgoing player's likely decline at ages 31-32 and the incoming player's development at 26-27 are assumptions, not measurements.",
+    "Minutes allocation for either player over the next two seasons is unknown. Total WS depends heavily on minutes, and the two players' minutes trends point in opposite directions.",
+    "The reason for the outgoing player's drop to 50 games in 2006 is unknown; no injury information exists, and this should not be read as a diagnosis.",
+    "The metrics disagree: WS totals and WS/48 favour the outgoing player, while summed VORP and mean BPM slightly favour the incoming player. The data cannot cleanly rank the two.",
+    "No roster, salary, contract or positional-need information is available (PF out, SG in), so team-fit effects cannot be assessed.",
+    "The players were not recognised; no recalled identities or outcomes were used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I gave equal weight to both players' production, availability and trends. The central WS estimates (sum, recency-weighted and per-48) favour the outgoing player. I set these against alternative scenarios: an age-related decline for the outgoing player, which would need to be about 17% to erase the weighted-WS gap, and continued minutes growth for the incoming player. I did not lean toward either safety or upside. Because VORP and BPM conflict with WS and the margin is small, attractiveness stays near neutral and confidence is low.",
+  "calculations": [
+    {
+      "expression": "sum([3.4,4.1,4.1])",
+      "value": 11.6
+    },
+    {
+      "expression": "sum([3.0,2.4,4.0])",
+      "value": 9.4
+    },
+    {
+      "expression": "(3*4.1+2*4.1+1*3.4)/6",
+      "value": 3.983333333333333
+    },
+    {
+      "expression": "(3*4.0+2*2.4+1*3.0)/6",
+      "value": 3.3000000000000003
+    },
+    {
+      "expression": "(3*4.0+2*2.4+1*3.0)/6-(3*4.1+2*4.1+1*3.4)/6",
+      "value": -0.6833333333333327
+    },
+    {
+      "expression": "1-((3*4.0+2*2.4+1*3.0)/6)/((3*4.1+2*4.1+1*3.4)/6)",
+      "value": 0.17154811715481155
+    },
+    {
+      "expression": "sum([3.4,4.1,4.1])*48/sum([1051,1827,1148])",
+      "value": 0.138301043219076
+    },
+    {
+      "expression": "sum([3.0,2.4,4.0])*48/sum([1039,1412,1766])",
+      "value": 0.10699549442731801
+    },
+    {
+      "expression": "4.1*48/1148",
+      "value": 0.1714285714285714
+    },
+    {
+      "expression": "4.0*48/1766",
+      "value": 0.1087202718006795
+    },
+    {
+      "expression": "sum([0.8,0.6,1.2])",
+      "value": 2.6
+    },
+    {
+      "expression": "sum([1.0,0.9,1.0])",
+      "value": 2.9
+    },
+    {
+      "expression": "mean([1.1,-0.7,2.1])",
+      "value": 0.8333333333333334
+    },
+    {
+      "expression": "mean([2.2,0.6,0.4])",
+      "value": 1.0666666666666667
+    },
+    {
+      "expression": "mean([77,73,50])",
+      "value": 66.66666666666667
+    },
+    {
+      "expression": "mean([56,60,62])",
+      "value": 59.333333333333336
+    }
+  ]
+}

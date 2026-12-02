@@ -1,0 +1,316 @@
+{
+  "case_id": "C88FE07F674",
+  "decision": "ACCEPT",
+  "attractiveness": 62,
+  "confidence": 0.6,
+  "reasoning": "The objective is combined regular-season production over the next two seasons, so total win shares (WS) and VORP are the main measures. Using 1981 WS, the incoming pair (2.7 + 1.5) exceeds P98616 (2.3) by 1.9. Over 1979-1981 the pair leads by 1.4 total WS. With an assumed 1:2:3 recency weighting of the WS values, the two-season projection is about 10.57 incoming versus 8.27 outgoing, a gain of 2.3 WS. VORP is close to even: +0.2 in 1981, -0.1 over three seasons, and +0.17 in the recency-weighted two-season projection. Trends also matter: P98616's WS fell 6.9 to 5.5 to 2.3 and BPM fell 0.3 to -0.8 to -2.4 while minutes stayed near 2000. P2D300 also declined in 1981 but kept the best 1981 BPM (-0.2) and VORP (0.9) of the three and played 82 games in each of the last two seasons. The case against is material: P98616 has the best three-season WS per 48 minutes (0.115 versus 0.090 and 0.066), and PD9E5A has negative VORP every season, so much of the pair's WS lead comes from extra minutes (1405 more in 1981) that use a second playing slot. If P98616 returned to its three-season mean WS while the incoming pair repeated 1981, the trade would lose 1.4 WS over two seasons; if PD9E5A contributed nothing and the other two matched their three-season means, it would lose about 2.73 WS. The central estimate modestly favors acceptance, but the ranking is not decisive.",
+  "evidence": [
+    {
+      "player_id": "P2D300",
+      "season_end": 1979,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 4.4
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1981,
+      "field": "win_shares",
+      "value": 2.7
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1979,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 2.8
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1981,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1979,
+      "field": "win_shares",
+      "value": 6.9
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 5.5
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1981,
+      "field": "win_shares",
+      "value": 2.3
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1979,
+      "field": "vorp",
+      "value": 1.1
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1980,
+      "field": "vorp",
+      "value": 1.5
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1981,
+      "field": "vorp",
+      "value": 0.9
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1979,
+      "field": "vorp",
+      "value": -0.3
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1980,
+      "field": "vorp",
+      "value": -0.7
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1981,
+      "field": "vorp",
+      "value": -0.9
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1979,
+      "field": "vorp",
+      "value": 1.3
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1980,
+      "field": "vorp",
+      "value": 0.6
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1981,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1981,
+      "field": "bpm",
+      "value": -0.2
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1981,
+      "field": "bpm",
+      "value": -4.5
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1979,
+      "field": "bpm",
+      "value": 0.3
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1980,
+      "field": "bpm",
+      "value": -0.8
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1981,
+      "field": "bpm",
+      "value": -2.4
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1979,
+      "field": "minutes",
+      "value": 1324
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1980,
+      "field": "minutes",
+      "value": 2304
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1981,
+      "field": "minutes",
+      "value": 2001
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1979,
+      "field": "minutes",
+      "value": 795
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1980,
+      "field": "minutes",
+      "value": 1781
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1981,
+      "field": "minutes",
+      "value": 1420
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1979,
+      "field": "minutes",
+      "value": 2179
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1980,
+      "field": "minutes",
+      "value": 1917
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1981,
+      "field": "minutes",
+      "value": 2016
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1980,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1981,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1981,
+      "field": "games",
+      "value": 71
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1981,
+      "field": "games",
+      "value": 78
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1981,
+      "field": "age",
+      "value": 29
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1981,
+      "field": "age",
+      "value": 24
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1981,
+      "field": "age",
+      "value": 28
+    }
+  ],
+  "unknowns": [
+    "Whether P98616's 1981 decline is persistent or will partly reverse; the cause is not supplied.",
+    "Future minutes and roles for all three players, including whether Team A can give both incoming players their recent workloads.",
+    "Value of the additional roster slot and minutes used in a two-for-one trade; no at-date roster is supplied.",
+    "Whether PD9E5A, age 24, will improve; the record shows a 1980 rise followed by a 1981 decline.",
+    "WS and VORP disagree on the size, and over three seasons on the direction, of the advantage.",
+    "The 1:2:3 recency weights and the scenarios are assumptions, not calibrated forecasts or probabilities.",
+    "Contracts, salaries, injuries and causal effects on team wins are not supplied.",
+    "Only three seasons per player are supplied; earlier history is missing, not zero.",
+    "The anonymized statistics could in principle be recognizable; no identity or recalled outcome was used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "The analytical emphasis gave equal scrutiny to incoming and outgoing production, availability and trends. It weighed the central WS advantage against near-even VORP and unfavorable rebound scenarios, producing a moderate acceptance without a preference for safety or upside. The neutral owner message added no directional weight.",
+  "calculations": [
+    {
+      "expression": "sum([2.7,1.5]) - 2.3",
+      "value": 1.9000000000000004
+    },
+    {
+      "expression": "sum([3.5,4.4,2.7,1.2,2.8,1.5]) - sum([6.9,5.5,2.3])",
+      "value": 1.4000000000000021
+    },
+    {
+      "expression": "2*((1*(3.5+1.2)+2*(4.4+2.8)+3*(2.7+1.5))/6)",
+      "value": 10.566666666666668
+    },
+    {
+      "expression": "2*((1*6.9+2*5.5+3*2.3)/6)",
+      "value": 8.266666666666666
+    },
+    {
+      "expression": "2*((1*(3.5+1.2)+2*(4.4+2.8)+3*(2.7+1.5))/6) - 2*((1*6.9+2*5.5+3*2.3)/6)",
+      "value": 2.3000000000000025
+    },
+    {
+      "expression": "(0.9+-0.9) - (-0.2)",
+      "value": 0.2
+    },
+    {
+      "expression": "sum([1.1,1.5,0.9,-0.3,-0.7,-0.9]) - sum([1.3,0.6,-0.2])",
+      "value": -0.09999999999999987
+    },
+    {
+      "expression": "2*((1*(1.1-0.3)+2*(1.5-0.7)+3*(0.9-0.9))/6) - 2*((1*1.3+2*0.6+3*(-0.2))/6)",
+      "value": 0.16666666666666685
+    },
+    {
+      "expression": "2*(2.7+1.5) - 2*mean([6.9,5.5,2.3])",
+      "value": -1.4000000000000004
+    },
+    {
+      "expression": "2*mean([3.5,4.4,2.7]) - 2*mean([6.9,5.5,2.3])",
+      "value": -2.7333333333333334
+    },
+    {
+      "expression": "48*sum([3.5,4.4,2.7])/sum([1324,2304,2001])",
+      "value": 0.09038905667081187
+    },
+    {
+      "expression": "48*sum([1.2,2.8,1.5])/sum([795,1781,1420])",
+      "value": 0.06606606606606606
+    },
+    {
+      "expression": "48*sum([6.9,5.5,2.3])/sum([2179,1917,2016])",
+      "value": 0.11544502617801046
+    },
+    {
+      "expression": "2001+1420-2016",
+      "value": 1405
+    }
+  ]
+}

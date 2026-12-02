@@ -1,0 +1,45 @@
+{
+  "primary_valid": 181,
+  "agreements_with_rule": 152,
+  "agreement_hindsight_matches": 105,
+  "disagreements_all": {
+    "n": 29,
+    "agent_right": 18,
+    "rule_right": 11,
+    "agent_sides_with_mean3": 23,
+    "agent_accepts_where_rule_rejects": 15,
+    "agent_rejects_where_rule_accepts": 14,
+    "median_abs_latest_ws_gap": 0.5,
+    "median_attractiveness": 53
+  },
+  "disagreements_real": {
+    "n": 13,
+    "agent_right": 7,
+    "rule_right": 6,
+    "agent_sides_with_mean3": 10,
+    "agent_accepts_where_rule_rejects": 6,
+    "agent_rejects_where_rule_accepts": 7,
+    "median_abs_latest_ws_gap": 0.5,
+    "median_attractiveness": 45
+  },
+  "disagreements_altered": {
+    "n": 16,
+    "agent_right": 11,
+    "rule_right": 5,
+    "agent_sides_with_mean3": 13,
+    "agent_accepts_where_rule_rejects": 9,
+    "agent_rejects_where_rule_accepts": 7,
+    "median_abs_latest_ws_gap": 0.5,
+    "median_attractiveness": 53.5
+  },
+  "reasoning_mentions_in_disagreements": {
+    "age": 26,
+    "availability (games/minutes)": 27,
+    "trend / decline / growth": 27,
+    "scenarios / uncertainty": 20,
+    "role / usage": 6,
+    "small sample": 4
+  },
+  "note": "Descriptive only; small n. ws_gap is incoming minus outgoing latest-season WS (the rule decides on its sign).",
+  "generated_by": "nba_gm_opencode/src/analyze_disagreements.py"
+}

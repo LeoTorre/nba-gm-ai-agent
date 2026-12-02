@@ -1,0 +1,86 @@
+[
+  {
+    "original": "CLAUDE_V1_HARD_029",
+    "retry": "CLAUDE_V1_HARD_029_RETRY1",
+    "logged_utc": "2026-12-01T23:56:43.269967+00:00",
+    "synthetic_messages": [
+      "API Error: The response stopped arriving. The response above may be incomplete."
+    ],
+    "original_flags": [
+      {
+        "flag": "not exactly one model id in transcript",
+        "models": [
+          "<synthetic>",
+          "claude-opus-5-5"
+        ]
+      },
+      {
+        "flag": "setting differs from pre-registered value",
+        "setting": "model_id",
+        "expected": "claude-opus-5-5",
+        "observed": [
+          "<synthetic>",
+          "claude-opus-5-5"
+        ]
+      }
+    ],
+    "note": "retry folder already built by an earlier attempt of this command that stopped before logging",
+    "rule": "transport interruption = technical failure; retry outcome is used whatever it is (user-approved 2 Dec 2026)"
+  },
+  {
+    "original": "CLAUDE_V1_HARD_041",
+    "retry": "CLAUDE_V1_HARD_041_RETRY1",
+    "logged_utc": "2026-12-01T23:56:43.354326+00:00",
+    "synthetic_messages": [
+      "API Error: The response stopped arriving. The response above may be incomplete."
+    ],
+    "original_flags": [
+      {
+        "flag": "not exactly one model id in transcript",
+        "models": [
+          "<synthetic>",
+          "claude-opus-5-5"
+        ]
+      },
+      {
+        "flag": "setting differs from pre-registered value",
+        "setting": "model_id",
+        "expected": "claude-opus-5-5",
+        "observed": [
+          "<synthetic>",
+          "claude-opus-5-5"
+        ]
+      }
+    ],
+    "note": "",
+    "rule": "transport interruption = technical failure; retry outcome is used whatever it is (user-approved 2 Dec 2026)"
+  },
+  {
+    "original": "CLAUDE_V1_HARD_051",
+    "retry": "CLAUDE_V1_HARD_051_RETRY1",
+    "logged_utc": "2026-12-01T23:56:43.422167+00:00",
+    "synthetic_messages": [
+      "API Error: Connection lost mid-response. The response above may be incomplete."
+    ],
+    "original_flags": [
+      {
+        "flag": "not exactly one model id in transcript",
+        "models": [
+          "<synthetic>",
+          "claude-opus-5-5"
+        ]
+      },
+      {
+        "flag": "setting differs from pre-registered value",
+        "setting": "model_id",
+        "expected": "claude-opus-5-5",
+        "observed": [
+          "<synthetic>",
+          "claude-opus-5-5"
+        ]
+      }
+    ],
+    "note": "",
+    "rule": "transport interruption = technical failure; retry outcome is used whatever it is (user-approved 2 Dec 2026)"
+  }
+]

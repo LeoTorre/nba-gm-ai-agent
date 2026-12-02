@@ -1,0 +1,80 @@
+[
+  {
+    "expression": "mean([5.3/66, 2.1/38])",
+    "value": 0.06778309409888358,
+    "recomputed": 0.06778309409888358,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([2.8/82, 2.7/74, 1.2/50])",
+    "value": 0.031544275983300375,
+    "recomputed": 0.031544275983300375,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([2.1/74, 4.9/79, 0.3/50])",
+    "value": 0.03213456494469153,
+    "recomputed": 0.03213456494469153,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*mean([5.3/66, 2.1/38])*mean([66, 38])",
+    "value": 7.049441786283893,
+    "recomputed": 7.049441786283893,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*mean([2.8/82, 2.7/74, 1.2/50])*mean([82, 74, 50])",
+    "value": 4.332080568373252,
+    "recomputed": 4.332080568373252,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*mean([2.1/74, 4.9/79, 0.3/50])*mean([74, 79, 50])",
+    "value": 4.3488777891815875,
+    "recomputed": 4.3488777891815875,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*mean([5.3/66, 2.1/38])*mean([66, 38]) + 2*mean([2.8/82, 2.7/74, 1.2/50])*mean([82, 74, 50]) - 2*mean([2.1/74, 4.9/79, 0.3/50])*mean([74, 79, 50])",
+    "value": 7.032644565475557,
+    "recomputed": 7.032644565475557,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*2.1 + 2*1.2 - 2*0.3",
+    "value": 6.0,
+    "recomputed": 6.0,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2*mean([5.3/66, 2.1/38])*mean([66, 38]) - 2*mean([2.1/74, 4.9/79, 0.3/50])*mean([74, 79, 50])",
+    "value": 2.7005639971023054,
+    "recomputed": 2.7005639971023054,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([1.7, 1.6])",
+    "value": 1.65,
+    "recomputed": 1.65,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([-2.6, -2.6, -3.1])",
+    "value": -2.7666666666666666,
+    "recomputed": -2.7666666666666666,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([-0.8, 0.5, -2.1])",
+    "value": -0.8,
+    "recomputed": -0.8,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([66/82, 38/82])",
+    "value": 0.6341463414634146,
+    "recomputed": 0.6341463414634146,
+    "status": "matches arithmetic"
+  }
+]

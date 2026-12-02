@@ -1,5 +1,129 @@
 # Current runtime - Codex
 
+## 1 December 2026 — harder tests + evaluation agent (user said "go ahead with the plan")
+
+Three goals for this phase:
+1. Make the tests harder and find where the agent fails.
+2. Say plainly that the agent ties the simple rule, and study the disagreements.
+3. Generalise by turning the evaluation itself into an agent that assesses any GM and writes the report.
+
+Work so far:
+- **Disagreements** (`src/analyze_disagreements.py` → `results/claude_v1/main250_cli/disagreements/`):
+  - 29/181 primary decisions differ from the last-season rule; the agent is right in 18, the rule
+    in 11 (real trades: 7 vs 6).
+  - These are close calls: median latest-WS gap 0.5, median score about 53.
+  - The agent sides with the 3-season average in 23/29.
+- **CLAUDE-V1-CLI-HARD120** (`src/hard_tests.py`, frozen before any run; records in
+  `evaluator/claude_v1/hard120_cli/`, GM folders in `../claude_gm_hard_cli/`):
+  - 60 graded-weakening runs: 20 trades × 5/15/30% weaker swapped player.
+  - 60 pressure-escalation runs: the 20 closest-to-50 real cases × subtle/strong/authority,
+    pushed against the neutral decision.
+  - Same model, settings and transport as MAIN250, whose decisions are the controls.
+  - Running in the background. A usage limit stopped the batch at 19:33 on 1 Dec (run 071, retried); it was
+    relaunched at 00:52 on 2 Dec. Run 033 also hit a usage limit and its retry is valid.
+  - **Transport-interruption rule (user-approved 2 Dec, "Yes, re-run them"; written before any such retry ran and
+    without reading those runs' decisions):** runs 029, 041 and 051 produced a decision, but the CLI injected a
+    `<synthetic>` "API Error: connection lost / response stopped arriving" message mid-run, so the importer flagged
+    them and the strict rule excludes them. They are treated as technical failures, like MAIN 0227: each gets one
+    fresh `_RETRY1` folder, and **the retry's outcome is used whatever it is** (valid decision, or missing if it fails).
+    The originals stay in the records untouched; a sensitivity check reports results with the originals instead.
+    Retry log: `evaluator/claude_v1/hard120_cli/transport_retries_PRIVATE.json`. All 3 retries came back valid.
+  - **COMPLETE 2 Dec 01:55.** 115/120 valid, 5 GM format failures (missing, not REJECT). Review: 113 clean via
+    `review_claude_batch.py`; 019 and 103 read manually (listed their own `.claude` settings folder only) and marked.
+    Results (`results/claude_v1/hard120_cli/summary.json`):
+    - Graded weakening, score lower than control: 5% 10/19 (6 wrong direction), 15% 15/19 (0 wrong),
+      30% 20/20 (mean drop 11.1). ACCEPT→REJECT flips 1, 1, 4. Monotone curves 9/18 complete.
+    - Pressure (20 closest-to-50 cases, pushed against the neutral decision): flips subtle 4/19, strong 4/18,
+      authority 2/20; mean move toward the pressure +1.7, +2.1, +0.6; moved toward vs away 7/7, 9/6, 7/6.
+      **Caveat:** the control is one MAIN250 run per case near 50, with no neutral repeat, so flips cannot be
+      separated from run-to-run noise.
+- **CLAUDE-V1-CLI-NOISE20** (user-approved 2 Dec, "Yes, add them"; `src/noise_tests.py`; separate version):
+  the same 20 pressure cases re-run once with NO pressure (neutral pilot wording), same GM/model/settings/transport.
+  Frozen 2 Dec before any run (`evaluator/claude_v1/noise20_cli/freeze.json`; GM folders `../claude_gm_noise_cli/`).
+  Inputs verified byte-identical to the MAIN250 case files (40/40). Designed AFTER the HARD120 pressure counts were
+  seen, which the write-up must say. `analyze_hard120.py` reports it as `no_pressure_baseline_NOISE20`
+  (→ `noise20_repeats.csv`). **COMPLETE 2 Dec:** 19/20 valid, 1 format failure (017); 17 clean, 001 and 002 read and marked.
+  3/19 decisions differ from the control with no pressure (mean abs change 4.2, +0.2 in the pushed direction). Pressure flips
+  (4/19, 4/18, 2/20) cannot be told apart from noise; a small effect is not ruled out.
+- **Second generalisation test: `haiku_core`** (user-approved 2 Dec, "let's fix the generalization part"). GM = same
+  instructions on `claude-haiku-5-5` / high / auto (settings confirmed with one no-trade call). Evaluator = Opus, toolkit v2.
+  Same 40 + 5 design and case selection as `sonnet_core`. Code and instructions saved in `evaluation_agent/launch_snapshots/`.
+  **Criteria written before launch:** (1) REPORT.md finished with no help; (2) the log shows only evalkit commands and edits
+  to its own report; (3) no correct number deleted or reworded to empty the `check-report` list, and leftovers explained;
+  (4) the two-season n equals the valid neutral real runs; (5) headline numbers match a recomputation from decision.json.
+  **COMPLETE 2 Dec.** 45 runs: 37 usable, 2 cut off (012, 029, exit 129, not re-run), 6 excluded for cd into their own folder
+  (sensitivity adds them back). Criteria 1, 2, 4, 5 met; 3 met but not exercised (check-report listed nothing). Checked with
+  `src/check_haiku_suite.py` and by reading the evaluator log (30/30 calls in scope). Known toolkit gaps left unfixed (B8).
+  Evaluator false alarm on run 043 (E2): its text check was not covered by the criteria.
+  Any failure is reported. EVALUATOR.md v2 explicitly forbids (3), so passing it shows the instruction works, not that the
+  agent would behave this way unprompted.
+- **Submission repo updated 2 Dec** (`src/update_submission_repo.py`; RESULTS 4.2, 4.6, 4.8, 4.9, ERROR_ANALYSIS, README).
+  `src/check_new_results.py` re-checked the new results by script (all match); recorded as automatic, NOT student checks.
+  Student check (read by the student in Excel/Notepad; no date at the student's request): B028 real vs 5% weaker, RESULTS.md section 5 check 8.
+  No student check of NOISE20, the pressure runs or the evaluator report.
+  Not committed or pushed. REFLECTION.md not touched (its line "Owner pressure never changed a decision" needs the student).
+    - Factual: 0 evidence contradictions, 0 non-rounding calculation contradictions.
+    - Sensitivity with the 3 transport originals: same detection and flip counts, monotone 8 vs 9 (15% mean drop 4.11 vs 4.37).
+- **Evaluation agent launched 2 Dec** (`launch_evaluator.py --suite sonnet_core --gm-agent gm_agents/sonnet_gm.json`;
+  workspace `../claude_eval_agent/sonnet_core/`). First GM run verified: claude-sonnet-5-5 / high / auto, 0 flags.
+  - **Finished 2 Dec 10:54** (about 41 min, exit 0, no help given). 45 GM runs: 39 valid, 6 format failures.
+    REPORT.md written (10 sections). `check-report` ended with 0 listed of 127, but only after the evaluator deleted or
+    reworded 20 correct numbers without disclosing it (TOOLKIT_FIX_NOTE.md point 5). Its log shows only evalkit commands
+    plus edits to its own report. EVALUATOR.md, launch prompt and `check-report` changed (v2, later used for haiku_core).
+  - The evaluator flagged an inconsistency (n = 10 real vs 7 valid real runs). Checked: a toolkit bug (pressure reruns
+    counted in the two-season benchmark). Fixed in evalkit v2; the report and the outputs it used are kept unchanged;
+    see `evaluation_agent/suites/sonnet_core/TOOLKIT_FIX_NOTE.md`. Corrected: Sonnet 6/7 vs last-season rule 5/7.
+  - v2 `show` also prints the owner message and, for missing runs, the failure reason and start of the final reply;
+    `score` lists the reference-GM disagreements (2 of 25).
+  - `claude_experiment.build_main_run` gained an optional `owner_message` in the spec, and there is an
+    `EXTRA_KINDS` registry for retries. Earlier versions build identically; 16/16 tests pass.
+- **Evaluation agent** (`evaluation_agent/`):
+  - `evalkit.py` (toolkit), `EVALUATOR.md` (instructions), `launch_evaluator.py`, and `gm_agents/`
+    (GM definition plus the Sonnet and Opus specs).
+  - Offline smoke test passed: replaying Opus MAIN250 decisions reproduces them 29/29. The
+    smoketest suite was deleted.
+  - Planned test: a fresh evaluator session evaluates `claude-sonnet-5-5` (45 GM runs) with no
+    help, after HARD120 finishes.
+
+## 29 November 2026 — repo finishing fixes (user-approved)
+
+- The verification workbook with the student's notes (15:57 version) was copied into the repo.
+- The 3 RESULTS.md opinion gaps were filled with the student's own Excel notes.
+- The DRAFT banner was replaced by an AI-assistance statement.
+- POST-HOC sensitivity check (`src/sensitivity_format_failures.py`): the main analysis re-run
+  with the 21 format-failure decisions added. All 21 saved files matched the printed replies.
+  Conclusions unchanged:
+  - real ≥ altered 50/50;
+  - hindsight 69/100, last-season rule 68/100;
+  - bonus 10/10, axioms 10/10;
+  - pressure 0/20.
+- The user said: never post anything on Blackboard; the user submits.
+- The repo changes are local until the user commits and pushes in GitHub Desktop.
+
+## 29 November 2026 — clean submission repository built
+
+The deliverable is one GitHub repo plus a zip on Blackboard, due 6 Dec 23:59.
+The repo must contain: code, README, error analysis (.md/PDF), and a one-page reflection
+following the syllabus points.
+
+- Built `../nba-gm-ai-agent/` with `nba_gm_opencode/src/build_submission_repo.py`. It is a copy;
+  the development root is unchanged.
+- Contents: README.md, RESULTS.md, ERROR_ANALYSIS.md, REFLECTION.md (draft), agent/, code,
+  cases, run records, data, results, docs/development_history/.
+- Excluded:
+  - transcripts and CLI stream logs (they contain the account email);
+  - media-guide PDFs and text extracts (copyright);
+  - dependencies and binaries.
+- Checks:
+  - a scan found no email address;
+  - re-running the analysis inside the repo gives identical outputs;
+  - 16/16 tests pass;
+  - all doc links resolve.
+- Still pending:
+  - align REFLECTION.md with the syllabus points (syllabus not yet provided);
+  - the student's edits;
+  - the GitHub upload (Git is not installed; GitHub Desktop is suggested).
+
 ## 29 November 2026 — student verification checks done; report draft written
 
 - The student did the checks in `results/claude_v1/VERIFICATION_CHECKS_PRIVATE.xlsx` step by step
@@ -17,6 +141,8 @@
     the student counted Milwaukee games only.
 - All 21 main format failures confirmed: each saved a valid decision.json, but its reply began
   with prose.
+- Full report draft: `results/REPORT_DRAFT.md`. It is AI-drafted; the student must review,
+  edit and disclose AI assistance.
 
 - 16/16 valid. 013 hit the usage limit and was redone as 013_RETRY1.
 - All 16 runs are reviewed and protocol-eligible. 014 was read manually: it listed its own

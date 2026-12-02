@@ -1,0 +1,122 @@
+[
+  {
+    "player_id": "P08DB6",
+    "season_end": 2017,
+    "field": "games",
+    "value": 76,
+    "actual": "76",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P08DB6",
+    "season_end": 2017,
+    "field": "minutes",
+    "value": 1937,
+    "actual": "1937",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P08DB6",
+    "season_end": 2017,
+    "field": "win_shares",
+    "value": 2,
+    "actual": "2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P08DB6",
+    "season_end": 2016,
+    "field": "win_shares",
+    "value": 1.7,
+    "actual": "1.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P08DB6",
+    "season_end": 2015,
+    "field": "win_shares",
+    "value": 1.5,
+    "actual": "1.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P08DB6",
+    "season_end": 2017,
+    "field": "bpm",
+    "value": -2.3,
+    "actual": "-2.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P08DB6",
+    "season_end": 2017,
+    "field": "vorp",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P08DB6",
+    "season_end": 2017,
+    "field": "age",
+    "value": 26,
+    "actual": "26",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1DEBC",
+    "season_end": 2017,
+    "field": "games",
+    "value": 38,
+    "actual": "38",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1DEBC",
+    "season_end": 2017,
+    "field": "minutes",
+    "value": 342,
+    "actual": "342",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1DEBC",
+    "season_end": 2017,
+    "field": "win_shares",
+    "value": -0.1,
+    "actual": "-0.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1DEBC",
+    "season_end": 2016,
+    "field": "win_shares",
+    "value": 1.6,
+    "actual": "1.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1DEBC",
+    "season_end": 2017,
+    "field": "bpm",
+    "value": -6,
+    "actual": "-6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1DEBC",
+    "season_end": 2017,
+    "field": "true_shooting",
+    "value": 0.427,
+    "actual": "0.427",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P1DEBC",
+    "season_end": 2017,
+    "field": "age",
+    "value": 27,
+    "actual": "27",
+    "status": "matches source"
+  }
+]

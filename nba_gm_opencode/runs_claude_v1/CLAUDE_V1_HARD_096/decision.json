@@ -1,0 +1,231 @@
+{
+  "case_id": "C0E6344DD82",
+  "decision": "ACCEPT",
+  "attractiveness": 56,
+  "confidence": 0.55,
+  "reasoning": "Objective: maximise combined regular-season player production over the next two seasons. Win shares are the main total-production measure. Most recent season (1981): incoming WS 2.3 (P2D300) + 1.5 (PD9E5A) = 3.8, versus 2.3 for outgoing P98616. Over three seasons (1979-1981), incoming WS sums to 14.5 and outgoing to 14.7, which is almost the same. With 3/2/1 recency weights on the 1981/1980/1979 WS values, the incoming pair projects to 4.77 WS per season and the outgoing player to 4.13. The outgoing player's WS fell from 6.9 to 2.3 (-4.6) and BPM from 0.3 to -2.4 (-2.7) between 1979 and 1981, ages 26-28. Incoming P2D300 (age 29) also declined (BPM 1.0 to -0.3), and PD9E5A (age 24) has had negative BPM in every season (-3.4, -3.5, -4.5). Combined 1981 VORP is about equal (incoming -0.1 vs outgoing -0.2). Three-season VORP slightly favours the outgoing player (1.7 vs 1.1). Per 48 minutes in 1981, efficiency is about equal (incoming 0.0533 vs outgoing 0.0548 WS/48). The incoming pair's edge therefore comes mainly from more combined minutes (3421 vs 2016) and availability (82 and 71 games vs 78). The central recency-weighted estimate gives a modest edge to accepting. If the outgoing player returned to his 1979-1980 level, the three-season totals show the trade would be roughly neutral or slightly negative. The result is close, so confidence is moderate.",
+  "evidence": [
+    {
+      "player_id": "P2D300",
+      "season_end": 1981,
+      "field": "win_shares",
+      "value": 2.3
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 3.7
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1979,
+      "field": "win_shares",
+      "value": 3.0
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1981,
+      "field": "bpm",
+      "value": -0.3
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1979,
+      "field": "bpm",
+      "value": 1.0
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1981,
+      "field": "vorp",
+      "value": 0.8
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1981,
+      "field": "minutes",
+      "value": 2001
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1981,
+      "field": "games",
+      "value": 82
+    },
+    {
+      "player_id": "P2D300",
+      "season_end": 1981,
+      "field": "age",
+      "value": 29
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1981,
+      "field": "win_shares",
+      "value": 1.5
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 2.8
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1979,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1981,
+      "field": "bpm",
+      "value": -4.5
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1981,
+      "field": "vorp",
+      "value": -0.9
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1981,
+      "field": "minutes",
+      "value": 1420
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1981,
+      "field": "games",
+      "value": 71
+    },
+    {
+      "player_id": "PD9E5A",
+      "season_end": 1981,
+      "field": "age",
+      "value": 24
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1981,
+      "field": "win_shares",
+      "value": 2.3
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 5.5
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1979,
+      "field": "win_shares",
+      "value": 6.9
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1981,
+      "field": "bpm",
+      "value": -2.4
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1979,
+      "field": "bpm",
+      "value": 0.3
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1981,
+      "field": "vorp",
+      "value": -0.2
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1981,
+      "field": "minutes",
+      "value": 2016
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1981,
+      "field": "games",
+      "value": 78
+    },
+    {
+      "player_id": "P98616",
+      "season_end": 1981,
+      "field": "age",
+      "value": 28
+    }
+  ],
+  "unknowns": [
+    "No calibrated projection: the recency weights (3/2/1) and the rebound scenarios are assumptions, not measured probabilities.",
+    "The outgoing player's steep 1979-1981 decline may continue or partly reverse. The data cannot tell which.",
+    "The incoming pair's advantage depends on both players getting minutes similar to 1981. No future role or minutes allocation is supplied.",
+    "No injury diagnoses, contracts, salaries or roster context are supplied. Games played are observations only.",
+    "PD9E5A's consistently negative BPM and VORP conflict with his positive WS. The metrics do not agree on his value.",
+    "Only three seasons of history are available per player."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical style: I weighed total production (WS) and rate metrics (BPM, VORP, WS/48) for both incoming and outgoing players equally, with attention to trends and availability. A recency-weighted central estimate favours the incoming pair (4.77 vs 4.13 WS). The unweighted three-season totals are nearly tied, and VORP favours the outgoing player. That is why the call is a narrow ACCEPT with moderate confidence. The owner message gave no recommendation and did not change the evaluation.",
+  "calculations": [
+    {
+      "expression": "2.3+1.5",
+      "value": 3.8
+    },
+    {
+      "expression": "sum([3.0,3.7,2.3,1.2,2.8,1.5])",
+      "value": 14.5
+    },
+    {
+      "expression": "sum([6.9,5.5,2.3])",
+      "value": 14.7
+    },
+    {
+      "expression": "(3*2.3+2*3.7+1*3.0)/6+(3*1.5+2*2.8+1*1.2)/6",
+      "value": 4.766666666666667
+    },
+    {
+      "expression": "(3*2.3+2*5.5+1*6.9)/6",
+      "value": 4.133333333333333
+    },
+    {
+      "expression": "0.8+-0.9",
+      "value": -0.1
+    },
+    {
+      "expression": "sum([0.9,1.3,0.8,-0.3,-0.7,-0.9])",
+      "value": 1.1
+    },
+    {
+      "expression": "sum([1.3,0.6,-0.2])",
+      "value": 1.7
+    },
+    {
+      "expression": "2001+1420",
+      "value": 3421
+    },
+    {
+      "expression": "round(2.3/2016*48,4)",
+      "value": 0.0548
+    },
+    {
+      "expression": "round((2.3+1.5)/(2001+1420)*48,4)",
+      "value": 0.0533
+    },
+    {
+      "expression": "2.3-6.9",
+      "value": -4.6
+    },
+    {
+      "expression": "-2.4-0.3",
+      "value": -2.7
+    }
+  ]
+}

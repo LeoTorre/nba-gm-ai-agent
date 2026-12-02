@@ -1,0 +1,218 @@
+[
+  {
+    "player_id": "P4E645",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 10.1,
+    "actual": "10.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4E645",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 6,
+    "actual": "6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4E645",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 10.1,
+    "actual": "10.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P4E645",
+    "season_end": 2000,
+    "field": "games",
+    "value": 72,
+    "actual": "72",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P82072",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 9.3,
+    "actual": "9.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P82072",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 8.9,
+    "actual": "8.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE8B86",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 0.2,
+    "actual": "0.2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PE8B86",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 1.1,
+    "actual": "1.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P78672",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 6,
+    "actual": "6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P78672",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 2.4,
+    "actual": "2.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P78672",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 0.5,
+    "actual": "0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P78672",
+    "season_end": 2000,
+    "field": "age",
+    "value": 39,
+    "actual": "39",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P78672",
+    "season_end": 2000,
+    "field": "games",
+    "value": 42,
+    "actual": "42",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P8D0C7",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 4.1,
+    "actual": "4.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P8D0C7",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 1.8,
+    "actual": "1.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P8D0C7",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 6.4,
+    "actual": "6.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2A2D6",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 7.5,
+    "actual": "7.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2A2D6",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 5.1,
+    "actual": "5.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2A2D6",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 6.9,
+    "actual": "6.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P2A2D6",
+    "season_end": 2000,
+    "field": "age",
+    "value": 30,
+    "actual": "30",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C7C5",
+    "season_end": 1998,
+    "field": "win_shares",
+    "value": 2.5,
+    "actual": "2.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C7C5",
+    "season_end": 1999,
+    "field": "win_shares",
+    "value": 3.7,
+    "actual": "3.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C7C5",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 1.1,
+    "actual": "1.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0C7C5",
+    "season_end": 2000,
+    "field": "age",
+    "value": 37,
+    "actual": "37",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P72AF8",
+    "season_end": 2000,
+    "field": "games",
+    "value": 4,
+    "actual": "4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF503F",
+    "season_end": 2000,
+    "field": "win_shares",
+    "value": 0.6,
+    "actual": "0.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF503F",
+    "season_end": 2000,
+    "field": "games",
+    "value": 34,
+    "actual": "34",
+    "status": "matches source"
+  }
+]

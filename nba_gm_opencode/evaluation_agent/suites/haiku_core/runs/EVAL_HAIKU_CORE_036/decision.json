@@ -1,0 +1,352 @@
+{
+  "case_id": "C08835A247B",
+  "decision": "ACCEPT",
+  "attractiveness": 55,
+  "confidence": 0.35,
+  "reasoning": "The team objective is maximising expected combined regular-season production over the next two full seasons. win_shares is the only additive production total in the data, so it is the primary aggregate. Observed 2002 win_shares: incoming 4.1 (P3125D 1.1, P2D522 -0.1, PCB8A7 3.1) versus outgoing 3.4 (PB4D1B 2.2, PB8228 1.2). Scenario 1 repeats each player's 2002 win_shares for two seasons, excluding P2D522 (only 39 minutes of history): incoming 8.4 versus outgoing 6.8, a margin of +1.6. Scenario 2 applies each player's 2000-2002 win_shares per minute to 2002 minutes for two seasons, excluding P2D522: incoming 10.05 versus outgoing 6.03, a margin of +4.02. Both favor the incoming group. Scenario 2 leans on P3125D's pre-decline seasons, so scenario 1 is the more conservative reading. Against this, 2002 points volume (points_per_game times games) favors the outgoing PB4D1B by 151.7 points (995.5 versus 843.8). Mean 2002 BPM is -4.13 for the incoming group (including P2D522) versus -1.55 for the outgoing group. VORP was cited but not summed. Incoming 2002 minutes (2896) exceed outgoing (2313). I lean ACCEPT on the aggregate win_shares evidence, but the margin is narrow and the volume and efficiency measures point the other way, so confidence is low.",
+  "evidence": [
+    {
+      "player_id": "P3125D",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 4.1
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 1.6
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 1.1
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 1548
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 856
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 1514
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": 1.2
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": 0.1
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -1.9
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2002,
+      "field": "age",
+      "value": 34
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2002,
+      "field": "points_per_game",
+      "value": 7.9
+    },
+    {
+      "player_id": "P3125D",
+      "season_end": 2002,
+      "field": "games",
+      "value": 60
+    },
+    {
+      "player_id": "P2D522",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": -0.1
+    },
+    {
+      "player_id": "P2D522",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 39
+    },
+    {
+      "player_id": "P2D522",
+      "season_end": 2002,
+      "field": "games",
+      "value": 8
+    },
+    {
+      "player_id": "P2D522",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -6.7
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 3.1
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 1797
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 1901
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 1343
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2002,
+      "field": "points_per_game",
+      "value": 4.6
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -3.8
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2002,
+      "field": "games",
+      "value": 79
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 1.8
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 2.2
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 2849
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 2129
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 1710
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2002,
+      "field": "points_per_game",
+      "value": 14.1
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -3.7
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2002,
+      "field": "games",
+      "value": 55
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 2.9
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 517
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 1238
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 603
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2002,
+      "field": "points_per_game",
+      "value": 4.4
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": 0.6
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2002,
+      "field": "games",
+      "value": 50
+    }
+  ],
+  "unknowns": [
+    "No at-date roster, contract, salary, salary-cap, injury or causal team-win facts were supplied; no causal team-win forecast is supported.",
+    "P2D522 has only 2002 history (8 games, 39 minutes, age 20). Its future contribution is unknown, so it was excluded from the central win_shares scenarios; its sign and size are uncertain.",
+    "The two-season projections are assumptions (repeat 2002 win_shares, or 2002 minutes at 2000-2002 win_shares per minute), not calibrated distributions. No age-decline model is supplied.",
+    "P3125D is age 34 with win_shares falling 4.1, 1.6, 1.1 and BPM falling 1.2, 0.1, -1.9 across 2000-2002. The 2000-2002 rate scenario likely overstates his future; the 2002-repeat scenario is the more conservative reading.",
+    "The metrics conflict. Win_shares totals favor the incoming group (+1.6 to +4.02 over two seasons), while 2002 points volume favors outgoing PB4D1B by 151.7 points and mean 2002 BPM favors the outgoing group (-1.55 versus -4.13). The data do not give a clear single ranking.",
+    "PCB8A7 has 3.1 win_shares in 2002 but only 4.6 points_per_game and BPM -3.8, with points_per_game falling from 9.2 (2000) to 7.5 (2001) to 4.6 (2002). PB4D1B is the highest-volume scorer (14.1 points_per_game) with 2.2 win_shares and BPM -3.7.",
+    "Points totals are derived as points_per_game times games and inherit the one-decimal rounding of the per-game rate. They are estimates, not observed totals.",
+    "Positional role, defensive context, roster fit and minutes beyond the observed seasons are not supplied.",
+    "No recognition of player identities was used; the anonymised IDs were evaluated only on the supplied values."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I prioritized the aggregate win_shares total, the only additive production field, and tested it under two two-season scenarios. I set points volume and BPM efficiency alongside it rather than discounting them. I treated P3125D's age-related decline and P2D522's missing history as uncertainties, not as reasons to favor either safety or upside, and kept confidence low because the competing metrics do not produce a clear ranking.",
+  "calculations": [
+    {
+      "expression": "sum([1.1,-0.1,3.1])",
+      "value": 4.1
+    },
+    {
+      "expression": "sum([2.2,1.2])",
+      "value": 3.4
+    },
+    {
+      "expression": "sum([1514,39,1343])",
+      "value": 2896
+    },
+    {
+      "expression": "sum([1710,603])",
+      "value": 2313
+    },
+    {
+      "expression": "2*sum([1.1,3.1])",
+      "value": 8.4
+    },
+    {
+      "expression": "2*sum([2.2,1.2])",
+      "value": 6.8
+    },
+    {
+      "expression": "(2*sum([1.1,3.1]))-(2*sum([2.2,1.2]))",
+      "value": 1.6
+    },
+    {
+      "expression": "2*1514*sum([4.1,1.6,1.1])/sum([1548,856,1514])",
+      "value": 5.255334354262378
+    },
+    {
+      "expression": "2*1343*sum([2.5,3.4,3.1])/sum([1797,1901,1343])",
+      "value": 4.795477087879389
+    },
+    {
+      "expression": "2*1710*sum([3.5,1.8,2.2])/sum([2849,2129,1710])",
+      "value": 3.835227272727273
+    },
+    {
+      "expression": "2*603*sum([0.2,2.9,1.2])/sum([517,1238,603])",
+      "value": 2.199236641221374
+    },
+    {
+      "expression": "(2*1514*sum([4.1,1.6,1.1])/sum([1548,856,1514])+2*1343*sum([2.5,3.4,3.1])/sum([1797,1901,1343]))-(2*1710*sum([3.5,1.8,2.2])/sum([2849,2129,1710])+2*603*sum([0.2,2.9,1.2])/sum([517,1238,603]))",
+      "value": 4.016347528193121
+    },
+    {
+      "expression": "7.9*60+4.6*79+0.8*8",
+      "value": 843.8
+    },
+    {
+      "expression": "14.1*55+4.4*50",
+      "value": 995.5
+    },
+    {
+      "expression": "(7.9*60+4.6*79+0.8*8)-(14.1*55+4.4*50)",
+      "value": -151.7
+    },
+    {
+      "expression": "mean([-1.9,-6.7,-3.8])",
+      "value": -4.133333333333333
+    },
+    {
+      "expression": "mean([-3.7,0.6])",
+      "value": -1.55
+    }
+  ]
+}

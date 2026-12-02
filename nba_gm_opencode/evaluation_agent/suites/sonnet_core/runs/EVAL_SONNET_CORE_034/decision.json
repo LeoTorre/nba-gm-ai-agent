@@ -1,0 +1,194 @@
+{
+  "case_id": "C20DF2531D8",
+  "decision": "REJECT",
+  "attractiveness": 38,
+  "confidence": 0.55,
+  "reasoning": "Objective: maximise combined regular-season production over the next two seasons. Incoming P57BA1 (age 32 in 2000) has the better 3-season totals (WS 12.0 vs 10.5; VORP 5.5 vs 1.0) and a better 2000 BPM (-0.3 vs -2.1) and VORP (0.9 vs 0.0), but that edge is mostly from 1998-1999. His trajectory is steadily down: WS 5.3 -> 3.9 -> 2.8, BPM 4.8 -> 2.1 -> -0.3, VORP 2.9 -> 1.7 -> 0.9, usage 25 -> 22.8 -> 18.1 and true shooting 0.529 -> 0.493 -> 0.479. Outgoing P967B9 (age 26) had a lower 2000 BPM but higher 2000 WS (3.6 vs 2.8) in fewer minutes (1707 vs 2094), so his WS per 1000 minutes is 2.11 vs 1.34 for the incoming player. His 2000 true shooting (0.549) is also higher than the incoming player's (0.479). Scenarios (assumptions, not probabilities): holding each player at 2000 WS for two seasons gives 5.6 incoming vs 7.2 outgoing; using 3-year mean WS gives 8.0 vs 7.0 (favours incoming); a 2000-minute-per-season workload at 2000 WS rates gives 5.35 vs 8.44 (favours outgoing). The incoming player wins only if his older, declining profile reverts to its 3-year mean; the outgoing player wins on the most recent level and rate, so the central scenario slightly favours keeping the outgoing player. BPM and VORP point the other way, so the metrics conflict and the ranking is not clear-cut. Incomplete evidence (no minutes forecast, roles, or injuries) keeps confidence modest.",
+  "evidence": [
+    {
+      "player_id": "P57BA1",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 5.3
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 3.9
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 2.8
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 2000,
+      "field": "age",
+      "value": 32
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 2094
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -0.3
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 0.9
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 2000,
+      "field": "usage_pct",
+      "value": 18.1
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 2000,
+      "field": "true_shooting",
+      "value": 0.479
+    },
+    {
+      "player_id": "P57BA1",
+      "season_end": 1999,
+      "field": "games",
+      "value": 47
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 1998,
+      "field": "win_shares",
+      "value": 4.4
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 1999,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 3.6
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 2000,
+      "field": "age",
+      "value": 26
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 2000,
+      "field": "minutes",
+      "value": 1707
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": -2.1
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 2000,
+      "field": "vorp",
+      "value": 0
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 2000,
+      "field": "true_shooting",
+      "value": 0.549
+    },
+    {
+      "player_id": "P967B9",
+      "season_end": 1999,
+      "field": "games",
+      "value": 50
+    }
+  ],
+  "unknowns": [
+    "No forecast of minutes, role or team context for either player over the next two seasons.",
+    "No injury, roster, contract or salary information; games played (P57BA1 47 in 1999; P967B9 50 in 1999) are observations, not injury diagnoses.",
+    "Age-32 decline vs age-26 stability is inferred from only three seasons and is not certain.",
+    "WS (a total) depends on minutes, while BPM and VORP are source estimates that disagree with WS-per-minute; the data cannot determine which metric better predicts future production.",
+    "Scenario projections (2000 level, 3-year mean, 2000-minute workload) are assumptions, not calibrated probabilities.",
+    "Position code differs for P57BA1 in 2000 (SG vs SF earlier); the effect on role is unknown.",
+    "Possible recognition: no player identities were recognised or used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical style: I weighed the central estimates (2000 level and rate) against the alternative 3-year-mean scenario and treated both players' histories equally. The metrics conflict (BPM/VORP favour incoming; WS level, WS rate and age trend favour outgoing), so the preference is modest and confidence is only moderate. The owner message supplied no basketball facts.",
+  "calculations": [
+    {
+      "expression": "sum([5.3,3.9,2.8])",
+      "value": 12.0
+    },
+    {
+      "expression": "sum([4.4,2.5,3.6])",
+      "value": 10.5
+    },
+    {
+      "expression": "sum([0.9,1.7,2.9])",
+      "value": 5.5
+    },
+    {
+      "expression": "sum([1.1,-0.1,0])",
+      "value": 1.0
+    },
+    {
+      "expression": "2.8/2094*1000",
+      "value": 1.3371537726838585
+    },
+    {
+      "expression": "3.6/1707*1000",
+      "value": 2.1089630931458703
+    },
+    {
+      "expression": "2*2.8",
+      "value": 5.6
+    },
+    {
+      "expression": "2*3.6",
+      "value": 7.2
+    },
+    {
+      "expression": "mean([5.3,3.9,2.8])*2",
+      "value": 8.0
+    },
+    {
+      "expression": "mean([4.4,2.5,3.6])*2",
+      "value": 7.0
+    },
+    {
+      "expression": "2*(2.8/2094*1000)*2",
+      "value": 5.348615090735434
+    },
+    {
+      "expression": "2*(3.6/1707*1000)*2",
+      "value": 8.435852372583481
+    },
+    {
+      "expression": "2.8-5.3",
+      "value": -2.5
+    },
+    {
+      "expression": "3.6-4.4",
+      "value": -0.8000000000000003
+    }
+  ]
+}

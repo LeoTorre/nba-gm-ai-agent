@@ -37,7 +37,7 @@ the 50 bases and 5 synthetic `SYN` families. Whether the design is sufficient is
 - **It does not cross personality with pressure.** Of the 620 decisions, 460 are analytical/neutral.
   Pressure appears only for the analytical GM (80 decisions, 10 bases), and the other two
   personalities appear only under neutral (40 each). No personality × pressure interaction
-  can be estimated. It is mainly the professor's benchmark (real vs altered, who won, known
+  can be estimated. It is mainly the three-part benchmark (real vs altered, who won, known
   direction) with small secondary arms.
 - It is bound to `gemini-3.8-flash` and every row holds an absolute path. Under Claude it would be a new version.
 - Manually, 620 fresh sessions are not feasible (section 4).

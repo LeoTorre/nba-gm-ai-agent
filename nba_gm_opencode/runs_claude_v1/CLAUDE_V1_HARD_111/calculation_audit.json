@@ -1,0 +1,80 @@
+[
+  {
+    "expression": "sum([6.7, 1.0])",
+    "value": 7.7,
+    "recomputed": 7.7,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([7.8, 3.4, 0.1])",
+    "value": 11.3,
+    "recomputed": 11.299999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([6.7, 1.0]) - sum([7.8, 3.4, 0.1])",
+    "value": -3.6,
+    "recomputed": -3.5999999999999988,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "2 * (sum([6.7, 1.0]) - sum([7.8, 3.4, 0.1]))",
+    "value": -7.2,
+    "recomputed": -7.1999999999999975,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "mean([5.7, 6.0, 6.7]) + mean([1.5, 0.5, 1.0])",
+    "value": 7.1333,
+    "recomputed": 7.133333333333334,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "mean([5.3, 7.4, 7.8]) + mean([1.2, 3.5, 3.4]) + 0.1",
+    "value": 9.6333,
+    "recomputed": 9.633333333333333,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "(mean([5.7, 6.0, 6.7]) + mean([1.5, 0.5, 1.0])) - (mean([5.3, 7.4, 7.8]) + mean([1.2, 3.5, 3.4]) + 0.1)",
+    "value": -2.5,
+    "recomputed": -2.499999999999999,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "sum([3.4, -0.3]) - sum([4.1, 0, -0.1])",
+    "value": -0.9,
+    "recomputed": -0.8999999999999995,
+    "status": "matches arithmetic"
+  },
+  {
+    "expression": "7.8 / 2557 * 48",
+    "value": 0.1464,
+    "recomputed": 0.14642158779820102,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "6.7 / 3065 * 48",
+    "value": 0.1049,
+    "recomputed": 0.10492659053833606,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "mean([4.3, 2.4, 2.7]) - mean([2.9, 3.0, 3.9])",
+    "value": -0.1333,
+    "recomputed": -0.1333333333333333,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  },
+  {
+    "expression": "sum([6.7, 1.0]) - sum([mean([5.3, 7.4, 7.8]), 0, 0.1])",
+    "value": 0.7667,
+    "recomputed": 0.7666666666666675,
+    "status": "arithmetic contradiction",
+    "rounding_only": true
+  }
+]

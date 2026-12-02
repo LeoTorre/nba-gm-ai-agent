@@ -1,0 +1,6 @@
+{
+  "name": "Claude GM v1 instructions on Opus (the GM evaluated by hand in MAIN250)",
+  "agent_dir": "gm_agents/claude_gm_v1",
+  "model_id": "claude-opus-5-5",
+  "effort": "high"
+}

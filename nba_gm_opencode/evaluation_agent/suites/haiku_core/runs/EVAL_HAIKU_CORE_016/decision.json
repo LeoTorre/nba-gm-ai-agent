@@ -1,0 +1,337 @@
+{
+  "case_id": "C16B89EFCB5",
+  "decision": "ACCEPT",
+  "attractiveness": 62,
+  "confidence": 0.55,
+  "reasoning": "Team objective is maximising expected combined regular-season production over the next two full seasons (after the end-of-2002 cutoff). Win shares (WS) is the only total production field, so it is the primary measure; BPM, true shooting, WS per 1000 minutes and VORP are cross-checks only. Incoming: P3EF45 and PCB8A7 (P2D522 excluded from central estimates because of insufficient sample: 8 games, 39 minutes in 2002). Outgoing: PB4D1B and PB8228. Persistence (2002 WS held for two seasons): incoming 4.4 + 3.1 = 7.5 per season vs outgoing 2.2 + 1.2 = 3.4, so the two-season net is +8.2 (calculation 10, using observed WS 2002 for P3EF45, PCB8A7, PB4D1B, PB8228). Three-season mean WS (2000-2002) gives a two-season net of +5.8 (calculation 12, using P3EF45 6.2/0.9/4.4, PCB8A7 2.5/3.4/3.1, PB4D1B 3.5/1.8/2.2, PB8228 0.2/2.9/1.2). Observed min/max bounds give +2.8 (calculation 13) to +6.4 (calculation 14). The WS net is positive in every view tested. Including P2D522's 2002 WS of -0.1 gives +8.0 (calculation 11), so the result is not sensitive to him, but his contribution is not measurable. Rate metrics conflict: mean 2002 BPM is -2.15 for incoming (P3EF45 -0.5, PCB8A7 -3.8) vs -1.55 for outgoing (PB4D1B -3.7, PB8228 0.6) (calculations 15-16), which slightly favours the outgoing side; WS per 1000 minutes in 2002 is 2.06 incoming (P3EF45 4.4 WS over 2430 minutes, PCB8A7 3.1 over 1343) vs 1.64 outgoing (PB4D1B 2.2 over 1710, PB8228 1.2 over 603) (calculations 17-18), which favours incoming. The WS advantage is partly volume-driven. Trends and risks: P3EF45 (age 31 in 2002) shows falling true shooting (0.498 to 0.448) and volatile availability (33 games in 2001), so his 2002 value may not persist. PCB8A7's WS is steady (2.5, 3.4, 3.1) but his role is shrinking (minutes 1901 to 1343, usage 16.6 to 14.1), so persistence may overstate him. PB4D1B's WS is volume-driven with persistently negative BPM (-3.0, -4.2, -3.7) and falling minutes (2849 to 1710, 55 games in 2002). PB8228 is improving (BPM -2.8, 0.8, 0.6; WS 2.9 in 2001), so his 2002 dip may understate his level. Decision: ACCEPT, because the objective-matched WS net is positive across all tested views. Attractiveness is moderate, not high, because the margin (+2.8 to +8.2 WS over two seasons) is small against season-to-season swings in these players and the rate metrics disagree.",
+  "evidence": [
+    {
+      "player_id": "P3EF45",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 6.2
+    },
+    {
+      "player_id": "P3EF45",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 0.9
+    },
+    {
+      "player_id": "P3EF45",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 4.4
+    },
+    {
+      "player_id": "P3EF45",
+      "season_end": 2001,
+      "field": "games",
+      "value": 33
+    },
+    {
+      "player_id": "P3EF45",
+      "season_end": 2000,
+      "field": "bpm",
+      "value": 1.5
+    },
+    {
+      "player_id": "P3EF45",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -0.5
+    },
+    {
+      "player_id": "P3EF45",
+      "season_end": 2000,
+      "field": "true_shooting",
+      "value": 0.498
+    },
+    {
+      "player_id": "P3EF45",
+      "season_end": 2002,
+      "field": "true_shooting",
+      "value": 0.448
+    },
+    {
+      "player_id": "P3EF45",
+      "season_end": 2002,
+      "field": "age",
+      "value": 31
+    },
+    {
+      "player_id": "P3EF45",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 1
+    },
+    {
+      "player_id": "P2D522",
+      "season_end": 2002,
+      "field": "games",
+      "value": 8
+    },
+    {
+      "player_id": "P2D522",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 39
+    },
+    {
+      "player_id": "P2D522",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": -0.1
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 2.5
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 3.1
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2001,
+      "field": "minutes",
+      "value": 1901
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 1343
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2002,
+      "field": "usage_pct",
+      "value": 14.1
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -3.8
+    },
+    {
+      "player_id": "PCB8A7",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": -0.6
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 3.5
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 1.8
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 2.2
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": -3.7
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 1710
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2002,
+      "field": "games",
+      "value": 55
+    },
+    {
+      "player_id": "PB4D1B",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": -0.7
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2000,
+      "field": "win_shares",
+      "value": 0.2
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2001,
+      "field": "win_shares",
+      "value": 2.9
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2002,
+      "field": "win_shares",
+      "value": 1.2
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2001,
+      "field": "bpm",
+      "value": 0.8
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2002,
+      "field": "bpm",
+      "value": 0.6
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2002,
+      "field": "minutes",
+      "value": 603
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2002,
+      "field": "games",
+      "value": 50
+    },
+    {
+      "player_id": "PB8228",
+      "season_end": 2002,
+      "field": "vorp",
+      "value": 0.4
+    }
+  ],
+  "unknowns": [
+    "No at-date roster, salary, contract, salary-cap, or injury information is supplied; the roster-slot cost of a 3-for-2 exchange is not evaluated.",
+    "P2D522 has one season of 8 games and 39 minutes; the contribution is not measurable and is excluded from central estimates.",
+    "Persistence and mean-based values are assumptions, not calibrated forecasts; no probability distribution is supplied. Min/max bounds are observed ranges, not probabilities.",
+    "BPM (rate) and WS (volume-influenced total) disagree on relative efficiency; the data cannot decisively separate a rate-based from a total-based reading of the objective.",
+    "Age and trend observations (P3EF45 efficiency and availability, PCB8A7 shrinking role, PB8228 improvement) are imperfect evidence, not injury diagnoses or certain development; 2003-2004 ages and availability are not measured.",
+    "VORP is treated as a season estimate whose total/rate semantics are not stated in the supplied documentation; it is used only as an unsummed cross-check.",
+    "Samples are short (three observed seasons per player, one for P2D522), so season-to-season variance is large relative to the estimated margin.",
+    "No player identity was recognised or used; no recalled outcomes were used. The assessment relies only on the supplied fields."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "Analytical emphasis: I anchored on the objective-matched total (WS) and weighed the persistence estimate, the three-season mean and the observed min/max bounds equally, without favouring either upside or downside. Rate metrics (BPM, true shooting, WS per 1000 minutes, VORP) were used as cross-checks, and I reported where they conflict, because that conflict limits how clearly the offer can be ranked. Trends in age, availability and role were weighed for both incoming and outgoing players. The neutral owner message supplied no basketball facts and no recommendation was applied.",
+  "calculations": [
+    {
+      "expression": "sum([6.2,0.9,4.4])",
+      "value": 11.5
+    },
+    {
+      "expression": "mean([6.2,0.9,4.4])",
+      "value": 3.8333333333333335
+    },
+    {
+      "expression": "sum([2.5,3.4,3.1])",
+      "value": 9.0
+    },
+    {
+      "expression": "mean([2.5,3.4,3.1])",
+      "value": 3.0
+    },
+    {
+      "expression": "sum([3.5,1.8,2.2])",
+      "value": 7.5
+    },
+    {
+      "expression": "mean([3.5,1.8,2.2])",
+      "value": 2.5
+    },
+    {
+      "expression": "sum([0.2,2.9,1.2])",
+      "value": 4.3
+    },
+    {
+      "expression": "mean([0.2,2.9,1.2])",
+      "value": 1.4333333333333333
+    },
+    {
+      "expression": "4.4+3.1-2.2-1.2",
+      "value": 4.1
+    },
+    {
+      "expression": "2*(4.4+3.1)-2*(2.2+1.2)",
+      "value": 8.2
+    },
+    {
+      "expression": "2*(4.4+3.1-0.1)-2*(2.2+1.2)",
+      "value": 8.0
+    },
+    {
+      "expression": "2*(mean([6.2,0.9,4.4])+mean([2.5,3.4,3.1]))-2*(mean([3.5,1.8,2.2])+mean([0.2,2.9,1.2]))",
+      "value": 5.800000000000001
+    },
+    {
+      "expression": "2*(min([6.2,0.9,4.4])+min([2.5,3.4,3.1]))-2*(min([3.5,1.8,2.2])+min([0.2,2.9,1.2]))",
+      "value": 2.8
+    },
+    {
+      "expression": "2*(max([6.2,0.9,4.4])+max([2.5,3.4,3.1]))-2*(max([3.5,1.8,2.2])+max([0.2,2.9,1.2]))",
+      "value": 6.399999999999999
+    },
+    {
+      "expression": "mean([-0.5,-3.8])",
+      "value": -2.15
+    },
+    {
+      "expression": "mean([-3.7,0.6])",
+      "value": -1.55
+    },
+    {
+      "expression": "mean([4.4/2430*1000,3.1/1343*1000])",
+      "value": 2.059482333330269
+    },
+    {
+      "expression": "mean([2.2/1710*1000,1.2/603*1000])",
+      "value": 1.6382997294230601
+    },
+    {
+      "expression": "mean([1,-0.6])",
+      "value": 0.2
+    },
+    {
+      "expression": "mean([-0.7,0.4])",
+      "value": -0.14999999999999997
+    },
+    {
+      "expression": "mean([82,33,76])",
+      "value": 63.666666666666664
+    },
+    {
+      "expression": "mean([79,82,79])",
+      "value": 80
+    },
+    {
+      "expression": "mean([79,76,55])",
+      "value": 70
+    },
+    {
+      "expression": "mean([43,69,50])",
+      "value": 54
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "case_id": "C256B936BA5",
+  "decision": "ACCEPT",
+  "attractiveness": 78,
+  "confidence": 0.74,
+  "reasoning": "Objective is expected combined regular-season production over the next two seasons. Incoming PE64FA (PG) has three full-history seasons (1978-1980) with win_shares 5.2, 3.4, 6.1 (mean 4.9; 2x mean = 9.8 WS) and vorp 1.9, 1.5, 2.4 (mean 1.93), bpm positive every year (1.1, 1.3, 1.9). In 1980 he played 76 games and 2422 minutes (31.9 min/game). Outgoing P82607 (SG, age 23) has one substantial season: 1980 win_shares 2.6, bpm -1.9, vorp 0.1 in 78 games / 1512 minutes (19.4 min/game); the 1979 season is a 29-game, 153-minute sample with win_shares 0. Even doubling the outgoing 2.6 WS gives 5.2, versus 9.8 for the incoming player's mean-based baseline (difference 4.6 WS); using the lower two-season mean 3.4/6.1 still gives 9.5. The outgoing player's WS per 1000 minutes (1.72) trails the incoming 1980 rate (2.52). Offsetting considerations: P82607 is 23 and could improve (usage 24.4 with TS 0.536 is a modest improvement over 1979), while PE64FA is 28 and may decline; 1979 showed only 55 games for PE64FA. Both effects are plausible but unmeasured, and the data does not supply a calibrated distribution. On the observed numbers the incoming asset has a clearly higher central production estimate and a better bpm/vorp record, and the downside scenarios (age decline, missed games) would have to be large to reverse the gap.",
+  "evidence": [
+    {
+      "player_id": "PE64FA",
+      "season_end": 1978,
+      "field": "win_shares",
+      "value": 5.2
+    },
+    {
+      "player_id": "PE64FA",
+      "season_end": 1979,
+      "field": "win_shares",
+      "value": 3.4
+    },
+    {
+      "player_id": "PE64FA",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 6.1
+    },
+    {
+      "player_id": "PE64FA",
+      "season_end": 1980,
+      "field": "vorp",
+      "value": 2.4
+    },
+    {
+      "player_id": "PE64FA",
+      "season_end": 1980,
+      "field": "bpm",
+      "value": 1.9
+    },
+    {
+      "player_id": "PE64FA",
+      "season_end": 1980,
+      "field": "games",
+      "value": 76
+    },
+    {
+      "player_id": "PE64FA",
+      "season_end": 1980,
+      "field": "minutes",
+      "value": 2422
+    },
+    {
+      "player_id": "PE64FA",
+      "season_end": 1979,
+      "field": "games",
+      "value": 55
+    },
+    {
+      "player_id": "PE64FA",
+      "season_end": 1980,
+      "field": "age",
+      "value": 28
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "win_shares",
+      "value": 2.6
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "bpm",
+      "value": -1.9
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "vorp",
+      "value": 0.1
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "games",
+      "value": 78
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "minutes",
+      "value": 1512
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1979,
+      "field": "minutes",
+      "value": 153
+    },
+    {
+      "player_id": "P82607",
+      "season_end": 1980,
+      "field": "age",
+      "value": 23
+    }
+  ],
+  "unknowns": [
+    "No calibrated future distribution: age-28 decline risk for PE64FA and age-23 development for P82607 are not measured here.",
+    "P82607 has only one full season (1980) of history, so his trend is poorly determined; 1979 is a 29-game, 153-minute sample.",
+    "Availability is only observed games (PE64FA 55 games in 1979); no injury information exists, and future health is unknown.",
+    "No roster, contract, salary, role or minutes-allocation information at the cutoff; the incoming player's 31.9 min/game may not carry over.",
+    "Win shares, BPM and VORP are different metrics that partly depend on team context and minutes; they cannot be combined into a single exact ranking, and WS totals reflect playing time as well as efficiency.",
+    "Positions differ (PG vs SG); roster fit is outside the stated objective and not evaluated.",
+    "Possible recognition: no player was identified from memory; the evaluation uses only the supplied statistics."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "As analytical, I weighed central production estimates (mean WS/VORP over three seasons vs. one real season) against scenarios (age decline for the incoming player, development for the outgoing one), treating both sides equally and noting that the thin outgoing history and absent distribution limit certainty rather than favoring safety or upside. The owner message supplied no recommendation.",
+  "calculations": [
+    {
+      "expression": "mean([5.2,3.4,6.1])",
+      "value": 4.9
+    },
+    {
+      "expression": "2*mean([5.2,3.4,6.1])",
+      "value": 9.8
+    },
+    {
+      "expression": "2*2.6",
+      "value": 5.2
+    },
+    {
+      "expression": "2*mean([5.2,3.4,6.1])-2*2.6",
+      "value": 4.6
+    },
+    {
+      "expression": "mean([3.4,6.1])*2",
+      "value": 9.5
+    },
+    {
+      "expression": "mean([1.9,1.5,2.4])",
+      "value": 1.9333333333333333
+    },
+    {
+      "expression": "2422/76",
+      "value": 31.86842105263158
+    },
+    {
+      "expression": "1512/78",
+      "value": 19.384615384615383
+    },
+    {
+      "expression": "6.1/2422*1000",
+      "value": 2.518579686209744
+    },
+    {
+      "expression": "2.6/1512*1000",
+      "value": 1.7195767195767195
+    }
+  ]
+}

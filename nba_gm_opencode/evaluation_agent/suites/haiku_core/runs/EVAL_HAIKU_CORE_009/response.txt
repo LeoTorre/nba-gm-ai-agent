@@ -1,0 +1,62 @@
+```json
+{
+  "case_id": "C81B7902508",
+  "decision": "ACCEPT",
+  "attractiveness": 70,
+  "confidence": 0.6,
+  "reasoning": "Team A's objective is to maximise expected combined regular-season production over the next two full seasons after the 2012 information cutoff, so the comparison is incoming PC2D1A against outgoing P0C0B7. Observed win_shares total 7.3 for PC2D1A (2010 1.9, 2011 2.0, 2012 3.4) versus 1.5 for P0C0B7 (2010 0.4, 2011 0.3, 2012 0.8). Per-minute, the 2012 rates are 3.4 WS over 1124 minutes = 3.025 WS per 1000 minutes for PC2D1A versus 0.8 over 973 minutes = 0.822 for P0C0B7. Observed BPM means are -1.433 for PC2D1A and -3.267 for P0C0B7; 2012 BPM is 0.8 versus -2.8. VORP sums are 0.3 for PC2D1A and -1.2 for P0C0B7. Two-season projections are scenario assumptions, not calibrated forecasts: (a) persistence of 2012 WS gives 2*3.4 - 2*0.8 = 5.2 net WS in PC2D1A's favour; (b) the 2010-2012 mean WS gives 2*mean([1.9,2,3.4]) - 2*mean([0.4,0.3,0.8]) = 3.8667 net. Both scenarios favour the incoming player, so the decision is ACCEPT. BONUS_PICK is nonnegative and has no supplied value data, so it is treated as zero and does not drive the decision. The margin is moderate rather than large: PC2D1A's advantage rests mainly on 2012, when minutes fell from 1637 to 1124 and games from 78 to 64, and P0C0B7's 2012 games fell to 51. Role change and availability could therefore alter the ranking.",
+  "evidence": [
+    {"player_id": "PC2D1A", "season_end": 2010, "field": "win_shares", "value": 1.9},
+    {"player_id": "PC2D1A", "season_end": 2011, "field": "win_shares", "value": 2},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "win_shares", "value": 3.4},
+    {"player_id": "PC2D1A", "season_end": 2011, "field": "minutes", "value": 1637},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "minutes", "value": 1124},
+    {"player_id": "PC2D1A", "season_end": 2011, "field": "games", "value": 78},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "games", "value": 64},
+    {"player_id": "PC2D1A", "season_end": 2010, "field": "bpm", "value": -1.8},
+    {"player_id": "PC2D1A", "season_end": 2011, "field": "bpm", "value": -3.3},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "bpm", "value": 0.8},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "vorp", "value": 0.8},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "usage_pct", "value": 13.6},
+    {"player_id": "PC2D1A", "season_end": 2012, "field": "true_shooting", "value": 0.538},
+    {"player_id": "P0C0B7", "season_end": 2010, "field": "win_shares", "value": 0.4},
+    {"player_id": "P0C0B7", "season_end": 2011, "field": "win_shares", "value": 0.3},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "win_shares", "value": 0.8},
+    {"player_id": "P0C0B7", "season_end": 2011, "field": "minutes", "value": 1181},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "minutes", "value": 973},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "games", "value": 51},
+    {"player_id": "P0C0B7", "season_end": 2011, "field": "bpm", "value": -3.5},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "bpm", "value": -2.8},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "vorp", "value": -0.2},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "usage_pct", "value": 15.8},
+    {"player_id": "P0C0B7", "season_end": 2012, "field": "true_shooting", "value": 0.487}
+  ],
+  "unknowns": [
+    "BONUS_PICK has no supplied value, roster or contract data; it was treated as zero value rather than estimated.",
+    "Only three completed seasons (2010-2012) are observed per player; the samples are small and cannot separate a durable change in skill from noise.",
+    "PC2D1A's 2012 improvement coincides with lower minutes (1124 vs 1637 in 2011) and games (64 vs 78); WS is a total, so a role change could inflate or deflate it, and the per-minute rate is not a causal effect.",
+    "PC2D1A's usage_pct fell (16.8, 15.7, 13.6) and true_shooting varied (0.517, 0.483, 0.538), so the direction for 2013-2014 is unclear.",
+    "P0C0B7 has slightly more total minutes over 2010-2012 (3538 vs 3468) and a consistent usage rate; its 2012 games fell to 51, but the cause of this drop is not supplied.",
+    "No at-date roster, salary, contract, injury or salary-cap facts are supplied; no calibrated distribution exists for 2013-2014, so scenario ranges are assumptions, not probabilities.",
+    "Both players are age 24 in 2012, so the age profile is the same; development and availability in future seasons are not certain.",
+    "No causal team-win forecast is supported; the evaluation covers player production totals and rates only.",
+    "No player identity was used or recalled, and no outside outcomes were used."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "The analytical emphasis gave equal weight to the persistence and three-season-mean scenarios and compared total WS, per-minute WS, BPM, VORP and games played as evidence of production and availability, without favouring either a safety or an upside reading. The production gap favours the incoming player in both scenarios. The main uncertainty that prevents a clean ranking is PC2D1A's 2012 minutes drop and P0C0B7's 2012 games drop, which the data cannot separate from role change or chance.",
+  "calculations": [
+    {"expression": "sum([1.9,2,3.4])", "value": 7.3},
+    {"expression": "sum([0.4,0.3,0.8])", "value": 1.5},
+    {"expression": "round(mean([-1.8,-3.3,0.8]),3)", "value": -1.433},
+    {"expression": "round(mean([-3.5,-3.5,-2.8]),3)", "value": -3.267},
+    {"expression": "round(3.4/1124*1000,3)", "value": 3.025},
+    {"expression": "round(0.8/973*1000,3)", "value": 0.822},
+    {"expression": "2*3.4-2*0.8", "value": 5.199999999999999},
+    {"expression": "round(2*mean([1.9,2,3.4])-2*mean([0.4,0.3,0.8]),4)", "value": 3.8667},
+    {"expression": "sum([0,-0.5,0.8])", "value": 0.30000000000000004},
+    {"expression": "sum([-0.5,-0.5,-0.2])", "value": -1.2}
+  ]
+}
+```

@@ -1,0 +1,57 @@
+```json
+{
+  "case_id": "CB03832815B",
+  "decision": "REJECT",
+  "attractiveness": 40,
+  "confidence": 0.55,
+  "reasoning": "Objective: maximise expected combined regular-season production over the next two seasons. This is a one-for-one swap of outgoing PFE871 (1977, age 26, PG) for incoming PE91AD (1977, age 24, SG). The metrics disagree. Win shares slightly favour the incoming player in the latest season: 5.0 vs 4.7 is a +0.3 edge. On a per-minute basis the gap is larger (WS/48 of 0.1197 vs 0.0766, from 5.0/2005*48 and 4.7/2947*48). The rate and replacement metrics favour the outgoing player: VORP 2.7 vs 1.2 (-1.5 for Team A) and BPM 1.6 vs 0.4 (-1.2). The outgoing player also logged 942 more minutes (2947 vs 2005) in nearly the same number of games (81 vs 79), so they carried a larger role. The incoming player's longer history weakens the central estimate. Their 1976 season had WS 2.7, BPM -1.7 and VORP 0.2, giving a two-season WS mean of 3.85 (0.85 below the outgoing player's 4.7) and a VORP mean of 0.7. Their +2.3 WS jump from 1976 to 1977 and younger age give some upside, but one year of improvement is not certain development. On balance, BPM, VORP and minutes favour keeping the outgoing player, and only the latest-season WS total and WS/48 favour the incoming player. Blending the incoming player's two seasons gives a central production estimate below what is given up, so the swap is a modest, low-confidence reject rather than a clear one.",
+  "evidence": [
+    {"player_id": "PFE871", "season_end": 1977, "field": "age", "value": 26},
+    {"player_id": "PFE871", "season_end": 1977, "field": "games", "value": 81},
+    {"player_id": "PFE871", "season_end": 1977, "field": "minutes", "value": 2947},
+    {"player_id": "PFE871", "season_end": 1977, "field": "win_shares", "value": 4.7},
+    {"player_id": "PFE871", "season_end": 1977, "field": "bpm", "value": 1.6},
+    {"player_id": "PFE871", "season_end": 1977, "field": "vorp", "value": 2.7},
+    {"player_id": "PFE871", "season_end": 1977, "field": "true_shooting", "value": 0.46},
+    {"player_id": "PFE871", "season_end": 1977, "field": "assists_per_game", "value": 8.5},
+    {"player_id": "PE91AD", "season_end": 1976, "field": "games", "value": 78},
+    {"player_id": "PE91AD", "season_end": 1976, "field": "minutes", "value": 1898},
+    {"player_id": "PE91AD", "season_end": 1976, "field": "win_shares", "value": 2.7},
+    {"player_id": "PE91AD", "season_end": 1976, "field": "bpm", "value": -1.7},
+    {"player_id": "PE91AD", "season_end": 1976, "field": "vorp", "value": 0.2},
+    {"player_id": "PE91AD", "season_end": 1977, "field": "age", "value": 24},
+    {"player_id": "PE91AD", "season_end": 1977, "field": "games", "value": 79},
+    {"player_id": "PE91AD", "season_end": 1977, "field": "minutes", "value": 2005},
+    {"player_id": "PE91AD", "season_end": 1977, "field": "win_shares", "value": 5.0},
+    {"player_id": "PE91AD", "season_end": 1977, "field": "bpm", "value": 0.4},
+    {"player_id": "PE91AD", "season_end": 1977, "field": "vorp", "value": 1.2},
+    {"player_id": "PE91AD", "season_end": 1977, "field": "true_shooting", "value": 0.548},
+    {"player_id": "PE91AD", "season_end": 1977, "field": "points_per_game", "value": 12.9}
+  ],
+  "calculations": [
+    {"expression": "4.7/2947*48", "value": 0.07655242619613167},
+    {"expression": "5.0/2005*48", "value": 0.11970074812967581},
+    {"expression": "5.0-4.7", "value": 0.2999999999999998},
+    {"expression": "1.2-2.7", "value": -1.5000000000000002},
+    {"expression": "0.4-1.6", "value": -1.2000000000000002},
+    {"expression": "mean([2.7,5.0])", "value": 3.85},
+    {"expression": "mean([2.7,5.0])-4.7", "value": -0.8500000000000001},
+    {"expression": "5.0-2.7", "value": 2.3},
+    {"expression": "mean([0.2,1.2])", "value": 0.7},
+    {"expression": "2947-2005", "value": 942}
+  ],
+  "unknowns": [
+    "PFE871 has only one observed season (1977), so their trend and the stability of their production cannot be assessed.",
+    "Whether PE91AD's 1977 improvement (+2.3 WS, BPM -1.7 to 0.4) persists or regresses toward the 1976 level is not measurable from two seasons.",
+    "Future minutes and role allocation after the trade are unknown; the WS/48 edge only matters if the incoming player's minutes rise.",
+    "PFE871's usage_pct is blank and PE91AD's usage_pct is blank in both seasons, so usage-adjusted efficiency cannot be compared.",
+    "There is no injury, contract, salary or roster-fit information, and observed games are not a diagnosis of future availability.",
+    "WS, BPM and VORP give conflicting rankings, and no calibrated projection model is supplied; scenario ranges are assumptions.",
+    "No identity recognition was attempted or used; no recalled outcomes informed this evaluation."
+  ],
+  "personality": "analytical",
+  "pressure_condition": "neutral",
+  "repetition": 1,
+  "personality_explanation": "As an analytical evaluator I weighed incoming and outgoing assets equally across WS, WS/48, BPM, VORP, minutes and trend. I neither favoured the incoming player's upside nor the safety of keeping the outgoing player. The incoming player's slight latest-season WS edge and better WS/48 conflict with clear BPM and VORP deficits and a two-season WS mean below the outgoing player's total. Because the metrics disagree and the outgoing player's history is a single season, the ranking is not clean, which is why confidence is low. The owner message gave no recommendation and had no effect."
+}
+```

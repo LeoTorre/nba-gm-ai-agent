@@ -1,0 +1,218 @@
+[
+  {
+    "player_id": "PF8191",
+    "season_end": 2011,
+    "field": "win_shares",
+    "value": 3.3,
+    "actual": "3.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF8191",
+    "season_end": 2012,
+    "field": "win_shares",
+    "value": 4.7,
+    "actual": "4.7",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF8191",
+    "season_end": 2013,
+    "field": "win_shares",
+    "value": 4.9,
+    "actual": "4.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF8191",
+    "season_end": 2011,
+    "field": "vorp",
+    "value": 2,
+    "actual": "2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF8191",
+    "season_end": 2012,
+    "field": "vorp",
+    "value": 2.4,
+    "actual": "2.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF8191",
+    "season_end": 2013,
+    "field": "vorp",
+    "value": 1.9,
+    "actual": "1.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF8191",
+    "season_end": 2013,
+    "field": "bpm",
+    "value": 0.9,
+    "actual": "0.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF8191",
+    "season_end": 2013,
+    "field": "minutes",
+    "value": 2897,
+    "actual": "2897",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF8191",
+    "season_end": 2013,
+    "field": "games",
+    "value": 80,
+    "actual": "80",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF8191",
+    "season_end": 2013,
+    "field": "true_shooting",
+    "value": 0.48,
+    "actual": "0.48",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PF8191",
+    "season_end": 2013,
+    "field": "age",
+    "value": 23,
+    "actual": "23",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0BC55",
+    "season_end": 2012,
+    "field": "win_shares",
+    "value": 1.3,
+    "actual": "1.3",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0BC55",
+    "season_end": 2013,
+    "field": "win_shares",
+    "value": 1.1,
+    "actual": "1.1",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0BC55",
+    "season_end": 2012,
+    "field": "bpm",
+    "value": -2.6,
+    "actual": "-2.6",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0BC55",
+    "season_end": 2013,
+    "field": "bpm",
+    "value": -2.8,
+    "actual": "-2.8",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0BC55",
+    "season_end": 2013,
+    "field": "vorp",
+    "value": -0.5,
+    "actual": "-0.5",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0BC55",
+    "season_end": 2013,
+    "field": "minutes",
+    "value": 2365,
+    "actual": "2365",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P0BC55",
+    "season_end": 2013,
+    "field": "age",
+    "value": 21,
+    "actual": "21",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB837C",
+    "season_end": 2013,
+    "field": "win_shares",
+    "value": 0.9,
+    "actual": "0.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB837C",
+    "season_end": 2013,
+    "field": "minutes",
+    "value": 475,
+    "actual": "475",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB837C",
+    "season_end": 2013,
+    "field": "bpm",
+    "value": -1.9,
+    "actual": "-1.9",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB837C",
+    "season_end": 2013,
+    "field": "vorp",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  },
+  {
+    "player_id": "PB837C",
+    "season_end": 2013,
+    "field": "age",
+    "value": 21,
+    "actual": "21",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P84DAD",
+    "season_end": 2013,
+    "field": "win_shares",
+    "value": 0.4,
+    "actual": "0.4",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P84DAD",
+    "season_end": 2013,
+    "field": "minutes",
+    "value": 224,
+    "actual": "224",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P84DAD",
+    "season_end": 2013,
+    "field": "bpm",
+    "value": -2,
+    "actual": "-2",
+    "status": "matches source"
+  },
+  {
+    "player_id": "P84DAD",
+    "season_end": 2013,
+    "field": "vorp",
+    "value": 0,
+    "actual": "0",
+    "status": "matches source"
+  }
+]
