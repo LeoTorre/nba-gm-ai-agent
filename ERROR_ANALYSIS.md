@@ -14,7 +14,7 @@ analysed, the consequence, and what was changed. The full dated log is in
 
 ## Summary by error type
 
-The error types follow the course taxonomy ("Knowledge for Agents", slide 19):
+The error types follow the course taxonomy:
 - data changed without telling you;
 - wrong method;
 - invented number;
