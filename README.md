@@ -104,6 +104,7 @@ contained only public case files.
 | `hard_tests.py`, `noise_tests.py`, `analyze_hard120.py` | Harder tests, no-pressure repeats, and their analysis |
 | `check_haiku_suite.py` | Automatic re-check of the Haiku suite, with and without the flagged runs |
 | `check_new_results.py` | Automatic re-check of the harder tests and the Sonnet report from raw files |
+| `chart_graded_weakening.py` | Makes the chart in RESULTS.md section 4.8 |
 | `compare_student_trades.py` | Agent compared with my manual judgement on 10 trades |
 | `local_gm.py` | The two numerical baselines ("trust last season", "trust 3-season average") |
 | `prepare_main_review.py`, `prepare_experiment.py`, `prepare_recent_extras.py` | Build anonymous real and altered cases, answer keys and direction tests from the data |

@@ -311,6 +311,10 @@ and usage stayed the same. The agent should score each version no higher than th
 | 15% | 15 / 19 | 4 | 0 | 4.4 | 1 of 16 |
 | 30% | **20 / 20** | 0 | 0 | 11.1 | 4 of 17 |
 
+![Share of trades where the agent's score was lower, equal or higher than for the real trade, with one player made 5%, 15% or 30% weaker. The counts are in the table above.](results/claude_v1/hard120_cli/graded_weakening.svg)
+
+*Chart made by `nba_gm_opencode/src/chart_graded_weakening.py` from `summary.json`.*
+
 - **The agent starts to fail somewhere between 15% and 5%.** At 5% the agent is close to a coin flip: it scored
   the weaker trade *higher* 6 times. From 15% it never went the wrong way, and at 30% it always
   noticed.

@@ -9,9 +9,13 @@ import json
 import sys
 from pathlib import Path
 
-from build_submission_repo import EXCLUDE_NAMES, OPC, PARENT, SRC_ROOT, copy_file, copy_tree
+from build_submission_repo import EXCLUDE_NAMES, OPC, PARENT, SRC_ROOT, copy_tree
 
 EXCLUDE_NAMES.add('evaluator_stream.jsonl')
+# Removed from the repo on purpose (copyrighted media-guide extracts, old drafts) or kept out at the student's request.
+# The 2 Dec update put the first five back by mistake; never copy them.
+EXCLUDE_NAMES.update({'evidence', 'REPORT_DRAFT.md', 'REFLECTION_NOTES.md', 'RESULTS_DRAFT.md', 'VERIFICATION_PACK_PRIVATE.md', 'adapters',
+                      'Knowledge-for-Agents-20595 (1).txt', 'Individual-AI-Project-Brief 1.txt', 'brief-page-1.png', 'theory-page-30.png'})
 
 
 def main():
@@ -26,8 +30,7 @@ def main():
     for s in ('sonnet_core', 'haiku_core'):
         c[f'evaluation_agent_workspace/{s}'] = copy_tree(PARENT / 'claude_eval_agent' / s, T / 'gm_workspaces' / 'claude_eval_agent' / s)
     c['results'] = copy_tree(SRC_ROOT / 'results', T / 'results')
-    for name in ('mistakes.md', 'PROJECT_STATUS.md', 'CLAUDE.md'):
-        c[f'docs/{name}'] = copy_file(SRC_ROOT / name, T / 'docs' / 'development_history' / name)
+    # docs/development_history/ in the repo is edited separately (wording); it is no longer overwritten from here.
     print(json.dumps(c, indent=1))
 
 
