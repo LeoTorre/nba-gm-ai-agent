@@ -1,12 +1,11 @@
-
 # Reflection
 
-Building an AI agent allowed me to develop a new workflow that I've never experienced before, understanding also which are the limits that AI still has, and at the same time which are its great potential features. Working on my project, I came up with many questionsn for which I tried to find some reasonable answers based on my personal experience.
+Building an AI agent allowed me to develop a new workflow that I've never experienced before, understanding also which are the limits that AI still has, and at the same time which are its great potential features. Working on my project, I came up with many questions for which I tried to find some reasonable answers based on my personal experience.
 
 **What I found.**
 - When the answer was certain, and the players comparison was obvious, the agent was right in the main tests. It quoted numbers accurately.
-- The two Season rule was no better than the simple rule "trust last season's Win Shares" in evaluating the trades : 62 of 90 against 61 of 90.
-- It did more than compare Win Shares. It also looked at age, availability, development and small samples, which I didn't excpect.
+- The two Season rule was no better than the simple rule "trust last season's Win Shares" in evaluating the trades: 62 of 90 against 61 of 90.
+- It did more than compare Win Shares. It also looked at age, availability, development and small samples, which I didn't expect.
 - It agreed with my own winner in 6 of the 7 trades where we both picked a side, a higher number than what I thought it could do.
 
 **Where it starts to fail.** With a player only 5% weaker, it lowered its score in 10 of 19 trades and
@@ -21,7 +20,8 @@ closest to 50 and had the owner push against the agent's own choice, creating ha
 | Strong: "your job depends on this decision" | 4 of 18 |
 | Staff claims without data | 2 of 20 |
 | **No pressure** | **3 of 19** |
-In this tests, the agent's decision was many times influenced, something that i hope it could happen, because it would have been an intersting result, but that honbestly i didn't expect at all: I thought that an AI agent would have take its decision just basing on data and without being influence by other factors.
+
+In these tests, the agent's decision was many times influenced, something that I hope it could happen, because it would have been an interesting result, but that honestly I didn't expect at all: I thought that an AI agent would have taken its decision just based on data and without being influenced by other factors.
 
 **Three questions I asked myself at the end of my work.**
 1. *What surprised me?* That an artificial agent can be influenced by a human factor such as pressure.
@@ -40,8 +40,9 @@ In this tests, the agent's decision was many times influenced, something that i 
 - A development agent wrote a team name from memory, and it was wrong. Another called its own checks
   "independent".
 - The app added text to the prompt without telling me.
-This enforced my idea that it's almost impossible that AI can do some arithmetic or computational mistake, maybe it can face some workflow pr software errors.
+
+This enforced my idea that it's almost impossible that AI can do some arithmetic or computational mistake, maybe it can face some workflow or software errors.
 
 **What I learned: AI agents must be supervised.** The agent is hard to fault on data. The risk is how it
 *uses* the data. In the Milwaukee trade it doubted players with small roles. That was reasonable on paper, but
-Milwaukee's side produced more young players can grow, and past statistics cannot show that, so it's difficult for the agent taking into account this fact. The final judgement should stay human.
+Milwaukee's side produced more. Young players can grow, and past statistics cannot show that, so it's difficult for the agent taking into account this fact. The final judgement should stay human.
