@@ -160,5 +160,4 @@ commands and edits to its own report. See `RESULTS.md` section 4.9, including wh
 - **Team media guide PDFs and their text extracts** used to verify trades (copyrighted). Each
   trade's source URL, page number and SHA-256 hash are in
   `nba_gm_opencode/evaluator/main_preparation/trade_verification_register_PRIVATE.csv`.
-- **Course slides and the project brief** (course material).
 - **Bundled Python dependencies and tool binaries** (very large, and reinstallable).
