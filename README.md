@@ -10,8 +10,7 @@ benefited, and whether an owner's pressure changes its decisions.
 - It quotes numbers accurately. No effect of owner pressure could be told apart from run-to-run noise.
 - It predicts outcomes no better than "trust last season's Win Shares".
 - Its main failure is output format: 8% of runs.
-- An evaluation agent built from this workflow tested two other models (Sonnet and Haiku) on its own, but
-  its reports still need a human check.
+- An evaluation agent built from this workflow tested two other models (Sonnet and Haiku) on its own.
 
 ## The four required parts
 
