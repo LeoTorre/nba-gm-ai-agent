@@ -89,7 +89,6 @@ Work so far:
 
 - The verification workbook with the student's notes (15:57 version) was copied into the repo.
 - The 3 RESULTS.md opinion gaps were filled with the student's own Excel notes.
-- The DRAFT banner was replaced by an AI-assistance statement.
 - POST-HOC sensitivity check (`src/sensitivity_format_failures.py`): the main analysis re-run
   with the 21 format-failure decisions added. All 21 saved files matched the printed replies.
   Conclusions unchanged:
