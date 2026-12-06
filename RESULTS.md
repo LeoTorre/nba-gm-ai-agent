@@ -15,7 +15,7 @@ And does an owner's pressure ("accept this", "reject this") change its decisions
 **Theory.** A language-model agent may be sensitive to how a request is framed. If an owner's
 irrelevant pressure shifts decisions away from the team's stated objective, the agent cannot be
 trusted as a decision-maker. Structured numerical evidence, a fixed objective and explicit
-calculations should make it more consistent. The brief's reading list points both ways:
+calculations should make it more consistent. These reading list points both ways:
 
 - Alizadeh et al. (2026) report that telling coding agents what you hope to find changed their
   verdicts.
