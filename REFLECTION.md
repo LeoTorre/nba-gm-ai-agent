@@ -37,6 +37,7 @@ In these tests, the agent's decision was sometimes influenced, something that I 
  The agent ignored an exact output instruction in 8% of main runs. A development agent wrote a team name from memory, and it was wrong. Another called its own checks
   "independent".Also,The app added text to the prompt without telling me.
 This reinforced my idea that it's almost impossible that AI can do some arithmetic or computational mistake(in my experiment it made just one computational mistake), maybe it can face some workflow or software errors.
+
 **What I learned: AI agents must be supervised.** The agent is hard to fault on data. The risk is how it
 *uses* the data. In the Milwaukee trade it doubted players with small roles. That was reasonable on paper, but
 Milwaukee's side produced more. Young players can grow, and past statistics cannot show that, so it's difficult for the agent taking into account this fact. The final judgement should stay human.
