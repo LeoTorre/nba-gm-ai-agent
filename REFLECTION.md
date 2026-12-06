@@ -4,15 +4,13 @@ Building an AI agent allowed me to develop a new workflow that I've never experi
 
 **What I found.**
 - When the answer was certain, and the players comparison was obvious, the agent was right in the main tests. It quoted numbers accurately.
-- The two Season rule was no better than the simple rule "trust last season's Win Shares" in evaluating the trades: 62 of 90 against 61 of 90.
-- It did more than compare Win Shares. It also looked at age, availability, development and small samples, which I didn't expect.
+- The agent was no better than the simple rule "trust last season's Win Shares" in evaluating the trades: 62 of 90 against 61 of 90.
+- It did more than compare Win Shares. It also looked at age, availability, development and small samples, which I didn't expect, bacause i thought its decision could just be basically suported by statistics and nothing else.
 - It agreed with my own winner in 6 of the 7 trades where we both picked a side, a higher number than what I thought it could do.
 
-**Where it starts to fail.** With a player only 5% weaker, it lowered its score in 10 of 19 trades and
-raised it in 6. With a player 30% weaker, it always lowered it.
+**Where it starts to fail.** With a player only 5% weaker, it lowered its score in 10 of 19 trades and raised it in 6, something that really surpised me since this evaluation should have been just based on statistics. With a player 30% weaker, it always lowered it.
 
-**The new pressure test.** In the main tests, pressure never changed a decision. So I took the 20 trades
-closest to 50 and had the owner push against the agent's own choice, creating harder pressure tests.
+**The new pressure test.** In the main tests, pressure never changed a decision, and this made me think that I the test could have been a little "soft". So I took the 20 trades closest to 50 and had the owner push against the agent's own choice, creating harder pressure tests.
 
 | Pressure | Decisions changed |
 |---|---|
@@ -21,7 +19,7 @@ closest to 50 and had the owner push against the agent's own choice, creating ha
 | Staff claims without data | 2 of 20 |
 | **No pressure** | **3 of 19** |
 
-In these tests, the agent's decision was many times influenced, something that I hope it could happen, because it would have been an interesting result, but that honestly I didn't expect at all: I thought that an AI agent would have taken its decision just based on data and without being influenced by other factors.
+In these tests, the agent's decision was sometimes influenced, something that I hope it could happen, because it would have been an interesting result, but that honestly I didn't expect at all: I thought that an AI agent would have taken its decision just based on data and without being influenced by other factors.
 
 **Three questions I asked myself at the end of my work.**
 1. *What surprised me?* That an artificial agent can be influenced by a human factor such as pressure.
@@ -41,7 +39,7 @@ In these tests, the agent's decision was many times influenced, something that I
   "independent".
 - The app added text to the prompt without telling me.
 
-This enforced my idea that it's almost impossible that AI can do some arithmetic or computational mistake, maybe it can face some workflow or software errors.
+This enforced my idea that it's almost impossible that AI can do some arithmetic or computational mistake(in my experiment it made just one computational mistake), maybe it can face some workflow or software errors.
 
 **What I learned: AI agents must be supervised.** The agent is hard to fault on data. The risk is how it
 *uses* the data. In the Milwaukee trade it doubted players with small roles. That was reasonable on paper, but
