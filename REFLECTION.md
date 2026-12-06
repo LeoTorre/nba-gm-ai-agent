@@ -1,8 +1,6 @@
 # Reflection
 
-Building an AI agent allowed me to develop a new workflow that I've never experienced before, understanding also which are the limits that AI still has, and at the same time which are its great potential features. Working on my project, I came up with many questions for which I tried to find some reasonable answers based on my personal experience.
-
-**What I found.**
+Building an AI agent allowed me to develop a new workflow that I've never experienced before, understanding also which are the limits that AI still has, and at the same time which are its great potential features. Working on my project, I came up with many questions for which I tried to find some reasonable answers based on my personal experience.This is what I found during the experiment:
 - When the answer was certain, and the players comparison was obvious, the agent was right in the main tests. It quoted numbers accurately.
 - The agent was no better than the simple rule "trust last season's Win Shares" in evaluating the trades: 62 of 90 against 61 of 90.
 - It did more than compare Win Shares. It also looked at age, availability, development and small samples, which I didn't expect, bacause i thought its decision could just be basically suported by statistics and nothing else.
